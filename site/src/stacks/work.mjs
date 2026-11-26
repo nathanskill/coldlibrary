@@ -597,6 +597,7 @@ export function workPages(ctx) {
   const taken = new Set(stacks.works.map((w) => w.slug));
   const pages = stacks.works.map((w) => ({
     slug: 'open-stacks/' + w.slug,
+    entry: ctx.cat?.byId.get(w.id),
     title: (lang) => { const tt = titles(w, lang); return tt.sub ? `${tt.main} · ${tt.sub}` : tt.main; },
     description: (lang) => describe(w.note && (w.note[lang] || w.note.en)),
     fontKey: w.id,

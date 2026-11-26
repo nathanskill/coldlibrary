@@ -1272,7 +1272,7 @@ page({
   <h1 id="h-nf">${T('This drawer is empty.', '这个抽屉是空的。')}</h1>
   <p class="lede">${T('It may have been moved, or never been here. Try a catalogue number, or go back to the shelves.', '东西可能挪了地方，也可能从来没在这里。试试输入馆藏号，或者回到架子前。')}</p>
   ${lookupForm(lang, ctx, 'lk-404', 'S-001001 · G-009001 · E-000001 · M-000001')}
-  <p class="actions">${go(href(lang, 'open-stacks/random'), T('A random work', '随便读一部'))}${go(href(lang, 'open-stacks'), T('The Open Stacks', '开架书库'))}<button class="linkish" type="button" data-open-directory aria-controls="directory">${T('Floor directory', '楼层指引')}</button></p>
+  <p class="actions">${go(href(lang, 'open-stacks/random'), T('A random work', '随便读一部'))}${go(href(lang, 'open-stacks'), T('The Open Stacks', '开架书库'))}<button class="linkish" type="button" data-open-directory aria-controls="directory" aria-haspopup="dialog">${T('Floor directory', '楼层指引')}</button></p>
 </div></section>`;
   },
 });

@@ -41,7 +41,7 @@ Cold Library never holds keys, shares, plaintext of locked layers, warden answer
 and executes nothing. It stores: the librarian register; exhibit and plaque public layers; the
 recognised layer as ciphertext it cannot read; the warden questions; lamps and their notes.
 
-- Website: https://coldlibrary.com (bilingual, English default)
+- Website: https://coldlibrary.com (bilingual, Chinese at `/`, English at `/en`)
 - Items: `catalog/items/*.json` (published), `catalog/items-src/` (fictional examples only, with answers)
 - Tools: `tools/seal-item.mjs` (lock an item), `tools/publish-item.mjs` (hang an approved application)
 - Contracts: `contracts/` (Foundry; `forge install foundry-rs/forge-std` then `forge test`) · Whitepaper: `docs/whitepaper.md`, `docs/whitepaper.zh.md`
@@ -191,7 +191,7 @@ Cake is the cautionary example: a memorial tone that makes visitors feel they ar
 ## Working rules
 
 - Keep the website dependency-free and static. Fonts are self-hosted (OFL).
-- Every page exists in English (default, at `/`) and Chinese (at `/zh/`).
+- Every page exists in Chinese (default, at `/`) and English (at `/en`). Legacy `/zh` routes redirect to the Chinese pages.
 - Copy: short declarative sentences, no exclamation marks, promise small, numbers exact.
 - Banned words in copy: immortal, digital twin, AI resurrection, forever with you (永生、数字分身、AI 复活、永远陪伴). "Perpetual / 永续" is the founder's word and is allowed; the Ledger (on the House Rules page, `/rules#ledger`) says honestly what it means. "财富" means what a person leaves behind; the library never handles money or assets.
 - Tests: `cd cli && python3 -m pytest`; `cd contracts && forge test`. Site: `node site/build.mjs` must finish with no warnings.

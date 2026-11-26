@@ -1,7 +1,5 @@
 /* Cold Library — behaviour for the building pages: today's reading, the warden trial, lamps, the front desk,
-   the vault simulator, librarians, catalogue lookup, printing, and two small rooms.
-   No dependencies, no tracking, no inline styles: state is a class, an attribute or a custom property.
-   Theme, language hint, day counter, floor directory and menu live in /assets/js/chrome.js. */
+   the vault simulator, librarians, catalogue lookup and printing. Shared controls live in /assets/js/chrome.js. */
 (function () {
   'use strict';
   var doc = document, root = doc.documentElement, body = doc.body;
@@ -643,27 +641,4 @@
     c.fillText((s.desk ? (ZH ? '工位：' + s.desk : 'Desk: ' + s.desk) : '') + (s.provisional ? (ZH ? ' · 临时' : ' · provisional') : ''), 80, 580);
     c.fillStyle = ink3; c.font = '400 28px ' + (ZH ? sans : mono); c.fillText((ZH ? '始于 ' : 'since ') + (s.since || today()), 80, 660);
   }
-
-  /* ---------- small rooms ---------- */
-  (function thermostat() {
-    var seq = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a'], pos = 0;
-    function note(text) { var n = el('div', 'house-note', text); n.setAttribute('role', 'status'); body.appendChild(n); setTimeout(function () { n.classList.add('show'); }, 30); setTimeout(function () { n.classList.remove('show'); setTimeout(function () { n.remove(); }, 600); }, 5200); }
-    doc.addEventListener('keydown', function (e) {
-      var k = e.key && e.key.length === 1 ? e.key.toLowerCase() : e.key;
-      pos = (k === seq[pos]) ? pos + 1 : (k === seq[0] ? 1 : 0);
-      if (pos === seq.length) { pos = 0; var on = root.getAttribute('data-warm') !== 'on'; root.setAttribute('data-warm', on ? 'on' : 'off'); note(on ? T('You found the thermostat. It was always there.', '你找到了暖气开关。它一直都在。') : T('Back to the usual temperature.', '恢复了平常的温度。')); }
-    });
-    var d = new Date(), h = d.getHours();
-    if (d.getMonth() === 11 && (d.getDate() === 21 || d.getDate() === 22)) root.setAttribute('data-warm', 'on');
-    if (h >= 0 && h < 4) {
-      var lamp = el('button', 'night-lamp'); lamp.type = 'button'; lamp.title = T('Dismiss', '关掉');
-      lamp.appendChild(el('span', 'bulb')); lamp.appendChild(doc.createTextNode(T('We are not the ones on the night shift. You are. Get some sleep.', '值夜的不是我们，是你。早点睡。')));
-      var off = function () { lamp.classList.add('out'); setTimeout(function () { lamp.remove(); }, 400); };
-      lamp.addEventListener('click', off); setTimeout(off, 12000); body.appendChild(lamp);
-    }
-  })();
-  try {
-    console.log('%cCold Library', 'font: 500 14px sans-serif; letter-spacing: .1em;');
-    console.log(T('Hello, inspector. This site keeps no keys and no cookies, and your warden answers never leave this tab. Check for yourself.\nSource: https://github.com/nathanskill/coldlibrary', '你好，正在检查的人。本站不保存钥匙和 Cookie，你给守馆人的回答也不会离开这个标签页，你可以自己查。\n源代码：https://github.com/nathanskill/coldlibrary'));
-  } catch (e) {}
 })();

@@ -17,7 +17,7 @@ import { stackPages } from './src/stacks/lists.mjs';
 import { fontHead, writeManifest } from './src/fonts.mjs';
 import { emitOutputs } from './src/outputs.mjs';
 import { checkStacks } from '../tools/stacks-check.mjs';
-import { loadCatalog, rateIds } from './src/catalog.mjs';
+import { loadCatalog, rateIds, entryData } from './src/catalog.mjs';
 import { ratePages } from './src/rate/pages.mjs';
 import { loadReference, referencePages, referenceIndex } from './src/reference.mjs';
 
@@ -63,7 +63,8 @@ try {
   if (want !== have) console.warn('rate-ids: api/_lib/rate-ids.json is out of date; run node tools/rate-ids.mjs');
 } catch (e) { console.warn('rate-ids could not be checked: ' + e.message); }
 
-const all = [...PAGES, ...items.map(itemPage), ...stackPages(ctx), ...workPages(ctx), ...ratePages(ctx), ...referencePages(ctx)];
+const housePages = new Set([...PAGES, ...items.map(itemPage)]);
+const all = [...housePages, ...stackPages(ctx), ...workPages(ctx), ...ratePages(ctx), ...referencePages(ctx)];
 const seen = new Set();
 for (const p of all) { if (seen.has(p.slug)) throw new Error(`two pages claim the slug "${p.slug}"`); seen.add(p.slug); }
 
@@ -107,6 +108,8 @@ for (const p of all) {
       notFound: p.slug === '404',
       title: pick(p.title, lang),
       description: pick(p.description, lang),
+      entity: p.entry && entryData(lang, p.entry),
+      houseScripts: housePages.has(p),
       image: p.image,
       noindex: !!p.noindex,
       bodyClass: pick(p.bodyClass, lang) || '',
@@ -143,11 +146,6 @@ for (const i of items) {
 
 // Open Stacks outputs: .txt copies, search data, feeds, /s/ and /g/ short URLs, extra sitemap entries.
 const extraUrls = emitOutputs(ctx, dist) || [];
-// Search data for the rated catalogue (books and albums), read by search.js next to index.json.
-writeFileSync(join(dist, 'open-stacks/catalog.json'), JSON.stringify({ entries: cat.entries.filter((e) => e.kind !== 'work').map((e) => {
-  const r = e.ref, p = e.kind === 'album' ? r.artist : r.author;
-  return { i: e.id, t: [r.title.orig, r.title.en, r.title.zh].filter((x, k, a) => x && a.indexOf(x) === k).join(' / '), a: p ? [p.orig, p.en, p.zh].filter((x, k, a) => x && a.indexOf(x) === k).join(' / ') : '', y: r.year };
-}) }) + '\n');
 
 // Search data for the Reference Room, read by reference.js on /reference.
 if (ref.entries.length) { mkdirSync(join(dist, 'reference'), { recursive: true }); writeFileSync(join(dist, 'reference/index.json'), JSON.stringify(referenceIndex(ref)) + '\n'); }

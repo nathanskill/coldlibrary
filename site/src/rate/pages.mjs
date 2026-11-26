@@ -1,6 +1,6 @@
 // Rated catalogue pages (2026-10-15): charts (/charts), the Record Room (/music), the Catalogue (/books) and the
 // Memorial hall (/memorial). Page objects follow the contract at the top of site/build.mjs.
-import { esc, t, href, go, sep, act, sec, ph, serif, glue, addGlyphs, ARROW, SITE } from '../lib.mjs';
+import { esc, t, href, go, sep, act, sec, ph, serif, glue, addGlyphs, ARROW, SITE, describe } from '../lib.mjs';
 import { ranked, catName, CHART_ORDER, entryHref, entryTitle, entryBy, entryYear, fmtScore, regionName, langLabel, personSlug } from '../catalog.mjs';
 import { scoreStrip, chartList, albumCard, sleeve, lampBlock, scoreKey, toneOf } from './ui.mjs';
 import { workHref, authorSlug } from '../stacks.mjs';
@@ -13,6 +13,11 @@ const crumbs = (lang, items) => {
     : `<a href="${esc(url)}">${label}</a>`)).join('<span class="sep" aria-hidden="true">/</span><wbr>')}</nav>`;
 };
 const L = (lang, o) => (o == null ? '' : typeof o === 'string' ? o : o[lang] ?? o.en ?? '');
+function catalogueTitle(lang, entry) {
+  const title = entryTitle(lang, entry);
+  const name = title.sub || title.main;
+  return entry.ref.artist || entry.ref.author ? `${name} · ${entryBy(lang, entry).name}` : name;
+}
 
 // What each chart is about, in one line.
 const DEK = {
@@ -146,8 +151,9 @@ function albumPage(ctx, e) {
   const a = e.ref;
   return {
     slug: 'music/' + e.slug,
-    title: (lang) => { const tt = entryTitle(lang, e); return `${tt.sub || tt.main} · ${entryBy(lang, e).name}`; },
-    description: (lang) => L(lang, a.review).slice(0, 150),
+    entry: e,
+    title: (lang) => catalogueTitle(lang, e),
+    description: (lang) => describe(L(lang, a.review)),
     fontKey: e.id,
     bodyClass: () => 'rate rate-album',
     scripts: ['rate'],
@@ -167,7 +173,7 @@ function albumPage(ctx, e) {
       ].filter(Boolean);
       const links = [
         `<a href="${esc(a.links.musicbrainz)}" rel="noopener">MusicBrainz</a>`,
-        a.links.wikipedia_en ? `<a href="${esc(a.links.wikipedia_en)}" rel="noopener" hreflang="en">Wikipedia</a>` : '',
+        a.links.wikipedia_en ? `<a href="${esc(a.links.wikipedia_en)}" rel="noopener" hreflang="en">${T('Wikipedia', '维基百科（英文）')}</a>` : '',
         a.links.wikipedia_zh ? `<a href="${esc(a.links.wikipedia_zh)}" rel="noopener" hreflang="zh">${T('Wikipedia (Chinese)', '维基百科')}</a>` : '',
       ].filter(Boolean).join(sep);
       const same = cat.entries.filter((x) => x.kind === 'album' && x !== e && (x.ref.region === a.region || x.ref.genres[0] === a.genres[0]))
@@ -231,8 +237,9 @@ function bookPage(ctx, e) {
   const b = e.ref;
   return {
     slug: 'books/' + e.slug,
-    title: (lang) => { const tt = entryTitle(lang, e); return tt.sub || tt.main; },
-    description: (lang) => L(lang, b.review).slice(0, 150),
+    entry: e,
+    title: (lang) => catalogueTitle(lang, e),
+    description: (lang) => describe(L(lang, b.review)),
     fontKey: e.id,
     bodyClass: () => 'rate rate-book',
     scripts: ['rate'],

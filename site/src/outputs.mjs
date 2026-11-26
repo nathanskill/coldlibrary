@@ -1,7 +1,7 @@
 // Open Stacks build outputs beyond HTML pages (spec v5 §4.2, §4.6, §5.3.10, §9.2):
-//   /open-stacks/<slug>.txt and /zh/open-stacks/<slug>.txt   plain-text copies with a colophon header
-//   /open-stacks/index.json, /open-stacks/lines.json          search data (identical copies under /zh/)
-//   /open-stacks/feed.xml, /zh/open-stacks/feed.xml           Atom feeds of new accessions
+//   /open-stacks/<slug>.txt and /en/open-stacks/<slug>.txt   plain-text copies with a colophon header
+//   /open-stacks/index.json, /open-stacks/lines.json          search data (identical copies under /en/)
+//   /open-stacks/feed.xml, /en/open-stacks/feed.xml           Atom feeds of new accessions
 //   /s/NNNNNN.html, /g/NNNNNN.html                             short catalogue URLs (works, plates)
 // emitOutputs(ctx, dist) writes them and returns extra sitemap URLs (none: HTML pages are already listed).
 // The work page can show the .txt size with txtSize(w, lang) and link it with txtHref(lang, w).
@@ -9,7 +9,7 @@ import { mkdirSync, writeFileSync, existsSync, readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { SITE, esc, href, FOUNDED } from './lib.mjs';
-import { searchIndex, titles, authorLabel, yearLabel, periodOf, translationInto, shortWork, shortPlate, shelfOf } from './stacks.mjs';
+import { searchIndex, searchNames, titles, authorLabel, yearLabel, periodOf, translationInto, shortWork, shortPlate, shelfOf } from './stacks.mjs';
 
 // Budgets (spec §9.2), gzip level 9.
 export const BUDGET = { index: 40 * 1024, lines: 60 * 1024 };
@@ -243,7 +243,9 @@ function opening(src, verse, han = 120, latin = 300, code = false) {
 // opening; for a -Hant text the simplified copy follows, so a simplified query finds the traditional original.
 export function linesData(open, { han = 120, latin = 300 } = {}) {
   const out = {};
-  for (const w of open.works) {
+  // Lookups use the catalogue number. Grouping similar scripts gives gzip a more useful window.
+  const byLanguage = [...open.works].sort((a, b) => a.lang < b.lang ? -1 : a.lang > b.lang ? 1 : 0);
+  for (const w of byLanguage) {
     const code = w.form === 'code';
     const verseLike = w.form === 'verse' || code;
     const lines = searchLines(w.text, code).filter(Boolean);
@@ -261,6 +263,7 @@ export function linesData(open, { han = 120, latin = 300 } = {}) {
 //      non-Chinese works);
 //   2. an excerpt that lines.json already holds is '' here (search finds it there once lines.json arrives);
 //   3. the remaining excerpts are shortened, to 60 Han / 140 Latin characters, then 40 / 90.
+//   4. if still over, non-pick excerpts accompany the book/album search data in catalog.json.
 // So a client shows `ez || e` when it has one, and otherwise the matched line from lines.json.
 const capText = (x, nh, nl) => {
   if (!x) return x || '';
@@ -286,13 +289,22 @@ export function indexData(open, lines = null) {
     ['other excerpts cut to 60 Han / 140 Latin', cap(60, 140)],
     ['other excerpts cut to 40 Han / 90 Latin', cap(40, 90)],
   ];
-  let json = '', level = '';
+  let json = '', level = '', works;
   for (const [name, f] of levels) {
-    json = JSON.stringify({ works: idx.works.map(f), plates: idx.plates });
+    works = idx.works.map(f);
+    json = JSON.stringify({ works, plates: idx.plates });
     level = name;
-    if (gz(json) <= BUDGET.index) break;
+    if (gz(json) <= BUDGET.index) return { json, level };
   }
-  return { json, level };
+  // The search page already fetches catalog.json in parallel. Keep the picks' excerpts in the
+  // first response, and put the other remaining excerpts there with their original search weight.
+  const excerpts = {};
+  for (const work of works) {
+    if (work.p || !(work.e || work.ez)) continue;
+    excerpts[work.i] = [work.e, work.ez];
+    work.e = ''; work.ez = '';
+  }
+  return { json: JSON.stringify({ works, plates: idx.plates }), level: 'additional excerpts in catalog.json', excerpts };
 }
 
 // ---------------------------------------------------------------- Atom feeds
@@ -380,6 +392,11 @@ export function emitOutputs(ctx, dist) {
     }
   } catch (e) { problems.push('lines.json failed: ' + e.message); }
   try { index = indexData(open, linesObj); } catch (e) { problems.push('index.json failed: ' + e.message); }
+  const rated = (ctx.cat?.entries || []).filter((e) => e.kind !== 'work').map((e) => {
+    const r = e.ref, p = e.kind === 'album' ? r.artist : r.author;
+    return { i: e.id, t: searchNames(r.title), a: searchNames(p), y: r.year };
+  });
+  put(join(dist, 'open-stacks/catalog.json'), JSON.stringify({ entries: rated, excerpts: index.excerpts }));
   const lines = JSON.stringify(linesObj);
   for (const pre of ['', 'en']) {
     put(join(dist, pre, 'open-stacks', 'index.json'), index.json);

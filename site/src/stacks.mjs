@@ -322,12 +322,12 @@ export function renderText(src, form) {
 }
 
 // ---- search index ----
+export const searchNames = (v) => [...new Set([v?.orig, v?.en, v?.zh].filter(Boolean))].join(' / ');
 export function searchIndex(stacks) {
   return {
     works: stacks.works.map((w) => ({
       i: w.id, s: w.slug, h: w.shelf, y: w.year, l: w.lang, e2: eraOf(w), r: rightsKind(w),
-      t: [w.title.orig, w.title.en, w.title.zh].filter((x, k, a) => x && a.indexOf(x) === k).join(' / '),
-      a: [w.author.orig, w.author.en, w.author.zh].filter((x, k, a) => x && a.indexOf(x) === k).join(' / '),
+      t: searchNames(w.title), a: searchNames(w.author),
       e: (w.excerpt && (w.excerpt.orig || '')).slice(0, 120), ez: isChineseText(w) && w.excerpt && w.excerpt.zh !== w.excerpt.orig ? (w.excerpt.zh || '').slice(0, 120) : '',
       p: w.pick ? 1 : 0, g: w.tags || [], tz: translationInto(w, 'zh') ? (translationInto(w, 'zh').full ? 2 : 1) : 0,
     })),

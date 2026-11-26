@@ -8,6 +8,7 @@
   var input = $('[data-search-form] input[type="search"]');
   d.addEventListener('keydown', (e) => {
     var a = d.activeElement;
+    if (a?.closest('dialog[open]')) return;
     if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || !B.classList.contains('stacks') || (a && (a.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)))) return;
     e.preventDefault();
     if (input) { input.focus(); input.select(); } else location.href = (ZH ? '' : '/en') + '/open-stacks/search';
@@ -19,17 +20,17 @@
   var PUN = /[\s\p{P}\p{S}]/u, HAN = /[⺀-鿿぀-ヿ가-힯豈-﫿]|[\ud840-\ud87f]/;
   function fold(c) { var k = c.charCodeAt(0); return k < 128 ? c.toLowerCase() : k >= 0x4e00 && k <= 0x9fff ? c : c.normalize('NFKD').replace(/\p{M}/gu, '').normalize('NFKC').toLowerCase(); }
   function norm(s, cjk, map) {
-    var o = '', m = [], i = 0, sp = true;
+    var o = '', m = map ? [] : null, i = 0, sp = true;
     for (var ch of String(s || '')) {
       var f = fold(ch);
       for (var j = 0; j < f.length; j++) {
         var c = f.charAt(j);
         if (PUN.test(c)) { if (cjk || sp || c === "'" || c === '’') continue; c = ' '; sp = true; } else sp = false;
-        o += c; m.push(i);
+        o += c; if (m) m.push(i);
       }
       i += ch.length;
     }
-    if (o.slice(-1) === ' ') { o = o.slice(0, -1); m.pop(); }
+    if (o.slice(-1) === ' ') { o = o.slice(0, -1); if (m) m.pop(); }
     return map ? { s: o, m: m } : o;
   }
   function terms(q) { return q.split(/\s+/).map((w) => ({ c: HAN.test(w), s: norm(w, HAN.test(w)) })).filter((x) => x.s && (x.c || x.s.length > 1)); }
@@ -38,19 +39,36 @@
   try { labels = JSON.parse($('#fs-labels').textContent); } catch (e) { /* optional */ }
   var M = labels.msg || {}, TAG = labels.tag || {};
   function fill(k, v) { return String(M[k] || '').replace('{n}', v.n).replace('{q}', v.q); }
-  var docs = null, plates = [], xdocs = [], lines = null, busy = false, failed = false;
+  var docs = null, plates = [], xdocs = [], lines = null, excerpts = null, failed = false;
+  var indexRequest, catalogRequest, linesRequest;
+  function mergeExcerpts() {
+    if (!docs || !excerpts) return;
+    docs.forEach((o) => {
+      var extra = excerpts[o.i];
+      if (extra) { o.e = extra[0]; o.ez = extra[1]; o._e0 = o._e1 = null; }
+    });
+    excerpts = null;
+  }
   function get(u) { return fetch(u).then((r) => { if (!r.ok) throw r; return r.json(); }); }
+  function loadLines() {
+    if (linesRequest) return;
+    linesRequest = get('/open-stacks/lines.json').then((j) => { lines = j; run(); }, () => {
+      linesRequest = null; lines = {}; run();
+    });
+  }
   function load() {
-    if (busy) return;
-    busy = true;
-    get('/open-stacks/catalog.json').then((j) => { xdocs = j.entries || []; if (docs) run(); }, () => { /* books and albums are optional */ });
-    get('/open-stacks/index.json').then((j) => { docs = j.works || []; plates = j.plates || []; run(); return get('/open-stacks/lines.json'); })
-      .then((j) => { lines = j; run(); }, () => { if (!docs) { failed = true; docs = []; } lines = lines || {}; run(); });
+    if (!catalogRequest) catalogRequest = get('/open-stacks/catalog.json').then((j) => {
+      xdocs = j.entries || []; excerpts = j.excerpts; mergeExcerpts(); if (docs) run();
+    }, () => { catalogRequest = null; });
+    if (!indexRequest) indexRequest = get('/open-stacks/index.json').then((j) => {
+      docs = j.works || []; plates = j.plates || []; failed = false; mergeExcerpts(); run(); loadLines();
+    }, () => { indexRequest = null; failed = true; docs = []; run(); });
+    else if (docs && !failed) loadLines();
   }
   function nf(o, k, c) {
     var key = '_' + k + (c ? 1 : 0);
     if (o[key] == null) {
-      if (k === 'l' && !lines) return '';
+      if (k === 'l' && !lines?.[o.i]) return '';
       var v = k === 't' ? String(o.t || '').split(' / ') : k === 'l' ? lines[o.i] || '' : k === 'g' ? (o.g || []).map((g) => (TAG[g] || '') + ' ' + g.replace(/-/g, ' ')).join(' | ') : k === 'e' ? (o.e || '') + ' | ' + (o.ez || '') : o[k] || '';
       o[key] = Array.isArray(v) ? v.map((x) => norm(x, c)) : norm(v, c);
     }
@@ -150,7 +168,7 @@
   input.addEventListener('input', () => { clear.hidden = !input.value; load(); clearTimeout(timer); timer = setTimeout(run, 120); });
   input.addEventListener('search', run);
   input.addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (input.value) reset(); else input.blur(); } });
-  input.form.addEventListener('submit', (e) => { e.preventDefault(); clearTimeout(timer); run(); });
+  input.form.addEventListener('submit', (e) => { e.preventDefault(); clearTimeout(timer); if (input.value.trim()) load(); run(); });
   clear.addEventListener('click', reset);
   $$('[data-clear-q]', page).forEach((b) => { b.addEventListener('click', reset); });
   if (F.q) { input.value = F.q; run(); }

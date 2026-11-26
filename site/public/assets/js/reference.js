@@ -61,7 +61,10 @@
       waiting = true;
       fetch('/reference/index.json').then((r) => (r.ok ? r.json() : Promise.reject(r.status))).then((j) => {
         docs = (j.entries || []).map((x) => { x._h = hay(x); return x; }); run();
-      }, () => { box.hidden = false; count.textContent = T('Search could not load.', '搜索没加载出来。'); });
+      }).catch(() => {
+        box.hidden = !input.value.trim();
+        count.textContent = T('Search could not load.', '搜索没加载出来。');
+      }).finally(() => { waiting = false; });
     };
     input.addEventListener('input', run);
     input.addEventListener('focus', () => { if (!docs && !waiting) load(); }, { once: true });

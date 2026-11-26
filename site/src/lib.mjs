@@ -102,13 +102,13 @@ export function directoryBoard(lang, slug) {
     const cur = f.slug === String(slug).split('/')[0];
     return `<li><a href="${href(lang, f.slug)}"${cur ? ' aria-current="page"' : ''}><span class="floor">${esc(f.code)}</span><span class="dept">${esc(T(f.en, f.zh))}<span class="what">${esc(T(f.what_en, f.what_zh))}</span></span></a></li>`;
   }).join('');
-  return `<div class="directory" id="directory" role="dialog" aria-modal="true" aria-labelledby="directory-h" hidden>
+  return `<dialog class="directory" id="directory" aria-labelledby="directory-h">
   <div class="board">
     <div class="board-head"><h2 id="directory-h">${T('Floors', '楼层')}</h2><button class="btn small secondary" type="button" data-close-directory>${T('Close', '关闭')}</button></div>
     <ol>${items}</ol>
     <p class="meta board-foot">${T('The elevator is a figure of speech. The stairs are always open.', '电梯只是一个比喻。楼梯一直开着。')}</p>
   </div>
-</div>`;
+</dialog>`;
 }
 
 export function header(lang, slug) {
@@ -117,7 +117,7 @@ export function header(lang, slug) {
   const top = String(slug).split('/')[0];
   const link = ([s, en, zh]) => `<a href="${href(lang, s)}"${top === s ? ' aria-current="page"' : ''}>${T(en, zh)}</a>`;
   const langLink = (cls) => `<a class="tool lang-link ${cls}" href="${href(other, slug)}" hreflang="${htmlLang(other)}" lang="${htmlLang(other)}" data-switch-lang="${other}"><span class="short">${lang === 'en' ? '中文' : 'English'}</span><span class="long">${lang === 'en' ? '这里有中文版' : 'English version'}</span></a>`;
-  const theme = (cls) => `<button class="tool icon theme-toggle ${cls}" type="button" data-toggle-theme aria-label="${T('Switch light or dark', '切换浅色或深色')}">${ICON_THEME}</button>`;
+  const theme = (cls) => `<button class="tool icon theme-toggle ${cls}" type="button" data-toggle-theme aria-label="${T('Dark theme', '深色主题')}">${ICON_THEME}</button>`;
   return `<header class="site-head">
   <div class="wrap head-row">
     <a class="brand" href="${href(lang, '')}" aria-label="${T('Cold Library, lobby', '冷冻图书馆，大厅')}">${LOGO}<span>${T('Cold Library', '冷冻图书馆')}</span></a>
@@ -147,7 +147,7 @@ export function footer(lang) {
       <div class="foot-brand"><a class="brand" href="${href(lang, '')}">${LOGO}<span>${T('Cold Library', '冷冻图书馆')}</span></a><p>${T('We keep the library, never the keys.', '我们守着图书馆，从不保管钥匙。')}</p></div>
       <div class="foot-col"><h2>${T('Collections', '馆藏')}</h2><ul>${li('charts', 'Charts', '榜单')}${li('open-stacks', 'Open Stacks', '开架书库')}${li('books', 'Catalogue', '书目')}${li('music', 'Record Room', '唱片室')}${li('reference', 'Reference Room', '资料室')}${li('open-stacks/claude', 'Claude’s shelf', 'Claude 的书架')}${li('open-stacks/plates', 'Plates', '图版')}</ul></div>
       <div class="foot-col"><h2>${T('Memorial', '纪念')}</h2><ul>${li('memorial', 'Memorial hall', '纪念')}${li('exhibits', 'Exhibits', '展位')}${li('plaques', 'Plaques', '铭牌')}${li('wardens', 'Wardens', '守馆人')}${li('accession', 'Front Desk', '前台')}${li('collect', 'Collection Desk', '领取处')}${li('vault', 'Cold Vault', '冷库')}</ul></div>
-      <div class="foot-col"><h2>${T('About', '关于')}</h2><ul>${li('about', 'About the library', '关于这座馆')}${li('rules', 'House rules & ledger', '馆规与账本')}${li('librarians', 'Librarians', '馆员')}<li><button class="linkish" type="button" data-open-directory aria-controls="directory">${T('Floor directory', '楼层指引')}</button></li><li><a href="${lang === 'en' ? '/en' : ''}/open-stacks/feed.xml">${T('New accessions (feed)', '新入藏（订阅）')}</a></li><li><a href="${REPO}">${T('Source on GitHub', 'GitHub 源代码')}</a></li></ul></div>
+      <div class="foot-col"><h2>${T('About', '关于')}</h2><ul>${li('about', 'About the library', '关于这座馆')}${li('rules', 'House rules & ledger', '馆规与账本')}${li('librarians', 'Librarians', '馆员')}<li><button class="linkish" type="button" data-open-directory aria-controls="directory" aria-haspopup="dialog">${T('Floor directory', '楼层指引')}</button></li><li><a href="${lang === 'en' ? '/en' : ''}/open-stacks/feed.xml">${T('New accessions (feed)', '新入藏（订阅）')}</a></li><li><a href="${REPO}">${T('Source on GitHub', 'GitHub 源代码')}</a></li></ul></div>
     </div>
     <div class="foot-lines">
       <p>${claims.map((c) => `<span class="nw">${c}</span>`).join(' <span class="sep" aria-hidden="true">·</span> ')}</p>
@@ -163,31 +163,40 @@ export function footer(lang) {
 export function describe(s) {
   const x = String(s || '').replace(/\s+/g, ' ').trim();
   const max = /[\u3400-\u9fff]/.test(x) ? 90 : 160;
-  if (x.length <= max) return x;
+  const chars = [...x];
+  if (chars.length <= max) return x;
   const parts = x.match(/[^.!?。！？]+[.!?。！？]+["”’）)」]?\s*/g) || [];
   let out = '';
-  for (const p of parts) { if ((out + p).length > max) break; out += p; }
-  return (out || x.slice(0, max - 3).replace(/\s+\S*$/, '') + '…').trim();
+  for (const p of parts) { if ([...(out + p).trimEnd()].length > max) break; out += p; }
+  if (out) return out.trim();
+  let prefix = chars.slice(0, max - 1).join('');
+  if (/[A-Za-z0-9]$/.test(prefix) && /[A-Za-z0-9]/.test(chars[max - 1])) {
+    prefix = prefix.replace(/[A-Za-z0-9]+$/, '') || prefix;
+  }
+  return prefix.trimEnd() + '…';
 }
 
-// Structured data for the lobby only: the site and who keeps it. A data block, never run, so the CSP allows it.
+function jsonLd(data) {
+  return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', ...data }).replace(/</g, '\\u003c')}</script>`;
+}
+
 function siteData(lang) {
   const T = t(lang);
   const description = T('A non-profit library that rates what lasts and remembers who made it: public-domain works to read in full, books and albums with scores, perpetual exhibits and plaques. It never holds keys, files or money.',
     '一座非营利的图书馆：给留得下来的东西打分，也记住做出它们的人。可读全文的公版作品、带评分的书和专辑、永续展位和铭牌。从不保管钥匙、文件和钱。');
-  const data = { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'WebSite', '@id': SITE + '/#website', name: '冷冻图书馆 Cold Library', alternateName: ['Cold Library', '冷冻图书馆'], url: SITE + href(lang, ''), description, inLanguage: htmlLang(lang), publisher: { '@id': SITE + '/#organization' },
+  return jsonLd({ '@graph': [
+    { '@type': 'WebSite', '@id': SITE + '/#website', name: '冷冻图书馆 Cold Library', alternateName: ['Cold Library', '冷冻图书馆'], url: SITE + '/', description, inLanguage: ['zh-CN', 'en'], publisher: { '@id': SITE + '/#organization' },
       potentialAction: { '@type': 'SearchAction', target: SITE + href(lang, 'open-stacks/search') + '?q={search_term_string}', 'query-input': 'required name=search_term_string' } },
     { '@type': 'Organization', '@id': SITE + '/#organization', name: '冷冻图书馆 Cold Library', alternateName: 'Cold Library', url: SITE, logo: SITE + '/favicon.svg', description, foundingDate: FOUNDED, sameAs: [REPO] },
-  ] };
-  return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
+  ] });
 }
 
-export function layout({ lang, slug, title, description, body, image = '/assets/img/lake-library.jpg', bodyClass = '', noindex = false, head = '', scripts = [], alternates = true, notFound = false }) {
+export function layout({ lang, slug, title, description, body, image = '/assets/img/lake-library.jpg', bodyClass = '', noindex = false, head = '', scripts = [], alternates = true, notFound = false, entity, houseScripts = true }) {
   const T = t(lang);
   const canonical = SITE + href(lang, slug);
   // the 404 page keeps the lobby's links (slug '') but its own title, and is never indexed
   if (notFound) noindex = true;
+  const structured = noindex ? '' : entity ? jsonLd({ ...entity, description, mainEntityOfPage: canonical }) : !slug ? siteData(lang) : '';
   const fullTitle = slug || notFound ? `${title} — ${T('Cold Library', '冷冻图书馆')}` : T('Cold Library — rate what lasts, remember who made it', '冷冻图书馆 Cold Library — Rate what lasts');
   return `<!doctype html>
 <html lang="${htmlLang(lang)}">
@@ -196,8 +205,7 @@ export function layout({ lang, slug, title, description, body, image = '/assets/
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description)}">
-${noindex ? '<meta name="robots" content="noindex">\n' : ''}<link rel="canonical" href="${canonical}">
-${alternates ? `<link rel="alternate" hreflang="en" href="${SITE + href('en', slug)}">
+${noindex ? '<meta name="robots" content="noindex">\n' : ''}${notFound ? '' : `<link rel="canonical" href="${canonical}">\n`}${alternates && !noindex ? `<link rel="alternate" hreflang="en" href="${SITE + href('en', slug)}">
 <link rel="alternate" hreflang="zh-CN" href="${SITE + href('zh', slug)}">
 <link rel="alternate" hreflang="x-default" href="${SITE + href('zh', slug)}">
 ` : ''}<link rel="alternate" type="application/atom+xml" title="${T('Cold Library · new accessions', '冷冻图书馆 · 新入藏')}" href="${lang === 'en' ? '/en' : ''}/open-stacks/feed.xml">
@@ -206,23 +214,23 @@ ${alternates ? `<link rel="alternate" hreflang="en" href="${SITE + href('en', sl
 <meta property="og:title" content="${esc(fullTitle)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:image" content="${SITE}${image}">
-<meta property="og:url" content="${canonical}">
+${notFound ? '' : `<meta property="og:url" content="${canonical}">`}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F3F1EC" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0E1417" media="(prefers-color-scheme: dark)">
-${!slug && !notFound ? siteData(lang) + '\n' : ''}<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+${structured ? structured + '\n' : ''}<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.v2.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 ${head}<script src="/assets/js/prefs.js"></script>
 <script src="/assets/js/chrome.js" defer></script>
-<script src="/assets/site.js" defer></script>
+${houseScripts ? '<script src="/assets/site.js" defer></script>' : ''}
 ${scripts.map((s) => `<script src="/assets/js/${s}.js" defer></script>`).join('\n')}
 </head>
 <body class="${esc(bodyClass)}" data-lang="${lang}" data-slug="${esc(slug)}">
 <a class="skip" href="#main">${T('Skip to content', '跳到正文')}</a>
 ${header(lang, slug)}
 ${directoryBoard(lang, slug)}
-<main id="main">
+<main id="main" tabindex="-1">
 ${body}
 </main>
 ${footer(lang)}

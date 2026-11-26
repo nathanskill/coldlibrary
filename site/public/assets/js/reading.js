@@ -65,6 +65,7 @@
   $$('.toc a').forEach(function (a) { a.addEventListener('click', function () { var cb = doc.getElementById('sheet-toc'); if (cb && cb.checked) { cb.checked = false; openCb = null; } }); });
 
   doc.addEventListener('keydown', function (e) {
+    if (doc.activeElement?.closest('dialog[open]')) return;
     if (e.key === 'Escape') {
       if (closeSheet()) { e.preventDefault(); return; }
       var aa = work.querySelector('details.aa[open]');

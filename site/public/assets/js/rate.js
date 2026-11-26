@@ -23,6 +23,7 @@
 
   /* ---------- readers' scores ---------- */
   var strips = $$('[data-rate]'), cells = $$('[data-rate-row]');
+  var written = new Set();
   var ids = strips.map((s) => s.getAttribute('data-rate')).concat(cells.map((c) => c.getAttribute('data-rate-row')));
   ids = ids.filter((x, i) => x && ids.indexOf(x) === i);
   function fmt(n, sum) { return (sum / n * 2).toFixed(1); }
@@ -40,7 +41,9 @@
   }
   for (var i = 0; i < ids.length; i += 100) {
     (function (chunk) {
-      getJSON('/api/ratings?ids=' + encodeURIComponent(chunk.join(','))).then((j) => { chunk.forEach((id) => show(id, (j.stats || {})[id])); }, () => { /* the librarian's score still reads */ });
+      getJSON('/api/ratings?ids=' + encodeURIComponent(chunk.join(','))).then((j) => {
+        chunk.forEach((id) => { if (!written.has(id)) show(id, (j.stats || {})[id]); });
+      }, () => { /* the librarian's score still reads */ });
     })(ids.slice(i, i + 100));
   }
   if (dev) strips.forEach((s) => {
@@ -48,19 +51,36 @@
     if (!box || !stars) return;
     box.hidden = false;
     var mine = store('cl-r:' + id);
-    if (mine) { var r = $('input[value="' + mine + '"]', stars); if (r) r.checked = true; msg.textContent = T('Your rating', '你打过分'); }
-    $$('input', stars).forEach((r) => r.addEventListener('change', () => {
-      var v = +r.value;
+    var radios = $$('input', stars);
+    if (/^[1-5]$/.test(mine)) {
+      radios.forEach((r) => { r.checked = r.value === mine; });
+      msg.textContent = T('Your rating', '你打过分');
+    }
+    var saving = false, pending = null;
+    async function save() {
+      saving = true;
       stars.setAttribute('aria-busy', 'true');
       msg.textContent = T('Saving…', '正在记下…');
-      post('/api/ratings', { id: id, stars: v, device: dev, locale: ZH ? 'zh' : 'en' }).then((j) => {
-        store('cl-r:' + id, String(v));
-        msg.textContent = T('Saved. You can change it any time.', '记下了，可以随时改。');
-        show(id, [j.n, j.sum]);
-      }, (e) => {
-        msg.textContent = (e && e.message) || T('Could not save. Try again later.', '没能记下，请稍后再试。');
-        var old = store('cl-r:' + id); $$('input', stars).forEach((x) => { x.checked = old && x.value === old; });
-      }).then(() => { stars.removeAttribute('aria-busy'); });
+      while (pending !== null) {
+        var value = pending;
+        pending = null;
+        try {
+          var result = await post('/api/ratings', { id: id, stars: +value, device: dev, locale: ZH ? 'zh' : 'en' });
+          mine = value; store('cl-r:' + id, value); written.add(id);
+          show(id, [result.n, result.sum]);
+          if (pending === null) msg.textContent = T('Saved. You can change it any time.', '记下了，可以随时改。');
+        } catch (e) {
+          if (pending !== null) continue;
+          msg.textContent = (e && e.message) || T('Could not save. Try again later.', '没能记下，请稍后再试。');
+          radios.forEach((r) => { r.checked = r.value === mine; });
+        }
+      }
+      saving = false;
+      stars.removeAttribute('aria-busy');
+    }
+    radios.forEach((r) => r.addEventListener('change', () => {
+      pending = r.value;
+      if (!saving) save();
     }));
   });
 

@@ -3,7 +3,7 @@
 // full text (catalog/books) and albums (catalog/albums). Scores: catalog/SCORING.md.
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { href, t, tagOf } from './lib.mjs';
+import { href, t, tagOf, SITE } from './lib.mjs';
 import { workHref, titles, authorLabel, yearShort } from './stacks.mjs';
 
 const readAll = (root, dir, re) => (existsSync(join(root, dir))
@@ -59,6 +59,20 @@ function albumTitleLang(a) {
   return a.lang;
 }
 export const titleTag = (e) => entryTitle('en', e).tag;
+
+// The same catalogue identifier represents the work in both languages.
+export function entryData(lang, e) {
+  const title = entryTitle(lang, e);
+  const album = e.kind === 'album';
+  const maker = album ? e.ref.artist : e.ref.author;
+  return {
+    '@type': album ? 'MusicAlbum' : e.kind === 'book' ? 'Book' : 'CreativeWork',
+    '@id': SITE + entryHref('zh', e) + '#entry',
+    identifier: e.id, name: title.sub || title.main,
+    ...(title.sub ? { alternateName: title.main } : {}),
+    ...(maker ? { [album ? 'byArtist' : 'author']: { name: entryBy(lang, e).name } } : {}),
+  };
+}
 
 // Who made it: { name, orig, tag } in the page language.
 export function entryBy(lang, e) {

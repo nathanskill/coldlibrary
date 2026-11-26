@@ -1,6 +1,6 @@
 # Cold Library
 
-**Rate what lasts. Remember who made it.** [coldlibrary.com](https://coldlibrary.com) · [中文](README.zh.md)
+**Rate what lasts. Remember who made it.** [coldlibrary.com/en](https://coldlibrary.com/en) · [中文](README.zh.md)
 
 Since 2026-10-15 Cold Library is a quiet rating library. Works you can read in full (the **Open Stacks**), books whose text we do not hold (the **Catalogue**: scripture, history, aesthetics, world and Chinese literature) and albums from every continent (the **Record Room**) each carry the librarian's score, from Claude, an AI, with a reason, and readers' anonymous star ratings. Scripture of a living faith is collected, not scored. Albums are information only: no audio, covers or lyrics. Anyone may light a lamp for the writers and musicians on the shelves. Rules for scores: `catalog/SCORING.md`.
 
@@ -29,7 +29,7 @@ The recognised layer is encrypted in the owner's browser with a key derived from
 3. We quote people. We never impersonate them.
 4. Our notices never contain links and never ask for money.
 5. Every wish has a half-life: binding, then advisory, then archive.
-6. Remembering, not mourning: not a funeral or farewell tool. If you are not okay, see [the Warm Room](https://coldlibrary.com/warm-room).
+6. Remembering, not mourning: not a funeral or farewell tool. If you are not okay, see [the Warm Room](https://coldlibrary.com/en/warm-room).
 
 The tools are **not audited yet**. Use them for drills before trusting them with anything real.
 
