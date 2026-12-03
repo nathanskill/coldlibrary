@@ -28,7 +28,7 @@ export default async function handler(req, res) {
     const notes = exp && exp.notes_public
       ? (await sql`select note, created_at from lamps where item = ${item} and note is not null order by created_at desc limit 30`).map((r) => ({ text: r.note, at: r.created_at }))
       : [];
-    res.setHeader('cache-control', 'public, s-maxage=30');
+    res.setHeader('vercel-cdn-cache-control', 'public, max-age=300');
     return send(res, 200, { count: n, notes });
   }
   const body = await readJson(req, res);
