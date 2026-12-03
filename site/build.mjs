@@ -63,6 +63,8 @@ try {
   if (want !== have) console.warn('rate-ids: api/_lib/rate-ids.json is out of date; run node tools/rate-ids.mjs');
 } catch (e) { console.warn('rate-ids could not be checked: ' + e.message); }
 
+// Linkvertise trial (2026-12-03 to 12-17): collection pages only. Not the lobby, memorial, vault, wardens, desks or accounts.
+const AD_PAGES = /^(charts|open-stacks|books|music|reference)(\/|$)/;
 const housePages = new Set([...PAGES, ...items.map(itemPage)]);
 const all = [...housePages, ...stackPages(ctx), ...workPages(ctx), ...ratePages(ctx), ...referencePages(ctx)];
 const seen = new Set();
@@ -110,6 +112,7 @@ for (const p of all) {
       description: pick(p.description, lang),
       entity: p.entry && entryData(lang, p.entry),
       houseScripts: housePages.has(p),
+      ads: AD_PAGES.test(p.slug) && !p.noindex,
       image: p.image,
       noindex: !!p.noindex,
       bodyClass: pick(p.bodyClass, lang) || '',

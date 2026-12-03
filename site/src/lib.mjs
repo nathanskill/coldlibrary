@@ -191,7 +191,7 @@ function siteData(lang) {
   ] });
 }
 
-export function layout({ lang, slug, title, description, body, image = '/assets/img/lake-library.jpg', bodyClass = '', noindex = false, head = '', scripts = [], alternates = true, notFound = false, entity, houseScripts = true }) {
+export function layout({ lang, slug, title, description, body, image = '/assets/img/lake-library.jpg', bodyClass = '', noindex = false, head = '', scripts = [], alternates = true, notFound = false, entity, houseScripts = true, ads = false }) {
   const T = t(lang);
   const canonical = SITE + href(lang, slug);
   // the 404 page keeps the lobby's links (slug '') but its own title, and is never indexed
@@ -224,6 +224,7 @@ ${structured ? structured + '\n' : ''}<link rel="icon" href="/favicon.svg" type=
 ${head}<script src="/assets/js/prefs.js"></script>
 <script src="/assets/js/chrome.js" defer></script>
 ${houseScripts ? '<script src="/assets/site.js" defer></script>' : ''}
+${ads ? '<script src="https://publisher.linkvertise.com/cdn/linkvertise.js" defer></script>\n<script src="/assets/js/lv.js" defer></script>' : ''}
 ${scripts.map((s) => `<script src="/assets/js/${s}.js" defer></script>`).join('\n')}
 </head>
 <body class="${esc(bodyClass)}" data-lang="${lang}" data-slug="${esc(slug)}">
