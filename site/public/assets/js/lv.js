@@ -7,5 +7,7 @@
     'fanyong.ai', 'coldlibrary.com', 'xauboss.com', 'eadragon.com', 'eapick.com', 'guanjing.org', 'whop.com', 'sell.app', 'mysellauth.com',
     'sellhub.cx', 't.me', 'telegram.org', 'x.com', 'twitter.com', 'youtube.com', 'qq.com', 'tronscan.org', 'etherscan.io', 'bscscan.com',
     'polygonscan.com', 'basescan.org',
+    // this site's own preview host and its source repository
+    'coldlibrary.vercel.app', 'github.com/nathanskill/',
   ] });
 })();
