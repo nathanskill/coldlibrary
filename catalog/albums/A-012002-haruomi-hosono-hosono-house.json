@@ -1,0 +1,45 @@
+{
+  "id": "A-012002",
+  "slug": "haruomi-hosono-hosono-house",
+  "title": {
+    "orig": "HOSONO HOUSE",
+    "en": "Hosono House",
+    "zh": "Hosono House"
+  },
+  "artist": {
+    "orig": "細野晴臣",
+    "en": "Haruomi Hosono",
+    "zh": "细野晴臣",
+    "mbid": "078be324-de92-4c72-9371-65bdcf324154"
+  },
+  "year": 1973,
+  "released": "1973-05-25",
+  "region": "JP",
+  "lang": "ja",
+  "genres": [
+    "folk",
+    "rock",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "home-recorded folk rock",
+    "zh": "家中录制的民谣摇滚"
+  },
+  "tracks": 11,
+  "length": "32:12",
+  "mbid": "1b26af73-11ba-407b-95c2-1a0b3c09b9ea",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1b26af73-11ba-407b-95c2-1a0b3c09b9ea",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Hosono_House",
+    "wikipedia_zh": null
+  },
+  "start_with": "ぼくはちょっと",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Hosono's first solo album, made after Happy End broke up, was recorded in his own house in Sayama with a 16-track console set up in the living room. The players were Caramel Mama, the group that soon became Tin Pan Alley, and the models he named were The Band's Music from Big Pink and James Taylor's One Man Dog. Its plain Japanese songs, made at home, became a reference point for later Japanese home recording.",
+    "zh": "快乐结局解散后，细野晴臣在狭山自家客厅架起16轨设备录下首张个人专辑，伴奏是后来改名 Tin Pan Alley 的焦糖妈妈乐队。他提过的参照是 The Band 的《Music from Big Pink》和詹姆斯·泰勒的《One Man Dog》。家里录成的朴素日语歌，成了日本家庭录音的起点。"
+  },
+  "checked": "2026-12-11"
+}

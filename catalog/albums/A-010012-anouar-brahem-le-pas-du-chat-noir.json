@@ -1,0 +1,45 @@
+{
+  "id": "A-010012",
+  "slug": "anouar-brahem-le-pas-du-chat-noir",
+  "title": {
+    "orig": "Le Pas du chat noir",
+    "en": "Le Pas du chat noir",
+    "zh": "黑猫的脚步"
+  },
+  "artist": {
+    "orig": "Anouar Brahem",
+    "en": "Anouar Brahem",
+    "zh": "阿努瓦尔·卜拉欣",
+    "mbid": "1ffab459-9b77-488d-b224-49a9e730a41f"
+  },
+  "year": 2002,
+  "released": "2002-08-27",
+  "region": "TN",
+  "lang": "zxx",
+  "genres": [
+    "jazz",
+    "world"
+  ],
+  "style": {
+    "en": "chamber jazz",
+    "zh": "室内爵士"
+  },
+  "label": "ECM Records",
+  "tracks": 12,
+  "length": "70:36",
+  "mbid": "255277a0-1c51-477b-bc05-68bcfebd20fe",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/255277a0-1c51-477b-bc05-68bcfebd20fe",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Le_pas_du_chat_noir",
+    "wikipedia_zh": null
+  },
+  "start_with": "Leila au pays du carrousel",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "The Tunisian oud player wrote these pieces for an unusual trio: his oud with François Couturier's piano and Jean-Louis Matinier's accordion. The melodies are slow and spare, with long sustained tones from the accordion and room left between phrases. Recorded in 2001 for ECM, it draws on Arabic modes and French chamber music without settling on either.",
+    "zh": "这位突尼斯乌德琴手为一个少见的三重奏写了这些曲子：他的乌德琴、弗朗索瓦·库蒂里耶的钢琴和让-路易·马蒂尼耶的手风琴。旋律慢而疏，手风琴拉着长音，乐句之间留着空。2001 年为 ECM 录制，阿拉伯调式和法国室内乐都在其中，又不偏向哪一边。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "A-009011",
+  "slug": "sodagreen-little-universe",
+  "title": {
+    "orig": "小宇宙",
+    "en": "Little Universe",
+    "zh": "小宇宙"
+  },
+  "artist": {
+    "orig": "蘇打綠",
+    "en": "Sodagreen",
+    "zh": "苏打绿",
+    "mbid": "a8fd2a44-2f72-47ea-a6ce-96e8bd7059ec"
+  },
+  "year": 2006,
+  "released": "2006-10-20",
+  "region": "TW",
+  "lang": "zh",
+  "genres": [
+    "indie",
+    "pop",
+    "rock"
+  ],
+  "style": {
+    "en": "indie pop",
+    "zh": "独立流行"
+  },
+  "label": "Willlin Music",
+  "tracks": 11,
+  "length": "46:28",
+  "mbid": "bcf4848c-25b1-35e8-bd6a-7a11a8cea6bd",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/bcf4848c-25b1-35e8-bd6a-7a11a8cea6bd",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E5%AE%87%E5%AE%99"
+  },
+  "start_with": "小情歌",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Sodagreen's second album was produced by Lin Wei-che and released on his small independent label in October 2006. It received seven Golden Melody nominations and won best band, while Wu Ching-feng won best composer for Little Love Song, later used as the theme of a feature film. The record took an independent band into the mainstream without a major label, and the following year Sodagreen became the first independent act to headline Taipei Arena.",
+    "zh": "苏打绿的第二张专辑由林暐哲制作，2006年10月在他的独立厂牌发行。专辑入围金曲奖七项，拿下最佳乐团，吴青峰也凭《小情歌》得到最佳作曲人，这首歌后来还当了电影主题曲。没有大公司撑腰，一支独立乐队就此走进主流，第二年苏打绿成了第一组在台北小巨蛋开唱的独立音乐人。"
+  },
+  "checked": "2026-12-11"
+}

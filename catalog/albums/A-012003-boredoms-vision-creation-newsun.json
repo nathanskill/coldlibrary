@@ -1,0 +1,45 @@
+{
+  "id": "A-012003",
+  "slug": "boredoms-vision-creation-newsun",
+  "title": {
+    "orig": "VISION CREATION NEWSUN",
+    "en": "Vision Creation Newsun",
+    "zh": "Vision Creation Newsun"
+  },
+  "artist": {
+    "orig": "BOREDOMS",
+    "en": "Boredoms",
+    "zh": "Boredoms",
+    "mbid": "0798d15b-64e2-499f-9969-70167b1d8617"
+  },
+  "year": 1999,
+  "released": "1999-10-27",
+  "region": "JP",
+  "lang": "zxx",
+  "genres": [
+    "experimental",
+    "rock"
+  ],
+  "style": {
+    "en": "psychedelic space rock",
+    "zh": "迷幻太空摇滚"
+  },
+  "label": "A.K.A. Records",
+  "tracks": 9,
+  "length": "67:43",
+  "mbid": "1c205925-2cfe-35c0-81de-d7ef17df9658",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1c205925-2cfe-35c0-81de-d7ef17df9658",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Vision_Creation_Newsun",
+    "wikipedia_zh": null
+  },
+  "start_with": "◯",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "The Osaka band, known through the 1980s and early 1990s for noise and collage, turned here to long pieces built on pounding drums, repeated guitar figures and chanting. Krautrock and psychedelia are the reference points critics gave, with water, birdsong and hand percussion in the quieter passages. The tracks are named only by symbols. It marked the shift that led to Boredoms' later drum ensembles, and it is often counted among the high points of Japanese experimental rock.",
+    "zh": "这支大阪乐队八九十年代以噪音和拼贴出名，到这张专辑转向长篇：鼓点一路推进，吉他句子不断重复，人声近乎念诵。评论多拿德国 Krautrock和迷幻摇滚来比，安静段落里还有水声、鸟鸣和手鼓。曲名只用符号。之后 Boredoms 走向多鼓阵的现场，转折就在这里，它也常被列为日本实验摇滚的高峰。"
+  },
+  "checked": "2026-12-11"
+}

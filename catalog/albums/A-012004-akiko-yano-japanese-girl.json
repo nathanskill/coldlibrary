@@ -1,0 +1,46 @@
+{
+  "id": "A-012004",
+  "slug": "akiko-yano-japanese-girl",
+  "title": {
+    "orig": "JAPANESE GIRL",
+    "en": "Japanese Girl",
+    "zh": "Japanese Girl"
+  },
+  "artist": {
+    "orig": "矢野顕子",
+    "en": "Akiko Yano",
+    "zh": "矢野显子",
+    "mbid": "b215b03a-8e0b-48ca-b832-bbbd0db504f0"
+  },
+  "year": 1976,
+  "released": "1976-07-25",
+  "region": "JP",
+  "lang": "ja",
+  "genres": [
+    "pop",
+    "folk",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "piano pop with min'yō",
+    "zh": "融入民谣小调的钢琴流行"
+  },
+  "label": "Philips",
+  "tracks": 10,
+  "length": "37:03",
+  "mbid": "2321a0f2-2acd-4262-a669-b5c466458e54",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/2321a0f2-2acd-4262-a669-b5c466458e54",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "気球にのって",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Yano's debut is split in two. The first side, labelled the American side, was cut in Los Angeles with members of Little Feat; the second, the Japanese side, used Tin Pan Alley and Moonriders players at home. She wrote nine of the ten songs, played piano throughout and drew on the folk songs of Aomori, where she grew up. It was a hit in Japan and set out the mix of jazz, pop and min'yō she kept working with.",
+    "zh": "矢野显子的出道作一分为二：「美国面」在洛杉矶与 Little Feat 成员合录，「日本面」在国内请 Tin Pan Alley 和月光骑手的乐手完成。十首里九首是她写的，钢琴从头弹到尾，还用上了她长大的青森的民谣。专辑在日本很受欢迎，爵士、流行和民谣小调的混搭，她此后一直在做。"
+  },
+  "checked": "2026-12-11"
+}

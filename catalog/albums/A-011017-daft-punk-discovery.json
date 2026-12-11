@@ -1,0 +1,45 @@
+{
+  "id": "A-011017",
+  "slug": "daft-punk-discovery",
+  "title": {
+    "orig": "Discovery",
+    "en": "Discovery",
+    "zh": "Discovery"
+  },
+  "artist": {
+    "orig": "Daft Punk",
+    "en": "Daft Punk",
+    "zh": "蠢朋克",
+    "mbid": "056e4f3e-d505-4dad-8ec1-d04f521cbb56"
+  },
+  "year": 2001,
+  "released": "2001-02-26",
+  "region": "FR",
+  "lang": "en",
+  "genres": [
+    "electronic",
+    "dance"
+  ],
+  "style": {
+    "en": "French house",
+    "zh": "法式浩室"
+  },
+  "label": "Virgin",
+  "tracks": 14,
+  "length": "60:57",
+  "mbid": "48117b90-a16e-34ca-a514-19c702df1158",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/48117b90-a16e-34ca-a514-19c702df1158",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Discovery_(Daft_Punk_album)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%8F%91%E7%8E%B0_%28%E8%A0%A2%E6%9C%8B%E5%85%8B%E4%B8%93%E8%BE%91%29"
+  },
+  "start_with": "One More Time",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Thomas Bangalter and Guy-Manuel de Homem-Christo built their second album from the disco, soft rock and synth-pop records of their childhood, sampled or played anew and run through heavy vocal processing. One More Time, sung by Romanthony, was a worldwide hit. The whole album became the soundtrack of Interstella 5555, an animated film made with Leiji Matsumoto. Its mix of house with unashamed pop shaped a generation of dance producers.",
+    "zh": "两位成员用童年听过的迪斯科、软摇滚和合成器流行唱片做底，或采样或重新演奏，人声大量加工。罗曼索尼演唱的《One More Time》在全球走红。整张专辑后来成了与松本零士合作的动画电影《Interstella 5555》的配乐。浩室加上毫不遮掩的流行感，影响了一代舞曲制作人。"
+  },
+  "checked": "2026-12-11"
+}

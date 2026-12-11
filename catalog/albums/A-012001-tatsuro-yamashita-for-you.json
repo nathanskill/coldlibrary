@@ -1,0 +1,45 @@
+{
+  "id": "A-012001",
+  "slug": "tatsuro-yamashita-for-you",
+  "title": {
+    "orig": "FOR YOU",
+    "en": "For You",
+    "zh": "For You"
+  },
+  "artist": {
+    "orig": "山下達郎",
+    "en": "Tatsuro Yamashita",
+    "zh": "山下达郎",
+    "mbid": "ad62391d-ab7e-4ac9-9ce8-3704bc6746bb"
+  },
+  "year": 1982,
+  "released": "1982-01-21",
+  "region": "JP",
+  "lang": "ja",
+  "genres": [
+    "pop",
+    "funk"
+  ],
+  "style": {
+    "en": "city pop",
+    "zh": "城市流行"
+  },
+  "label": "Air Records",
+  "tracks": 12,
+  "length": "39:02",
+  "mbid": "1bc1ba12-6114-3ef9-89e6-3f4c8f5e0bb3",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1bc1ba12-6114-3ef9-89e6-3f4c8f5e0bb3",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/For_You_%28Tatsuro_Yamashita_album%29",
+    "wikipedia_zh": null
+  },
+  "start_with": "SPARKLE",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Yamashita's sixth album came after the success of Ride on Time and topped the Oricon LP chart in 1982. He arranged it for the band he had toured with through 1981, short interludes joining the songs, and several tracks were used in beer and food advertising. It has become one of the standard references for city pop, the Japanese style that found a large new audience abroad decades later.",
+    "zh": "《For You》是山下达郎的第六张录音室专辑，承接《Ride on Time》的成功，1982 年登上 Oricon 专辑榜第一。他为 1981 年一路巡演磨合出来的乐队编曲，曲间用短小的过场串起，好几首被啤酒和食品广告选用。日本城市流行乐几十年后在海外重新走红，这张专辑常被当作标准样本。"
+  },
+  "checked": "2026-12-11"
+}

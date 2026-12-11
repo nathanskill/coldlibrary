@@ -1,0 +1,43 @@
+{
+  "id": "A-010003",
+  "slug": "orchestra-baobab-pirates-choice",
+  "title": {
+    "orig": "Pirates Choice",
+    "en": "Pirates Choice",
+    "zh": "海盗之选"
+  },
+  "artist": {
+    "orig": "Orchestra Baobab",
+    "en": "Orchestra Baobab",
+    "zh": "猴面包树乐团",
+    "mbid": "30331c85-26d4-4daa-9f66-3075cac4c20b"
+  },
+  "year": 1989,
+  "released": "1989",
+  "region": "SN",
+  "lang": "wo",
+  "genres": [
+    "world",
+    "latin"
+  ],
+  "style": {
+    "en": "Afro-Cuban",
+    "zh": "非洲古巴音乐"
+  },
+  "label": "World Circuit",
+  "mbid": "aae359c3-de20-31e2-a157-3c5a1b747aeb",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/aae359c3-de20-31e2-a157-3c5a1b747aeb",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Utru Horas",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Orchestra Baobab grew out of a Dakar nightclub band and played Cuban son and rumba through Senegalese voices, saxophone and electric guitar. These sessions were taped in 1982 and reached a world audience when World Circuit issued them in 1989. A later expanded reissue helped bring the group back together in 2001.",
+    "zh": "猴面包树乐团出身于达喀尔一家夜总会的驻场乐队，用塞内加尔的人声、萨克斯和电吉他来演古巴的松和伦巴。这些录音做于 1982 年，1989 年由 World Circuit 发行后才传到世界各地。后来的扩充再版也促成了乐团在 2001 年重组。"
+  },
+  "checked": "2026-12-11"
+}

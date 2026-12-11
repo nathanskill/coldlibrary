@@ -1,0 +1,45 @@
+{
+  "id": "A-010002",
+  "slug": "salif-keita-soro",
+  "title": {
+    "orig": "Soro",
+    "en": "Soro",
+    "zh": "Soro"
+  },
+  "artist": {
+    "orig": "Salif Keita",
+    "en": "Salif Keita",
+    "zh": "萨利夫·凯塔",
+    "mbid": "b29a24ff-2c55-437e-867b-1456c9f3f73e"
+  },
+  "year": 1987,
+  "released": "1987-10-14",
+  "region": "ML",
+  "lang": "bm",
+  "genres": [
+    "world",
+    "pop"
+  ],
+  "style": {
+    "en": "Mande pop",
+    "zh": "曼丁流行"
+  },
+  "label": "Stern's Africa",
+  "tracks": 6,
+  "length": "38:08",
+  "mbid": "49458543-b113-3baa-b230-c38bed73d561",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/49458543-b113-3baa-b230-c38bed73d561",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Soro_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Soro (Afriki)",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Keita's first solo album, made under producer Ibrahima Sylla, puts a voice trained in Mande praise singing inside a big electric band with synthesizers and horns. Keita descends from Sundiata Keita's royal line, a family not expected to sing for a living, and the song Sina is addressed to his father. Across six long tracks his voice stays at the centre of the arrangements.",
+    "zh": "凯塔的第一张个人专辑，由易卜拉欣·西拉监制，把曼丁颂歌式的唱法放进带合成器和铜管的大编制电声乐队里。凯塔是松迪亚塔·凯塔王族的后裔，这样的家庭本不该出歌手，《Sina》就是唱给他父亲的。六首长曲里，编曲再满，他的嗓子始终在正中。"
+  },
+  "checked": "2026-12-11"
+}

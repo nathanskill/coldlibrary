@@ -1,0 +1,45 @@
+{
+  "id": "A-012005",
+  "slug": "goro-yamaguchi-a-bell-ringing-in-the-empty-sky",
+  "title": {
+    "orig": "A Bell Ringing in the Empty Sky: Japanese Shakuhachi Music",
+    "en": "A Bell Ringing in the Empty Sky",
+    "zh": "空中钟鸣：日本尺八音乐"
+  },
+  "artist": {
+    "orig": "山口五郎",
+    "en": "Gorō Yamaguchi",
+    "zh": "山口五郎",
+    "mbid": "3226ae60-ad75-4b5e-8c82-c8db79dbeb99"
+  },
+  "year": 1969,
+  "released": "1969",
+  "region": "JP",
+  "lang": "zxx",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "shakuhachi honkyoku",
+    "zh": "尺八本曲"
+  },
+  "label": "Nonesuch",
+  "tracks": 2,
+  "length": "28:12",
+  "mbid": "ca29221c-11fe-44c0-92ff-92fffdb91ff5",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/ca29221c-11fe-44c0-92ff-92fffdb91ff5",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Sôkaku-Reibo (Depicting The Cranes In Their Nest)",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Yamaguchi, head of the Chikumeisha shakuhachi guild, recorded these two long honkyoku, solo pieces from the old Zen flute repertoire, while in residence at Wesleyan University. Issued in Nonesuch's Explorer Series, it was among the first shakuhachi records widely available in the United States. In 1977 NASA chose an excerpt of the crane piece for the Voyager Golden Record, so part of it now travels with both Voyager probes.",
+    "zh": "山口五郎是竹盟社的掌门。他在美国卫斯理大学驻校期间，录下两首很长的尺八本曲，也就是源自普化宗的独奏曲目。专辑收入 Nonesuch 的探索者系列，是美国最早能普遍买到的尺八唱片之一。1977 年 NASA 从描写鹤巢的那首里截取一段，收进旅行者号金唱片，如今随两艘探测器远行。"
+  },
+  "checked": "2026-12-11"
+}

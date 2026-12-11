@@ -1,0 +1,46 @@
+{
+  "id": "A-010007",
+  "slug": "tony-allen-black-voices",
+  "title": {
+    "orig": "Black Voices",
+    "en": "Black Voices",
+    "zh": "黑色之声"
+  },
+  "artist": {
+    "orig": "Tony Allen",
+    "en": "Tony Allen",
+    "zh": "托尼·艾伦",
+    "mbid": "ea524cc6-191a-4c05-ab88-3bb5c0880ca5"
+  },
+  "year": 1999,
+  "released": "1999",
+  "region": "NG",
+  "lang": "en",
+  "genres": [
+    "funk",
+    "electronic",
+    "world"
+  ],
+  "style": {
+    "en": "Afrobeat",
+    "zh": "非洲节拍"
+  },
+  "label": "Comet Records",
+  "tracks": 7,
+  "length": "51:59",
+  "mbid": "f5d43ab5-31b1-37b2-9190-d01e573c1eee",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f5d43ab5-31b1-37b2-9190-d01e573c1eee",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Asiko",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Allen drove Fela Kuti's Africa 70 for more than a decade and helped design Afrobeat's interlocking rhythms. On this album he set those patterns inside dub and electronic production by the French producer Doctor L, with several tracks issued in more than one mix. It pointed his later work toward collaborations well outside Lagos.",
+    "zh": "艾伦给费拉·库蒂的非洲 70 乐队打了十多年鼓，非洲节拍那种环环相扣的节奏有他一份设计。这张专辑把这些节奏放进法国制作人 Doctor L 的回响和电子制作里，几首曲子收了不止一个混音版。他后来和拉各斯以外的各路音乐人合作，从这里已经开了头。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-010011",
+  "slug": "hamza-el-din-escalay",
+  "title": {
+    "orig": "Escalay (The Water Wheel)",
+    "en": "Escalay (The Water Wheel)",
+    "zh": "水车"
+  },
+  "artist": {
+    "orig": "Hamza El Din",
+    "en": "Hamza El Din",
+    "zh": "哈姆扎·丁",
+    "mbid": "fc4612dc-001e-49f9-b96d-5cbf04f3dd2b"
+  },
+  "year": 1971,
+  "released": "1971",
+  "region": "EG",
+  "lang": "nub",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "Nubian oud",
+    "zh": "努比亚乌德琴"
+  },
+  "label": "Nonesuch",
+  "tracks": 3,
+  "length": "38:10",
+  "mbid": "cd78936a-0c04-3a4c-b083-341bcf275345",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/cd78936a-0c04-3a4c-b083-341bcf275345",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "The Water Wheel",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Hamza El Din came from Nubia, the Nile valley region whose villages were flooded by the Aswan High Dam. The title piece, more than twenty minutes on oud, follows the turning of a water wheel and the work around it. The album has only three tracks, the last on the tar frame drum. The Kronos Quartet later recorded an arrangement of Escalay.",
+    "zh": "哈姆扎·丁来自努比亚，那片尼罗河谷的村庄后来被阿斯旺高坝的水淹没。同名长曲用乌德琴弹了二十多分钟，写的是水车的转动和围着它的劳作。整张只有三首，最后一首用塔尔框鼓。克罗诺斯四重奏后来也录过《Escalay》的改编版。"
+  },
+  "checked": "2026-12-11"
+}

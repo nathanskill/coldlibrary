@@ -1,0 +1,45 @@
+{
+  "id": "A-009012",
+  "slug": "hello-nico-familiar-desolation",
+  "title": {
+    "orig": "熟悉的荒涼",
+    "en": "Familiar Desolation",
+    "zh": "熟悉的荒凉"
+  },
+  "artist": {
+    "orig": "Hello Nico",
+    "en": "Hello Nico",
+    "zh": "Hello Nico",
+    "mbid": "a1a2c4f7-e781-45b1-8a49-e4b2955bd561"
+  },
+  "year": 2015,
+  "released": "2015-02-23",
+  "region": "TW",
+  "lang": "zh",
+  "genres": [
+    "indie",
+    "rock"
+  ],
+  "style": {
+    "en": "indie rock",
+    "zh": "独立摇滚"
+  },
+  "label": "黑市音樂",
+  "tracks": 11,
+  "length": "51:08",
+  "mbid": "8d40efb7-f272-4679-96b4-46bb915d33be",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8d40efb7-f272-4679-96b4-46bb915d33be",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E7%86%9F%E6%82%89%E7%9A%84%E8%8D%92%E6%B6%BC"
+  },
+  "start_with": "規格化的城市、商品、人",
+  "score": {
+    "value": 7.6
+  },
+  "review": {
+    "en": "Hello Nico formed in Taiwan in 2013 around singer Chan Yu-ting, and Familiar Desolation is their first full album. The band put every song online before the release, and several topped StreetVoice's charts for weeks. Its eleven tracks set her voice against guitar-driven indie rock and lyrics about city life and loneliness. The album earned a Golden Melody nomination for best new artist and is a good record of Taiwan's online indie scene in the mid-2010s.",
+    "zh": "Hello Nico 2013年在台湾成军，主唱詹宇庭，《熟悉的荒凉》是乐队的第一张专辑。发行前他们把全部歌曲放上 StreetVoice，好几首连续数周占据排行榜首位。十一首歌以吉他独立摇滚为底，写城市、商品和孤单。专辑入围金曲奖最佳新人，也记下了2010年代中期台湾网络独立乐的样子。"
+  },
+  "checked": "2026-12-11"
+}

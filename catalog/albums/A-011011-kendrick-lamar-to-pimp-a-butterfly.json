@@ -1,0 +1,46 @@
+{
+  "id": "A-011011",
+  "slug": "kendrick-lamar-to-pimp-a-butterfly",
+  "title": {
+    "orig": "To Pimp a Butterfly",
+    "en": "To Pimp a Butterfly",
+    "zh": "To Pimp a Butterfly"
+  },
+  "artist": {
+    "orig": "Kendrick Lamar",
+    "en": "Kendrick Lamar",
+    "zh": "肯德里克·拉马尔",
+    "mbid": "381086ea-f511-4aba-bdf9-71c753dc5077"
+  },
+  "year": 2015,
+  "released": "2015-03-15",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "hip-hop",
+    "jazz",
+    "funk"
+  ],
+  "style": {
+    "en": "jazz and funk rap",
+    "zh": "爵士放克说唱"
+  },
+  "label": "Top Dawg Entertainment / Aftermath / Interscope",
+  "tracks": 16,
+  "length": "78:59",
+  "mbid": "d9103c72-3807-4378-9ce7-b6f3e8fdd547",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/d9103c72-3807-4378-9ce7-b6f3e8fdd547",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/To_Pimp_a_Butterfly",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E8%9D%B4%E8%9D%B6%E5%A4%A2"
+  },
+  "start_with": "Alright",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Lamar built To Pimp a Butterfly with jazz and funk players from Los Angeles, among them Thundercat, Terrace Martin, Kamasi Washington and Flying Lotus. A poem grows a line at a time between the songs, which deal with fame, survivor's guilt, depression and race in America. The last track stages a conversation with Tupac Shakur using a 1994 interview. Alright became a chant at protests against police violence.",
+    "zh": "拉马尔和洛杉矶的爵士、放克乐手合作，有Thundercat、特雷斯·马丁、卡马西·华盛顿和Flying Lotus。歌与歌之间，一首诗每次多念一句，内容写成名、幸存者的内疚、抑郁，以及美国的种族问题。最后一首借1994年的一段采访录音，和图帕克隔空对话。《Alright》成了抗议警察暴力时的口号。"
+  },
+  "checked": "2026-12-11"
+}

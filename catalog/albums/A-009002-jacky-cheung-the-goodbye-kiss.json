@@ -1,0 +1,44 @@
+{
+  "id": "A-009002",
+  "slug": "jacky-cheung-the-goodbye-kiss",
+  "title": {
+    "orig": "吻別",
+    "en": "The Goodbye Kiss",
+    "zh": "吻别"
+  },
+  "artist": {
+    "orig": "張學友",
+    "en": "Jacky Cheung",
+    "zh": "张学友",
+    "mbid": "a2cab261-63cc-4ccf-8023-6b6e8588bb62"
+  },
+  "year": 1993,
+  "released": "1993-03",
+  "region": "HK",
+  "lang": "zh",
+  "genres": [
+    "pop"
+  ],
+  "style": {
+    "en": "Mandarin ballad pop",
+    "zh": "国语抒情流行"
+  },
+  "label": "Polydor",
+  "tracks": 10,
+  "length": "47:50",
+  "mbid": "9eac2cee-755f-358a-b9c4-dea346cb8887",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9eac2cee-755f-358a-b9c4-dea346cb8887",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Goodbye_Kiss_(album)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%90%BB%E5%88%A5"
+  },
+  "start_with": "吻別",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "The Goodbye Kiss was Jacky Cheung's fifth Mandarin album, released by PolyGram in March 1993. Beside a few new songs led by the title track, most of it gives his earlier Cantonese hits new Mandarin lyrics. It sold in the millions across Taiwan, the mainland and Southeast Asia, and the title song was later remade in English by Michael Learns to Rock. It is polished ballad pop rather than a daring record, but few albums reached the Mandarin market so completely.",
+    "zh": "《吻别》是张学友1993年3月在宝丽金推出的第五张国语专辑。除了同名曲等几首新歌，其余多是他早年粤语歌改填国语词。专辑在台湾、大陆和东南亚卖出数百万张，同名曲后来被 Michael Learns to Rock 改成英文版。它是做工精细的情歌唱片，谈不上大胆，但很少有专辑能把国语市场一次打通。"
+  },
+  "checked": "2026-12-11"
+}

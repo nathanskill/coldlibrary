@@ -1,0 +1,44 @@
+{
+  "id": "A-009001",
+  "slug": "tat-ming-pair-i-wait-for-your-return",
+  "title": {
+    "orig": "我等着你回來",
+    "en": "I Wait for Your Return",
+    "zh": "我等着你回来"
+  },
+  "artist": {
+    "orig": "達明一派",
+    "en": "Tat Ming Pair",
+    "zh": "达明一派",
+    "mbid": "ea746640-7a3a-40cd-9681-d71d83b31d49"
+  },
+  "year": 1987,
+  "released": "1987",
+  "region": "HK",
+  "lang": "yue",
+  "genres": [
+    "pop",
+    "electronic"
+  ],
+  "style": {
+    "en": "Cantonese synth-pop",
+    "zh": "粤语合成器流行"
+  },
+  "label": "Philips",
+  "tracks": 11,
+  "mbid": "6fbb4cc1-99b5-48ce-a22c-5a3e001c9b39",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6fbb4cc1-99b5-48ce-a22c-5a3e001c9b39",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E6%88%91%E7%AD%89%E7%9D%80%E4%BD%A0%E5%9B%9E%E4%BE%86"
+  },
+  "start_with": "那個下午我在舊居燒信",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Tat Ming Pair's third album came out in December 1987, with Tats Lau composing and arranging almost every song and Anthony Wong singing them. Lau's synthesisers and drum machines frame eleven Cantonese tracks, and the title piece is split in two to open and close the record. It went gold, though it charted less strongly than the duo's previous album, and it shows how far Hong Kong pop could be pushed from inside a major label.",
+    "zh": "《我等着你回来》是达明一派1987年12月推出的第三张专辑，作曲、编曲几乎全由刘以达包办，黄耀明主唱。十一首粤语歌以合成器和鼓机为骨架，同名曲拆成两半，一首放在开头，一首放在结尾。唱片卖到金唱片，排行却不及上一张《石头记》。在大唱片公司的框子里，港乐还能玩到多远，这张是个答案。"
+  },
+  "checked": "2026-12-11"
+}

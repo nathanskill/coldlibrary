@@ -1,0 +1,46 @@
+{
+  "id": "A-011010",
+  "slug": "lauryn-hill-the-miseducation-of-lauryn-hill",
+  "title": {
+    "orig": "The Miseducation of Lauryn Hill",
+    "en": "The Miseducation of Lauryn Hill",
+    "zh": "The Miseducation of Lauryn Hill"
+  },
+  "artist": {
+    "orig": "Lauryn Hill",
+    "en": "Lauryn Hill",
+    "zh": "劳伦·希尔",
+    "mbid": "e8414012-4a1c-4ad4-be5e-fc55294e28cc"
+  },
+  "year": 1998,
+  "released": "1998-08-19",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "rnb",
+    "hip-hop",
+    "soul"
+  ],
+  "style": {
+    "en": "neo soul and hip hop",
+    "zh": "新灵魂乐与嘻哈"
+  },
+  "label": "Ruffhouse Records",
+  "tracks": 16,
+  "length": "77:45",
+  "mbid": "8691d12c-abd8-385c-b1eb-d841190124f7",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8691d12c-abd8-385c-b1eb-d841190124f7",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Miseducation_of_Lauryn_Hill",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%8A%B3%E4%BC%A6%C2%B7%E5%B8%8C%E5%B0%94%E7%9A%84%E9%94%99%E8%AF%AF%E6%95%99%E8%82%B2"
+  },
+  "start_with": "Doo Wop (That Thing)",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Hill's only solo studio album moves between rapping and singing, drawing on 1960s soul, reggae and gospel, with interludes of a teacher talking to schoolchildren about love. Guests include Mary J. Blige, D'Angelo and Carlos Santana. It won five Grammys, including Album of the Year, the first hip hop record to do so. The musicians who worked on it later sued over credits, and the case was settled out of court.",
+    "zh": "这是希尔唯一一张个人录音室专辑，说唱与演唱来回切换，取材六十年代灵魂乐、雷鬼和福音，段落之间穿插一位老师和一群孩子谈论爱的录音。客串有玛丽·J·布莱姬、迪安杰洛和卡洛斯·桑塔纳。它拿下五座格莱美，其中年度专辑是嘻哈唱片第一次获得。参与录音的乐手后来因署名起诉，最终庭外和解。"
+  },
+  "checked": "2026-12-11"
+}

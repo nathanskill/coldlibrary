@@ -1,0 +1,44 @@
+{
+  "id": "A-011006",
+  "slug": "parliament-mothership-connection",
+  "title": {
+    "orig": "Mothership Connection",
+    "en": "Mothership Connection",
+    "zh": "Mothership Connection"
+  },
+  "artist": {
+    "orig": "Parliament",
+    "en": "Parliament",
+    "zh": "Parliament",
+    "mbid": "d1947987-9614-49ae-bd36-8000e6b6f7d0"
+  },
+  "year": 1975,
+  "released": "1975-12-15",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "funk"
+  ],
+  "style": {
+    "en": "P-Funk",
+    "zh": "P-Funk"
+  },
+  "label": "Casablanca Records",
+  "tracks": 7,
+  "length": "38:25",
+  "mbid": "cb69bfc6-a15c-34cd-b1af-76b6481bf09a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/cb69bfc6-a15c-34cd-b1af-76b6481bf09a",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Mothership_Connection",
+    "wikipedia_zh": null
+  },
+  "start_with": "Give Up the Funk (Tear the Roof off the Sucker)",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Mothership Connection is where George Clinton's Parliament built its science-fiction mythology, with Starchild arriving from space to bring the funk back to Earth. Bootsy Collins on bass, Bernie Worrell on keyboards and the horns of Fred Wesley and Maceo Parker, both from James Brown's band, give it its weight. The concept led to the giant spacecraft prop of the band's tours, and the record became a deep source for West Coast hip hop samples.",
+    "zh": "乔治·克林顿的Parliament从这张开始搭起自己的科幻神话：星童从太空降临，把放克带回地球。贝斯手布西·柯林斯、键盘手伯尼·沃雷尔，加上出身詹姆斯·布朗乐队的弗雷德·韦斯利和梅西奥·帕克的铜管，撑起了它的分量。这个构思后来变成巡演舞台上的巨型飞船道具，唱片本身也成了西海岸嘻哈采样的富矿。"
+  },
+  "checked": "2026-12-11"
+}

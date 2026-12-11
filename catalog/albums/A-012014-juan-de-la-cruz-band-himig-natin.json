@@ -1,0 +1,44 @@
+{
+  "id": "A-012014",
+  "slug": "juan-de-la-cruz-band-himig-natin",
+  "title": {
+    "orig": "Himig Natin",
+    "en": "Himig Natin",
+    "zh": "我们的旋律"
+  },
+  "artist": {
+    "orig": "Juan de la Cruz Band",
+    "en": "Juan de la Cruz Band",
+    "zh": "Juan de la Cruz 乐队",
+    "mbid": "62b5c54b-0e49-4dc9-a0d5-db091b8c8d27"
+  },
+  "year": 1973,
+  "released": "1973",
+  "region": "PH",
+  "lang": "en",
+  "genres": [
+    "rock",
+    "blues"
+  ],
+  "style": {
+    "en": "Pinoy rock",
+    "zh": "菲律宾摇滚"
+  },
+  "label": "Sunshine",
+  "tracks": 9,
+  "mbid": "7aee0538-243d-48ab-8ee3-8abfb4208f45",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/7aee0538-243d-48ab-8ee3-8abfb4208f45",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Himig Natin",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "By 1973 the Juan de la Cruz Band had become a power trio of guitarist Wally Gonzalez, singer and drummer Pepe Smith and bassist Mike Hanopol, the last two back from playing hard rock in Japan. Most of the album is heavy blues rock sung in English. The Tagalog title song, played on Manila's underground radio, is counted as the first Pinoy rock song and opened the way for Original Pilipino Music.",
+    "zh": "1973 年，Juan de la Cruz 乐队改成三人编制：吉他手沃利·冈萨雷斯、主唱兼鼓手佩佩·史密斯、贝斯手迈克·哈诺波尔，后两位刚从日本玩完硬摇滚回来。专辑大半是英语演唱的重型布鲁斯摇滚。用他加禄语写的同名歌在马尼拉的地下电台播出，被看作第一首菲律宾摇滚，也为后来的 OPM 打开了路。"
+  },
+  "checked": "2026-12-11"
+}

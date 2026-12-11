@@ -1,0 +1,45 @@
+{
+  "id": "A-010010",
+  "slug": "erkin-koray-elektronik-turkuler",
+  "title": {
+    "orig": "Elektronik Türküler",
+    "en": "Elektronik Türküler",
+    "zh": "电子民歌"
+  },
+  "artist": {
+    "orig": "Erkin Koray",
+    "en": "Erkin Koray",
+    "zh": "埃尔金·科赖",
+    "mbid": "779fce7e-c99e-4d0c-bfb1-af7aa1c34e80"
+  },
+  "year": 1974,
+  "released": "1974-05-22",
+  "region": "TR",
+  "lang": "tr",
+  "genres": [
+    "rock",
+    "folk"
+  ],
+  "style": {
+    "en": "Anatolian rock",
+    "zh": "安纳托利亚摇滚"
+  },
+  "label": "Doğan Plak",
+  "tracks": 8,
+  "length": "38:10",
+  "mbid": "f52505c6-9045-3d5a-8a4e-3bae109c5edb",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f52505c6-9045-3d5a-8a4e-3bae109c5edb",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Elektronik_T%C3%BCrk%C3%BCler",
+    "wikipedia_zh": null
+  },
+  "start_with": "Cemalim",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Koray had been releasing singles since the 1960s, and this was his first album made for the LP format. As a trio with drums and bass, he plays electric guitar, bağlama and keyboards, bending Turkish folk melodies through psychedelic rock. The title means electronic folk songs, and it remains one of the best-known Anatolian rock records outside Turkey.",
+    "zh": "科赖从六十年代起一直只出单曲，这是他第一张为密纹唱片录的专辑。三人编制，他自己弹电吉他、巴拉玛琴和键盘，把土耳其民歌旋律拧进迷幻摇滚。片名意思是电子民歌。在土耳其以外，它是最为人知的安纳托利亚摇滚唱片之一。"
+  },
+  "checked": "2026-12-11"
+}

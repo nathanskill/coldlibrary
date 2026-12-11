@@ -1,0 +1,42 @@
+{
+  "id": "A-010001",
+  "slug": "youssou-ndour-immigres",
+  "title": {
+    "orig": "Immigrés / Bitim Rew",
+    "en": "Immigrés",
+    "zh": "移民"
+  },
+  "artist": {
+    "orig": "Youssou N'Dour & Le Super Étoile de Dakar",
+    "en": "Youssou N'Dour & Le Super Étoile de Dakar",
+    "zh": "尤素·恩多尔与达喀尔超级之星乐队",
+    "mbid": "7add9a91-fa46-49de-870d-0a7c7b04c1db"
+  },
+  "year": 1984,
+  "released": "1984",
+  "region": "SN",
+  "lang": "wo",
+  "genres": [
+    "world",
+    "pop"
+  ],
+  "style": {
+    "en": "mbalax",
+    "zh": "姆巴拉克斯"
+  },
+  "mbid": "73cd8eec-b315-45c1-beb4-ca71207d3c0a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/73cd8eec-b315-45c1-beb4-ca71207d3c0a",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Immigr%C3%A9s",
+    "wikipedia_zh": null
+  },
+  "start_with": "Immigrés / Bitim Rew",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "N'Dour made Immigrés with his Dakar band Le Super Étoile, setting his voice against sabar and tama drums, electric guitars and saxophones. The long title song speaks to Senegalese living in France. First issued on cassette at home, it was licensed abroad in 1988 and did much to make mbalax known outside Senegal.",
+    "zh": "恩多尔和他在达喀尔的乐队超级之星一起录了这张唱片，伴奏有萨巴鼓、塔马鼓、电吉他和萨克斯。同名长曲唱给在法国谋生的塞内加尔人。它先在国内以磁带发行，1988 年授权到海外，姆巴拉克斯由此被塞内加尔以外的人认识。"
+  },
+  "checked": "2026-12-11"
+}

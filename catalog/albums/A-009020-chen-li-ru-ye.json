@@ -1,0 +1,46 @@
+{
+  "id": "A-009020",
+  "slug": "chen-li-ru-ye",
+  "title": {
+    "orig": "如也",
+    "en": "Ru Ye",
+    "zh": "如也"
+  },
+  "artist": {
+    "orig": "陈粒",
+    "en": "Chen Li",
+    "zh": "陈粒",
+    "mbid": "53cb194a-e6da-49a6-b69d-317ac695d2ca"
+  },
+  "year": 2015,
+  "released": "2015-02-02",
+  "region": "CN",
+  "lang": "zh",
+  "genres": [
+    "folk",
+    "indie",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "indie folk",
+    "zh": "独立民谣"
+  },
+  "label": "上海趣果",
+  "tracks": 15,
+  "length": "59:14",
+  "mbid": "ad635c99-bcaa-49af-b115-9577a2575338",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/ad635c99-bcaa-49af-b115-9577a2575338",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "奇妙能力歌",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "Ru Ye is Chen Li's first solo album, released in 2015 after she had fronted the band Kongxiangjia, with whom she first recorded Qimiao Nengli Ge. Its fifteen songs range from that plain folk tune to the sharper Yiran Yibaozha, and both found a wide audience online. The album is long and uneven, but it established her as one of the most distinctive young songwriters of the decade.",
+    "zh": "《如也》是陈粒离开空想家乐队后的第一张个人专辑，2015年发行。十五首歌从朴素的《奇妙能力歌》（最早随乐队录过）到更锋利的《易燃易爆炸》，这两首都在网上传得很广。专辑偏长，水准也不齐，但它让陈粒成为那几年最有个人面目的年轻创作人之一。"
+  },
+  "checked": "2026-12-11"
+}

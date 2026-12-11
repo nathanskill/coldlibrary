@@ -1,0 +1,45 @@
+{
+  "id": "A-010005",
+  "slug": "hugh-masekela-home-is-where-the-music-is",
+  "title": {
+    "orig": "Home Is Where the Music Is",
+    "en": "Home Is Where the Music Is",
+    "zh": "音乐所在即是家"
+  },
+  "artist": {
+    "orig": "Hugh Masekela",
+    "en": "Hugh Masekela",
+    "zh": "休·马塞克拉",
+    "mbid": "83a2e0fb-3d9b-46ff-b383-3dde54c15297"
+  },
+  "year": 1972,
+  "released": "1972-01",
+  "region": "ZA",
+  "lang": "zxx",
+  "genres": [
+    "jazz",
+    "world"
+  ],
+  "style": {
+    "en": "South African jazz",
+    "zh": "南非爵士"
+  },
+  "label": "Blue Thumb Records",
+  "tracks": 10,
+  "length": "77:04",
+  "mbid": "59f4a254-b66c-438d-adaa-d72feafaa6d6",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/59f4a254-b66c-438d-adaa-d72feafaa6d6",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Home_Is_Where_the_Music_Is",
+    "wikipedia_zh": null
+  },
+  "start_with": "Part of a Whole",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "After years of pop-jazz hits in America, Masekela turned to a small band for this double album: fellow South African exiles Dudu Pukwana on alto and Makhaya Ntshoko on drums, with Larry Willis on piano and Eddie Gomez on bass. The ten long pieces draw on township melodies and modal jazz. It sits among the strongest records of his career.",
+    "zh": "在美国出过多年流行爵士热门曲后，马塞克拉为这张双专辑换回小编制：同为南非流亡者的杜杜·普夸纳吹中音萨克斯、马哈亚·恩措科打鼓，另有拉里·威利斯弹钢琴、埃迪·戈麦斯弹贝斯。十首长曲取材于南非城镇旋律和调式爵士，是他整个生涯里分量最重的唱片之一。"
+  },
+  "checked": "2026-12-11"
+}

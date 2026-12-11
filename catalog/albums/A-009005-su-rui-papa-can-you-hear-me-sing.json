@@ -1,0 +1,42 @@
+{
+  "id": "A-009005",
+  "slug": "su-rui-papa-can-you-hear-me-sing",
+  "title": {
+    "orig": "搭錯車",
+    "en": "Papa, Can You Hear Me Sing",
+    "zh": "搭错车"
+  },
+  "artist": {
+    "orig": "蘇芮",
+    "en": "Su Rui",
+    "zh": "苏芮",
+    "mbid": "19662104-af92-4202-9fdb-d302b1ab993a"
+  },
+  "year": 1983,
+  "released": "1983-06",
+  "region": "TW",
+  "lang": "zh",
+  "genres": [
+    "soundtrack",
+    "pop"
+  ],
+  "style": {
+    "en": "film soundtrack",
+    "zh": "电影原声"
+  },
+  "mbid": "a3672742-6bcb-46f3-bf89-c838426588bb",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/a3672742-6bcb-46f3-bf89-c838426588bb",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "一樣的月光",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Su Rui had been singing in restaurants and clubs for years when director Yu Kan-ping heard her on television and chose her to sing the songs for his 1983 film Papa, Can You Hear Me Sing. The soundtrack made her a star at thirty-one and helped the newly founded Feidie Records find its footing. The film won Golden Horse awards for best original score and for best song, Yiyang de Yueguang.",
+    "zh": "苏芮在西餐厅驻唱多年，1982年上电视演出，被导演虞戡平看中，请她为1983年的电影《搭错车》唱插曲。这张原声让她三十一岁一夜成名，也替新成立的飞碟唱片站稳了脚跟。电影还凭配乐和《一样的月光》拿下金马奖最佳原创电影音乐和最佳电影插曲。"
+  },
+  "checked": "2026-12-11"
+}

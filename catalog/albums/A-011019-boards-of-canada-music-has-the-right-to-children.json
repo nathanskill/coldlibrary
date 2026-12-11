@@ -1,0 +1,45 @@
+{
+  "id": "A-011019",
+  "slug": "boards-of-canada-music-has-the-right-to-children",
+  "title": {
+    "orig": "Music Has the Right to Children",
+    "en": "Music Has the Right to Children",
+    "zh": "Music Has the Right to Children"
+  },
+  "artist": {
+    "orig": "Boards of Canada",
+    "en": "Boards of Canada",
+    "zh": "Boards of Canada",
+    "mbid": "69158f97-4c07-4c4e-baf8-4e4ab1ed666e"
+  },
+  "year": 1998,
+  "released": "1998-04-20",
+  "region": "GB",
+  "lang": "zxx",
+  "genres": [
+    "electronic",
+    "ambient"
+  ],
+  "style": {
+    "en": "downtempo electronica",
+    "zh": "慢速电子"
+  },
+  "label": "Warp / Skam",
+  "tracks": 17,
+  "length": "62:58",
+  "mbid": "17d74d52-c92b-3b8d-9f87-218ab2d1c4a0",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/17d74d52-c92b-3b8d-9f87-218ab2d1c4a0",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Music_Has_the_Right_to_Children",
+    "wikipedia_zh": null
+  },
+  "start_with": "Roygbiv",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "The Scottish brothers Michael Sandison and Marcus Eoin took their name from the National Film Board of Canada, whose documentaries they saw as children. Their first album for Warp sets slowed hip hop beats under synthesisers deliberately pulled out of tune, with fragments of children's voices and old broadcast audio. Its warped, faded textures became a model for much of the nostalgic electronic music that followed.",
+    "zh": "这对苏格兰兄弟迈克尔·桑迪森和马库斯·约恩，乐队名取自他们小时候看过的加拿大国家电影局纪录片。他们在Warp的第一张专辑，用放慢的嘻哈节拍托着刻意走音的合成器，夹进儿童的说话声和旧广播的片段。这种褪色、变形的质地，成了此后许多怀旧电子乐的样板。"
+  },
+  "checked": "2026-12-11"
+}

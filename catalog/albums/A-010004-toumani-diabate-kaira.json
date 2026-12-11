@@ -1,0 +1,45 @@
+{
+  "id": "A-010004",
+  "slug": "toumani-diabate-kaira",
+  "title": {
+    "orig": "Kaira",
+    "en": "Kaira",
+    "zh": "和平"
+  },
+  "artist": {
+    "orig": "Toumani Diabaté",
+    "en": "Toumani Diabaté",
+    "zh": "图马尼·迪亚巴特",
+    "mbid": "b96ba7e7-d882-409a-9825-ed3d6dbb437d"
+  },
+  "year": 1988,
+  "released": "1988",
+  "region": "ML",
+  "lang": "zxx",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "solo kora",
+    "zh": "科拉琴独奏"
+  },
+  "label": "Hannibal",
+  "tracks": 5,
+  "length": "40:31",
+  "mbid": "2cb9b638-c7da-3896-92bc-5a1b4760a2eb",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/2cb9b638-c7da-3896-92bc-5a1b4760a2eb",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Kaira",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Kaira is Diabaté alone with the kora, the 21-string harp-lute of the Mande griots, playing five extended pieces drawn from the traditional repertoire. Bass line, melody and fast improvised runs all come from one player. Son of the kora master Sidiki Diabaté, he was in his early twenties when it was released, and it became one of the records that introduced solo kora to listeners abroad.",
+    "zh": "这张唱片只有迪亚巴特和一把科拉琴，也就是曼丁格里奥艺人的 21 弦竖琴，演奏五首取自传统曲目的长曲。低音、旋律和快速的即兴跑句都出自一人之手。他是科拉大师西迪基·迪亚巴特之子，专辑发行时才二十出头，这张唱片让很多外国听众第一次认识科拉独奏。"
+  },
+  "checked": "2026-12-11"
+}

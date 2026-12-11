@@ -1,0 +1,45 @@
+{
+  "id": "A-010013",
+  "slug": "amadou-and-mariam-dimanche-a-bamako",
+  "title": {
+    "orig": "Dimanche à Bamako",
+    "en": "Dimanche à Bamako",
+    "zh": "巴马科的星期天"
+  },
+  "artist": {
+    "orig": "Amadou & Mariam",
+    "en": "Amadou & Mariam",
+    "zh": "阿马杜与玛丽亚姆",
+    "mbid": "1fb60b6c-0f4d-42b4-8a5e-de705ec76660"
+  },
+  "year": 2004,
+  "released": "2004",
+  "region": "ML",
+  "lang": "fr",
+  "genres": [
+    "pop",
+    "world"
+  ],
+  "style": {
+    "en": "Afro-pop",
+    "zh": "非洲流行"
+  },
+  "label": "Because Music",
+  "tracks": 15,
+  "length": "56:37",
+  "mbid": "9d539a6e-3426-3c87-94f0-347a9b657f7a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9d539a6e-3426-3c87-94f0-347a9b657f7a",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Dimanche_%C3%A0_Bamako",
+    "wikipedia_zh": null
+  },
+  "start_with": "Beaux Dimanches",
+  "score": {
+    "value": 8.1
+  },
+  "review": {
+    "en": "The blind Malian couple Amadou Bagayoko and Mariam Doumbia made this album with Manu Chao, who produced it and filled it with street sounds, sirens and radio-style links. Amadou's guitar and the pair's French and Bambara songs about weddings, taxis and politics sit inside that collage. It became the duo's international breakthrough.",
+    "zh": "马里盲人夫妇阿马杜·巴加约科和玛丽亚姆·敦比亚与马努·乔一起做了这张专辑，由他监制，加进街声、警笛和电台式的串场。阿马杜的吉他，加上两人用法语和班巴拉语唱的婚礼、出租车和政治，都放在这幅拼贴里。这张唱片让他们在国际上一举成名。"
+  },
+  "checked": "2026-12-11"
+}

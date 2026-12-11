@@ -1,0 +1,44 @@
+{
+  "id": "A-012007",
+  "slug": "deulgukhwa-deulgukhwa",
+  "title": {
+    "orig": "들국화",
+    "en": "Deulgukhwa",
+    "zh": "野菊花"
+  },
+  "artist": {
+    "orig": "들국화",
+    "en": "Deulgukhwa",
+    "zh": "野菊花",
+    "mbid": "79bbef91-63cc-4fbc-9922-702092508327"
+  },
+  "year": 1985,
+  "released": "1985-09-10",
+  "region": "KR",
+  "lang": "ko",
+  "genres": [
+    "rock"
+  ],
+  "style": {
+    "en": "Korean rock",
+    "zh": "韩国摇滚"
+  },
+  "label": "SRB Records",
+  "tracks": 10,
+  "length": "41:48",
+  "mbid": "57292ee6-e402-4696-9d27-bdc87f1405e2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/57292ee6-e402-4696-9d27-bdc87f1405e2",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/March_%28Deulgukhwa_album%29",
+    "wikipedia_zh": null
+  },
+  "start_with": "행진",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "The only album by Deulgukhwa's first line-up of Jeon In-kwon, Choi Seong-won, Heo Seong-wook and Jo Deok-hwan arrived at a time when Korean radio was dominated by soft ballads and trot. Built on Jeon's singing and direct, plain-spoken songs, it sold an estimated 1.8 million copies. It was ranked first in Kyunghyang Shinmun's 2007 poll of the hundred greatest Korean popular music albums.",
+    "zh": "这是野菊花初代阵容唯一的专辑，成员是全仁权、崔成源、许成旭、赵德焕。当时韩国电台多是柔和抒情歌和演歌，这张靠全仁权的演唱和直白的歌，估计卖出一百八十万张。2007 年《京乡新闻》评选韩国流行音乐百大专辑，它排第一。"
+  },
+  "checked": "2026-12-11"
+}

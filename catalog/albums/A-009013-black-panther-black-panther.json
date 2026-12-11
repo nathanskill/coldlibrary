@@ -1,0 +1,42 @@
+{
+  "id": "A-009013",
+  "slug": "black-panther-black-panther",
+  "title": {
+    "orig": "黑豹",
+    "en": "Black Panther",
+    "zh": "黑豹"
+  },
+  "artist": {
+    "orig": "黑豹",
+    "en": "Black Panther",
+    "zh": "黑豹",
+    "mbid": "ddf79a7f-1343-462c-8298-c501bf203688"
+  },
+  "year": 1991,
+  "released": "1991-07",
+  "region": "CN",
+  "lang": "zh",
+  "genres": [
+    "rock"
+  ],
+  "style": {
+    "en": "hard rock",
+    "zh": "硬摇滚"
+  },
+  "tracks": 10,
+  "mbid": "760a16b5-1b37-4f52-98ee-55f392682e23",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/760a16b5-1b37-4f52-98ee-55f392682e23",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%B1%B9_(%E4%B8%93%E8%BE%91)"
+  },
+  "start_with": "無地自容",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Black Panther recorded their first album in Beijing and Taipei, and Hong Kong's Kinn's released it in 1991 with Dou Wei as singer; Magic Stone issued a differently mixed version on the mainland in 1992. Built on hard rock and big ballads such as Wudi Zirong and Don't Break My Heart, it sold on a scale no Beijing rock band had reached before, with sales reported at 1.5 million. It proved that Chinese rock could also be mass-market pop.",
+    "zh": "黑豹的首张专辑在北京和台北录音，1991年由香港 KINN'S 公司发行，主唱是窦唯；1992年魔岩在内地推出的版本混音不同。专辑以硬摇滚和大抒情曲为主，《无地自容》《Don't Break My Heart》传唱极广，据称卖出一百五十万张，此前没有北京乐队卖到这个量。它证明中国摇滚也能是大众流行。"
+  },
+  "checked": "2026-12-11"
+}

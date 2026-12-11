@@ -1,0 +1,44 @@
+{
+  "id": "A-011009",
+  "slug": "nas-illmatic",
+  "title": {
+    "orig": "Illmatic",
+    "en": "Illmatic",
+    "zh": "Illmatic"
+  },
+  "artist": {
+    "orig": "Nas",
+    "en": "Nas",
+    "zh": "Nas",
+    "mbid": "cfbc0924-0035-4d6c-8197-f024653af823"
+  },
+  "year": 1994,
+  "released": "1994-04-15",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "hip-hop"
+  ],
+  "style": {
+    "en": "East Coast hip hop",
+    "zh": "东海岸嘻哈"
+  },
+  "label": "Columbia",
+  "tracks": 10,
+  "length": "39:41",
+  "mbid": "28298e2c-4d70-3eed-a0f5-a3280c662b3d",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/28298e2c-4d70-3eed-a0f5-a3280c662b3d",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Illmatic",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/Illmatic"
+  },
+  "start_with": "N.Y. State of Mind",
+  "score": {
+    "value": 9.2
+  },
+  "review": {
+    "en": "Nas was twenty when Illmatic came out, and its ten tracks describe life in the Queensbridge housing projects with a reporter's detail and dense internal rhyme. The production is split among DJ Premier, Pete Rock, Large Professor, Q-Tip and L.E.S., which gives it variety without breaking its mood. It sold modestly at first. Over the following decades it became the standard by which East Coast hip hop debuts are measured.",
+    "zh": "《Illmatic》发行时纳斯二十岁，十首歌以记者般的细节和密集的内韵，写皇后桥公共住宅区里的日子。制作分给DJ Premier、Pete Rock、Large Professor、Q-Tip和L.E.S.几位，风格各异，气氛却始终统一。首发时销量平平，此后几十年，它成了衡量东海岸嘻哈出道作的标尺。"
+  },
+  "checked": "2026-12-11"
+}

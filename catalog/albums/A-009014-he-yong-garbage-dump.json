@@ -1,0 +1,44 @@
+{
+  "id": "A-009014",
+  "slug": "he-yong-garbage-dump",
+  "title": {
+    "orig": "垃圾場",
+    "en": "Garbage Dump",
+    "zh": "垃圾场"
+  },
+  "artist": {
+    "orig": "何勇",
+    "en": "He Yong",
+    "zh": "何勇",
+    "mbid": "9f68e74f-b3fa-4ca2-ad15-5fd131c534e6"
+  },
+  "year": 1994,
+  "released": "1994-05",
+  "region": "CN",
+  "lang": "zh",
+  "genres": [
+    "rock",
+    "punk"
+  ],
+  "style": {
+    "en": "Beijing punk rock",
+    "zh": "北京朋克摇滚"
+  },
+  "tracks": 10,
+  "length": "47:41",
+  "mbid": "0ecdd739-d429-48a3-94bd-b90ebacaf3f0",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/0ecdd739-d429-48a3-94bd-b90ebacaf3f0",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%9E%83%E5%9C%BE%E5%9C%BA_(%E9%9F%B3%E4%B9%90%E4%B8%93%E8%BE%91)"
+  },
+  "start_with": "鐘鼓樓",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Garbage Dump is He Yong's only album, released in 1994 through Magic Stone, which issued records by Dou Wei and Zhang Chu the same year. Its songs pair punk speed with Beijing street life, and Bell and Drum Towers brings in the sanxian, the instrument his father played professionally. Several of its songs were performed at the 1994 Hong Kong concert with Dou Wei, Zhang Chu and Tang Dynasty, now remembered as a peak of Chinese rock.",
+    "zh": "《垃圾场》是何勇唯一的一张专辑，1994年由魔岩发行，同年魔岩还出了窦唯和张楚的唱片。歌里是朋克的速度加上北京胡同的生活，《钟鼓楼》用上了三弦，他父亲就是职业三弦演奏家。其中几首在1994年香港红磡演唱会上演出过，那场与窦唯、张楚、唐朝同台的演出被看作中国摇滚的高点。"
+  },
+  "checked": "2026-12-11"
+}

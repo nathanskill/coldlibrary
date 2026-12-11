@@ -1,0 +1,45 @@
+{
+  "id": "A-010008",
+  "slug": "mahmoud-ahmed-ere-mela-mela",
+  "title": {
+    "orig": "Erè Mèla Mèla",
+    "en": "Ere Mela Mela",
+    "zh": "Ere Mela Mela"
+  },
+  "artist": {
+    "orig": "ማሕሙድ አሕመድ",
+    "en": "Mahmoud Ahmed",
+    "zh": "马哈茂德·艾哈迈德",
+    "mbid": "0aba82ae-573d-40c2-9efe-4cd5a09a2c10"
+  },
+  "year": 1975,
+  "released": "1975",
+  "region": "ET",
+  "lang": "am",
+  "genres": [
+    "soul",
+    "world"
+  ],
+  "style": {
+    "en": "Ethiopian soul",
+    "zh": "埃塞俄比亚灵魂乐"
+  },
+  "label": "Kaifa Records",
+  "tracks": 11,
+  "length": "43:12",
+  "mbid": "d32a7318-3770-38c2-9d0f-2ad2ea4b9c6d",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/d32a7318-3770-38c2-9d0f-2ad2ea4b9c6d",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Ere Mela Mela",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Mahmoud Ahmed recorded these songs in Addis Ababa with the Ibex Band, horns and organ working in the pentatonic modes of Ethiopian song beneath his ornamented tenor. Issued on Kaifa in 1975, the music reached Europe in 1986 through Crammed Discs, long before the Éthiopiques series reissued it as its seventh volume.",
+    "zh": "马哈茂德·艾哈迈德在亚的斯亚贝巴和伊贝克斯乐队录下这些歌，铜管和风琴走埃塞俄比亚歌曲的五声调式，托着他繁复装饰的男高音。唱片 1975 年由 Kaifa 发行，1986 年经比利时 Crammed Discs 传到欧洲，比《Éthiopiques》系列把它收作第七辑早了十多年。"
+  },
+  "checked": "2026-12-11"
+}

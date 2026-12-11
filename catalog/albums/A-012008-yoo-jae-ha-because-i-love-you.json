@@ -1,0 +1,44 @@
+{
+  "id": "A-012008",
+  "slug": "yoo-jae-ha-because-i-love-you",
+  "title": {
+    "orig": "사랑하기 때문에",
+    "en": "Because I Love You",
+    "zh": "因为爱"
+  },
+  "artist": {
+    "orig": "유재하",
+    "en": "Yoo Jae-ha",
+    "zh": "柳在夏",
+    "mbid": "2a592684-d7e1-4673-ad18-d50840c090f3"
+  },
+  "year": 1987,
+  "released": "1987-08-20",
+  "region": "KR",
+  "lang": "ko",
+  "genres": [
+    "pop",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "Korean ballad",
+    "zh": "韩国抒情歌"
+  },
+  "label": "Seoul Records",
+  "tracks": 10,
+  "mbid": "aa54dd85-563a-43e4-93c1-27cbd803dba2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/aa54dd85-563a-43e4-93c1-27cbd803dba2",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "가리워진 길",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Yoo had played keyboards for Cho Yong-pil and written for Kim Hyun-sik before making this, his only album, writing, arranging and playing most of the instruments himself. Its chord movements were unusual for Korean pop of the day and sales were slow at first. He died in a car accident that November, aged 25, and the record grew steadily afterwards. A 2018 poll of 47 critics placed it first among Korean popular music albums.",
+    "zh": "柳在夏先后给赵容弼弹过键盘、为金贤植写过歌，这是他唯一的专辑：词曲、编曲自己来，大部分乐器也自己弹。和弦走向在当时的韩国流行乐里很少见，起初卖得并不好。同年十一月他因车祸去世，年仅二十五岁，专辑之后越来越受重视。2018 年由 47 位专家评出的韩国流行音乐名盘里，它排第一。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-011007",
+  "slug": "public-enemy-it-takes-a-nation-of-millions-to-hold-us-back",
+  "title": {
+    "orig": "It Takes a Nation of Millions to Hold Us Back",
+    "en": "It Takes a Nation of Millions to Hold Us Back",
+    "zh": "It Takes a Nation of Millions to Hold Us Back"
+  },
+  "artist": {
+    "orig": "Public Enemy",
+    "en": "Public Enemy",
+    "zh": "全民公敌",
+    "mbid": "bf2e15d0-4b77-469e-bfb4-f8414415baca"
+  },
+  "year": 1988,
+  "released": "1988-06-28",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "hip-hop"
+  ],
+  "style": {
+    "en": "political hip hop",
+    "zh": "政治嘻哈"
+  },
+  "label": "Def Jam Recordings",
+  "tracks": 16,
+  "length": "58:06",
+  "mbid": "01921d99-9d15-3fce-8734-46e58327cfb7",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/01921d99-9d15-3fce-8734-46e58327cfb7",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/It_Takes_a_Nation_of_Millions_to_Hold_Us_Back",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/It_Takes_a_Nation_of_Millions_to_Hold_Us_Back"
+  },
+  "start_with": "Black Steel in the Hour of Chaos",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Public Enemy's second album pairs Chuck D's commanding political rhymes, with Flavor Flav as counterweight, against the production of the Bomb Squad, who stacked samples, sirens and noise into dense, fast collages. The songs take on the media, the prison system and the crack epidemic. Its sound shaped harder hip hop for years, and the stricter sample clearance of the early 1990s made such layering far rarer.",
+    "zh": "全民公敌的第二张专辑，一边是Chuck D气势逼人的政治说唱和Flavor Flav的插科打诨，一边是Bomb Squad的制作：采样、警笛和噪音层层堆叠，又密又快。歌里批媒体、批监狱制度，也写快克可卡因的泛滥。它的声音影响了此后多年的硬派嘻哈，而九十年代初采样授权收紧之后，这种堆法就少见了。"
+  },
+  "checked": "2026-12-11"
+}

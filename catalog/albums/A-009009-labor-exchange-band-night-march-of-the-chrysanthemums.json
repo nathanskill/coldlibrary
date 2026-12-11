@@ -1,0 +1,46 @@
+{
+  "id": "A-009009",
+  "slug": "labor-exchange-band-night-march-of-the-chrysanthemums",
+  "title": {
+    "orig": "菊花夜行軍",
+    "en": "Night March of the Chrysanthemums",
+    "zh": "菊花夜行军"
+  },
+  "artist": {
+    "orig": "交工樂隊",
+    "en": "Labor Exchange Band",
+    "zh": "交工乐队",
+    "mbid": "5a24e49a-433f-4ba4-a999-c0a6ac1768f4"
+  },
+  "year": 2001,
+  "released": "2001",
+  "region": "TW",
+  "lang": "hak",
+  "genres": [
+    "folk",
+    "rock",
+    "traditional"
+  ],
+  "style": {
+    "en": "Hakka folk-rock",
+    "zh": "客家民谣摇滚"
+  },
+  "label": "Trees Music & Art",
+  "tracks": 10,
+  "length": "51:37",
+  "mbid": "850a89cd-a690-47ec-9773-d51df2a1c614",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/850a89cd-a690-47ec-9773-d51df2a1c614",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "菊花夜行軍",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "The second album by Labor Exchange Band, from the Hakka town of Meinong in southern Taiwan, follows a young man called Ah-cheng who returns from the city to farm, with lyrics by Chung Yung-feng and music by Lin Sheng-xiang. The band built its sound on Hakka bayin tradition, playing suona, moon lute, gongs and drums beside bass and guitar. It won the Golden Melody Award for best band in 2002, and the band split the following year.",
+    "zh": "交工乐队来自台湾南部的客家庄美浓，这第二张专辑以一个叫阿成的年轻人为主线，写他从城市回乡种田，词由锺永丰写，曲由林生祥写。乐队以客家八音为底子，把唢呐、月琴、锣鼓和贝斯、吉他放在一起。专辑让他们拿下2002年金曲奖最佳乐团，第二年乐队解散，林生祥和锺永丰之后继续这条路。"
+  },
+  "checked": "2026-12-11"
+}

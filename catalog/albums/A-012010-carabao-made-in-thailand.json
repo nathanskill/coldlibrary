@@ -1,0 +1,44 @@
+{
+  "id": "A-012010",
+  "slug": "carabao-made-in-thailand",
+  "title": {
+    "orig": "เมด อิน ไทยแลนด์",
+    "en": "Made in Thailand",
+    "zh": "泰国制造"
+  },
+  "artist": {
+    "orig": "คาราบาว",
+    "en": "Carabao",
+    "zh": "Carabao",
+    "mbid": "0f16032c-bb57-4901-91fd-2860132d698d"
+  },
+  "year": 1984,
+  "released": "1984-12-01",
+  "region": "TH",
+  "lang": "th",
+  "genres": [
+    "rock",
+    "folk"
+  ],
+  "style": {
+    "en": "phleng phuea chiwit",
+    "zh": "生活之歌"
+  },
+  "tracks": 10,
+  "length": "40:10",
+  "mbid": "32ab51c4-8339-49b1-8200-f1d9d33bdfbb",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/32ab51c4-8339-49b1-8200-f1d9d33bdfbb",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Made_in_Thailand",
+    "wikipedia_zh": null
+  },
+  "start_with": "เมด อิน ไทยแลนด์",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Carabao came out of phleng phuea chiwit, the Thai songs for life tradition of protest folk, and on their fifth album they mixed it with rock and Thai folk music. The title song pushed Thais to value their own goods over imports, and other tracks took on university life, buying on credit and refugees. It is reported to have sold more than five million copies, the band's biggest seller, and Thairath listed it among fifteen Thai albums to hear.",
+    "zh": "Carabao 出身泰国的「生活之歌」，也就是七十年代抗议民谣那一脉，第五张专辑把它同摇滚和泰国民间音乐混在一起。同名歌劝泰国人看重本国货、别光追进口，别的曲子写大学生活、分期付款和难民。据报道卖出五百多万张，是乐队销量最大的一张，《泰叻报》也把它列进此生必听的十五张泰国专辑。"
+  },
+  "checked": "2026-12-11"
+}

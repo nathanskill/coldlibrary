@@ -1,0 +1,45 @@
+{
+  "id": "A-011018",
+  "slug": "burial-untrue",
+  "title": {
+    "orig": "Untrue",
+    "en": "Untrue",
+    "zh": "Untrue"
+  },
+  "artist": {
+    "orig": "Burial",
+    "en": "Burial",
+    "zh": "Burial",
+    "mbid": "9ddce51c-2b75-4b3e-ac8c-1db09e7c89c6"
+  },
+  "year": 2007,
+  "released": "2007-11-05",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "electronic",
+    "dance"
+  ],
+  "style": {
+    "en": "future garage",
+    "zh": "未来车库"
+  },
+  "label": "Hyperdub",
+  "tracks": 13,
+  "length": "50:33",
+  "mbid": "fddedc4f-7a2e-3d7d-9ec5-1705c416f3f4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/fddedc4f-7a2e-3d7d-9ec5-1705c416f3f4",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Untrue",
+    "wikipedia_zh": null
+  },
+  "start_with": "Archangel",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Burial, a south London producer who stayed anonymous until 2008, made Untrue in a simple audio editor rather than a sequencer, placing sounds by eye. He pitch-shifted fragments of R&B vocals and set them over shuffling UK garage rhythms, vinyl crackle and rain. Released on Hyperdub, it was shortlisted for the 2008 Mercury Prize and pointed electronic music after dubstep towards something more private and melancholy.",
+    "zh": "Burial是伦敦南部的制作人，2008年才公开身份。他做《Untrue》没用音序器，而是在简单的音频编辑软件里凭眼睛摆放声音。他把节奏布鲁斯人声的碎片变调，铺在错拍的英国车库节奏、黑胶噪声和雨声上。专辑由Hyperdub发行，入围2008年水星奖，把回响贝斯之后的电子乐引向更私人、更忧郁的方向。"
+  },
+  "checked": "2026-12-11"
+}

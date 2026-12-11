@@ -1,0 +1,45 @@
+{
+  "id": "A-011016",
+  "slug": "portishead-dummy",
+  "title": {
+    "orig": "Dummy",
+    "en": "Dummy",
+    "zh": "Dummy"
+  },
+  "artist": {
+    "orig": "Portishead",
+    "en": "Portishead",
+    "zh": "Portishead",
+    "mbid": "8f6bd1e4-fbe1-4f50-aa9b-94c450ec0f11"
+  },
+  "year": 1994,
+  "released": "1994-08-22",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "electronic",
+    "hip-hop"
+  ],
+  "style": {
+    "en": "trip hop",
+    "zh": "神游舞曲"
+  },
+  "label": "Go! Beat",
+  "tracks": 11,
+  "length": "49:15",
+  "mbid": "48140466-cff6-3222-bd55-63c27e43190d",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/48140466-cff6-3222-bd55-63c27e43190d",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Dummy_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Sour Times",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Geoff Barrow, Adrian Utley and singer Beth Gibbons made Dummy near Bristol, mixing hip hop production with the moods of 1960s spy and film scores. They pressed some of their own playing to vinyl and then sampled and scratched it, so new parts sit beside borrowed ones from Lalo Schifrin and Isaac Hayes. Gibbons sings of loneliness and distrust. It won the 1995 Mercury Prize.",
+    "zh": "杰夫·巴罗、阿德里安·厄特利和主唱贝丝·吉本斯在布里斯托尔一带做了《Dummy》，把嘻哈制作和六十年代间谍片配乐的气氛合在一起。他们把自己演奏的段落压成黑胶，再拿来采样和搓碟，于是新录的部分和借自拉罗·施弗林、艾萨克·海耶斯的段落并排出现。吉本斯唱的是孤独与不信任。专辑获得1995年水星奖。"
+  },
+  "checked": "2026-12-11"
+}

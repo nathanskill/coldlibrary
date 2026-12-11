@@ -1,0 +1,45 @@
+{
+  "id": "A-010009",
+  "slug": "selda-bagcan-selda",
+  "title": {
+    "orig": "Selda",
+    "en": "Selda",
+    "zh": "Selda"
+  },
+  "artist": {
+    "orig": "Selda Bağcan",
+    "en": "Selda Bağcan",
+    "zh": "塞尔达·巴詹",
+    "mbid": "5e51e09d-0713-4595-b858-d7e887238825"
+  },
+  "year": 1976,
+  "released": "1976",
+  "region": "TR",
+  "lang": "tr",
+  "genres": [
+    "rock",
+    "folk"
+  ],
+  "style": {
+    "en": "Anatolian rock",
+    "zh": "安纳托利亚摇滚"
+  },
+  "label": "Türküola",
+  "tracks": 12,
+  "length": "43:44",
+  "mbid": "6e95375f-a48b-3afd-b1a5-1a4b549023df",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6e95375f-a48b-3afd-b1a5-1a4b549023df",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Nasırlı Eller",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "This 1976 album pairs Anatolian folk songs and poems of protest with a fuzz-toned rock band, her voice carrying both the old melodies and the new words about labour and land. Twelve short tracks make it direct. Her political songs brought prosecutions after the 1980 coup, and a 2006 British reissue found her a new audience abroad.",
+    "zh": "这张 1976 年的专辑把安纳托利亚民歌和抗议诗配上带失真音色的摇滚乐队，她的嗓子既唱老曲调，也唱关于劳动和土地的新词。十二首短歌，干脆利落。1980 年政变后，这些政治歌曲让她屡次吃官司；2006 年的英国再版又让她在海外有了新听众。"
+  },
+  "checked": "2026-12-11"
+}

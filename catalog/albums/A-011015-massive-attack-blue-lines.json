@@ -1,0 +1,46 @@
+{
+  "id": "A-011015",
+  "slug": "massive-attack-blue-lines",
+  "title": {
+    "orig": "Blue Lines",
+    "en": "Blue Lines",
+    "zh": "Blue Lines"
+  },
+  "artist": {
+    "orig": "Massive Attack",
+    "en": "Massive Attack",
+    "zh": "Massive Attack",
+    "mbid": "10adbe5e-a2c0-4bf3-8249-2b4cbf6e6ca8"
+  },
+  "year": 1991,
+  "released": "1991-04-08",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "electronic",
+    "hip-hop",
+    "soul"
+  ],
+  "style": {
+    "en": "trip hop",
+    "zh": "神游舞曲"
+  },
+  "label": "Wild Bunch Records / Circa",
+  "tracks": 9,
+  "length": "45:08",
+  "mbid": "8b6f133a-2fdf-3cc2-b84d-1c889adc0939",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8b6f133a-2fdf-3cc2-b84d-1c889adc0939",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Blue_Lines",
+    "wikipedia_zh": null
+  },
+  "start_with": "Unfinished Sympathy",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Massive Attack grew out of the Wild Bunch sound-system collective in Bristol, and their debut mixes slow hip hop beats, dub bass and soul with singers Shara Nelson and Horace Andy and a young Tricky among the rappers. Unfinished Sympathy adds a full string section. The record's unhurried tempo and mood came to define a Bristol sound that the press later named trip hop.",
+    "zh": "Massive Attack出自布里斯托尔的声音系统团体Wild Bunch，出道作把慢速嘻哈节拍、达布贝斯和灵魂乐混在一起，演唱有沙拉·纳尔逊和霍勒斯·安迪，说唱有年轻的特里基。《Unfinished Sympathy》用了整组弦乐。它舒缓的速度和情绪，定下了后来所谓「神游舞曲」的布里斯托尔之声。"
+  },
+  "checked": "2026-12-11"
+}

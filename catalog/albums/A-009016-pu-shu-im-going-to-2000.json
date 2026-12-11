@@ -1,0 +1,46 @@
+{
+  "id": "A-009016",
+  "slug": "pu-shu-im-going-to-2000",
+  "title": {
+    "orig": "我去2000年",
+    "en": "I'm Going to 2000",
+    "zh": "我去2000年"
+  },
+  "artist": {
+    "orig": "朴树",
+    "en": "Pu Shu",
+    "zh": "朴树",
+    "mbid": "b9a95482-d121-42c5-8a49-b735046e19cc"
+  },
+  "year": 1999,
+  "released": "1999-01-31",
+  "region": "CN",
+  "lang": "zh",
+  "genres": [
+    "folk",
+    "rock",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "folk rock",
+    "zh": "民谣摇滚"
+  },
+  "label": "麦田音乐",
+  "tracks": 10,
+  "length": "43:57",
+  "mbid": "d13ee274-0f4f-3ef8-b6ac-22e3f5e25155",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/d13ee274-0f4f-3ef8-b6ac-22e3f5e25155",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E6%88%91%E5%8E%BB2000%E5%B9%B4"
+  },
+  "start_with": "白桦林",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Pu Shu's debut was released by Maitian Music in January 1999, on the eve of the new century its title points to. The ten songs move from the bright pop of New Boy to the folk storytelling of Birch Forest, and the ballad Those Flowers was widely covered, later recorded by Faye Wong and Sandy Lam among others. It gave a generation of mainland listeners its own coming-of-age record.",
+    "zh": "《我去2000年》是朴树的首张专辑，1999年1月由麦田音乐发行，正好站在世纪之交。十首歌从轻快的《New Boy》一直到讲故事的《白桦林》，《那些花儿》后来被王菲、林忆莲等多位歌手翻唱。对一代内地年轻人来说，这是属于他们自己的成长唱片。"
+  },
+  "checked": "2026-12-11"
+}

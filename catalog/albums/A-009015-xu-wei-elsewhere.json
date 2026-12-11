@@ -1,0 +1,45 @@
+{
+  "id": "A-009015",
+  "slug": "xu-wei-elsewhere",
+  "title": {
+    "orig": "在别处",
+    "en": "Elsewhere",
+    "zh": "在别处"
+  },
+  "artist": {
+    "orig": "许巍",
+    "en": "Xu Wei",
+    "zh": "许巍",
+    "mbid": "347dc65b-01f6-4366-9059-1ec8d7675bad"
+  },
+  "year": 1997,
+  "released": "1997-04",
+  "region": "CN",
+  "lang": "zh",
+  "genres": [
+    "rock",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "alternative rock",
+    "zh": "另类摇滚"
+  },
+  "label": "红星音乐生产社",
+  "tracks": 10,
+  "length": "47:09",
+  "mbid": "19c7c9a2-0873-3f4e-8f8c-0239c12662a2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/19c7c9a2-0873-3f4e-8f8c-0239c12662a2",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%9C%A8%E5%88%AB%E5%A4%84"
+  },
+  "start_with": "我的秋天",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Xu Wei came to Beijing from Xi'an in 1994 and signed with Red Star, which took until 1997 to release this first solo album. Its ten songs set brooding lyrics about cities, seasons and distance against guitar rock. Xu later said it sold poorly at first, although sales built up to about half a million over the years. Its standing within the industry was high from the start, and it is still named among the key Chinese rock records of the 1990s.",
+    "zh": "许巍1994年从西安来到北京，第二年签约红星，这张首张个人专辑却拖到1997年才出。十首吉他摇滚，词写城市、季节和远方，调子沉郁。他后来说专辑起初卖得不好，多年下来才累计到五十万张左右。它在业内的口碑一开始就很好，至今仍被列为九十年代中国摇滚的重要唱片。"
+  },
+  "checked": "2026-12-11"
+}

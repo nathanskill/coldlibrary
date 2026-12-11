@@ -1,0 +1,46 @@
+{
+  "id": "A-010014",
+  "slug": "konono-no-1-congotronics",
+  "title": {
+    "orig": "Congotronics",
+    "en": "Congotronics",
+    "zh": "Congotronics"
+  },
+  "artist": {
+    "orig": "Konono Nº1",
+    "en": "Konono Nº1",
+    "zh": "科诺诺一号",
+    "mbid": "5abe0fc1-63d1-4dcd-902a-be4a5a46b90b"
+  },
+  "year": 2004,
+  "released": "2004",
+  "region": "CD",
+  "lang": "kg",
+  "genres": [
+    "traditional",
+    "electronic",
+    "world"
+  ],
+  "style": {
+    "en": "electric likembé",
+    "zh": "电声拇指琴"
+  },
+  "label": "Crammed Discs",
+  "tracks": 7,
+  "length": "51:01",
+  "mbid": "bf3f7059-9a7d-3da2-825f-c49c806d4730",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/bf3f7059-9a7d-3da2-825f-c49c806d4730",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Congotronics",
+    "wikipedia_zh": null
+  },
+  "start_with": "Lufuala Ndonga",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Konono Nº1 is a Kinshasa band built around likembé thumb pianos, amplified through homemade pickups and battered loudspeakers until they buzz and distort. Over street percussion and call-and-response singing, the seven tracks run long and hypnotic. The album launched Crammed Discs' Congotronics series and drew attention from dance and rock audiences as well as world music listeners.",
+    "zh": "科诺诺一号是金沙萨的乐队，核心是几把利肯贝拇指琴，用自制拾音器和破旧喇叭放大，声音嗡嗡作响、带着失真。底下是街头打击乐和一唱一和的人声，七首曲子都又长又让人入迷。这张唱片开启了 Crammed Discs 的 Congotronics 系列，舞曲和摇滚听众也因此注意到它。"
+  },
+  "checked": "2026-12-11"
+}

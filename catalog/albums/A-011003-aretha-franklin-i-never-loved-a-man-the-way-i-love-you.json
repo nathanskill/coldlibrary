@@ -1,0 +1,45 @@
+{
+  "id": "A-011003",
+  "slug": "aretha-franklin-i-never-loved-a-man-the-way-i-love-you",
+  "title": {
+    "orig": "I Never Loved a Man the Way I Love You",
+    "en": "I Never Loved a Man the Way I Love You",
+    "zh": "I Never Loved a Man the Way I Love You"
+  },
+  "artist": {
+    "orig": "Aretha Franklin",
+    "en": "Aretha Franklin",
+    "zh": "艾瑞莎·富兰克林",
+    "mbid": "2f9ecbed-27be-40e6-abca-6de49d50299e"
+  },
+  "year": 1967,
+  "released": "1967-03-10",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "soul",
+    "gospel"
+  ],
+  "style": {
+    "en": "Southern soul",
+    "zh": "南方灵魂乐"
+  },
+  "label": "Atlantic",
+  "tracks": 11,
+  "length": "32:30",
+  "mbid": "7d8f07a7-4c64-3afb-8daf-8f1d4df89a78",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/7d8f07a7-4c64-3afb-8daf-8f1d4df89a78",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/I_Never_Loved_a_Man_the_Way_I_Love_You",
+    "wikipedia_zh": null
+  },
+  "start_with": "Respect",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "After six years of mixed results at Columbia, Franklin moved to Atlantic, and producer Jerry Wexler took her to Muscle Shoals, Alabama, to record with the FAME studio's rhythm section. The session broke up after a day, and the album was finished in New York. Her piano and church-trained voice lead throughout, and her version of Otis Redding's Respect, with its added spelled-out hook and backing vocals by her sisters, became her signature song.",
+    "zh": "在哥伦比亚唱片的六年成绩平平，富兰克林转投大西洋唱片，制作人杰里·韦克斯勒带她到阿拉巴马州马斯尔肖尔斯，和FAME录音室的节奏组合作。录音只进行了一天就散了，专辑后来在纽约完成。她的钢琴和教会里练出的嗓子贯穿全碟，翻唱奥蒂斯·雷丁的《Respect》加了拼字段落和姐妹们的和声，成了她的招牌。"
+  },
+  "checked": "2026-12-11"
+}

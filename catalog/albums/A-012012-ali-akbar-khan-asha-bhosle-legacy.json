@@ -1,0 +1,45 @@
+{
+  "id": "A-012012",
+  "slug": "ali-akbar-khan-asha-bhosle-legacy",
+  "title": {
+    "orig": "Legacy: 16th–18th Century Music from India",
+    "en": "Legacy",
+    "zh": "传承：16 至 18 世纪的印度音乐"
+  },
+  "artist": {
+    "orig": "Ali Akbar Khan & Asha Bhosle",
+    "en": "Ali Akbar Khan & Asha Bhosle",
+    "zh": "阿里·阿克巴尔·汗与阿莎·邦斯尔",
+    "mbid": "00fa3579-6b4e-4efc-bd26-03a93302ebdc"
+  },
+  "year": 1996,
+  "released": "1996",
+  "region": "IN",
+  "lang": "hi",
+  "genres": [
+    "classical",
+    "traditional"
+  ],
+  "style": {
+    "en": "Hindustani vocal music",
+    "zh": "印度斯坦声乐"
+  },
+  "label": "Triloka Records",
+  "tracks": 12,
+  "length": "74:28",
+  "mbid": "ba846a38-f71e-36b5-a767-d84fa4ff206a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/ba846a38-f71e-36b5-a767-d84fa4ff206a",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Guru Bandana (In Desh Malhar)",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Asha Bhosle, best known for decades of Hindi film songs, studied with the sarod master Ali Akbar Khan to learn compositions passed down in his family's Maihar gharana. Recorded in California, the album sets out dhrupad, khayal, tarana and hori pieces dated to the 16th to 18th centuries, with Khan on sarod. It was nominated for a Grammy and shows a film singer working seriously in the classical repertoire.",
+    "zh": "阿莎·邦斯尔以几十年的印地语电影歌曲闻名，这回她拜萨罗德琴大师阿里·阿克巴尔·汗学艺，学的是他家迈哈尔流派代代相传的曲目。专辑在加州录制，收德鲁帕德、卡雅尔、塔拉纳、霍里等形式，作品年代在 16 至 18 世纪，汗本人弹萨罗德。它获得格莱美提名，也让人看到电影歌手认真投入古典曲库的一面。"
+  },
+  "checked": "2026-12-11"
+}

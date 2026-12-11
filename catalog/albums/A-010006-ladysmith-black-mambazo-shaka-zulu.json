@@ -1,0 +1,46 @@
+{
+  "id": "A-010006",
+  "slug": "ladysmith-black-mambazo-shaka-zulu",
+  "title": {
+    "orig": "Shaka Zulu",
+    "en": "Shaka Zulu",
+    "zh": "沙卡·祖鲁"
+  },
+  "artist": {
+    "orig": "Ladysmith Black Mambazo",
+    "en": "Ladysmith Black Mambazo",
+    "zh": "雷村黑斧合唱团",
+    "mbid": "c1982570-8efb-4cf7-bb5b-c9c026c0e8f4"
+  },
+  "year": 1987,
+  "released": "1987-04-28",
+  "region": "ZA",
+  "lang": "zu",
+  "genres": [
+    "traditional",
+    "gospel",
+    "world"
+  ],
+  "style": {
+    "en": "isicathamiya",
+    "zh": "伊斯卡萨米亚"
+  },
+  "label": "Warner Bros. Records",
+  "tracks": 10,
+  "length": "36:46",
+  "mbid": "a7db6b13-54c1-4628-9182-60d97d4e101c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/a7db6b13-54c1-4628-9182-60d97d4e101c",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Shaka_Zulu_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Unomathemba",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Joseph Shabalala's choir sings isicathamiya, the soft-stepping a cappella style of Zulu migrant workers, in close bass-heavy harmony. Produced by Paul Simon after the group's part in Graceland, the album re-recorded older Mambazo songs for a new audience. It won the Grammy for Best Traditional Folk Recording and opened a long international career for the group.",
+    "zh": "约瑟夫·沙巴拉拉带领的合唱团唱的是伊斯卡萨米亚，一种源自祖鲁外出务工者、脚步轻缓的无伴奏合唱，低声部厚实，和声紧密。参与《Graceland》之后，保罗·西蒙为他们监制了这张专辑，重录了几首旧作。它拿下格莱美最佳传统民谣录音奖，乐团从此走上长久的国际巡演之路。"
+  },
+  "checked": "2026-12-11"
+}

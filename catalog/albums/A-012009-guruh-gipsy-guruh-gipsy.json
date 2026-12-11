@@ -1,0 +1,45 @@
+{
+  "id": "A-012009",
+  "slug": "guruh-gipsy-guruh-gipsy",
+  "title": {
+    "orig": "Guruh Gipsy",
+    "en": "Guruh Gipsy",
+    "zh": "Guruh Gipsy"
+  },
+  "artist": {
+    "orig": "Guruh Gipsy",
+    "en": "Guruh Gipsy",
+    "zh": "Guruh Gipsy",
+    "mbid": null
+  },
+  "year": 1977,
+  "released": "1977",
+  "region": "ID",
+  "lang": "id",
+  "genres": [
+    "rock",
+    "experimental",
+    "traditional"
+  ],
+  "style": {
+    "en": "progressive rock with gamelan",
+    "zh": "融合甘美兰的前卫摇滚"
+  },
+  "tracks": 7,
+  "length": "59:22",
+  "mbid": "d0ee7d2b-72de-41bd-a5fe-ad2f2df262cf",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/d0ee7d2b-72de-41bd-a5fe-ad2f2df262cf",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Guruh_Gipsy",
+    "wikipedia_zh": null
+  },
+  "start_with": "Indonesia Maharddhika",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Guruh Sukarnoputra wrote the songs and played piano and gendér, working with the band Gipsy, among them Keenan Nasution and a young Chrisye. They produced it independently and set rock instruments and synthesizer against Balinese and Javanese gamelan, in long suites, the opening one running past fifteen minutes. Rolling Stone Indonesia ranked it the second greatest Indonesian album in 2007.",
+    "zh": "作曲的是古鲁·苏加诺普特拉，他还弹钢琴和金属排琴，合作的 Gipsy 乐队里有基南·纳苏蒂安和当时还年轻的克里斯耶。专辑由他们自己出资制作，摇滚乐器和合成器同巴厘、爪哇的甘美兰并置，开篇的组曲超过十五分钟。2007 年《滚石》印尼版把它评为史上第二好的印尼专辑。"
+  },
+  "checked": "2026-12-11"
+}

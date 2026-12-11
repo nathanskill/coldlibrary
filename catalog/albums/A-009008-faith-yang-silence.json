@@ -1,0 +1,45 @@
+{
+  "id": "A-009008",
+  "slug": "faith-yang-silence",
+  "title": {
+    "orig": "Silence",
+    "en": "Silence",
+    "zh": "Silence"
+  },
+  "artist": {
+    "orig": "楊乃文",
+    "en": "Faith Yang",
+    "zh": "杨乃文",
+    "mbid": "4a54c00d-1b27-4100-9830-11fbbed577af"
+  },
+  "year": 1999,
+  "released": "1999-09-09",
+  "region": "TW",
+  "lang": "zh",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "style": {
+    "en": "alternative rock",
+    "zh": "另类摇滚"
+  },
+  "label": "魔岩唱片",
+  "tracks": 11,
+  "length": "48:54",
+  "mbid": "6d28b1e7-3d79-3dff-8c8c-a8b2ca8fa1f4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6d28b1e7-3d79-3dff-8c8c-a8b2ca8fa1f4",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/Silence"
+  },
+  "start_with": "靜止",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Faith Yang's second album was produced by Lin Wei-che with Chang Chen-yue and Sandee Chan, and released by Magic Stone in 1999. Alongside new songs it covers two Beijing bands, Gao Qi & Overload and the Flowers, and sets Mandarin words to Martin Gore's Somebody. Fear is the first song she wrote herself. The album won her the Golden Melody Award for best female Mandarin singer and ranks thirtieth on the list of Taiwan's 200 best albums.",
+    "zh": "杨乃文的第二张专辑由林暐哲、张震岳、陈珊妮制作，1999年由魔岩唱片发行。她翻唱了北京乐队的《不要告别》《静止》，还把 Martin Gore 的《Somebody》填上中文词，《Fear》则是她第一首自己写的歌。专辑让她拿下金曲奖最佳国语女演唱人，并在「台湾流行音乐200最佳专辑」排第30名。"
+  },
+  "checked": "2026-12-11"
+}

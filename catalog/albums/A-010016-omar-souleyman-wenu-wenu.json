@@ -1,0 +1,46 @@
+{
+  "id": "A-010016",
+  "slug": "omar-souleyman-wenu-wenu",
+  "title": {
+    "orig": "Wenu Wenu",
+    "en": "Wenu Wenu",
+    "zh": "Wenu Wenu"
+  },
+  "artist": {
+    "orig": "عمر سليمان",
+    "en": "Omar Souleyman",
+    "zh": "奥马尔·苏莱曼",
+    "mbid": "09f79b92-fd07-482a-88d9-a335240ebb7f"
+  },
+  "year": 2013,
+  "released": "2013-10-21",
+  "region": "SY",
+  "lang": "ar",
+  "genres": [
+    "dance",
+    "electronic",
+    "world"
+  ],
+  "style": {
+    "en": "dabke",
+    "zh": "达布卡"
+  },
+  "label": "Ribbon Music",
+  "tracks": 7,
+  "length": "39:46",
+  "mbid": "51f0e492-7979-4305-9013-627981d5678b",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/51f0e492-7979-4305-9013-627981d5678b",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Wenu_Wenu",
+    "wikipedia_zh": null
+  },
+  "start_with": "Wenu Wenu",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "Souleyman spent two decades singing at weddings in northeast Syria, leaving behind hundreds of self-released live cassettes. This was his first studio album, recorded in Brooklyn with Kieran Hebden producing and Rizan Sa'id playing fast, looping keyboard lines. It keeps the speed and repetition of dabke dance music and brought it to club audiences abroad.",
+    "zh": "苏莱曼在叙利亚东北部的婚礼上唱了二十年，留下几百盘自己发行的现场磁带。这是他的第一张录音室专辑，在布鲁克林录制，基兰·赫布登监制，里藏·赛义德弹奏快速循环的键盘。达布卡舞曲的速度和反复都保留着，也被带到了海外的俱乐部听众面前。"
+  },
+  "checked": "2026-12-11"
+}

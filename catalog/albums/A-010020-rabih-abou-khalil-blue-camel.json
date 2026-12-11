@@ -1,0 +1,45 @@
+{
+  "id": "A-010020",
+  "slug": "rabih-abou-khalil-blue-camel",
+  "title": {
+    "orig": "Blue Camel",
+    "en": "Blue Camel",
+    "zh": "蓝骆驼"
+  },
+  "artist": {
+    "orig": "Rabih Abou‐Khalil",
+    "en": "Rabih Abou-Khalil",
+    "zh": "拉比·阿布-哈利勒",
+    "mbid": "4644d754-bdef-4323-9854-9e82acbdaa79"
+  },
+  "year": 1992,
+  "released": "1992",
+  "region": "LB",
+  "lang": "zxx",
+  "genres": [
+    "jazz",
+    "world"
+  ],
+  "style": {
+    "en": "Arabic jazz",
+    "zh": "阿拉伯爵士"
+  },
+  "label": "Enja",
+  "tracks": 6,
+  "length": "45:09",
+  "mbid": "1db0a998-2bb6-34fc-8195-8f25e68e5315",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1db0a998-2bb6-34fc-8195-8f25e68e5315",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Blue_Camel",
+    "wikipedia_zh": null
+  },
+  "start_with": "Sahara",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "The Lebanese oud player wrote six pieces for a band mixing Arabic and jazz musicians: Kenny Wheeler on flugelhorn, Charlie Mariano on alto, Steve Swallow on bass, and three percussionists playing frame drums, congas and South Indian drums. The tunes use Arabic modes and uneven meters while leaving the horns room to improvise. It is often named as his finest record.",
+    "zh": "这位黎巴嫩乌德琴手写了六首曲子，交给一支阿拉伯与爵士乐手混编的乐队：肯尼·惠勒吹富鲁格号，查理·马里亚诺吹中音萨克斯，史蒂夫·斯沃洛弹贝斯，三位鼓手分别打框鼓、康加鼓和南印度鼓。曲子用阿拉伯调式和不规则拍子，同时给管乐留出即兴的空间。它常被认为是他最好的唱片。"
+  },
+  "checked": "2026-12-11"
+}

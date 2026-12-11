@@ -1,0 +1,46 @@
+{
+  "id": "A-010018",
+  "slug": "ebo-taylor-love-and-death",
+  "title": {
+    "orig": "Love and Death",
+    "en": "Love and Death",
+    "zh": "爱与死"
+  },
+  "artist": {
+    "orig": "Ebo Taylor",
+    "en": "Ebo Taylor",
+    "zh": "埃博·泰勒",
+    "mbid": "8b034085-b06d-4c42-9be3-d709be169d79"
+  },
+  "year": 2010,
+  "released": "2010-11-01",
+  "region": "GH",
+  "lang": "en",
+  "genres": [
+    "funk",
+    "jazz",
+    "world"
+  ],
+  "style": {
+    "en": "highlife and Afrobeat",
+    "zh": "高生活与非洲节拍"
+  },
+  "label": "Strut",
+  "tracks": 8,
+  "length": "44:52",
+  "mbid": "f640fbda-b1dd-4e6e-9804-4eca6637bf24",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f640fbda-b1dd-4e6e-9804-4eca6637bf24",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Love and Death",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Taylor was a Ghanaian highlife guitarist, bandleader and arranger from the 1960s on, and his 1970s records were later prized by collectors. Love and Death, made in his seventies with the Berlin band Afrobeat Academy and a full horn section, brought him to a wide international audience.",
+    "zh": "泰勒从六十年代起就是加纳的高生活吉他手、乐队领队和编曲人，他七十年代的唱片后来被收藏者追捧。《Love and Death》是他七十多岁时和柏林乐队 Afrobeat Academy 一起做的，配上整组铜管，让他在国际上有了大批听众。"
+  },
+  "checked": "2026-12-11"
+}

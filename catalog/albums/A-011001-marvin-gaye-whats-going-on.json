@@ -1,0 +1,45 @@
+{
+  "id": "A-011001",
+  "slug": "marvin-gaye-whats-going-on",
+  "title": {
+    "orig": "What's Going On",
+    "en": "What's Going On",
+    "zh": "What's Going On"
+  },
+  "artist": {
+    "orig": "Marvin Gaye",
+    "en": "Marvin Gaye",
+    "zh": "马文·盖伊",
+    "mbid": "afdb7919-059d-43c1-b668-ba1d265e7e42"
+  },
+  "year": 1971,
+  "released": "1971-05-20",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "soul",
+    "rnb"
+  ],
+  "style": {
+    "en": "socially conscious soul",
+    "zh": "社会关怀灵魂乐"
+  },
+  "label": "Tamla",
+  "tracks": 9,
+  "length": "35:21",
+  "mbid": "c1fa4d2c-ec62-37d5-b01d-6df7f8fd2c90",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/c1fa4d2c-ec62-37d5-b01d-6df7f8fd2c90",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/What%27s_Going_On_(album)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/What%27s_Going_On"
+  },
+  "start_with": "What's Going On",
+  "score": {
+    "value": 9.5
+  },
+  "review": {
+    "en": "Gaye produced What's Going On himself after Motown's head at first resisted the title song as too political. The tracks run into one another as a single cycle about war, poverty, drug use and a damaged environment, framed by a soldier coming home from Vietnam. Layered vocals, Motown's session players and orchestral strings carry it. It turned Motown towards the album as a statement, and Rolling Stone placed it first in its 2020 list of the greatest albums.",
+    "zh": "摩城老板起初嫌同名单曲太政治，不肯发，盖伊最后自己担任制作人。全碟曲目首尾相连，以一名从越南回国的士兵为线，写战争、贫穷、毒品和被污染的环境，靠层叠的人声、摩城录音室乐手和弦乐撑起来。它让摩城开始把专辑当作完整的表达来做，2020年《滚石》的史上最佳专辑榜也把它排在第一。"
+  },
+  "checked": "2026-12-11"
+}

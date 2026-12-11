@@ -1,0 +1,45 @@
+{
+  "id": "A-010015",
+  "slug": "mdou-moctar-afrique-victime",
+  "title": {
+    "orig": "Afrique victime",
+    "en": "Afrique Victime",
+    "zh": "受害的非洲"
+  },
+  "artist": {
+    "orig": "Mdou Moctar",
+    "en": "Mdou Moctar",
+    "zh": "姆杜·莫克塔尔",
+    "mbid": "d85defaf-b82e-48be-beb5-2672099e392e"
+  },
+  "year": 2021,
+  "released": "2021-05-20",
+  "region": "NE",
+  "lang": "taq",
+  "genres": [
+    "rock",
+    "world"
+  ],
+  "style": {
+    "en": "Tuareg guitar music",
+    "zh": "图阿雷格吉他音乐"
+  },
+  "label": "Matador",
+  "tracks": 9,
+  "length": "41:33",
+  "mbid": "6dad7139-7cd5-41bc-b7fc-6bf20fc1155a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6dad7139-7cd5-41bc-b7fc-6bf20fc1155a",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Afrique_Victime",
+    "wikipedia_zh": null
+  },
+  "start_with": "Afrique victime",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Mdou Moctar's first album for Matador is a four-piece band record, sung mostly in Tamasheq, with his left-handed lead guitar taking long, fast solos over Saharan rhythms. Bassist Mikey Coltun produced it from sessions made on tour. The songs address sexism, war and the legacy of colonialism, and the title track, at over seven minutes, is the longest.",
+    "zh": "这是姆杜·莫克塔尔在 Matador 的第一张专辑，四人乐队，大多用塔马舍克语唱，他用左手弹的主音吉他在撒哈拉节奏上拉出又长又快的独奏。贝斯手迈基·科尔顿把巡演途中录下的素材制作成专辑。歌里写性别歧视、战争和殖民遗留，同名曲长七分多钟，是全辑最长的一首。"
+  },
+  "checked": "2026-12-11"
+}

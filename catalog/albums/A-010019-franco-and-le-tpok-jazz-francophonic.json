@@ -1,0 +1,46 @@
+{
+  "id": "A-010019",
+  "slug": "franco-and-le-tpok-jazz-francophonic",
+  "title": {
+    "orig": "Francophonic: Africa's Greatest (1953-1980)",
+    "en": "Francophonic: Africa's Greatest (1953-1980)",
+    "zh": "Francophonic"
+  },
+  "artist": {
+    "orig": "Franco & le TPOK Jazz",
+    "en": "Franco & le TPOK Jazz",
+    "zh": "佛朗哥与 TPOK 爵士乐团",
+    "mbid": "2bafab0b-b22f-44d7-a046-119fb1298a85"
+  },
+  "year": 2008,
+  "released": "2008",
+  "region": "CD",
+  "lang": "ln",
+  "genres": [
+    "world",
+    "latin",
+    "dance"
+  ],
+  "style": {
+    "en": "Congolese rumba",
+    "zh": "刚果伦巴"
+  },
+  "label": "Stern's Africa",
+  "tracks": 28,
+  "length": "148:29",
+  "mbid": "fea3dce1-294a-3ad2-9460-63c0f73770b2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/fea3dce1-294a-3ad2-9460-63c0f73770b2",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Liberté",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Franco co-founded OK Jazz in 1956 and led it, later as TPOK Jazz, until his death in 1989, and his guitar and songs in Lingala shaped Congolese rumba for decades. Franco recorded hundreds of songs, mostly on singles and local LPs, so an anthology is the practical way in. These two discs run in order from 1953 to 1980, from short early rumbas to long pieces built on extended guitar sections.",
+    "zh": "佛朗哥 1956 年参与创立 OK 爵士乐团，后来一直带领它（后称 TPOK 爵士），直到 1989 年去世，他的吉他和林加拉语歌曲塑造了几十年的刚果伦巴。他录过几百首歌，多是单曲和本地唱片，选集是最实际的入口。两张碟按年代排到 1980 年，从早年的短伦巴走到靠长段吉他撑起的大曲。"
+  },
+  "checked": "2026-12-11"
+}

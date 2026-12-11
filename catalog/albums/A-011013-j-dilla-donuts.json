@@ -1,0 +1,45 @@
+{
+  "id": "A-011013",
+  "slug": "j-dilla-donuts",
+  "title": {
+    "orig": "Donuts",
+    "en": "Donuts",
+    "zh": "Donuts"
+  },
+  "artist": {
+    "orig": "J Dilla",
+    "en": "J Dilla",
+    "zh": "J Dilla",
+    "mbid": "cbcbb22c-3a8d-46af-b4ba-09c98f0d7931"
+  },
+  "year": 2006,
+  "released": "2006-02-07",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "hip-hop",
+    "electronic"
+  ],
+  "style": {
+    "en": "instrumental hip hop",
+    "zh": "器乐嘻哈"
+  },
+  "label": "Stones Throw Records",
+  "tracks": 31,
+  "length": "43:25",
+  "mbid": "6b78c33a-64c4-3472-99e9-be45a392acb4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6b78c33a-64c4-3472-99e9-be45a392acb4",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Donuts_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Workinonit",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Donuts is thirty-one short instrumental pieces, most of them made while the Detroit producer was in hospital with a rare blood disease, using a portable sampler and a small record player. It was released on his thirty-second birthday, three days before he died. The tracks cut, loop and reverse soul and pop records at deliberately uneven timing. Beat makers have studied it closely ever since.",
+    "zh": "《Donuts》由三十一段很短的器乐组成，大部分是这位底特律制作人因罕见血液病住院时，用便携采样器和一台小唱机做出来的。专辑在他三十二岁生日那天发行，三天后他去世。曲子把灵魂乐和流行唱片切碎、循环、倒放，节拍刻意不齐。此后做节拍的人一直拿它当教材反复研究。"
+  },
+  "checked": "2026-12-11"
+}

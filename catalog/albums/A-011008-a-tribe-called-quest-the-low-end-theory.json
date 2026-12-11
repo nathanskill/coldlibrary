@@ -1,0 +1,45 @@
+{
+  "id": "A-011008",
+  "slug": "a-tribe-called-quest-the-low-end-theory",
+  "title": {
+    "orig": "The Low End Theory",
+    "en": "The Low End Theory",
+    "zh": "The Low End Theory"
+  },
+  "artist": {
+    "orig": "A Tribe Called Quest",
+    "en": "A Tribe Called Quest",
+    "zh": "A Tribe Called Quest",
+    "mbid": "9689aa5a-4471-4fb4-9721-07cecda0fa9f"
+  },
+  "year": 1991,
+  "released": "1991-09-24",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "hip-hop",
+    "jazz"
+  ],
+  "style": {
+    "en": "jazz rap",
+    "zh": "爵士说唱"
+  },
+  "label": "Jive",
+  "tracks": 14,
+  "length": "48:03",
+  "mbid": "c3733436-fcba-3c08-b082-d548df5c5139",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/c3733436-fcba-3c08-b082-d548df5c5139",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Low_End_Theory",
+    "wikipedia_zh": null
+  },
+  "start_with": "Check the Rhime",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "On their second album the Queens trio of Q-Tip, Phife Dawg and Ali Shaheed Muhammad stripped their sound down to drums, bass lines and short jazz samples. Jazz bassist Ron Carter plays upright bass on one track. Q-Tip's calm delivery and Phife's quicker, joking verses trade off across songs about the music business, date rape and street life. It closes with Scenario, a posse cut featuring Leaders of the New School.",
+    "zh": "这支皇后区三人组的第二张专辑，把声音削到只剩鼓、贝斯线和短小的爵士采样，爵士贝斯手罗恩·卡特还在其中一首里弹了低音提琴。Q-Tip从容，Phife Dawg快而爱开玩笑，两人轮流唱唱片业、约会强奸和街头生活。压轴的《Scenario》是和Leaders of the New School一起的群唱。"
+  },
+  "checked": "2026-12-11"
+}

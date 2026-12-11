@@ -1,0 +1,46 @@
+{
+  "id": "A-011002",
+  "slug": "stevie-wonder-songs-in-the-key-of-life",
+  "title": {
+    "orig": "Songs in the Key of Life",
+    "en": "Songs in the Key of Life",
+    "zh": "Songs in the Key of Life"
+  },
+  "artist": {
+    "orig": "Stevie Wonder",
+    "en": "Stevie Wonder",
+    "zh": "史提夫·汪达",
+    "mbid": "1ee18fb3-18a6-4c7f-8ba0-bc41cdd0462e"
+  },
+  "year": 1976,
+  "released": "1976-09-28",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "soul",
+    "funk",
+    "rnb"
+  ],
+  "style": {
+    "en": "symphonic soul",
+    "zh": "交响式灵魂乐"
+  },
+  "label": "Tamla",
+  "tracks": 21,
+  "length": "104:38",
+  "mbid": "ea88b09b-fd34-33cf-a3e5-25a3a2fb4c6f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/ea88b09b-fd34-33cf-a3e5-25a3a2fb4c6f",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Songs_in_the_Key_of_Life",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/Songs_in_the_Key_of_Life"
+  },
+  "start_with": "Sir Duke",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Wonder spent about two years on Songs in the Key of Life, which came out as a double LP with a bonus four-song EP. It moves from big-band tribute to childhood memory, social protest and a celebration of his newborn daughter, with Wonder playing much of it himself, synthesisers included. It entered the Billboard chart at number one and capped the run of albums he had begun in 1972.",
+    "zh": "这张专辑汪达做了大约两年，以双张黑胶加一张四首歌的附赠EP发行。内容从致敬大乐队爵士、童年回忆、社会控诉，一直写到为刚出生的女儿写的歌，大部分乐器连同合成器都由他自己演奏。它一发行就登上公告牌专辑榜第一，也为他从1972年开始的那一连串专辑收了尾。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "A-011004",
+  "slug": "curtis-mayfield-super-fly",
+  "title": {
+    "orig": "Super Fly",
+    "en": "Super Fly",
+    "zh": "Super Fly"
+  },
+  "artist": {
+    "orig": "Curtis Mayfield",
+    "en": "Curtis Mayfield",
+    "zh": "柯蒂斯·梅菲尔德",
+    "mbid": "4dca4bb2-23ba-4103-97e6-5810311db33a"
+  },
+  "year": 1972,
+  "released": "1972-07",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "soul",
+    "funk",
+    "soundtrack"
+  ],
+  "style": {
+    "en": "soundtrack soul",
+    "zh": "电影原声灵魂乐"
+  },
+  "label": "Curtom Records",
+  "tracks": 9,
+  "length": "36:46",
+  "mbid": "3f68cf91-b4f0-39ef-8318-93dc064a53ba",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/3f68cf91-b4f0-39ef-8318-93dc064a53ba",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Super_Fly_(soundtrack)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Pusherman",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Mayfield wrote this soundtrack for a 1972 film about a Harlem cocaine dealer, and it ended up out-earning the film. Where the movie could be read as glamour, his songs look at the trade from the side of the people it uses up, set over wah-wah guitar, congas and string arrangements by Johnny Pate. It topped the Billboard album chart and, with Isaac Hayes's Shaft, became a model for the soul soundtracks of the following years.",
+    "zh": "这是梅菲尔德为一部讲哈莱姆可卡因贩子的1972年电影写的原声，最后卖得比电影还好。电影容易被看成在美化，他的歌却站在被这门生意耗掉的人那一边，配器是哇音吉他、康加鼓和约翰尼·佩特编写的弦乐。它登上公告牌专辑榜第一，和艾萨克·海耶斯的《Shaft》一起，成了之后几年灵魂乐电影原声的样板。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-009019",
+  "slug": "song-dongye-north-of-anhe-bridge",
+  "title": {
+    "orig": "安和桥北",
+    "en": "North of Anhe Bridge",
+    "zh": "安和桥北"
+  },
+  "artist": {
+    "orig": "宋冬野",
+    "en": "Song Dongye",
+    "zh": "宋冬野",
+    "mbid": "08c7741c-1285-4f84-86fe-7afde5cdb82a"
+  },
+  "year": 2013,
+  "released": "2013-08-26",
+  "region": "CN",
+  "lang": "zh",
+  "genres": [
+    "folk",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "Beijing folk",
+    "zh": "北京民谣"
+  },
+  "label": "摩登天空",
+  "tracks": 12,
+  "length": "50:07",
+  "mbid": "1686bccc-303c-4f98-8076-39b6ddc29f68",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1686bccc-303c-4f98-8076-39b6ddc29f68",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%AE%89%E5%92%8C%E6%A1%A5%E5%8C%97"
+  },
+  "start_with": "安和桥",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "North of Anhe Bridge was Song Dongye's first widely released album, issued by Modern Sky in August 2013 after his song Miss Dong had spread through a televised talent show cover. Its twelve songs are mostly acoustic folk about Beijing neighbourhoods, old friends and lost love, closing with the title track. It won the music prize at the first Lu Xun Culture Awards and did much to bring a new wave of mainland folk to a large audience.",
+    "zh": "《安和桥北》是宋冬野第一张全国发行的专辑，2013年8月由摩登天空推出，此前他的《董小姐》因选秀节目翻唱传遍全国。十二首歌大多是原声民谣，写北京的街巷、老朋友和失去的感情，以《安和桥》收尾。专辑拿下首届鲁迅文化奖年度音乐奖，把新一代内地民谣带到了大众面前。"
+  },
+  "checked": "2026-12-11"
+}

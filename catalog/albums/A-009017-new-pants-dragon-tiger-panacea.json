@@ -1,0 +1,44 @@
+{
+  "id": "A-009017",
+  "slug": "new-pants-dragon-tiger-panacea",
+  "title": {
+    "orig": "龙虎人丹",
+    "en": "Dragon Tiger Panacea",
+    "zh": "龙虎人丹"
+  },
+  "artist": {
+    "orig": "新裤子",
+    "en": "New Pants",
+    "zh": "新裤子",
+    "mbid": "a3d42269-98d7-4b1d-b004-f739cf805cc9"
+  },
+  "year": 2007,
+  "released": "2007-04-21",
+  "region": "CN",
+  "lang": "zh",
+  "genres": [
+    "rock",
+    "dance",
+    "electronic"
+  ],
+  "style": {
+    "en": "new wave",
+    "zh": "新浪潮"
+  },
+  "tracks": 10,
+  "mbid": "d97547d8-7c9e-3e7f-85da-b565b87093e4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/d97547d8-7c9e-3e7f-85da-b565b87093e4",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Bye Bye Disco",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "After three albums of Ramones-style punk pop, New Pants turned to new wave and synthesisers on their fourth, drawing on singer Peng Lei's fondness for Chinese disco culture of the 1980s. The change led founding member Liu Bao to leave the band. Songs such as Bye Bye Disco and You're My Super Star became the template for the playful retro style the band has kept ever since.",
+    "zh": "新裤子前三张专辑是受雷蒙斯影响的流行朋克，第四张《龙虎人丹》改用新浪潮和合成器，取材于彭磊偏爱的八十年代国内迪斯科。风格一变，创始成员刘葆随后离队。《Bye Bye Disco》《你就是我的明星》等歌定下了他们此后一直保持的复古玩闹路子。"
+  },
+  "checked": "2026-12-11"
+}

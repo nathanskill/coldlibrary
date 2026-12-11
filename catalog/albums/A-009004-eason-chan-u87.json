@@ -1,0 +1,44 @@
+{
+  "id": "A-009004",
+  "slug": "eason-chan-u87",
+  "title": {
+    "orig": "U87",
+    "en": "U87",
+    "zh": "U87"
+  },
+  "artist": {
+    "orig": "陳奕迅",
+    "en": "Eason Chan",
+    "zh": "陈奕迅",
+    "mbid": "86119d30-d930-4e65-a97a-e31e22388166"
+  },
+  "year": 2005,
+  "released": "2005-06-07",
+  "region": "HK",
+  "lang": "yue",
+  "genres": [
+    "pop"
+  ],
+  "style": {
+    "en": "Cantopop",
+    "zh": "粤语流行"
+  },
+  "label": "Cinepoly Records",
+  "tracks": 12,
+  "length": "48:05",
+  "mbid": "8905581d-9785-39d6-8470-e4888b102f1f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8905581d-9785-39d6-8470-e4888b102f1f",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/U87_(%E4%B8%93%E8%BE%91)"
+  },
+  "start_with": "浮誇",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "U87 was Eason Chan's first Cantonese album after he moved to Cinepoly, named after a microphone he often used in the studio. Alvin Leong produced it, and the lyricists included Wyman Wong and Albert Leung. Brash songs such as Fu Kua sit beside quieter ballads, and the record took the top album prizes at Hong Kong's main awards for 2005. It is widely seen as the album that made Chan the leading Cantopop singer of his generation.",
+    "zh": "《U87》是陈奕迅转投新艺宝后的第一张粤语专辑，名字取自他在录音室常用的那支话筒。梁荣骏监制，填词有黄伟文、林夕等人。《浮夸》《烂》这样锋利的歌和几首安静的抒情曲排在一起，专辑拿下2005年香港各大颁奖礼的唱片大奖，常被看作他坐稳一线位置的那一张。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-009010",
+  "slug": "mayday-people-life-ocean-wild",
+  "title": {
+    "orig": "人生海海",
+    "en": "People Life, Ocean Wild",
+    "zh": "人生海海"
+  },
+  "artist": {
+    "orig": "五月天",
+    "en": "Mayday",
+    "zh": "五月天",
+    "mbid": "e73ed332-bbde-4d69-87a9-250627ae0e29"
+  },
+  "year": 2001,
+  "released": "2001-07-05",
+  "region": "TW",
+  "lang": "zh",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "style": {
+    "en": "pop rock",
+    "zh": "流行摇滚"
+  },
+  "label": "滾石唱片",
+  "tracks": 12,
+  "length": "49:37",
+  "mbid": "6eb18cf4-0778-3dac-a4b4-ab528eda51dc",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6eb18cf4-0778-3dac-a4b4-ab528eda51dc",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E7%94%9F%E6%B5%B7%E6%B5%B7"
+  },
+  "start_with": "人生海海",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Mayday's third album came out in July 2001, a few months before three of the members left for military service, and the tour that followed doubled as a farewell. Sales passed 350,000 within a little over a month. The title borrows a Taiwanese Hokkien saying that likens life to a wide sea. The songs keep the band's direct guitar pop and Ashin's plain lyrics about growing up, which is the formula that would later fill stadiums across the Chinese-speaking world.",
+    "zh": "《人生海海》是五月天2001年7月的第三张专辑，几个月后三名团员入伍，随后的巡演也成了暂别演出。专辑一个多月就卖过三十五万张。「人生海海」是闽南话，把人生比作一片大海。歌还是乐团一贯的直白吉他流行，阿信的词讲成长，用的是家常话，这套写法后来把他们带进了各地的大型体育场。"
+  },
+  "checked": "2026-12-11"
+}

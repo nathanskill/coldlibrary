@@ -1,0 +1,46 @@
+{
+  "id": "A-010017",
+  "slug": "sevara-nazarkhan-yol-bolsin",
+  "title": {
+    "orig": "Yol Bolsin",
+    "en": "Yol Bolsin",
+    "zh": "一路平安"
+  },
+  "artist": {
+    "orig": "Sevara Nazarkhan",
+    "en": "Sevara Nazarkhan",
+    "zh": "塞瓦拉·纳扎尔汗",
+    "mbid": "6d436381-72ef-4933-b599-5e8bf7d35406"
+  },
+  "year": 2003,
+  "released": "2003-02-03",
+  "region": "UZ",
+  "lang": "uz",
+  "genres": [
+    "world",
+    "traditional",
+    "electronic"
+  ],
+  "style": {
+    "en": "Uzbek folk",
+    "zh": "乌兹别克民歌"
+  },
+  "label": "Real World Records",
+  "tracks": 11,
+  "length": "56:59",
+  "mbid": "98562801-5913-371a-ab2d-31e775990156",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/98562801-5913-371a-ab2d-31e775990156",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Yor-Yor",
+  "score": {
+    "value": 7.7
+  },
+  "review": {
+    "en": "Nazarkhan sings Uzbek folk songs and older classical material, accompanied by traditional Uzbek instruments. For her Real World debut, producer Hector Zazou framed the voice and traditional instruments with restrained electronic textures. It brought a young Central Asian singer to a European label at a time when little music from Uzbekistan circulated abroad.",
+    "zh": "纳扎尔汗唱乌兹别克民歌和更古老的古典曲目，伴奏用的是乌兹别克传统乐器。这张在 Real World 的首作由埃克托尔·扎祖制作，在人声和传统乐器周围铺了克制的电子音色。那时乌兹别克斯坦的音乐很少传到国外，一位年轻的中亚歌手因此登上了欧洲厂牌。"
+  },
+  "checked": "2026-12-11"
+}

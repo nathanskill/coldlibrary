@@ -1,0 +1,45 @@
+{
+  "id": "A-012015",
+  "slug": "khanh-ly-son-ca-7",
+  "title": {
+    "orig": "Sơn Ca 7",
+    "en": "Sơn Ca 7: Khánh Ly Sings Trịnh Công Sơn",
+    "zh": "Sơn Ca 7（庆璃唱郑公山）"
+  },
+  "artist": {
+    "orig": "Khánh Ly",
+    "en": "Khánh Ly",
+    "zh": "庆璃",
+    "mbid": "04300279-ca06-4a36-aacb-49a14a994094"
+  },
+  "year": 1974,
+  "released": "1974",
+  "region": "VN",
+  "lang": "vi",
+  "genres": [
+    "folk",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "Saigon tình ca",
+    "zh": "西贡情歌"
+  },
+  "label": "Sơn Ca",
+  "tracks": 19,
+  "length": "89:28",
+  "mbid": "d2441567-c3d1-4ab0-893e-0d7538c07037",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/d2441567-c3d1-4ab0-893e-0d7538c07037",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Diễm xưa",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Khánh Ly was the voice most closely tied to the songwriter Trịnh Công Sơn, and they performed together on South Vietnamese campuses through the war years. This 1974 tape from the Sơn Ca series collects seventeen of his songs, among them Diễm xưa and Hạ trắng, framed by a spoken introduction and close. Produced by Phượng Linh in April 1974, a year before the war ended in April 1975, it holds many of the songs that made the pair famous.",
+    "zh": "庆璃是与郑公山关系最紧密的歌手，战争年间两人常在南越的大学校园同台。这卷 1974 年 Sơn Ca 系列的磁带收了郑公山十七首歌，包括 Diễm xưa、Hạ trắng，首尾各有一段口白。它由凤玲制作，1974 年 4 月推出，一年后越战结束，两人最为人熟知的许多歌都在这里。"
+  },
+  "checked": "2026-12-11"
+}

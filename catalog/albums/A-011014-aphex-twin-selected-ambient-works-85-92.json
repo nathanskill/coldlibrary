@@ -1,0 +1,45 @@
+{
+  "id": "A-011014",
+  "slug": "aphex-twin-selected-ambient-works-85-92",
+  "title": {
+    "orig": "Selected Ambient Works 85–92",
+    "en": "Selected Ambient Works 85–92",
+    "zh": "Selected Ambient Works 85–92"
+  },
+  "artist": {
+    "orig": "Aphex Twin",
+    "en": "Aphex Twin",
+    "zh": "Aphex Twin",
+    "mbid": "f22942a1-6f70-4f48-866e-238cb2308fbd"
+  },
+  "year": 1992,
+  "released": "1992-11-01",
+  "region": "GB",
+  "lang": "zxx",
+  "genres": [
+    "electronic",
+    "ambient"
+  ],
+  "style": {
+    "en": "ambient techno",
+    "zh": "氛围科技舞曲"
+  },
+  "label": "Apollo",
+  "tracks": 13,
+  "length": "74:44",
+  "mbid": "6842c81d-ea77-3dfd-abf7-4323add3f4d4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6842c81d-ea77-3dfd-abf7-4323add3f4d4",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Selected_Ambient_Works_85%E2%80%9392",
+    "wikipedia_zh": null
+  },
+  "start_with": "Xtal",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Richard D. James collected these pieces from tracks he had made as a teenager in Cornwall, recorded on modified and home-built equipment and released by the Belgian label R&S through its Apollo imprint. They join soft synthesiser melodies to techno rhythms, and the tape hiss of the source cassettes is left in. The album is often named as a founding record of what was later called intelligent dance music.",
+    "zh": "理查德·D·詹姆斯把自己少年时期在康沃尔做的曲子收在一起，录音用的是改装和自制的设备，由比利时厂牌R&S旗下的Apollo发行。曲子把柔和的合成器旋律和科技舞曲的节奏接在一起，原始磁带的底噪也留着。这张专辑常被视为后来所谓「智能舞曲」的奠基之作。"
+  },
+  "checked": "2026-12-11"
+}

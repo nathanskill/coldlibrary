@@ -1,0 +1,45 @@
+{
+  "id": "A-012011",
+  "slug": "shivkumar-sharma-brij-bhushan-kabra-hariprasad-chaurasia-call-of-the-valley",
+  "title": {
+    "orig": "Call of the Valley",
+    "en": "Call of the Valley",
+    "zh": "山谷的呼唤"
+  },
+  "artist": {
+    "orig": "Shivkumar Sharma, Brij Bhushan Kabra & Hariprasad Chaurasia",
+    "en": "Shivkumar Sharma, Brij Bhushan Kabra & Hariprasad Chaurasia",
+    "zh": "希夫库马尔·夏尔马、布里杰·布山·卡布拉、哈里普拉萨德·乔拉西亚",
+    "mbid": null
+  },
+  "year": 1968,
+  "released": "1968",
+  "region": "IN",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "Hindustani instrumental suite",
+    "zh": "印度斯坦器乐组曲"
+  },
+  "label": "His Master's Voice",
+  "length": "39:45",
+  "mbid": "6329db5a-77c2-30b4-9fa0-aca1151f7e26",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6329db5a-77c2-30b4-9fa0-aca1151f7e26",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Call_of_the_Valley",
+    "wikipedia_zh": null
+  },
+  "start_with": "Ahir-Bhairav",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Three young players, Shivkumar Sharma on santoor, Hariprasad Chaurasia on bansuri and Brij Bhushan Kabra on slide guitar, built this suite around a day in the life of a Kashmiri shepherd. Each movement uses ragas tied to a time of day, from dawn to night, in pieces short enough for a listener new to Hindustani music. It became one of the best-selling Indian classical records and brought wide attention to the santoor and to Kabra's slide guitar.",
+    "zh": "三位当时还年轻的乐手，桑图尔琴的希夫库马尔·夏尔马、竹笛的乔拉西亚、滑棒吉他的卡布拉，以克什米尔牧人的一天为线索做成这套组曲。每个乐章选用对应时辰的拉格，从清晨走到夜晚，篇幅都不长，适合初次接触印度斯坦音乐的人。它成了最畅销的印度古典唱片之一，桑图尔琴和卡布拉的滑棒吉他也因此广为人知。"
+  },
+  "checked": "2026-12-11"
+}

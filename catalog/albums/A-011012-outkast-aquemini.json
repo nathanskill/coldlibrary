@@ -1,0 +1,45 @@
+{
+  "id": "A-011012",
+  "slug": "outkast-aquemini",
+  "title": {
+    "orig": "Aquemini",
+    "en": "Aquemini",
+    "zh": "Aquemini"
+  },
+  "artist": {
+    "orig": "OutKast",
+    "en": "OutKast",
+    "zh": "OutKast",
+    "mbid": "73fdb566-a9b1-494c-9f32-51768ec9fd27"
+  },
+  "year": 1998,
+  "released": "1998-09-28",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "hip-hop",
+    "funk"
+  ],
+  "style": {
+    "en": "Southern hip hop",
+    "zh": "南方嘻哈"
+  },
+  "label": "LaFace Records",
+  "tracks": 16,
+  "length": "74:48",
+  "mbid": "eb655897-6cc5-3fc1-b9ed-5008eb80c682",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/eb655897-6cc5-3fc1-b9ed-5008eb80c682",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Aquemini",
+    "wikipedia_zh": null
+  },
+  "start_with": "Rosa Parks",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "The title joins the star signs of the Atlanta duo, Big Boi an Aquarius and André 3000 a Gemini, and the record sets their two styles side by side. Working with Organized Noize, they used more live instruments than before, with harmonica, horns and long, loose arrangements such as SpottieOttieDopaliscious. George Clinton, Raekwon and Goodie Mob appear. It helped convince critics that Southern hip hop was as inventive as either coast.",
+    "zh": "专辑名拼起这对亚特兰大组合的星座：Big Boi 是水瓶座，André 3000 是双子座，两人风格并置。他们和Organized Noize合作，现场乐器比以前多，有口琴、铜管和松散悠长的编排。客串有乔治·克林顿、Raekwon和Goodie Mob。它让乐评界承认，南方嘻哈的创造力不输东西两岸。"
+  },
+  "checked": "2026-12-11"
+}

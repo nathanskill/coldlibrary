@@ -1,0 +1,45 @@
+{
+  "id": "A-012013",
+  "slug": "various-artists-cambodian-rocks",
+  "title": {
+    "orig": "Cambodian Rocks",
+    "en": "Cambodian Rocks",
+    "zh": "柬埔寨摇滚乐"
+  },
+  "artist": {
+    "orig": "Various Artists",
+    "en": "Various Artists",
+    "zh": "群星",
+    "mbid": "89ad4ac3-39f7-470e-963a-56509c546377"
+  },
+  "year": 1996,
+  "released": "1996",
+  "region": "KH",
+  "lang": "km",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "style": {
+    "en": "Cambodian psychedelic and garage rock",
+    "zh": "柬埔寨迷幻与车库摇滚"
+  },
+  "label": "Parallel World",
+  "tracks": 22,
+  "length": "69:34",
+  "mbid": "397e90fe-157d-4b87-8d1a-80c40258b05f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/397e90fe-157d-4b87-8d1a-80c40258b05f",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Cambodian_Rocks",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E6%9F%AC%E5%9F%94%E5%AF%A8%E6%91%87%E6%BB%9A%E4%B9%90_%28%E5%90%88%E8%BE%91%29"
+  },
+  "start_with": "Jeas Cyclo",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Twenty-two songs from Phnom Penh's rock scene of the late 1960s and early 1970s, taken from cassettes an American visitor bought in 1994 and issued without singers' names or song titles. Several of the performers are believed to have been killed under the Khmer Rouge. Listeners later identified every track, including songs by Sinn Sisamouth and Ros Sereysothea, and the album led to the 2015 documentary Don't Think I've Forgotten. Parallel World has drawn criticism for later reissues that still left the musicians unnamed.",
+    "zh": "二十二首歌来自六十年代末到七十年代初金边的摇滚圈，取自一位美国游客 1994 年买的磁带，发行时没有歌手名，也没有曲名。其中几位演唱者据信死于红色高棉时期。后来乐迷查出了出处，包括辛·西沙木和罗斯·塞雷索特亚的歌；这张合辑还促成了 2015 年的纪录片。后来厂牌再版仍不给乐手署名，为此挨过批评。"
+  },
+  "checked": "2026-12-11"
+}

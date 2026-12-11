@@ -1,0 +1,46 @@
+{
+  "id": "A-011020",
+  "slug": "bjork-homogenic",
+  "title": {
+    "orig": "Homogenic",
+    "en": "Homogenic",
+    "zh": "Homogenic"
+  },
+  "artist": {
+    "orig": "Björk",
+    "en": "Björk",
+    "zh": "比约克",
+    "mbid": "87c5dedd-371d-4a53-9f7f-80522fb7f3cb"
+  },
+  "year": 1997,
+  "released": "1997-09-20",
+  "region": "IS",
+  "lang": "en",
+  "genres": [
+    "electronic",
+    "experimental",
+    "pop"
+  ],
+  "style": {
+    "en": "electronic art pop",
+    "zh": "电子艺术流行"
+  },
+  "label": "One Little Indian Records",
+  "tracks": 10,
+  "length": "43:35",
+  "mbid": "810272e0-aef1-3d85-b2d3-e512e87fc38c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/810272e0-aef1-3d85-b2d3-e512e87fc38c",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Homogenic",
+    "wikipedia_zh": null
+  },
+  "start_with": "Jóga",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "After two eclectic albums, Björk narrowed Homogenic to a few elements: strings played by an Icelandic octet, programmed beats made with Mark Bell of LFO, and her voice. Much of it was recorded in southern Spain after a hard year in London. She described the music as a picture of Iceland, its harsh rhythms set against its landscape. It remains the clearest statement of the sound she kept refining on later records.",
+    "zh": "前两张专辑风格驳杂，到《Homogenic》比约克把元素收得很窄：冰岛八重奏的弦乐、和LFO成员马克·贝尔一起编的电子节拍，再加她的嗓音。在伦敦熬过艰难的一年后，专辑大部分在西班牙南部录成。她说这些音乐是在描绘冰岛，粗粝的节奏对着那里的风景。这是她后来不断打磨的那种声音最清楚的一次表达。"
+  },
+  "checked": "2026-12-11"
+}

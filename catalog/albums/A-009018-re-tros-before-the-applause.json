@@ -1,0 +1,46 @@
+{
+  "id": "A-009018",
+  "slug": "re-tros-before-the-applause",
+  "title": {
+    "orig": "Before the Applause",
+    "en": "Before the Applause",
+    "zh": "Before the Applause"
+  },
+  "artist": {
+    "orig": "重塑雕像的权利",
+    "en": "Re-TROS",
+    "zh": "重塑雕像的权利",
+    "mbid": "32e69425-f232-48d8-9472-e816f1230b2a"
+  },
+  "year": 2017,
+  "released": "2017-09-01",
+  "region": "CN",
+  "lang": "en",
+  "genres": [
+    "rock",
+    "electronic",
+    "experimental"
+  ],
+  "style": {
+    "en": "post-punk",
+    "zh": "后朋克"
+  },
+  "label": "Modern Sky",
+  "tracks": 8,
+  "length": "58:24",
+  "mbid": "9b71786c-1b8d-4a31-a367-e86cdd8f9520",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9b71786c-1b8d-4a31-a367-e86cdd8f9520",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Hailing Drums",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Re-TROS formed in Beijing in 2003, and Before the Applause, their second full album, came eight years after the first. Produced by Hector Castillo, it stretches the trio's post-punk into long pieces built on repetition, electronics and percussion, three of them running past seven minutes. It drew strong notices in the British music press, the band opened European arena dates for Depeche Mode the same year, and it won best rock album and band of the year at China's CMA awards in 2018.",
+    "zh": "重塑雕像的权利2003年在北京组建，这是他们隔了八年的第二张专辑，由 Hector Castillo 制作。三人把后朋克拉成以重复、电子和打击乐为骨架的长曲，其中三首超过七分钟。英国乐评反响不错，同年他们为 Depeche Mode 欧洲巡演暖场，2018年获 CMA 最佳摇滚专辑和年度乐队。"
+  },
+  "checked": "2026-12-11"
+}

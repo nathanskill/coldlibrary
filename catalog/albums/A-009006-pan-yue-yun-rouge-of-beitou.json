@@ -1,0 +1,45 @@
+{
+  "id": "A-009006",
+  "slug": "pan-yue-yun-rouge-of-beitou",
+  "title": {
+    "orig": "胭脂北投",
+    "en": "Rouge of Beitou",
+    "zh": "胭脂北投"
+  },
+  "artist": {
+    "orig": "潘越雲",
+    "en": "Pan Yue-yun",
+    "zh": "潘越云",
+    "mbid": "ec8146ff-381e-4c31-8fe2-10ebcc83a37d"
+  },
+  "year": 1983,
+  "released": "1983-02",
+  "region": "TW",
+  "lang": "zh",
+  "genres": [
+    "pop",
+    "folk"
+  ],
+  "style": {
+    "en": "Mandarin pop",
+    "zh": "国语流行"
+  },
+  "label": "滾石唱片",
+  "tracks": 10,
+  "length": "38:07",
+  "mbid": "67a07c20-15e0-4903-8548-1d7d8142dcc2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/67a07c20-15e0-4903-8548-1d7d8142dcc2",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "野百合也有春天",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Rouge of Beitou came out on Rock Records in early 1983, one of a run of albums produced by Li Shou-chuan in the early 1980s. Its ten songs include Lo Ta-yu's Wild Lilies Also Have Spring and a short prelude named after the album, which takes its title from the Taipei district once known for hot springs and night entertainment. It appears on the list of Taiwan's 200 best popular albums.",
+    "zh": "《胭脂北投》1983年初由滚石唱片发行，是李寿全八十年代初制作的一系列专辑之一。十首歌里有罗大佑写的《野百合也有春天》，还有一段以专辑名为题的短序曲。北投是台北的温泉区，旧时以夜生活出名，专辑名就取自那里。它也列在「台湾流行音乐200最佳专辑」里。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-011005",
+  "slug": "sly-and-the-family-stone-theres-a-riot-goin-on",
+  "title": {
+    "orig": "There's a Riot Goin' On",
+    "en": "There's a Riot Goin' On",
+    "zh": "There's a Riot Goin' On"
+  },
+  "artist": {
+    "orig": "Sly & the Family Stone",
+    "en": "Sly & the Family Stone",
+    "zh": "斯莱和斯通家族",
+    "mbid": "b7ec4c54-1f93-4bf2-957f-7b9921ab84ea"
+  },
+  "year": 1971,
+  "released": "1971-11-20",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "funk",
+    "soul"
+  ],
+  "style": {
+    "en": "psychedelic funk",
+    "zh": "迷幻放克"
+  },
+  "label": "Epic",
+  "tracks": 12,
+  "length": "47:43",
+  "mbid": "d8b8448a-2634-3e92-ac86-cf55e018f825",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/d8b8448a-2634-3e92-ac86-cf55e018f825",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/There%27s_a_Riot_Goin%27_On",
+    "wikipedia_zh": null
+  },
+  "start_with": "Family Affair",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "After the optimism of the band's late-1960s hits, Sly Stone made this follow-up largely on his own, overdubbing parts repeatedly and using an early drum machine on several songs. The result is slower, murkier and more inward than anything the group had released. Its title track is listed as lasting no time at all. It still reached number one, and Family Affair became a chart-topping single.",
+    "zh": "乐队六十年代末那些乐观的热门歌之后，斯莱·斯通几乎一个人做了这张续作，各声部反复叠录，好几首用了早期的鼓机。成品比乐队以前任何作品都慢、都浑浊、都更向内。同名曲在曲目表上标为零秒。即便如此，专辑依然登上榜首，《Family Affair》也成了冠军单曲。"
+  },
+  "checked": "2026-12-11"
+}
