@@ -1,0 +1,45 @@
+{
+  "id": "A-029010",
+  "slug": "karel-kryl-bratricku-zavirej-vratka",
+  "title": {
+    "orig": "Bratříčku, zavírej vrátka",
+    "en": "Close the Gate, Little Brother",
+    "zh": "小兄弟，关上门"
+  },
+  "artist": {
+    "orig": "Karel Kryl",
+    "en": "Karel Kryl",
+    "zh": "卡雷尔·克里尔",
+    "mbid": "3111ef6b-e7e5-4040-bb6d-78cb414d8240"
+  },
+  "year": 1969,
+  "released": "1969-03-23",
+  "region": "CZ",
+  "lang": "cs",
+  "genres": [
+    "singer-songwriter",
+    "folk"
+  ],
+  "style": {
+    "en": "Czech protest song",
+    "zh": "捷克抗议歌曲"
+  },
+  "label": "Panton",
+  "tracks": 14,
+  "length": "45:27",
+  "mbid": "fbd3844a-c7f2-304a-9d1d-15c1552329c4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/fbd3844a-c7f2-304a-9d1d-15c1552329c4",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Brat%C5%99%C3%AD%C4%8Dku,_zav%C3%ADrej_vr%C3%A1tka",
+    "wikipedia_zh": null
+  },
+  "start_with": "Bratříčku, zavírej vrátka",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Karel Kryl recorded these songs in Ostrava in 1967 and 1968, alone with his guitar, and Panton issued them in 1969 with notes by producer Jiří Černý and a cover photograph by Josef Koudelka. He wrote the title song on 22 August 1968, the day after Warsaw Pact troops entered Czechoslovakia. The album was soon banned. Later in 1969 Kryl sought asylum in West Germany and spent most of his exile working for Radio Free Europe.",
+    "zh": "这些歌是卡雷尔·克里尔1967至1968年在俄斯特拉发录的，只有他和一把吉他。1969年由Panton发行，制作人伊日·切尔尼写说明，封面照片出自约瑟夫·寇德卡。同名歌曲写于1968年8月22日，华约军队进入捷克斯洛伐克的第二天。专辑不久被禁。同年他在西德申请避难，流亡期间多在自由欧洲电台工作。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-030005",
+  "slug": "dead-kennedys-fresh-fruit-for-rotting-vegetables",
+  "title": {
+    "orig": "Fresh Fruit for Rotting Vegetables",
+    "en": "Fresh Fruit for Rotting Vegetables",
+    "zh": "给腐烂蔬菜的新鲜水果"
+  },
+  "artist": {
+    "orig": "Dead Kennedys",
+    "en": "Dead Kennedys",
+    "zh": "死肯尼迪",
+    "mbid": "37c78aeb-d196-42b5-b991-6afb4fc9bc2e"
+  },
+  "year": 1980,
+  "released": "1980-09",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "punk"
+  ],
+  "style": {
+    "en": "hardcore punk",
+    "zh": "硬核朋克"
+  },
+  "label": "Cherry Red Records",
+  "tracks": 14,
+  "length": "32:50",
+  "mbid": "3495fca0-ce60-3342-93f2-23fd525d8069",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/3495fca0-ce60-3342-93f2-23fd525d8069",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Fresh_Fruit_for_Rotting_Vegetables",
+    "wikipedia_zh": null
+  },
+  "start_with": "Holiday in Cambodia",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "The San Francisco band's debut, issued by Cherry Red in Britain and I.R.S. in the United States. Fourteen songs in under 33 minutes pair Jello Biafra's satirical lyrics with East Bay Ray's guitar parts borrowed from surf rock, unusual in American punk at the time. It includes California über alles and Holiday in Cambodia, both first issued as singles, and closes with a fast cover of Viva Las Vegas. The album became one of the most widely known records of early American hardcore.",
+    "zh": "旧金山乐队的首专，英国由 Cherry Red、美国由 I.R.S. 发行。十四首不到三十三分钟，杰罗·比亚弗拉的讽刺歌词配上 East Bay Ray 取法冲浪摇滚的吉他，当时美国朋克里少见。收入单曲《California über alles》和《Holiday in Cambodia》。它在美国早期硬核里流传很广。"
+  },
+  "checked": "2026-12-12"
+}

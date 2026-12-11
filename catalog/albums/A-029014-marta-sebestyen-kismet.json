@@ -1,0 +1,45 @@
+{
+  "id": "A-029014",
+  "slug": "marta-sebestyen-kismet",
+  "title": {
+    "orig": "Kismet",
+    "en": "Kismet",
+    "zh": "Kismet"
+  },
+  "artist": {
+    "orig": "Sebestyén Márta",
+    "en": "Márta Sebestyén",
+    "zh": "玛尔塔·塞贝斯蒂恩",
+    "mbid": "0d3177ea-becd-461c-a364-af1760c8f367"
+  },
+  "year": 1996,
+  "released": "1996",
+  "region": "HU",
+  "lang": "mul",
+  "genres": [
+    "folk",
+    "world"
+  ],
+  "style": {
+    "en": "pan-European folk fusion",
+    "zh": "泛欧民谣融合"
+  },
+  "label": "Hannibal",
+  "tracks": 8,
+  "length": "46:14",
+  "mbid": "4daf06ec-99a9-3798-bb8b-622a7d228d75",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/4daf06ec-99a9-3798-bb8b-622a7d228d75",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Kismet_(M%C3%A1rta_Sebesty%C3%A9n_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Devoiko Mome",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Márta Sebestyén, long the voice of Muzsikás, looked well beyond Hungary on Kismet, produced by the Bulgarian-born multi-instrumentalist Nikola Parov. Bulgarian, Irish, Greek and Indian material sits beside Hungarian songs, and two tracks pair a song from the British Isles with one from elsewhere in Europe. The arrangements are mostly acoustic. It was the first album on which she recorded songs from outside Hungary.",
+    "zh": "塞贝斯蒂恩长期是Muzsikás的歌手，这张由保加利亚出生的多乐器演奏家尼古拉·帕罗夫制作，她把目光投向匈牙利以外。保加利亚、爱尔兰、希腊、印度的歌和匈牙利民歌放在一起，还有两首把不列颠群岛的歌和欧洲别处的歌接成一曲。编曲以原声为主。这是她第一次在专辑里录匈牙利以外的歌。"
+  },
+  "checked": "2026-12-12"
+}

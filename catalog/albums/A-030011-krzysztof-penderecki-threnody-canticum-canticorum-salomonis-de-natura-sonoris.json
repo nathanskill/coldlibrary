@@ -1,0 +1,45 @@
+{
+  "id": "A-030011",
+  "slug": "krzysztof-penderecki-threnody-canticum-canticorum-salomonis-de-natura-sonoris",
+  "title": {
+    "orig": "Threnody to the Victims of Hiroshima / Canticum Canticorum Salomonis / De Natura Sonoris nos. 1 & 2",
+    "en": "Threnody to the Victims of Hiroshima / Canticum Canticorum Salomonis / De Natura Sonoris nos. 1 & 2",
+    "zh": "广岛受难者挽歌／所罗门之歌／声音的本质 1、2"
+  },
+  "artist": {
+    "orig": "Krzysztof Penderecki",
+    "en": "Krzysztof Penderecki",
+    "zh": "克日什托夫·潘德列茨基",
+    "mbid": "c3395434-dfdd-4de8-a8c2-0a3b110ef3ef"
+  },
+  "year": 1994,
+  "released": "1994-03-19",
+  "region": "PL",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "experimental"
+  ],
+  "style": {
+    "en": "Polish sonorism",
+    "zh": "波兰音响主义"
+  },
+  "label": "EMI Classics",
+  "tracks": 8,
+  "length": "75:22",
+  "mbid": "7d6cee31-31e4-3578-b4ec-96bbf2ee1e05",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/7d6cee31-31e4-3578-b4ec-96bbf2ee1e05",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Threnody_to_the_Victims_of_Hiroshima",
+    "wikipedia_zh": null
+  },
+  "start_with": "Threnody for the Victims of Hiroshima",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "A CD reissue gathering the recordings Penderecki conducted for EMI between 1972 and 1975 with the Polish National Radio Symphony Orchestra and the London Symphony Orchestra. Its eight works were written between 1960 and 1974 and include the Threnody for 52 strings, written in graphic notation with quarter-tone clusters and sounds drawn from striking and bowing the instruments in unusual places. Film directors later drew on these scores, notably Stanley Kubrick in The Shining and David Lynch in Twin Peaks: The Return.",
+    "zh": "这张 CD 收齐了潘德列茨基1972 到 1975 年间为 EMI 录的作品，他本人指挥波兰国家广播交响乐团和伦敦交响乐团。八首都写于 1960 到 1974 年，其中为五十二件弦乐器写的《挽歌》用图形记谱，有四分音音簇，也让乐手在琴身少见的位置敲击和拉奏。后来库布里克的《闪灵》和林奇的《双峰：回归》都用过这些作品。"
+  },
+  "checked": "2026-12-12"
+}

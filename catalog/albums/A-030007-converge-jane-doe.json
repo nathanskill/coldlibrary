@@ -1,0 +1,45 @@
+{
+  "id": "A-030007",
+  "slug": "converge-jane-doe",
+  "title": {
+    "orig": "Jane Doe",
+    "en": "Jane Doe",
+    "zh": "Jane Doe"
+  },
+  "artist": {
+    "orig": "Converge",
+    "en": "Converge",
+    "zh": "Converge",
+    "mbid": "fa31e7d4-a03a-4110-98fc-f8826e95ec25"
+  },
+  "year": 2001,
+  "released": "2001-09-04",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "metal",
+    "punk"
+  ],
+  "style": {
+    "en": "metalcore, mathcore",
+    "zh": "金属核、数学核"
+  },
+  "label": "Equal Vision Records",
+  "tracks": 12,
+  "length": "45:22",
+  "mbid": "f56e3b38-c620-32f4-9845-2e2115f5e96f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f56e3b38-c620-32f4-9845-2e2115f5e96f",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Jane_Doe_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Concubine",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Converge, from the Boston area, recorded their fourth album with engineer Matthew Ellard, guitarist Kurt Ballou sharing production. Twelve tracks move between short bursts of hardcore and slower, heavier pieces, ending with a title track of more than eleven minutes. Singer Jacob Bannon created the cover face, which became the band's emblem. It did not chart, yet it became the band's commercial breakthrough and later placed high on critics' lists of the decade's best metal and hardcore records.",
+    "zh": "波士顿一带的 Converge 第四张专辑，由马修·埃拉德录音，吉他手库尔特·巴卢参与制作。十二首在短促的硬核爆发和更慢更重的段落之间切换，最后的同名曲长过十一分钟。封面那张脸出自主唱雅各布·班农之手，后来成了乐队的标志。没进榜，却是乐队的商业突破，后来在多份十年最佳金属与硬核唱片榜上排得很靠前。"
+  },
+  "checked": "2026-12-12"
+}

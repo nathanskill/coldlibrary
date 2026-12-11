@@ -1,0 +1,45 @@
+{
+  "id": "A-029008",
+  "slug": "vladimir-vysotsky-la-corde-raide",
+  "title": {
+    "orig": "La corde raide",
+    "en": "La corde raide",
+    "zh": "绷紧的绳索"
+  },
+  "artist": {
+    "orig": "Владимир Высоцкий",
+    "en": "Vladimir Vysotsky",
+    "zh": "弗拉基米尔·维索茨基",
+    "mbid": "ebe42a0b-6a6f-4eb6-b436-5c0f351d96f3"
+  },
+  "year": 1977,
+  "released": "1977",
+  "region": "RU",
+  "lang": "ru",
+  "genres": [
+    "singer-songwriter",
+    "folk"
+  ],
+  "style": {
+    "en": "Soviet bard song",
+    "zh": "苏联吟游诗人歌曲"
+  },
+  "label": "Polydor",
+  "tracks": 11,
+  "length": "43:57",
+  "mbid": "2e41dcd5-ae8b-4a38-994c-7947df4b347b",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/2e41dcd5-ae8b-4a38-994c-7947df4b347b",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "La ballade de l'enfance",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "In the Soviet Union, Vysotsky's songs travelled mostly on home-copied tapes, and official releases were limited to a few short records. This LP was issued in France by Polydor in 1977, with arrangements for a small ensemble by Konstantin Kazansky, who worked on several of his records abroad. It gathers story-songs such as his ballads of truth and lies and of childhood, sung in Russian in his hoarse baritone.",
+    "zh": "在苏联，维索茨基的歌主要靠私下翻录的磁带流传，官方只出过几张短小的唱片。这张LP 1977年由宝丽多在法国发行，编曲是为小乐队写的，出自康斯坦丁·卡赞斯基之手，他在国外为维索茨基做过好几张唱片。收有《真与假之歌》《童年谣》等叙事歌，用俄语演唱，嗓音沙哑低沉。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-030006",
+  "slug": "neurosis-through-silver-in-blood",
+  "title": {
+    "orig": "Through Silver in Blood",
+    "en": "Through Silver in Blood",
+    "zh": "Through Silver in Blood"
+  },
+  "artist": {
+    "orig": "Neurosis",
+    "en": "Neurosis",
+    "zh": "Neurosis",
+    "mbid": "a9416fb3-4d28-4575-abae-f0d160be83ed"
+  },
+  "year": 1996,
+  "released": "1996-04-12",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "metal",
+    "experimental"
+  ],
+  "style": {
+    "en": "post-metal, sludge",
+    "zh": "后金属、泥浆金属"
+  },
+  "label": "Relapse Records",
+  "tracks": 9,
+  "length": "70:37",
+  "mbid": "fb27225e-e66e-37ea-bc2c-9b7352f1e81f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/fb27225e-e66e-37ea-bc2c-9b7352f1e81f",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Through_Silver_in_Blood",
+    "wikipedia_zh": null
+  },
+  "start_with": "Locust Star",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "The Oakland band began in hardcore punk and by this point wrote songs of ten to twelve minutes, layering detuned guitars with keyboards, samples and tribal percussion. Nine tracks run past seventy minutes. It was their first album for Relapse and their first with the lineup that would stay together for more than twenty years. Critics often trace the later post-metal of bands such as Isis and Cult of Luna back to it.",
+    "zh": "这支奥克兰乐队从硬核朋克起家，到这张时已写起十到十二分钟的长曲，把降调吉他和键盘、采样、部落式打击乐叠在一起。九首歌超过七十分钟。这是他们在 Relapse 的第一张，此后二十多年的阵容也从这里定下来。乐评常把后来 Isis、Cult of Luna 等乐队的后金属追溯到这张唱片。"
+  },
+  "checked": "2026-12-12"
+}

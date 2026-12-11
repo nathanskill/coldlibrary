@@ -1,0 +1,45 @@
+{
+  "id": "A-029004",
+  "slug": "mari-boine-gula-gula",
+  "title": {
+    "orig": "Gula Gula – Hør stammødrenes stemme",
+    "en": "Gula Gula: Hear the Voices of the Foremothers",
+    "zh": "Gula Gula：聆听先母之声"
+  },
+  "artist": {
+    "orig": "Mari Boine",
+    "en": "Mari Boine",
+    "zh": "玛丽·博伊内",
+    "mbid": "01a21615-7fdf-4fa5-afbd-dbc58c766977"
+  },
+  "year": 1989,
+  "released": "1989",
+  "region": "NO",
+  "lang": "se",
+  "genres": [
+    "world",
+    "folk"
+  ],
+  "style": {
+    "en": "Sámi joik fusion",
+    "zh": "萨米约伊克融合"
+  },
+  "label": "Iđut",
+  "tracks": 8,
+  "length": "35:20",
+  "mbid": "e8586fcb-527b-3d20-8094-b729bd824245",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/e8586fcb-527b-3d20-8094-b729bd824245",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Gula_Gula",
+    "wikipedia_zh": null
+  },
+  "start_with": "Gula Gula",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Mari Boine comes from Karasjok in Norwegian Sápmi. This record, first credited to Mari Boine Persen on the small Iđut label, made her known abroad after Real World reissued it in 1990. She sings in Northern Sámi with a voice grounded in joik, over percussion and instruments taken from indigenous traditions in several parts of the world. One song, sung in Norwegian, takes up how a majority treats a minority. It won a Spellemannprisen in 1989.",
+    "zh": "玛丽·博伊内来自挪威萨米地区的卡拉绍克。这张专辑最初由小厂牌Iđut发行，署名还带着挪威姓氏，1990年Real World再版后她在国外成名。她用北萨米语演唱，唱法以约伊克为底，伴奏取自各地原住民传统的乐器。其中一首改用挪威语，写的是多数民族如何对待少数民族。专辑获1989年挪威斯佩勒曼奖。"
+  },
+  "checked": "2026-12-12"
+}

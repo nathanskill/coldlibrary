@@ -1,0 +1,44 @@
+{
+  "id": "A-030014",
+  "slug": "gyorgy-ligeti-pierre-laurent-aimard-works-for-piano",
+  "title": {
+    "orig": "Ligeti Edition 3: Works for Piano: Études / Musica ricercata",
+    "en": "Ligeti Edition 3: Works for Piano: Études / Musica ricercata",
+    "zh": "利盖蒂全集 3：钢琴作品：练习曲／探索的音乐"
+  },
+  "artist": {
+    "orig": "György Ligeti",
+    "en": "György Ligeti",
+    "zh": "利盖蒂·捷尔吉",
+    "mbid": "da5e774b-026a-4117-82a4-11d246c05a8b"
+  },
+  "year": 1996,
+  "released": "1996-12-02",
+  "region": "AT",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "contemporary piano",
+    "zh": "当代钢琴"
+  },
+  "label": "Sony Classical",
+  "tracks": 26,
+  "length": "74:16",
+  "mbid": "ad8d4999-a519-35dd-9e69-ed3e74f9a2c9",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/ad8d4999-a519-35dd-9e69-ed3e74f9a2c9",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/%C3%89tudes_(Ligeti)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Piano Études, Book 1: I. Désordre",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Part of the Ligeti Edition Sony Classical made with the composer's involvement, played by Pierre-Laurent Aimard, who premiered several of the études and received dedications. The fifteen études recorded here, from 1985 onward, draw on Conlon Nancarrow's player-piano studies and Central African polyrhythm and set the hands in overlapping metres. Musica ricercata, written in Budapest in the early 1950s, opens with a piece built on just two pitches and adds one more in each movement. Its second movement was later used in Eyes Wide Shut.",
+    "zh": "索尼古典在作曲家参与下出版的利盖蒂全集中的一卷，由皮埃尔-洛朗·艾马尔演奏，好几首练习曲由他首演并题献给他。十五首练习曲写于 1985 年以后，取法南卡罗的自动钢琴作品和中非复节奏，让两手各走各的节拍。五十年代初写的《探索的音乐》第一首只用两个音，之后每首多加一个。其中第二首后来用在《大开眼戒》里。"
+  },
+  "checked": "2026-12-12"
+}

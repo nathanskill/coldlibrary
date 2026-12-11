@@ -1,0 +1,45 @@
+{
+  "id": "A-029012",
+  "slug": "fanfare-ciocarlia-radio-pascani",
+  "title": {
+    "orig": "Radio Pașcani",
+    "en": "Radio Pașcani",
+    "zh": "Radio Pașcani"
+  },
+  "artist": {
+    "orig": "Fanfare Ciocărlia",
+    "en": "Fanfare Ciocărlia",
+    "zh": "Fanfare Ciocărlia",
+    "mbid": "a98da524-e565-4d89-b729-17d5a5fe75e0"
+  },
+  "year": 1998,
+  "released": "1998-01-08",
+  "region": "RO",
+  "lang": "ro",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "Romani brass band",
+    "zh": "罗姆铜管乐"
+  },
+  "label": "Piranha",
+  "tracks": 23,
+  "length": "55:02",
+  "mbid": "aaef10cd-990d-330e-92c4-be102ca7bbdd",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/aaef10cd-990d-330e-92c4-be102ca7bbdd",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Radio Pașcani",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Fanfare Ciocărlia are Roma brass players from Zece Prăjini, a village in north-eastern Romania, and this was their first album, released in 1998 by the Berlin label Piranha. Twenty-three short pieces run through horas, sârbas and other dances at very fast tempos, with clarinet, saxophone and trumpet taking solos in rapid staccato. It was recorded in Bucharest in 1997, after the German engineer Henry Ernst found the band in their village.",
+    "zh": "Fanfare Ciocărlia是罗马尼亚东北部村庄Zece Prăjini的罗姆人铜管乐队，本片是首张专辑，1998年由柏林厂牌Piranha发行。二十三首短曲多是霍拉、瑟尔巴等舞曲，速度极快，单簧管、萨克斯和小号轮番快速断奏独奏。德国录音师亨利·恩斯特在村里找到他们，1997年在布加勒斯特录制。"
+  },
+  "checked": "2026-12-12"
+}

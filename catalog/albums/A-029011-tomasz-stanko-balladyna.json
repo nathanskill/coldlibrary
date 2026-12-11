@@ -1,0 +1,44 @@
+{
+  "id": "A-029011",
+  "slug": "tomasz-stanko-balladyna",
+  "title": {
+    "orig": "Balladyna",
+    "en": "Balladyna",
+    "zh": "巴拉迪娜"
+  },
+  "artist": {
+    "orig": "Tomasz Stańko",
+    "en": "Tomasz Stańko",
+    "zh": "托马什·斯坦科",
+    "mbid": "f5d729a4-66c0-4500-bd43-10de200372a3"
+  },
+  "year": 1976,
+  "released": "1976",
+  "region": "PL",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "free-leaning modal jazz",
+    "zh": "偏自由的调式爵士"
+  },
+  "label": "ECM Records",
+  "tracks": 7,
+  "length": "41:01",
+  "mbid": "0aca394b-d0b2-3a33-b9af-7b1e259558eb",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/0aca394b-d0b2-3a33-b9af-7b1e259558eb",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Balladyna_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Balladyna",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Tomasz Stańko's first record for ECM was cut in December 1975 by a quartet without piano: Tomasz Szukalski on tenor and soprano saxophones, the British bassist Dave Holland and the Finnish drummer Edward Vesala. The themes are spare and modal, and the two horns wind around each other over Vesala's loose, colouristic drumming. Stańko returned to the label in the 1990s and recorded for it until the end of his career.",
+    "zh": "托马什·斯坦科在ECM的第一张唱片，1975年12月录制，四重奏里没有钢琴：托马什·舒卡尔斯基吹次中音和高音萨克斯，贝斯是英国人戴夫·霍兰，鼓手是芬兰人爱德华·维萨拉。主题简短，偏调式，两支管乐在维萨拉松散、注重音色的鼓声上彼此缠绕。九十年代斯坦科回到ECM，此后一直在这里出唱片。"
+  },
+  "checked": "2026-12-12"
+}

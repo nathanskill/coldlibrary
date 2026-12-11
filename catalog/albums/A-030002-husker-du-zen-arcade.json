@@ -1,0 +1,45 @@
+{
+  "id": "A-030002",
+  "slug": "husker-du-zen-arcade",
+  "title": {
+    "orig": "Zen Arcade",
+    "en": "Zen Arcade",
+    "zh": "Zen Arcade"
+  },
+  "artist": {
+    "orig": "Hüsker Dü",
+    "en": "Hüsker Dü",
+    "zh": "Hüsker Dü",
+    "mbid": "5c4c90a4-539f-4101-83cf-301bc6a94e06"
+  },
+  "year": 1984,
+  "released": "1984-07",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "punk",
+    "rock"
+  ],
+  "style": {
+    "en": "hardcore concept double album",
+    "zh": "硬核概念双专辑"
+  },
+  "label": "SST Records",
+  "tracks": 23,
+  "length": "69:00",
+  "mbid": "ce6f4b2d-a51a-35ac-992f-3657e7c531d5",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/ce6f4b2d-a51a-35ac-992f-3657e7c531d5",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Zen_Arcade",
+    "wikipedia_zh": null
+  },
+  "start_with": "Something I Learned Today",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "A double album from a Minnesota hardcore trio, recorded quickly in late 1983 with all but two songs kept as first takes. Its 23 tracks follow a boy who leaves an unhappy home, and the hardcore songs are broken up by piano pieces, acoustic numbers, studio experiments and a closing instrumental of almost fourteen minutes. SST released it in the same month as Minutemen's Double Nickels on the Dime, and the pair widened what a hardcore record was allowed to be.",
+    "zh": "明尼苏达硬核三人组的双专辑，1983 年底赶工录成，除两首外都用第一遍录音。二十三首串起一个离家少年的故事，硬核快歌之间插进钢琴小品、原声曲和录音室实验，最后是近十四分钟的器乐曲。SST 同月还发了 Minutemen 的《Double Nickels on the Dime》，两张一起拓宽了硬核的边界。"
+  },
+  "checked": "2026-12-12"
+}

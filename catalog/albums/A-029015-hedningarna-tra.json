@@ -1,0 +1,45 @@
+{
+  "id": "A-029015",
+  "slug": "hedningarna-tra",
+  "title": {
+    "orig": "Trä",
+    "en": "Trä",
+    "zh": "木"
+  },
+  "artist": {
+    "orig": "Hedningarna",
+    "en": "Hedningarna",
+    "zh": "Hedningarna",
+    "mbid": "2fd6f2b0-832e-4c6b-896a-cfbead330fca"
+  },
+  "year": 1994,
+  "released": "1994",
+  "region": "SE",
+  "lang": "fi",
+  "genres": [
+    "folk",
+    "rock"
+  ],
+  "style": {
+    "en": "Nordic folk rock",
+    "zh": "北欧民谣摇滚"
+  },
+  "label": "Silence Records",
+  "tracks": 11,
+  "length": "47:36",
+  "mbid": "42aedb4e-e0ce-34d1-a3a7-afcf98502265",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/42aedb4e-e0ce-34d1-a3a7-afcf98502265",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Tuuli",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Hedningarna formed in Sweden in 1987 to reach back to older layers of Nordic folk music, using bagpipes, fiddles, hurdy-gurdy, lute and jaw harp, some instruments built by member Anders Stake. On Trä, their third album, the Finnish singers Sanna Kurki-Suonio and Tellu Paulasto lead the Finnish-language songs over drones, heavy percussion and electronics, with guest joik by Wimme Saari. The title means wood and puns on the Swedish word for three.",
+    "zh": "乐队1987年在瑞典组建，想回到北欧民间音乐更古老的源头，用风笛、提琴、绞弦琴、鲁特琴和口簧，部分乐器由成员安德斯·斯塔克自制。第三张专辑里，芬兰歌手桑娜·库尔基-苏奥尼奥和泰卢·保拉斯托领唱芬兰语歌，底下是持续低音、重打击乐和电子声响，维梅·萨里客串约伊克。标题意为“木”，谐音瑞典语的“三”。"
+  },
+  "checked": "2026-12-12"
+}

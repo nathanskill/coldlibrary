@@ -1,0 +1,45 @@
+{
+  "id": "A-030009",
+  "slug": "morton-subotnick-silver-apples-of-the-moon",
+  "title": {
+    "orig": "Silver Apples of the Moon",
+    "en": "Silver Apples of the Moon",
+    "zh": "月亮的银苹果"
+  },
+  "artist": {
+    "orig": "Morton Subotnick",
+    "en": "Morton Subotnick",
+    "zh": "莫顿·苏博特尼克",
+    "mbid": "c5e98895-2ef3-4850-972e-03f6dbe9ff1c"
+  },
+  "year": 1967,
+  "released": "1967",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "electronic",
+    "experimental"
+  ],
+  "style": {
+    "en": "analog synthesizer music",
+    "zh": "模拟合成器音乐"
+  },
+  "label": "Nonesuch",
+  "tracks": 2,
+  "length": "31:30",
+  "mbid": "d957d497-b2b9-4d76-8893-778c6a2245ed",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/d957d497-b2b9-4d76-8893-778c6a2245ed",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Silver_Apples_of_the_Moon_(Morton_Subotnick_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Silver Apples of the Moon, Part Two",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Nonesuch commissioned the piece for the LP itself, so its two parts match the two sides of the record, and it is usually called the first electronic work commissioned by a major label. Subotnick made it against a thirteen-month deadline on the Buchla modular synthesizer, which he had helped design. The second part runs on sequenced, repeating pulses, an early use of a technique later central to dance music. It sold well in the classical bins, and the Library of Congress added it to the National Recording Registry in 2009.",
+    "zh": "Nonesuch 专为黑胶唱片委约了这首作品，两个部分正好对应唱片两面，通常算作大唱片公司委约的第一部电子音乐。苏博特尼克用他参与设计的布克拉模块合成器在十三个月的期限内做成。第二部分由预设的重复脉冲推进，这种手法后来成了电子舞曲的核心。唱片在古典类畅销，2009 年被美国国会图书馆收入国家录音名录。"
+  },
+  "checked": "2026-12-12"
+}

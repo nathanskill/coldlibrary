@@ -1,0 +1,44 @@
+{
+  "id": "A-030010",
+  "slug": "john-adams-harmonielehre",
+  "title": {
+    "orig": "Harmonielehre",
+    "en": "Harmonielehre",
+    "zh": "和声学"
+  },
+  "artist": {
+    "orig": "John Adams",
+    "en": "John Adams",
+    "zh": "约翰·亚当斯",
+    "mbid": "94f46f90-f220-458d-acd6-5f14c55ab9b2"
+  },
+  "year": 1985,
+  "released": "1985",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "post-minimalist orchestral",
+    "zh": "后极简管弦乐"
+  },
+  "label": "Nonesuch",
+  "tracks": 3,
+  "length": "40:08",
+  "mbid": "662dbba9-ef3d-3c21-98c0-0826b0aedcfe",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/662dbba9-ef3d-3c21-98c0-0826b0aedcfe",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Harmonielehre",
+    "wikipedia_zh": null
+  },
+  "start_with": "Harmonielehre: Part I",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Edo de Waart and the San Francisco Symphony, which commissioned the work while Adams was its composer in residence, recorded it soon after the 1985 premiere. The title borrows Schoenberg's harmony textbook, and the forty minutes join minimalist repetition to the large late-Romantic orchestra of Mahler and Sibelius. Adams has said the opening came from a dream of a tanker in San Francisco Bay lifting off like a rocket. It is often cited as the piece that carried minimalist technique into the regular symphony orchestra repertoire.",
+    "zh": "委约此曲的旧金山交响乐团在 1985 年首演后不久由埃多·德瓦尔特指挥录下，当时亚当斯是驻团作曲家。曲名借自勋伯格的和声教科书，四十分钟里把极简主义的反复接到马勒、西贝柳斯式的晚期浪漫派大乐队上。亚当斯说开头来自旧金山湾上一艘油轮像火箭一样腾空的梦。它常被看作把极简手法带进交响乐团常备曲目的作品。"
+  },
+  "checked": "2026-12-12"
+}

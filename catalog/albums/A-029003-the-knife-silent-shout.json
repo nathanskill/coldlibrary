@@ -1,0 +1,45 @@
+{
+  "id": "A-029003",
+  "slug": "the-knife-silent-shout",
+  "title": {
+    "orig": "Silent Shout",
+    "en": "Silent Shout",
+    "zh": "Silent Shout"
+  },
+  "artist": {
+    "orig": "The Knife",
+    "en": "The Knife",
+    "zh": "The Knife",
+    "mbid": "bf710b71-48e5-4e15-9bd6-96debb2e4e98"
+  },
+  "year": 2006,
+  "released": "2006-02-15",
+  "region": "SE",
+  "lang": "en",
+  "genres": [
+    "electronic",
+    "pop"
+  ],
+  "style": {
+    "en": "dark synth-pop",
+    "zh": "暗黑合成器流行"
+  },
+  "label": "Rabid Records",
+  "tracks": 11,
+  "length": "49:02",
+  "mbid": "02c05025-e031-30a0-afee-d92cea9d79dd",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/02c05025-e031-30a0-afee-d92cea9d79dd",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Silent_Shout",
+    "wikipedia_zh": null
+  },
+  "start_with": "Silent Shout",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "On their third album the Swedish siblings Karin and Olof Dreijer moved from the brighter pop of Deep Cuts to a cold, nocturnal synth-pop over hard techno pulses. Karin's vocals are multi-tracked and pitch-shifted until gender and age blur. The visual ideas came from Oskar Fischinger's abstract animation and Charles Burns's comic Black Hole. Pitchfork named it the best album of 2006.",
+    "zh": "瑞典姐弟卡琳和奥洛夫·德赖耶尔的第三张专辑，从《Deep Cuts》的明亮转向冷峻、夜色般的合成器流行，底下是硬朗的techno节拍。卡琳的人声多轨叠录又经变调，性别和年龄都变得模糊。视觉灵感来自奥斯卡·费钦格的抽象动画和查尔斯·伯恩斯的漫画《黑洞》。Pitchfork把它评为2006年最佳专辑。"
+  },
+  "checked": "2026-12-12"
+}

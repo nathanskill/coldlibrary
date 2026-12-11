@@ -1,0 +1,45 @@
+{
+  "id": "A-030001",
+  "slug": "television-marquee-moon",
+  "title": {
+    "orig": "Marquee Moon",
+    "en": "Marquee Moon",
+    "zh": "马奎月亮"
+  },
+  "artist": {
+    "orig": "Television",
+    "en": "Television",
+    "zh": "Television",
+    "mbid": "490bde43-5edb-4a93-b3b3-7a0465fd8909"
+  },
+  "year": 1977,
+  "released": "1977-02-08",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "punk",
+    "rock"
+  ],
+  "style": {
+    "en": "New York post-punk",
+    "zh": "纽约后朋克"
+  },
+  "label": "Elektra",
+  "tracks": 8,
+  "length": "45:13",
+  "mbid": "2b9f99d8-becf-3fc3-86a6-2bdd4cef93fe",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/2b9f99d8-becf-3fc3-86a6-2bdd4cef93fe",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Marquee_Moon",
+    "wikipedia_zh": null
+  },
+  "start_with": "Marquee Moon",
+  "score": {
+    "value": 9.2
+  },
+  "review": {
+    "en": "Television came out of the same CBGB scene as the Ramones, but their debut was built around two guitarists, Tom Verlaine and Richard Lloyd, whose parts interlock instead of splitting into rhythm and lead. Produced by Andy Johns with Verlaine, the eight songs include a title track close to ten minutes long. It sold modestly in the United States and reached the UK top 30, and guitar bands from post-punk onward have cited it.",
+    "zh": "Television 和 Ramones 出自同一个 CBGB 圈子，这张首专却以两把吉他为骨架：汤姆·韦尔兰和理查德·劳埃德的声部彼此咬合，不分节奏和主音。安迪·约翰斯与韦尔兰共同制作，八首歌里同名曲将近十分钟。它在美国卖得一般，在英国进了榜单前三十，后朋克以来的吉他乐队常把它列为来源。"
+  },
+  "checked": "2026-12-12"
+}

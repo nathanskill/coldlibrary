@@ -1,0 +1,42 @@
+{
+  "id": "A-029009",
+  "slug": "czeslaw-niemen-akwarele-dziwny-jest-ten-swiat",
+  "title": {
+    "orig": "Dziwny jest ten świat",
+    "en": "Strange Is This World",
+    "zh": "这世界真奇怪"
+  },
+  "artist": {
+    "orig": "Czesław Niemen i Akwarele",
+    "en": "Czesław Niemen & Akwarele",
+    "zh": "切斯瓦夫·涅门与水彩乐队",
+    "mbid": "021810b3-8775-4939-bc99-e97efdfadd6c"
+  },
+  "year": 1967,
+  "released": "1967",
+  "region": "PL",
+  "lang": "pl",
+  "genres": [
+    "rock",
+    "soul"
+  ],
+  "style": {
+    "en": "Polish big-beat soul",
+    "zh": "波兰big-beat灵魂乐"
+  },
+  "mbid": "a542de7d-83c8-38f2-9d3c-69d2417b3121",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/a542de7d-83c8-38f2-9d3c-69d2417b3121",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Dziwny_jest_ten_%C5%9Bwiat",
+    "wikipedia_zh": null
+  },
+  "start_with": "Dziwny jest ten świat",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Czesław Niemen's first solo album was recorded with his band Akwarele and released in 1967. The title song, a plea against hatred and indifference delivered with a soul singer's force that Polish popular music had rarely heard, became one of the best-known Polish songs of the decade. The rest mixes rhythm and blues, ballads and beat. In December 1968 it became the first Polish album certified gold.",
+    "zh": "切斯瓦夫·涅门的第一张个人专辑，1967年与乐队“水彩”合作录制。同名歌曲呼吁人们放下仇恨和冷漠，他用灵魂乐歌手那样的力度去唱，在当时的波兰流行乐里很少见，这首歌也成了那个年代最有名的波兰歌曲之一。其余曲目有节奏布鲁斯、抒情曲和beat。1968年12月，它成为波兰第一张金唱片。"
+  },
+  "checked": "2026-12-12"
+}

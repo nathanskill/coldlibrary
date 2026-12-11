@@ -1,0 +1,45 @@
+{
+  "id": "A-029007",
+  "slug": "jan-garbarek-dis",
+  "title": {
+    "orig": "Dis",
+    "en": "Dis",
+    "zh": "雾"
+  },
+  "artist": {
+    "orig": "Jan Garbarek",
+    "en": "Jan Garbarek",
+    "zh": "扬·加巴雷克",
+    "mbid": "ea7aba28-8853-4e30-83b7-7deeb3da36cd"
+  },
+  "year": 1977,
+  "released": "1977",
+  "region": "NO",
+  "lang": "zxx",
+  "genres": [
+    "jazz",
+    "ambient"
+  ],
+  "style": {
+    "en": "ECM chamber jazz",
+    "zh": "ECM室内爵士"
+  },
+  "label": "ECM Records",
+  "tracks": 6,
+  "length": "49:10",
+  "mbid": "c01a251e-a981-3916-bc74-73773a74e8ac",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/c01a251e-a981-3916-bc74-73773a74e8ac",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Dis_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Vandrere",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Recorded for ECM in Oslo in December 1976, Dis pairs Jan Garbarek's soprano and tenor saxophones and wood flute with Ralph Towner's twelve-string and classical guitars. On three pieces a wind harp built by Sverre Larssen is played only by moving air and recorded by engineer Jan Erik Kongshaug; on another a Norwegian brass sextet joins. The six pieces, all by Garbarek, are built on long tones and open space.",
+    "zh": "1976年12月在奥斯陆为ECM录制。加巴雷克吹高音、次中音萨克斯和木笛，拉尔夫·汤纳弹十二弦吉他和古典吉他。其中三首加入了斯韦勒·拉森制作的风奏琴，无人弹奏，只靠风吹响，由录音师扬·埃里克·孔绍格收音；另一首有挪威铜管六重奏加入。六首都是加巴雷克所写，以长音和大片留白为骨架。"
+  },
+  "checked": "2026-12-12"
+}

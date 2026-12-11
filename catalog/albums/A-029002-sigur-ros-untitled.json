@@ -1,0 +1,45 @@
+{
+  "id": "A-029002",
+  "slug": "sigur-ros-untitled",
+  "title": {
+    "orig": "( )",
+    "en": "( )",
+    "zh": "( )"
+  },
+  "artist": {
+    "orig": "Sigur Rós",
+    "en": "Sigur Rós",
+    "zh": "胜利玫瑰",
+    "mbid": "f6f2326f-6b25-4170-b89d-e235b25508e8"
+  },
+  "year": 2002,
+  "released": "2002-10-23",
+  "region": "IS",
+  "lang": "zxx",
+  "genres": [
+    "rock",
+    "indie"
+  ],
+  "style": {
+    "en": "post-rock",
+    "zh": "后摇"
+  },
+  "label": "FatCat Records",
+  "tracks": 8,
+  "length": "71:49",
+  "mbid": "950a650b-1e8d-3097-92af-9f7686bba4f1",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/950a650b-1e8d-3097-92af-9f7686bba4f1",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/(_)_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "[Vaka]",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "The third Sigur Rós album has eight untitled tracks, split into two halves of four by thirty-six seconds of silence; the first half is lighter, the second darker and slower. Jónsi sings throughout in Vonlenska, the band's invented syllables, so his voice works as one more instrument. The title is only a pair of brackets, left for each listener to fill. It was the first album with drummer Orri Páll Dýrason.",
+    "zh": "胜利玫瑰的第三张专辑，八首曲子都没有名字，中间隔着三十六秒的静默，分成前后两半：前四首明亮些，后四首更暗、更慢。约西全程用乐队自造的“希望语”音节演唱，人声成了又一件乐器。标题只是一对括号，留给每个人自己去填。这也是鼓手奥里·帕尔·迪拉松参与的第一张专辑。"
+  },
+  "checked": "2026-12-12"
+}

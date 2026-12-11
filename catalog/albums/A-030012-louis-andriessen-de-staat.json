@@ -1,0 +1,45 @@
+{
+  "id": "A-030012",
+  "slug": "louis-andriessen-de-staat",
+  "title": {
+    "orig": "De Staat",
+    "en": "De Staat",
+    "zh": "国家"
+  },
+  "artist": {
+    "orig": "Louis Andriessen",
+    "en": "Louis Andriessen",
+    "zh": "路易·安德里森",
+    "mbid": "4b5e4dc5-2544-405c-a568-d2021b5be16c"
+  },
+  "year": 1992,
+  "released": "1992-05-28",
+  "region": "NL",
+  "lang": "grc",
+  "genres": [
+    "classical",
+    "experimental"
+  ],
+  "style": {
+    "en": "Dutch post-minimalism",
+    "zh": "荷兰后极简"
+  },
+  "label": "Nonesuch",
+  "tracks": 1,
+  "length": "35:30",
+  "mbid": "8c26e0ac-66ba-3b51-a52f-4b271a8157a5",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8c26e0ac-66ba-3b51-a52f-4b271a8157a5",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "De Staat",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Andriessen wrote De Staat between 1972 and 1976, setting passages from Plato's Republic about the place of music in the state, sung in ancient Greek by four women's voices. The ensemble leaves out violins and cellos and instead uses oboes, horns, trumpets, trombones, violas, harps, pianos and electric guitars, much of it scored for loud unison playing. This recording is by the Schoenberg Ensemble under Reinbert de Leeuw, long associated with the composer. American post-minimalists around Bang on a Can later named Andriessen as a model.",
+    "zh": "安德里森在 1972 到 1976 年间写成《国家》，取柏拉图《理想国》谈音乐与城邦的段落，由四位女声用古希腊语唱出。乐队不用小提琴和大提琴，改用双簧管、圆号、小号、长号、中提琴、竖琴、钢琴和电吉他，大音量齐奏。这版由勋伯格合奏团录制，赖因贝特·德莱乌指挥。美国 Bang on a Can 一带的作曲家以他为榜样。"
+  },
+  "checked": "2026-12-12"
+}

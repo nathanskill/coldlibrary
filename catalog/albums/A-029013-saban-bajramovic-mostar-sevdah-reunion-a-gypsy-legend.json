@@ -1,0 +1,45 @@
+{
+  "id": "A-029013",
+  "slug": "saban-bajramovic-mostar-sevdah-reunion-a-gypsy-legend",
+  "title": {
+    "orig": "A Gypsy Legend",
+    "en": "A Gypsy Legend",
+    "zh": "吉卜赛传奇"
+  },
+  "artist": {
+    "orig": "Šaban Bajramović & Mostar Sevdah Reunion",
+    "en": "Šaban Bajramović & Mostar Sevdah Reunion",
+    "zh": "沙班·巴伊拉莫维奇与Mostar Sevdah Reunion",
+    "mbid": "3b15c384-7b26-4876-be4a-72b37f23cd82"
+  },
+  "year": 2001,
+  "released": "2001",
+  "region": "RS",
+  "lang": "rom",
+  "genres": [
+    "world",
+    "traditional"
+  ],
+  "style": {
+    "en": "Romani song",
+    "zh": "罗姆歌谣"
+  },
+  "label": "World Connection",
+  "tracks": 14,
+  "length": "66:03",
+  "mbid": "a6c338ba-f9ee-3bf3-94f5-015f6a1f222c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/a6c338ba-f9ee-3bf3-94f5-015f6a1f222c",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Djelem, djelem",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "Šaban Bajramović, a Roma singer from Niš in southern Serbia, was in his sixties when he recorded this album with Mostar Sevdah Reunion, a Bosnian band from Mostar rooted in sevdalinka. The band's acoustic arrangements leave plenty of room for the voice. Most songs are sung in Romani, and the set includes Djelem, djelem, the song adopted as the Roma anthem. It is a late portrait rather than a survey of a long career.",
+    "zh": "沙班·巴伊拉莫维奇是塞尔维亚南部尼什的罗姆歌手，录这张专辑时已六十多岁，合作的是植根塞夫达林卡的莫斯塔尔乐队Mostar Sevdah Reunion。原声编曲给他的歌声留足空间。歌多用罗姆语演唱，其中有被定为罗姆人之歌的《Djelem, djelem》。这是晚年的一幅肖像，不是生涯回顾。"
+  },
+  "checked": "2026-12-12"
+}

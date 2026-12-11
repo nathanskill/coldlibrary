@@ -1,0 +1,45 @@
+{
+  "id": "A-030003",
+  "slug": "minutemen-double-nickels-on-the-dime",
+  "title": {
+    "orig": "Double Nickels on the Dime",
+    "en": "Double Nickels on the Dime",
+    "zh": "Double Nickels on the Dime"
+  },
+  "artist": {
+    "orig": "Minutemen",
+    "en": "Minutemen",
+    "zh": "Minutemen",
+    "mbid": "d4ad0149-d8ae-4105-8009-0221fce9ff35"
+  },
+  "year": 1984,
+  "released": "1984-07",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "punk",
+    "rock"
+  ],
+  "style": {
+    "en": "post-hardcore",
+    "zh": "后硬核"
+  },
+  "label": "SST Records",
+  "tracks": 45,
+  "length": "79:14",
+  "mbid": "0bcb9f3e-e341-3ed5-ac5b-8ed5e17f9a7e",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/0bcb9f3e-e341-3ed5-ac5b-8ed5e17f9a7e",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Double_Nickels_on_the_Dime",
+    "wikipedia_zh": null
+  },
+  "start_with": "History Lesson – Part II",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Forty-five songs on four sides, most under two minutes, by a trio from San Pedro, California: D. Boon on guitar, Mike Watt on bass and George Hurley on drums. They wrote and recorded extra material after hearing Hüsker Dü's double album Zen Arcade, and each member chose the songs for one side, with the fourth side holding the rest. Funk, jazz and folk sit alongside hardcore, with covers of Steely Dan, Van Halen and Creedence Clearwater Revival. The title answers Sammy Hagar's complaint about the 55 mph limit.",
+    "zh": "四面黑胶四十五首歌，多数不到两分钟，出自加州圣佩德罗的三人组：D. Boon、迈克·瓦特、乔治·赫尔利。听了 Hüsker Dü 的双专辑，他们又加写加录一批，三人各挑一面，第四面收其余的歌。放克、爵士、民谣和硬核并排，还翻唱了 Steely Dan、Van Halen 和 CCR。专辑名回敬萨米·哈格抱怨限速的歌。"
+  },
+  "checked": "2026-12-12"
+}

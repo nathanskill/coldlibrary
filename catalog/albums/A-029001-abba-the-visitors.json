@@ -1,0 +1,44 @@
+{
+  "id": "A-029001",
+  "slug": "abba-the-visitors",
+  "title": {
+    "orig": "The Visitors",
+    "en": "The Visitors",
+    "zh": "访客"
+  },
+  "artist": {
+    "orig": "ABBA",
+    "en": "ABBA",
+    "zh": "ABBA",
+    "mbid": "d87e52c5-bb8d-4da8-b941-9f4928627dc8"
+  },
+  "year": 1981,
+  "released": "1981-11-30",
+  "region": "SE",
+  "lang": "en",
+  "genres": [
+    "pop"
+  ],
+  "style": {
+    "en": "art-leaning Europop",
+    "zh": "偏艺术化的欧陆流行"
+  },
+  "label": "Polar",
+  "tracks": 9,
+  "length": "38:01",
+  "mbid": "76bb9f69-b5c1-31be-9bbf-b4b3d98988b0",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/76bb9f69-b5c1-31be-9bbf-b4b3d98988b0",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Visitors_(ABBA_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "The Visitors",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "ABBA's eighth album was recorded in Stockholm in 1981, after both of the group's married couples had divorced. The songs turn to separation, Cold War unease and a parent watching a child grow up, in synthesizer-heavy arrangements more austere than their earlier hits. It was among the first albums recorded and mixed digitally, and among the earliest pressed on compact disc. For forty years it stood as their last studio record, until Voyage in 2021.",
+    "zh": "ABBA的第八张专辑，1981年在斯德哥尔摩录制，此时乐队里的两对夫妻都已离婚。歌里写分手、冷战阴影，也写父母看着孩子长大；合成器用得多，编曲比早年冷峻。它是最早一批数字录音和混音的专辑之一，也较早压制成CD。此后四十年它都是ABBA最后一张录音室专辑，直到2021年的《Voyage》。"
+  },
+  "checked": "2026-12-12"
+}

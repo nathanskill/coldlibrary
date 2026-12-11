@@ -1,0 +1,45 @@
+{
+  "id": "A-030008",
+  "slug": "steve-reich-different-trains-electric-counterpoint",
+  "title": {
+    "orig": "Different Trains / Electric Counterpoint",
+    "en": "Different Trains / Electric Counterpoint",
+    "zh": "不同的火车／电子对位"
+  },
+  "artist": {
+    "orig": "Steve Reich",
+    "en": "Steve Reich",
+    "zh": "史蒂夫·赖希",
+    "mbid": "a3031680-c359-458f-a641-70ccbaec6a74"
+  },
+  "year": 1989,
+  "released": "1989-03-03",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "classical",
+    "experimental"
+  ],
+  "style": {
+    "en": "minimalism, speech-melody",
+    "zh": "极简主义、语音旋律"
+  },
+  "label": "Elektra Nonesuch",
+  "tracks": 6,
+  "length": "41:35",
+  "mbid": "e288712c-4f1f-3ba3-a7f3-f49710acb1e7",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/e288712c-4f1f-3ba3-a7f3-f49710acb1e7",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Different_Trains",
+    "wikipedia_zh": null
+  },
+  "start_with": "Different Trains: I. America - Before the War",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "In Different Trains the Kronos Quartet plays against tape of recorded speech and train sounds. Reich took short phrases from interviews with his childhood governess, a retired Pullman porter and Holocaust survivors, and wrote the string lines to follow the pitch and rhythm of the voices, setting his own train journeys across America in 1939 to 1942 beside the trains of the camps. The piece won a Grammy for best contemporary composition. Electric Counterpoint, on the second side, has Pat Metheny multitracking guitar and bass parts.",
+    "zh": "《不同的火车》由克罗诺斯四重奏对着人声和火车声的磁带演奏。赖希剪取童年家庭教师、退休的卧车服务员和大屠杀幸存者的采访短句，弦乐照说话的音高节奏写，把他 1939 到 1942 年横穿美国的火车与开往集中营的火车并置。作品获格莱美最佳当代作曲奖。另一面《电子对位》由帕特·梅席尼多轨叠录吉他和贝斯。"
+  },
+  "checked": "2026-12-12"
+}

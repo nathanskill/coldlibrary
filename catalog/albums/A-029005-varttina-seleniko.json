@@ -1,0 +1,45 @@
+{
+  "id": "A-029005",
+  "slug": "varttina-seleniko",
+  "title": {
+    "orig": "Seleniko",
+    "en": "Seleniko",
+    "zh": "Seleniko"
+  },
+  "artist": {
+    "orig": "Värttinä",
+    "en": "Värttinä",
+    "zh": "Värttinä",
+    "mbid": "79c41645-d2bf-4f53-8f17-4be34099eaf3"
+  },
+  "year": 1992,
+  "released": "1992",
+  "region": "FI",
+  "lang": "fi",
+  "genres": [
+    "folk",
+    "world"
+  ],
+  "style": {
+    "en": "Finnish-Karelian folk",
+    "zh": "芬兰卡累利阿民谣"
+  },
+  "label": "Spirit",
+  "tracks": 14,
+  "length": "47:28",
+  "mbid": "871cc4a6-06b3-34b4-b477-00d71f7563e2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/871cc4a6-06b3-34b4-b477-00d71f7563e2",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Seleniko",
+    "wikipedia_zh": null
+  },
+  "start_with": "Seelinnikoi",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Värttinä began in 1983 in Rääkkylä, a village in North Karelia, and Seleniko was their second album after re-forming in 1990. A front line of young women singers trades close harmonies over an acoustic band, setting traditional Karelian and Finnish verse beside new lyrics by Sari Kaasinen. It topped the European World Music radio chart for three months and was issued in North America by Xenophile in 1993.",
+    "zh": "Värttinä 1983年组建于北卡累利阿的Rääkkylä村，本片是1990年重组后的第二张。几位年轻女歌手在前排用紧密的和声对唱，身后是原声乐队；唱词有卡累利阿和芬兰的传统词，也有萨里·卡西宁的新词。专辑在欧洲世界音乐电台榜居首三个月，1993年由Xenophile在北美发行。"
+  },
+  "checked": "2026-12-12"
+}

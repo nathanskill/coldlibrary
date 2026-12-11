@@ -1,0 +1,45 @@
+{
+  "id": "A-030004",
+  "slug": "public-image-ltd-metal-box",
+  "title": {
+    "orig": "Metal Box",
+    "en": "Metal Box",
+    "zh": "金属盒"
+  },
+  "artist": {
+    "orig": "Public Image Ltd",
+    "en": "Public Image Ltd",
+    "zh": "Public Image Ltd",
+    "mbid": "68950696-ee9a-49b2-a8c2-d1d6c19355cc"
+  },
+  "year": 1979,
+  "released": "1979-11",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "punk",
+    "experimental"
+  ],
+  "style": {
+    "en": "dub-influenced post-punk",
+    "zh": "带 dub 色彩的后朋克"
+  },
+  "label": "Virgin",
+  "tracks": 12,
+  "length": "60:36",
+  "mbid": "57209d3f-f3ef-34db-82a7-ad633497b784",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/57209d3f-f3ef-34db-82a7-ad633497b784",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Metal_Box",
+    "wikipedia_zh": null
+  },
+  "start_with": "Albatross",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "John Lydon's second album with Public Image Ltd, made with Keith Levene on guitar and Jah Wobble on bass, with several drummers passing through the sessions. Virgin first issued it as three 12-inch discs cut at 45 rpm inside a round metal film tin, and a double LP called Second Edition followed in 1980. Wobble's bass lines, drawn from dub reggae, carry long pieces such as the ten-minute Albatross, and later post-punk and dance-rock acts often name it.",
+    "zh": "约翰·莱登离开性手枪后与 PiL 做的第二张专辑，基思·莱文弹吉他，贾·沃布尔弹贝斯，鼓手换了几任。维珍最初把它压成三张 45 转十二寸唱片，装进圆形金属胶片盒，1980 年再出双张版《Second Edition》。沃布尔取自 dub 雷鬼的贝斯撑起十分钟的《Albatross》等长曲，后来的后朋克乐队常提到它。"
+  },
+  "checked": "2026-12-12"
+}
