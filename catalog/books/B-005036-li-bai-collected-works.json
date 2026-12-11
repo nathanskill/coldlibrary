@@ -1,0 +1,56 @@
+{
+  "id": "B-005036",
+  "slug": "li-bai-collected-works",
+  "category": "literature",
+  "title": {
+    "orig": "李太白集",
+    "en": "Collected Works of Li Bai",
+    "zh": "李太白集"
+  },
+  "author": {
+    "orig": "李白",
+    "en": "Li Bai",
+    "zh": "李白",
+    "dates": "701–762",
+    "dates_zh": "701 – 762"
+  },
+  "year": 762,
+  "year_display": {
+    "en": "8th century; first gathered by Li Yangbing in 762",
+    "zh": "8 世纪；762 年李阳冰初编"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/李太白全集",
+      "note": {
+        "en": "Wang Qi's annotated Qing edition",
+        "zh": "清代王琦注本"
+      }
+    }
+  ],
+  "stacks": [
+    "S-001030",
+    "S-001031",
+    "S-001032",
+    "S-001033",
+    "S-001034",
+    "S-001035"
+  ],
+  "wikidata": "Q10333686",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Close to a thousand poems by the Tang poet of wine, moonlight, mountains and travel, first gathered in 762 by his kinsman Li Yangbing, to whom the ailing poet had handed his manuscripts. He is at his best in the long songs, where a line can swing from boast to grief without warning, and in quatrains that seem to cost nothing. Few poets in any language sound this free.",
+    "zh": "李白存诗近千首。762 年他病中把手稿交给族叔李阳冰，由李阳冰编成《草堂集》，北宋人又在此基础上增补成今天的规模。酒、月、山水、远游是他常写的；最见本色的是长篇歌行，一句之间能从豪语转入悲声，绝句则轻得像信手写成。放在任何语言里，这样自由的诗人都不多。"
+  },
+  "checked": "2026-12-12"
+}

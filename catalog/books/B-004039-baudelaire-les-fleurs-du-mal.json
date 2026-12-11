@@ -1,0 +1,57 @@
+{
+  "id": "B-004039",
+  "slug": "baudelaire-les-fleurs-du-mal",
+  "category": "literature",
+  "title": {
+    "orig": "Les Fleurs du mal",
+    "en": "The Flowers of Evil",
+    "zh": "恶之花"
+  },
+  "author": {
+    "orig": "Charles Baudelaire",
+    "en": "Charles Baudelaire",
+    "zh": "夏尔·波德莱尔",
+    "dates": "1821 – 1867",
+    "dates_zh": "1821 – 1867"
+  },
+  "year": 1857,
+  "year_display": {
+    "en": "1857; enlarged 1861",
+    "zh": "1857 年；1861 年增订"
+  },
+  "lang": "fr",
+  "origin": {
+    "en": "Paris, France",
+    "zh": "法国巴黎"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource (fr)",
+      "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(%C3%A9d._1857)",
+      "note": {
+        "en": "French original, first edition (1857)",
+        "zh": "法文原文，1857 年初版"
+      }
+    },
+    {
+      "name": "Wikisource (fr)",
+      "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)",
+      "note": {
+        "en": "French original, second edition (1861)",
+        "zh": "法文原文，1861 年再版"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q216578",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Baudelaire’s central book of verse finds beauty in a Paris of fog, drink, prostitution and rag-pickers, and holds it in strict classical forms, many of them sonnets. Six poems were banned after an obscenity trial in 1857; the 1861 edition dropped them and added a section of city poems, Tableaux parisiens. Rimbaud, Verlaine and Mallarmé read it closely, and it is often taken as the starting point of modern poetry.",
+    "zh": "波德莱尔的代表诗集，在雾、酒、娼妓和拾荒者的巴黎里找美，又用严谨的古典格律收住它，其中许多是十四行诗。1857 年一场有伤风化的官司让六首诗被禁；1861 年再版删去这六首，新增了写城市的《巴黎风貌》一辑。兰波、魏尔伦、马拉美都细读过它，人们常把它当作现代诗的起点。"
+  },
+  "checked": "2026-12-12"
+}

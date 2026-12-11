@@ -1,0 +1,60 @@
+{
+  "id": "B-004037",
+  "slug": "whitman-leaves-of-grass",
+  "category": "literature",
+  "title": {
+    "orig": "Leaves of Grass",
+    "en": "Leaves of Grass",
+    "zh": "草叶集"
+  },
+  "author": {
+    "orig": "Walt Whitman",
+    "en": "Walt Whitman",
+    "zh": "沃尔特·惠特曼",
+    "dates": "1819 – 1892",
+    "dates_zh": "1819 – 1892"
+  },
+  "year": 1855,
+  "year_display": {
+    "en": "1855; final edition 1891–92",
+    "zh": "1855 年初版；1891–1892 年定本"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/walt-whitman/leaves-of-grass",
+      "note": {
+        "en": "The 1891–92 “deathbed” edition",
+        "zh": "1891–1892 年“临终版”"
+      }
+    },
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/1322",
+      "note": {
+        "en": "The 1891–92 edition",
+        "zh": "1891–1892 年版"
+      }
+    }
+  ],
+  "stacks": [
+    "S-004011",
+    "S-004012"
+  ],
+  "wikidata": "Q132042",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Whitman paid for the first edition himself in 1855: twelve untitled poems and a long preface, with no author’s name on the title page. He kept revising and enlarging the book for the rest of his life, and the edition of 1891–92 holds nearly four hundred poems. Its long unrhymed lines, its catalogues of trades and bodies and its open embrace of the democratic crowd gave American poetry a new voice, and free verse in many languages owes it something.",
+    "zh": "1855 年惠特曼自费印出初版：十二首没有标题的诗，加一篇长序，扉页上不署作者名。此后他一辈子都在修改增补，到 1891–1892 年的版本已近四百首。不押韵的长句、成串列举的行当与身体、对民主人群毫无保留的拥抱，给美国诗歌换了一副嗓音，许多语言里的自由诗都受过它的恩惠。"
+  },
+  "checked": "2026-12-12"
+}

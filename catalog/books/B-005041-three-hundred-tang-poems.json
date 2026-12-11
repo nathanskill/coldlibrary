@@ -1,0 +1,77 @@
+{
+  "id": "B-005041",
+  "slug": "three-hundred-tang-poems",
+  "category": "literature",
+  "title": {
+    "orig": "唐詩三百首",
+    "en": "Three Hundred Tang Poems",
+    "zh": "唐诗三百首"
+  },
+  "author": {
+    "orig": "孫洙",
+    "en": "Sun Zhu (Hengtang Tuishi)",
+    "zh": "孙洙（蘅塘退士）",
+    "dates": "1711–1778",
+    "dates_zh": "1711 – 1778"
+  },
+  "year": 1763,
+  "year_display": {
+    "en": "1763",
+    "zh": "1763 年"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/唐詩三百首",
+      "note": {
+        "en": "Chinese Wikisource text",
+        "zh": "维基文库本"
+      }
+    }
+  ],
+  "stacks": [
+    "S-001001",
+    "S-001016",
+    "S-001017",
+    "S-001018",
+    "S-001019",
+    "S-001020",
+    "S-001021",
+    "S-001022",
+    "S-001023",
+    "S-001024",
+    "S-001025",
+    "S-001027",
+    "S-001028",
+    "S-001029",
+    "S-001030",
+    "S-001031",
+    "S-001032",
+    "S-001034",
+    "S-001038",
+    "S-001039",
+    "S-001040",
+    "S-001042",
+    "S-001044",
+    "S-001045",
+    "S-001046",
+    "S-001048",
+    "S-001050"
+  ],
+  "wikidata": "Q462449",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "A Qing official signing himself Hengtang Tuishi chose some three hundred Tang poems in 1763 as a reader for his family school. Its taste is cautious and it leaves out a great deal, but it covers every form and over seventy poets, and for two and a half centuries it has been the book through which most Chinese readers first met Tang verse. Some of its familiar texts differ from the oldest editions.",
+    "zh": "清代孙洙署名“蘅塘退士”，1763 年选唐诗三百余首，原意是给家塾孩子当课本。眼光稳妥，也漏掉不少好诗，但各体俱备，诗人七十多家，两百多年来，大多数中国人认识唐诗都是从这本书开始的。书中通行的文字有时与唐人集子的早期版本不同，《静夜思》就是一例。"
+  },
+  "checked": "2026-12-12"
+}

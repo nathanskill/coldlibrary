@@ -1,0 +1,49 @@
+{
+  "id": "B-004036",
+  "slug": "basho-narrow-road-to-the-deep-north",
+  "category": "literature",
+  "title": {
+    "orig": "おくのほそ道",
+    "en": "The Narrow Road to the Deep North",
+    "zh": "奥之细道"
+  },
+  "author": {
+    "orig": "松尾芭蕉",
+    "en": "Matsuo Bashō",
+    "zh": "松尾芭蕉",
+    "dates": "1644 – 1694",
+    "dates_zh": "1644 – 1694"
+  },
+  "year": 1702,
+  "year_display": {
+    "en": "1702 (journey of 1689)",
+    "zh": "1702 年刊（记 1689 年之行）"
+  },
+  "lang": "ja",
+  "origin": {
+    "en": "Japan",
+    "zh": "日本"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource (ja)",
+      "url": "https://ja.wikisource.org/wiki/%E3%81%8A%E3%81%8F%E3%81%AE%E3%81%BB%E3%81%9D%E9%81%93",
+      "note": {
+        "en": "Japanese original, from a 1911 edition",
+        "zh": "日文原文，据 1911 年刊本"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q1287971",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "In 1689 Bashō and his companion Sora set out from Edo and spent about five months walking through the north of Honshu and down the Sea of Japan coast. The record he shaped from that journey mixes short prose passages with haiku, and it meets each place through the poets who had seen it before. Its spare, allusive manner set a pattern for Japanese travel writing, and its opening lines on the years as travellers are known to almost every Japanese reader.",
+    "zh": "1689 年，芭蕉带着弟子曾良从江户出发，用约一百五十天走遍东北和北陆。他把这段路程写成散文与俳句交织的纪行，处处借前代诗人到过的名所来写眼前的山水。文字简省、典故层叠，为后来的日本纪行文定了样子，开头那段把岁月比作过客的话，日本读者几乎人人熟悉。"
+  },
+  "checked": "2026-12-12"
+}

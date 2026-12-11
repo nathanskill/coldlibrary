@@ -1,0 +1,58 @@
+{
+  "id": "B-005039",
+  "slug": "su-shi-complete-works",
+  "category": "literature",
+  "title": {
+    "orig": "東坡全集",
+    "en": "The Complete Works of Dongpo",
+    "zh": "东坡全集"
+  },
+  "author": {
+    "orig": "蘇軾",
+    "en": "Su Shi",
+    "zh": "苏轼",
+    "dates": "1037–1101",
+    "dates_zh": "1037 – 1101"
+  },
+  "year": 1101,
+  "year_display": {
+    "en": "Written c. 1056–1101",
+    "zh": "作于约 1056–1101 年"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/東坡全集",
+      "note": {
+        "en": "Chinese Wikisource text",
+        "zh": "维基文库本"
+      }
+    }
+  ],
+  "stacks": [
+    "S-001053",
+    "S-001054",
+    "S-001055",
+    "S-001056",
+    "S-001057",
+    "S-001058",
+    "S-002023",
+    "S-002030"
+  ],
+  "wikidata": "Q18886189",
+  "score": {
+    "value": 9.2
+  },
+  "review": {
+    "en": "Poems, ci lyrics, rhapsodies, letters and short notes by the most rounded talent of the Song: official, painter and calligrapher, sent into exile as far as Hainan and good-humoured through most of it. He widened the ci from a banquet song into a form that could carry anything, and his Red Cliff rhapsodies and brief night-walk notes show classical prose at its most relaxed. Begin with the Huangzhou years.",
+    "zh": "诗、词、赋、书信、杂记都在这里。苏轼是宋代最全面的文人，做官、作画、写字样样出色，一路被贬到黄州、惠州，最后到海南儋州，大多数时候仍过得兴致勃勃。词到他手里，从宴席上的小曲变成什么都能写的诗体；前后《赤壁赋》和《记承天寺夜游》又写出了古文最从容的样子。可以从黄州时期读起。"
+  },
+  "checked": "2026-12-12"
+}

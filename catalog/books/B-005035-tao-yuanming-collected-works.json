@@ -1,0 +1,56 @@
+{
+  "id": "B-005035",
+  "slug": "tao-yuanming-collected-works",
+  "category": "literature",
+  "title": {
+    "orig": "陶淵明集",
+    "en": "Collected Works of Tao Yuanming",
+    "zh": "陶渊明集"
+  },
+  "author": {
+    "orig": "陶淵明",
+    "en": "Tao Yuanming",
+    "zh": "陶渊明",
+    "dates": "365–427",
+    "dates_zh": "365 – 427"
+  },
+  "year": 530,
+  "year_display": {
+    "en": "Written c. 390–427; edited by Xiao Tong, c. 530",
+    "zh": "作于约 390–427 年；约 530 年萧统编集"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/陶淵明集",
+      "note": {
+        "en": "Chinese Wikisource text",
+        "zh": "维基文库本"
+      }
+    }
+  ],
+  "stacks": [
+    "S-001011",
+    "S-001012",
+    "S-001013",
+    "S-001014",
+    "S-002024",
+    "S-002025"
+  ],
+  "wikidata": "Q17034788",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "About a hundred and twenty poems and a handful of prose pieces by a minor official who resigned at forty and went home to farm. Wine, ploughing, poverty and chrysanthemums by the eastern fence: the subjects are small and the diction plain, which is exactly why later centuries, Su Shi above all, took him as the model of a life lived on one's own terms. The Peach Blossom Spring began here.",
+    "zh": "陶渊明四十岁辞去彭泽县令，回乡种田，留下一百二十多首诗和几篇文章。饮酒、耕作、贫病、东篱下的菊花，题材都很小，语言也平淡，后世却正是从这份平淡里看到一种自己做主的活法，苏轼尤其心折。桃花源也出自这里。"
+  },
+  "checked": "2026-12-12"
+}

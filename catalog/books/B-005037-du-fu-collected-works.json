@@ -1,0 +1,55 @@
+{
+  "id": "B-005037",
+  "slug": "du-fu-collected-works",
+  "category": "literature",
+  "title": {
+    "orig": "杜工部集",
+    "en": "Collected Works of Du Fu",
+    "zh": "杜工部集"
+  },
+  "author": {
+    "orig": "杜甫",
+    "en": "Du Fu",
+    "zh": "杜甫",
+    "dates": "712–770",
+    "dates_zh": "712 – 770"
+  },
+  "year": 1039,
+  "year_display": {
+    "en": "Poems c. 735–770; compiled by Wang Zhu in 1039",
+    "zh": "诗作于约 735–770 年；1039 年王洙编定"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/杜工部集",
+      "note": {
+        "en": "Wang Zhu's twenty-scroll arrangement",
+        "zh": "王洙二十卷本"
+      }
+    }
+  ],
+  "stacks": [
+    "S-001037",
+    "S-001038",
+    "S-001039",
+    "S-001040",
+    "S-001041"
+  ],
+  "wikidata": "Q11098964",
+  "score": {
+    "value": 9.4
+  },
+  "review": {
+    "en": "The 1,405 poems that Wang Zhu sorted into twenty scrolls in 1039 from the scattered copies of an eighth-century poet who died poor, travelling by boat. Du Fu wrote through the An Lushan rebellion and its long aftermath, and his work holds the fighting, the refugees and his own hungry children alongside the most exacting regulated verse in Chinese. Later readers called him the poet-historian, and the name has stuck.",
+    "zh": "宋人王洙搜集各家旧本，去掉重复，得诗一千四百零五首，1039 年编成二十卷，就是这部集子。杜甫经历安史之乱，战乱、流民和自家挨饿的孩子都写进了诗里，格律之严又是唐人中最精的。后人称他“诗史”，这个说法一直沿用到今天。"
+  },
+  "checked": "2026-12-12"
+}

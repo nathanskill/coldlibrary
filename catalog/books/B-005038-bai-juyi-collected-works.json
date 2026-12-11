@@ -1,0 +1,53 @@
+{
+  "id": "B-005038",
+  "slug": "bai-juyi-collected-works",
+  "category": "literature",
+  "title": {
+    "orig": "白氏文集",
+    "en": "Collected Works of Bai Juyi",
+    "zh": "白氏文集"
+  },
+  "author": {
+    "orig": "白居易",
+    "en": "Bai Juyi",
+    "zh": "白居易",
+    "dates": "772–846",
+    "dates_zh": "772 – 846"
+  },
+  "year": 845,
+  "year_display": {
+    "en": "824–845; first edited by Yuan Zhen as the Changqing collection",
+    "zh": "824–845 年；元稹初编为《白氏长庆集》"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/白氏長慶集",
+      "note": {
+        "en": "The Changqing collection, with Yuan Zhen's preface",
+        "zh": "《白氏长庆集》本，附元稹序"
+      }
+    }
+  ],
+  "stacks": [
+    "S-001046",
+    "S-001047",
+    "S-001048"
+  ],
+  "wikidata": "Q11579899",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Bai Juyi kept his own works in order all his life. This collection, begun by his friend Yuan Zhen in 824 and enlarged by the poet until 845, holds close to three thousand poems, more than survive from any other Tang poet. He wanted verse an ordinary listener could follow, and wrote ballads on taxes, a charcoal seller and an old soldier next to the long Song of Everlasting Regret. Heian court writers in Japan quoted it constantly.",
+    "zh": "白居易一生自己整理文稿。824 年好友元稹先编成《白氏长庆集》，此后他本人不断增补，到 845 年存诗近三千首，是唐代存诗最多的一家。他希望普通人一听就懂，写赋税、卖炭翁、老兵，也写《长恨歌》。这部集子很早传到日本，平安时代的宫廷文人常常引用。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "B-005042",
+  "slug": "guan-hanqing-injustice-to-dou-e",
+  "category": "literature",
+  "title": {
+    "orig": "竇娥冤",
+    "en": "The Injustice to Dou E",
+    "zh": "窦娥冤"
+  },
+  "author": {
+    "orig": "關漢卿",
+    "en": "Guan Hanqing",
+    "zh": "关汉卿",
+    "dates": "c. 1210 – c. 1298",
+    "dates_zh": "约 1210 – 约 1298"
+  },
+  "year": 1292,
+  "year_display": {
+    "en": "Late 13th century (Yuan dynasty)",
+    "zh": "13 世纪后期，元代"
+  },
+  "lang": "zh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/竇娥冤",
+      "note": {
+        "en": "Chinese Wikisource text",
+        "zh": "维基文库本"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q375595",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "A Yuan zaju in four acts and a prologue about a young widow framed for murder and condemned by a corrupt magistrate. On the execution ground she vows that her blood will fly up onto white silk, that snow will fall in midsummer and that drought will follow, and all three come true. The plot is blunt and the ghostly ending tidy, but her arias accusing heaven and earth remain among the best-known passages in Yuan drama.",
+    "zh": "四折一楔子的元杂剧：年轻寡妇窦娥被诬杀人，昏官屈打成招。临刑前她发下血溅白练、六月飞雪、三年大旱三桩誓愿，后来一一应验。情节直白，结尾鬼魂申冤也收得规整，但法场上她指天骂地的那段唱词，至今仍是元曲里最为人熟知的段落之一。关汉卿写过几十部杂剧，这一部在京剧和各地方戏里一直常演。"
+  },
+  "checked": "2026-12-12"
+}

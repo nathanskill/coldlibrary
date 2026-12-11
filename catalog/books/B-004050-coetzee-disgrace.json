@@ -1,0 +1,40 @@
+{
+  "id": "B-004050",
+  "slug": "coetzee-disgrace",
+  "category": "literature",
+  "title": {
+    "orig": "Disgrace",
+    "en": "Disgrace",
+    "zh": "耻"
+  },
+  "author": {
+    "orig": "J. M. Coetzee",
+    "en": "J. M. Coetzee",
+    "zh": "J. M. 库切",
+    "dates": "1940 –",
+    "dates_zh": "1940 –"
+  },
+  "year": 1999,
+  "year_display": {
+    "en": "1999",
+    "zh": "1999 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "South Africa",
+    "zh": "南非"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q958560",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "David Lurie, a Cape Town professor, loses his post after an affair with a student and refuses to make the public apology asked of him. He goes to his daughter’s smallholding in the Eastern Cape, where a violent attack pushes both of them towards choices he can barely accept. Coetzee writes in cool, short sentences and declines to explain his characters, and the novel, winner of the 1999 Booker Prize, is still argued over in South Africa and beyond.",
+    "zh": "开普敦的大学教授戴维·卢里与女学生有染后丢了教职，又不肯照要求公开认错。他投奔女儿在东开普的小农场，一场暴力袭击把父女两人推向他几乎无法接受的选择。库切的句子冷静而短，从不替人物解释，这部获 1999 年布克奖的小说至今在南非内外仍有很多争论。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "B-005040",
+  "slug": "li-qingzhao-ci-poems",
+  "category": "literature",
+  "title": {
+    "orig": "李清照詞",
+    "en": "The Ci Poems of Li Qingzhao",
+    "zh": "李清照词"
+  },
+  "author": {
+    "orig": "李清照",
+    "en": "Li Qingzhao",
+    "zh": "李清照",
+    "dates": "1084 – c. 1155",
+    "dates_zh": "1084 – 约 1155"
+  },
+  "year": 1150,
+  "year_display": {
+    "en": "12th century; the original collection is lost, later editors gathered what survives",
+    "zh": "12 世纪；原集已佚，今本为后人辑录"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/漱玉詞_(四庫全書本)",
+      "note": {
+        "en": "Siku Quanshu edition of Rinsing Jade, a later gathering",
+        "zh": "四库全书本《漱玉词》（后人辑本）"
+      }
+    },
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/Author:李清照",
+      "note": {
+        "en": "Author page listing each ci",
+        "zh": "作者页，逐首列出"
+      }
+    }
+  ],
+  "stacks": [
+    "S-001061",
+    "S-001062",
+    "S-001063"
+  ],
+  "wikidata": "Q18884680",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Li Qingzhao's own collection was lost early, and what survives under its name is a slim gathering of around fifty ci, assembled by later editors from anthologies and notes. It is enough. The early lyrics are playful; the later ones, written after the fall of the north and her husband's death, are spare and grieving, one opening with a famous run of doubled words. She has held her place in the canon without any special pleading.",
+    "zh": "李清照自编的《漱玉集》早已散佚，今天读到的是后人从选本、笔记里辑出的五十首左右的词。早年的词俏皮明快；北宋覆亡、丈夫赵明诚去世之后，词风转为简净哀切，《声声慢》开头连用叠字，最为人熟知。在中国文学史上，她的位置从来不需要谁特意替她争取。"
+  },
+  "checked": "2026-12-12"
+}

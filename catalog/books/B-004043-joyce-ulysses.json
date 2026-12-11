@@ -1,0 +1,49 @@
+{
+  "id": "B-004043",
+  "slug": "joyce-ulysses",
+  "category": "literature",
+  "title": {
+    "orig": "Ulysses",
+    "en": "Ulysses",
+    "zh": "尤利西斯"
+  },
+  "author": {
+    "orig": "James Joyce",
+    "en": "James Joyce",
+    "zh": "詹姆斯·乔伊斯",
+    "dates": "1882 – 1941",
+    "dates_zh": "1882 – 1941"
+  },
+  "year": 1922,
+  "year_display": {
+    "en": "1922",
+    "zh": "1922 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "Written in Trieste, Zurich and Paris by an Irish author",
+    "zh": "爱尔兰作家写于的里雅斯特、苏黎世和巴黎"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4300",
+      "note": {
+        "en": "The 1922 text",
+        "zh": "1922 年文本"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q6511",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "One day in Dublin, 16 June 1904, followed through an advertising canvasser, a young teacher and the canvasser’s wife. Each episode loosely matches a part of the Odyssey and is written in its own manner, from newspaper headlines to a play script to an unpunctuated closing monologue. Copies were seized and burned, and the book was banned in the United States until a court ruling in 1933. Difficult and often very funny, it changed what a novel was allowed to do.",
+    "zh": "1904 年 6 月 16 日都柏林的一天，跟着一个广告推销员、一个年轻教师和推销员的妻子走完。每一章大致对应《奥德赛》的一段，写法各不相同，有报纸标题，有剧本，最后是一段不加标点的独白。书出版后屡遭查禁，不少册被没收焚毁，在美国直到 1933 年法院裁决才解禁。它难读，也常常很好笑，改变了小说被允许做的事。"
+  },
+  "checked": "2026-12-12"
+}

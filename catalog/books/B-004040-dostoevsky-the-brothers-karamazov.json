@@ -1,0 +1,57 @@
+{
+  "id": "B-004040",
+  "slug": "dostoevsky-the-brothers-karamazov",
+  "category": "literature",
+  "title": {
+    "orig": "Братья Карамазовы",
+    "en": "The Brothers Karamazov",
+    "zh": "卡拉马佐夫兄弟"
+  },
+  "author": {
+    "orig": "Фёдор Михайлович Достоевский",
+    "en": "Fyodor Dostoevsky",
+    "zh": "费奥多尔·陀思妥耶夫斯基",
+    "dates": "1821 – 1881",
+    "dates_zh": "1821 – 1881"
+  },
+  "year": 1880,
+  "year_display": {
+    "en": "1879–1880",
+    "zh": "1879–1880 年"
+  },
+  "lang": "ru",
+  "origin": {
+    "en": "Russia",
+    "zh": "俄国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/fyodor-dostoevsky/the-brothers-karamazov/constance-garnett",
+      "note": {
+        "en": "Constance Garnett’s translation (1912)",
+        "zh": "康斯坦斯·加内特英译（1912）"
+      }
+    },
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/28054",
+      "note": {
+        "en": "Constance Garnett’s translation (1912)",
+        "zh": "康斯坦斯·加内特英译（1912）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q183157",
+  "score": {
+    "value": 9.5
+  },
+  "review": {
+    "en": "A murder in a provincial town draws in a dissolute father and his three sons, a sensualist, an intellectual and a novice monk, with a fourth, unacknowledged son in the shadows. Around the crime Dostoevsky stages the oldest questions about faith, freedom and responsibility, most famously in Ivan’s tale of the Grand Inquisitor. It was his last novel, finished months before his death, and writers and thinkers from Freud to Camus kept returning to it.",
+    "zh": "外省小城的一桩凶案，牵出放荡的老父和三个儿子：纵情的长子、讲理性的次子、做见习修士的幼子，暗处还有一个不被承认的儿子。陀思妥耶夫斯基借这桩案子追问信仰、自由与罪责，伊万讲的“宗教大法官”尤其有名。这是他最后一部长篇，完稿几个月后他便去世，从弗洛伊德到加缪，许多人一再回到这本书。"
+  },
+  "checked": "2026-12-12"
+}

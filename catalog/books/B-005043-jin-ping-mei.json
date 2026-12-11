@@ -1,0 +1,57 @@
+{
+  "id": "B-005043",
+  "slug": "jin-ping-mei",
+  "category": "literature",
+  "title": {
+    "orig": "金瓶梅",
+    "en": "The Plum in the Golden Vase (Jin Ping Mei)",
+    "zh": "金瓶梅"
+  },
+  "author": {
+    "orig": "蘭陵笑笑生",
+    "en": "Lanling Xiaoxiao Sheng",
+    "zh": "兰陵笑笑生",
+    "dates": "pseudonym; late 16th century, identity unknown",
+    "dates_zh": "笔名；明代后期，真实身份不详"
+  },
+  "year": 1610,
+  "year_display": {
+    "en": "c. 1610; earliest surviving edition prefaced 1617",
+    "zh": "约 1610 年；现存最早刊本有 1617 年序"
+  },
+  "lang": "zh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/金瓶梅詞話（萬曆本）",
+      "note": {
+        "en": "Cihua edition, the earliest version",
+        "zh": "词话本，最早的版本"
+      }
+    },
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/金瓶梅",
+      "note": {
+        "en": "Wikisource page for both versions",
+        "zh": "维基文库两个版本的入口"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q753535",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "A hundred-chapter novel that borrows one episode from Water Margin and grows it into the life of Ximen Qing, a county-town merchant, his wife and five concubines, until his death and the household's collapse. It was the first major Chinese novel built on domestic life rather than history or legend, and its frank sex has kept it half-banned for centuries. Underneath is a cold, exact account of money, rank and appetite that the Dream of the Red Chamber learned from.",
+    "zh": "一百回长篇，从《水浒传》里借来西门庆和潘金莲一段，铺展成一个县城商人一妻五妾的家庭生活，直到他死、家业散尽。这是中国第一部以家庭日常为中心、不写历史也不写神魔的长篇小说，因为性描写直露，几百年来一直半禁半传。撇开这些，书里对钱财、地位和欲望的刻画冷静精确，《红楼梦》从中受益很多。"
+  },
+  "checked": "2026-12-12"
+}

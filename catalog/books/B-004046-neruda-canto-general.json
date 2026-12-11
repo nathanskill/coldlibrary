@@ -1,0 +1,40 @@
+{
+  "id": "B-004046",
+  "slug": "neruda-canto-general",
+  "category": "literature",
+  "title": {
+    "orig": "Canto general",
+    "en": "Canto General",
+    "zh": "漫歌"
+  },
+  "author": {
+    "orig": "Pablo Neruda",
+    "en": "Pablo Neruda",
+    "zh": "巴勃罗·聂鲁达",
+    "dates": "1904 – 1973",
+    "dates_zh": "1904 – 1973"
+  },
+  "year": 1950,
+  "year_display": {
+    "en": "1950",
+    "zh": "1950 年"
+  },
+  "lang": "es",
+  "origin": {
+    "en": "Chile and exile; first published in Mexico",
+    "zh": "写于智利与流亡途中，首版于墨西哥"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q1033840",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "A cycle of poems in fifteen sections that tries to tell the story of the Americas, from plants, rivers and ancient peoples to conquest, independence and the work of miners and fishermen. Neruda wrote much of it in hiding and in exile after 1948, and the first edition appeared in Mexico in 1950. Its openly political passages divide readers, while the second section, The Heights of Macchu Picchu, is often named among the great long poems of the century.",
+    "zh": "一部十五章的长诗，想把美洲的历史从植物、河流和古代民族一路写到征服、独立，以及矿工和渔民的劳作。聂鲁达 1948 年后在藏匿和流亡中写成大部分，1950 年首版于墨西哥。直接谈政治的篇章读者看法不一，第二章《马丘比丘之巅》则常被列入二十世纪最重要的长诗。"
+  },
+  "checked": "2026-12-12"
+}

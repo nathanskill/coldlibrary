@@ -1,0 +1,57 @@
+{
+  "id": "B-004035",
+  "slug": "sophocles-oedipus-the-king",
+  "category": "literature",
+  "title": {
+    "orig": "Οἰδίπους Τύραννος",
+    "en": "Oedipus the King",
+    "zh": "俄狄浦斯王"
+  },
+  "author": {
+    "orig": "Σοφοκλῆς",
+    "en": "Sophocles",
+    "zh": "索福克勒斯",
+    "dates": "c. 496 – 406 BCE",
+    "dates_zh": "约前 496 – 前 406"
+  },
+  "year": -429,
+  "year_display": {
+    "en": "c. 429 BCE",
+    "zh": "约公元前 429 年"
+  },
+  "lang": "grc",
+  "origin": {
+    "en": "Athens, ancient Greece",
+    "zh": "古希腊雅典"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/31",
+      "note": {
+        "en": "Francis Storr’s translation (1912), with Oedipus at Colonus and Antigone",
+        "zh": "斯托尔英译（1912），与《俄狄浦斯在科洛诺斯》《安提戈涅》同册"
+      }
+    },
+    {
+      "name": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/Oedipus_the_King_(Jebb)",
+      "note": {
+        "en": "R. C. Jebb’s prose translation",
+        "zh": "杰布散文英译"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q148643",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "A king sets out to find the killer whose crime has brought plague on Thebes, and every answer he gets brings the search closer to himself. Sophocles builds the play as an investigation whose ending the audience already knows, so the suspense lies in watching a capable man undo himself through his own diligence. Aristotle took it as his model of a tragic plot, and it has been argued over ever since.",
+    "zh": "忒拜城瘟疫横行，国王俄狄浦斯下令追查杀害先王的凶手，每一条线索却都把他引回自己身上。索福克勒斯把全剧写成一场调查，观众早知结局，紧张来自看一个能干的人凭着自己的勤勉一步步走向毁灭。亚里士多德在《诗学》里拿它当悲剧情节的范本，此后两千多年争论没有停过。"
+  },
+  "checked": "2026-12-12"
+}

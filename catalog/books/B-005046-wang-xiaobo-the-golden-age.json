@@ -1,0 +1,40 @@
+{
+  "id": "B-005046",
+  "slug": "wang-xiaobo-the-golden-age",
+  "category": "literature",
+  "title": {
+    "orig": "黄金时代",
+    "en": "The Golden Age",
+    "zh": "黄金时代"
+  },
+  "author": {
+    "orig": "王小波",
+    "en": "Wang Xiaobo",
+    "zh": "王小波",
+    "dates": "1952–1997",
+    "dates_zh": "1952 – 1997"
+  },
+  "year": 1991,
+  "year_display": {
+    "en": "1991",
+    "zh": "1991 年"
+  },
+  "lang": "zh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q10567210",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "A novella about Wang Er, a twenty-one-year-old sent-down youth on a farm in Yunnan, and his affair with the doctor Chen Qingyang, which they are made to write up again and again as confessions. Wang Xiaobo tells it with deadpan logic, comic absurdity and very frank sex, in a lean Chinese he said he learned partly from literary translators. It won the United Daily News novella prize in Taiwan in 1991 and was serialised and published there first; its readership has kept growing since.",
+    "zh": "中篇小说。二十一岁的知青王二在云南农场和医生陈清扬相好，两人被一次次要求写交代材料。王小波用一本正经的推理讲荒诞的事，性描写直白，语言简净，他自己说这种白话文得益于几位翻译家。1991 年获台湾《联合报》中篇小说奖，先在当地连载出版，此后读者越来越多。"
+  },
+  "checked": "2026-12-12"
+}

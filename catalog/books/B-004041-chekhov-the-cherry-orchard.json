@@ -1,0 +1,49 @@
+{
+  "id": "B-004041",
+  "slug": "chekhov-the-cherry-orchard",
+  "category": "literature",
+  "title": {
+    "orig": "Вишнёвый сад",
+    "en": "The Cherry Orchard",
+    "zh": "樱桃园"
+  },
+  "author": {
+    "orig": "Антон Павлович Чехов",
+    "en": "Anton Chekhov",
+    "zh": "安东·契诃夫",
+    "dates": "1860 – 1904",
+    "dates_zh": "1860 – 1904"
+  },
+  "year": 1904,
+  "year_display": {
+    "en": "1904",
+    "zh": "1904 年"
+  },
+  "lang": "ru",
+  "origin": {
+    "en": "Russia",
+    "zh": "俄国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/7986",
+      "note": {
+        "en": "Julius West’s translation (1916), with The Three Sisters and other plays",
+        "zh": "朱利叶斯·韦斯特英译（1916），与《三姐妹》等同册"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q478381",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "A family of landowners comes home to an estate it can no longer afford, and talks, dances and reminisces while Lopakhin, a merchant whose father was their serf, keeps offering the plan that would save it. Chekhov called the play a comedy, while Stanislavsky’s 1904 production leaned towards elegy, a disagreement every director still has to settle. It was Chekhov’s last play, first performed months before his death.",
+    "zh": "败落的地主一家回到再也养不起的庄园，聊天、跳舞、追忆往事，而父亲曾是他家农奴的商人罗巴辛一再提出能保住产业的办法。契诃夫称这出戏是喜剧，斯坦尼斯拉夫斯基 1904 年的首演却排得近乎挽歌，这个分歧每个导演至今仍要自己回答。这是契诃夫的最后一部剧作，首演半年后他便去世。"
+  },
+  "checked": "2026-12-12"
+}

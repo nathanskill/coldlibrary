@@ -1,0 +1,57 @@
+{
+  "id": "B-004038",
+  "slug": "flaubert-madame-bovary",
+  "category": "literature",
+  "title": {
+    "orig": "Madame Bovary",
+    "en": "Madame Bovary",
+    "zh": "包法利夫人"
+  },
+  "author": {
+    "orig": "Gustave Flaubert",
+    "en": "Gustave Flaubert",
+    "zh": "居斯塔夫·福楼拜",
+    "dates": "1821 – 1880",
+    "dates_zh": "1821 – 1880"
+  },
+  "year": 1857,
+  "year_display": {
+    "en": "1857",
+    "zh": "1857 年"
+  },
+  "lang": "fr",
+  "origin": {
+    "en": "France",
+    "zh": "法国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/gustave-flaubert/madame-bovary/eleanor-marx-aveling",
+      "note": {
+        "en": "Eleanor Marx-Aveling’s translation (1886)",
+        "zh": "埃莉诺·马克思-艾威林英译（1886）"
+      }
+    },
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2413",
+      "note": {
+        "en": "Eleanor Marx-Aveling’s translation (1886)",
+        "zh": "埃莉诺·马克思-艾威林英译（1886）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q193417",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "A country doctor’s wife, raised on romantic novels, looks for their kind of life in adultery and debt, and the provincial world around her answers with boredom and bills. Flaubert spent about five years on the book, weighing each sentence, and he narrates without stepping in to judge, which got him prosecuted for offending public morals and acquitted in 1857. The modern realist novel, with its free indirect style, starts largely here.",
+    "zh": "一个乡村医生的妻子，读多了浪漫小说，想在偷情和借债里过上书中的日子，外省的生活却只回她以乏味和账单。福楼拜写了约五年，字句反复掂量，叙述时不出面评判，也因此在 1857 年以有伤风化被起诉，最后获判无罪。现代写实小说和自由间接引语的写法，很大程度上从这里起步。"
+  },
+  "checked": "2026-12-12"
+}

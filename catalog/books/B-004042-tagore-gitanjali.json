@@ -1,0 +1,67 @@
+{
+  "id": "B-004042",
+  "slug": "tagore-gitanjali",
+  "category": "literature",
+  "title": {
+    "orig": "গীতাঞ্জলি",
+    "en": "Gitanjali (Song Offerings)",
+    "zh": "吉檀迦利"
+  },
+  "author": {
+    "orig": "রবীন্দ্রনাথ ঠাকুর",
+    "en": "Rabindranath Tagore",
+    "zh": "罗宾德拉纳特·泰戈尔",
+    "dates": "1861 – 1941",
+    "dates_zh": "1861 – 1941"
+  },
+  "year": 1910,
+  "year_display": {
+    "en": "1910 (Bengali); 1912 (English)",
+    "zh": "1910 年孟加拉文本；1912 年英文本"
+  },
+  "lang": "bn",
+  "origin": {
+    "en": "Bengal, India",
+    "zh": "印度孟加拉"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/Gitanjali",
+      "note": {
+        "en": "Tagore’s own English version, Song Offerings (1912)",
+        "zh": "泰戈尔自译英文本《献歌》（1912）"
+      }
+    },
+    {
+      "name": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/rabindranath-tagore/gitanjali",
+      "note": {
+        "en": "Tagore’s own English version (1912)",
+        "zh": "泰戈尔自译英文本（1912）"
+      }
+    },
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/7164",
+      "note": {
+        "en": "Tagore’s own English version (1912)",
+        "zh": "泰戈尔自译英文本（1912）"
+      }
+    }
+  ],
+  "stacks": [
+    "S-004029"
+  ],
+  "wikidata": "Q2358930",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "The English Song Offerings of 1912 are Tagore’s own prose renderings of devotional songs, drawn mostly from the Bengali Gitanjali of 1910 and a few other books. Plain, intimate and addressed to a divine presence met in daily life, they brought him the Nobel Prize in 1913, the first for a writer from outside Europe. Readers of the Bengali often say the English loses the music and the metre, and the book’s fame in the West has faded and returned more than once.",
+    "zh": "1912 年的英文本《吉檀迦利》，是泰戈尔把自己的宗教歌诗译成英文散文诗，大多取自 1910 年的孟加拉文同名集。语言朴素亲切，对着日常生活里遇见的神说话，他因此在 1913 年获诺贝尔文学奖，是第一位获奖的欧洲以外作家。懂孟加拉文的读者常说英文本丢了原诗的音乐和格律，它在西方的名声也几起几落。"
+  },
+  "checked": "2026-12-12"
+}

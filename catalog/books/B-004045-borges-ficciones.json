@@ -1,0 +1,40 @@
+{
+  "id": "B-004045",
+  "slug": "borges-ficciones",
+  "category": "literature",
+  "title": {
+    "orig": "Ficciones",
+    "en": "Ficciones",
+    "zh": "虚构集"
+  },
+  "author": {
+    "orig": "Jorge Luis Borges",
+    "en": "Jorge Luis Borges",
+    "zh": "豪尔赫·路易斯·博尔赫斯",
+    "dates": "1899 – 1986",
+    "dates_zh": "1899 – 1986"
+  },
+  "year": 1944,
+  "year_display": {
+    "en": "1944",
+    "zh": "1944 年"
+  },
+  "lang": "es",
+  "origin": {
+    "en": "Buenos Aires, Argentina",
+    "zh": "阿根廷布宜诺斯艾利斯"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q2483432",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Short pieces, most only a few pages long, about imaginary books, an infinite library, a lottery that runs a whole society and a man who cannot forget anything. Borges often dresses them as reviews, notes or scholarly reports, so ideas from philosophy and mathematics arrive looking like fact. The book joined his 1941 collection The Garden of Forking Paths to six new stories, and it shaped later fiction in Latin America and far beyond.",
+    "zh": "一组短篇，多数只有几页，写虚构的书、无穷的图书馆、支配整个社会的彩票，还有一个什么都忘不掉的人。博尔赫斯常把小说写成书评、注释或学术报告，让哲学和数学里的想法装扮成事实出场。这部集子收入 1941 年的《小径分岔的花园》，又加上六篇新作，深深影响了此后拉丁美洲乃至更远处的小说。"
+  },
+  "checked": "2026-12-12"
+}

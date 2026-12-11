@@ -1,0 +1,40 @@
+{
+  "id": "B-004048",
+  "slug": "naipaul-a-house-for-mr-biswas",
+  "category": "literature",
+  "title": {
+    "orig": "A House for Mr Biswas",
+    "en": "A House for Mr Biswas",
+    "zh": "毕司沃斯先生的房子"
+  },
+  "author": {
+    "orig": "V. S. Naipaul",
+    "en": "V. S. Naipaul",
+    "zh": "V. S. 奈保尔",
+    "dates": "1932 – 2018",
+    "dates_zh": "1932 – 2018"
+  },
+  "year": 1961,
+  "year_display": {
+    "en": "1961",
+    "zh": "1961 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "Written in London by a Trinidadian author",
+    "zh": "特立尼达作家写于伦敦"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q4657437",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Mohun Biswas, born into an Indian family in rural Trinidad, works as a sign-painter and a journalist and lives for years as a dependant of his overbearing in-laws, wanting only a house of his own. Naipaul drew on his father’s life, and the book moves between comedy and pity without letting either win. It is long and patient, and its picture of a colonial society and of one man’s need for dignity is often called his finest work.",
+    "zh": "印度裔的毕司沃斯先生生在特立尼达乡下，当过招牌画匠、记者，长年寄人篱下，看强势岳家的脸色，心里只想要一座自己的房子。奈保尔取材于父亲的经历，笔下喜剧与怜悯交替，谁也不压倒谁。小说篇幅长、耐心足，写一个殖民地社会，也写一个人对体面的渴望，常被认为是他最好的作品。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "B-004044",
+  "slug": "kafka-the-trial",
+  "category": "literature",
+  "title": {
+    "orig": "Der Process",
+    "en": "The Trial",
+    "zh": "审判"
+  },
+  "author": {
+    "orig": "Franz Kafka",
+    "en": "Franz Kafka",
+    "zh": "弗朗茨·卡夫卡",
+    "dates": "1883 – 1924",
+    "dates_zh": "1883 – 1924"
+  },
+  "year": 1925,
+  "year_display": {
+    "en": "1925 (written 1914–15)",
+    "zh": "1925 年（写于 1914–1915 年）"
+  },
+  "lang": "de",
+  "origin": {
+    "en": "Prague, Austria-Hungary",
+    "zh": "奥匈帝国布拉格"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/69327",
+      "note": {
+        "en": "German original, after the first edition (1925)",
+        "zh": "德文原文，据 1925 年初版"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q36097",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Josef K., a bank official, is arrested one morning without being told the charge, and spends a year dealing with a court that sits in attics and never shows itself. Kafka left the novel unfinished in 1915 and later asked that his papers be burned; Max Brod published it instead in 1925. Its calm, exact prose makes the absurd feel procedural, and the word Kafkaesque grew largely out of this book.",
+    "zh": "银行襄理约瑟夫·K 一天早上被捕，却没人告诉他罪名，此后一年他都在和一个设在阁楼里、始终不露面的法庭周旋。卡夫卡 1915 年搁下这部未完的小说，后来嘱托好友烧掉遗稿；马克斯·布罗德没有照办，1925 年把它出版。平静精确的文字让荒诞显得像例行公事，“卡夫卡式”这个说法很大程度上就从这本书来。"
+  },
+  "checked": "2026-12-12"
+}
