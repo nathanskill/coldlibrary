@@ -1,0 +1,44 @@
+{
+  "id": "A-025004",
+  "slug": "gal-costa-fa-tal-gal-a-todo-vapor",
+  "title": {
+    "orig": "-Fa-Tal- Gal a Todo Vapor",
+    "en": "-Fa-Tal- Gal a Todo Vapor",
+    "zh": "Fa-Tal：全速的加尔"
+  },
+  "artist": {
+    "orig": "Gal Costa",
+    "en": "Gal Costa",
+    "zh": "加尔·科斯塔",
+    "mbid": "fc63a914-272d-4b95-9221-61adcce6f793"
+  },
+  "year": 1971,
+  "released": "1971-12",
+  "region": "BR",
+  "lang": "pt",
+  "genres": [
+    "latin",
+    "rock"
+  ],
+  "style": {
+    "en": "live tropicália",
+    "zh": "热带主义现场"
+  },
+  "label": "Philips",
+  "tracks": 19,
+  "mbid": "c1d7370f-5aee-3042-ab20-ec15a0056c11",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/c1d7370f-5aee-3042-ab20-ec15a0056c11",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/-Fa-Tal-_Gal_a_Todo_Vapor",
+    "wikipedia_zh": null
+  },
+  "start_with": "Vapor barato",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Fa-Tal is Gal Costa's first live album, a double LP drawn from her 1971 show in Rio de Janeiro, directed by the poet Waly Salomão, while Caetano Veloso and Gilberto Gil were still living in exile in London. The set has an acoustic part and an electric part, the latter with a band featuring the guitarist Lanny Gordin. Vapor barato, by Jards Macalé and Salomão, became widely known through it. Rolling Stone Brasil ranked it 20th among Brazilian albums.",
+    "zh": "《Fa-Tal》是加尔·科斯塔的第一张现场专辑，取自她1971年在里约的演出，由诗人瓦利·萨洛芒执导，那时卡耶塔诺和吉尔还流亡伦敦。曲目有原声也有电声，吉他手是兰尼·戈尔丁。麦卡莱与萨洛芒合写的《Vapor barato》借这张唱片传开。巴西版《滚石》把它排在巴西专辑第20位。"
+  },
+  "checked": "2026-12-12"
+}

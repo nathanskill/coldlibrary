@@ -1,0 +1,45 @@
+{
+  "id": "A-025014",
+  "slug": "natalia-lafourcade-hasta-la-raiz",
+  "title": {
+    "orig": "Hasta la raíz",
+    "en": "Hasta la Raíz",
+    "zh": "直至根源"
+  },
+  "artist": {
+    "orig": "Natalia Lafourcade",
+    "en": "Natalia Lafourcade",
+    "zh": "娜塔莉亚·拉福卡德",
+    "mbid": "2ceb4e66-4eaa-4dba-ad3a-30df3b742557"
+  },
+  "year": 2015,
+  "released": "2015-03-17",
+  "region": "MX",
+  "lang": "es",
+  "genres": [
+    "pop",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "Latin American folk-pop",
+    "zh": "拉美民谣流行"
+  },
+  "label": "RCA",
+  "tracks": 12,
+  "length": "52:58",
+  "mbid": "9aa5eade-0bc3-4b6a-b3c3-1801023794e4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9aa5eade-0bc3-4b6a-b3c3-1801023794e4",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Hasta_la_Ra%C3%ADz",
+    "wikipedia_zh": null
+  },
+  "start_with": "Hasta la raíz",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "After an album of songs by Agustín Lara, Natalia Lafourcade spent three years writing the material for Hasta la raíz, produced with Cachorro López and Leonel García. The songs are personal reflections on love, set in acoustic-leaning pop with touches of Mexican and wider Latin American folk. The title track won Record and Song of the Year at the 2015 Latin Grammy Awards, and the album reached number one in Mexico.",
+    "zh": "做完向阿古斯丁·拉腊致敬的专辑后，娜塔莉亚·拉福卡德花三年写出这批歌，与卡乔罗·洛佩斯、莱昂内尔·加西亚一起制作。歌写爱情里的私人感受，编曲偏原声流行，掺进墨西哥和拉美民间音乐的元素。同名曲拿下2015年拉丁格莱美年度制作和年度歌曲，专辑登上墨西哥榜首。"
+  },
+  "checked": "2026-12-12"
+}

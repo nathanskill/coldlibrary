@@ -1,0 +1,46 @@
+{
+  "id": "A-026001",
+  "slug": "radiohead-kid-a",
+  "title": {
+    "orig": "Kid A",
+    "en": "Kid A",
+    "zh": "Kid A"
+  },
+  "artist": {
+    "orig": "Radiohead",
+    "en": "Radiohead",
+    "zh": "电台司令",
+    "mbid": "a74b1b7f-71a5-4011-9441-d0b5e4122711"
+  },
+  "year": 2000,
+  "released": "2000",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "rock",
+    "electronic",
+    "experimental"
+  ],
+  "style": {
+    "en": "art rock",
+    "zh": "艺术摇滚"
+  },
+  "label": "Parlophone",
+  "tracks": 10,
+  "length": "49:58",
+  "mbid": "e75c0549-ad55-39e3-8025-c72c5d4a3c5d",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/e75c0549-ad55-39e3-8025-c72c5d4a3c5d",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Kid_A",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E4%B8%80%E8%99%9F%E8%A4%87%E8%A3%BD%E4%BA%BA"
+  },
+  "start_with": "Everything in Its Right Place",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "After OK Computer, Radiohead set guitars aside for synthesisers, drum machines, the ondes Martenot and a brass section, recording with Nigel Godrich in Paris, Copenhagen, Gloucestershire and Oxford. Released without conventional singles and promoted largely through short online clips, it still went to number one in Britain and became the band's first American chart-topper. It showed that a major rock band could absorb electronic and avant-garde methods wholesale and keep its audience.",
+    "zh": "《OK Computer》之后，电台司令把吉他放到一边，改用合成器、鼓机、马特诺琴和铜管，仍由奈杰尔·戈德里奇制作，在巴黎、哥本哈根、格洛斯特郡和牛津录音。专辑没按惯例发单曲，宣传主要靠网上短片，照样拿下英国榜首，也是乐队第一张美国冠军专辑。它证明大牌摇滚乐队能整套吸收电子和先锋手法，又不丢听众。"
+  },
+  "checked": "2026-12-12"
+}

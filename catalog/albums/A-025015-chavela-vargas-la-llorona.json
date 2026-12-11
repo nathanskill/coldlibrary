@@ -1,0 +1,45 @@
+{
+  "id": "A-025015",
+  "slug": "chavela-vargas-la-llorona",
+  "title": {
+    "orig": "La Llorona",
+    "en": "La Llorona",
+    "zh": "哭泣的女人"
+  },
+  "artist": {
+    "orig": "Chavela Vargas",
+    "en": "Chavela Vargas",
+    "zh": "查维拉·巴尔加斯",
+    "mbid": "77586a91-4586-4962-b836-e496d3a05432"
+  },
+  "year": 1993,
+  "released": "1993-04",
+  "region": "MX",
+  "lang": "es",
+  "genres": [
+    "latin",
+    "traditional"
+  ],
+  "style": {
+    "en": "ranchera",
+    "zh": "兰切拉"
+  },
+  "label": "Turner Records",
+  "tracks": 11,
+  "length": "44:12",
+  "mbid": "1629ef12-917e-3db1-9854-bec7a0fb8e11",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1629ef12-917e-3db1-9854-bec7a0fb8e11",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/La_Llorona_(Chavela_Vargas_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "La Llorona",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Chavela Vargas, born in Costa Rica and made famous in Mexico, had largely left the stage by the late 1970s and returned in the early 1990s, finding a new audience in Spain. La Llorona was recorded in Madrid with two guitarists as her only accompaniment, and gathers rancheras and boleros, including songs by José Alfredo Jiménez. The title song, a traditional son from the Isthmus of Tehuantepec, became closely tied to her name.",
+    "zh": "查维拉·巴尔加斯生于哥斯达黎加，在墨西哥成名，70年代末几乎告别舞台，90年代初复出，在西班牙找到新的听众。《哭泣的女人》在马德里录制，伴奏只有两位吉他手，收的是兰切拉和波莱罗，其中有何塞·阿尔弗雷多·希门内斯的作品。同名曲是特万特佩克地峡的传统民歌，后来几乎成了她的代名词。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "A-026011",
+  "slug": "animal-collective-merriweather-post-pavilion",
+  "title": {
+    "orig": "Merriweather Post Pavilion",
+    "en": "Merriweather Post Pavilion",
+    "zh": "Merriweather Post Pavilion"
+  },
+  "artist": {
+    "orig": "Animal Collective",
+    "en": "Animal Collective",
+    "zh": "动物集体",
+    "mbid": "0c751690-c784-4a4f-b1e4-c1de27d47581"
+  },
+  "year": 2009,
+  "released": "2009-01-06",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "indie",
+    "electronic",
+    "experimental"
+  ],
+  "style": {
+    "en": "psychedelic pop",
+    "zh": "迷幻流行"
+  },
+  "label": "Domino",
+  "tracks": 11,
+  "length": "54:45",
+  "mbid": "b059890c-d415-3e65-aaed-52c810565922",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/b059890c-d415-3e65-aaed-52c810565922",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Merriweather_Post_Pavilion_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "My Girls",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Made by the band as a trio with producer Ben Allen in Oxford, Mississippi, and named after an outdoor concert venue in Maryland, the album sets guitars aside for samplers, drum pads and heavy bass lines. Layered vocal harmonies in the Beach Boys tradition ride over looping, repetitive rhythms. Released in the first week of 2009, it became the band's highest-charting album and a model for much of the psychedelic indie pop that followed.",
+    "zh": "乐队以三人编制，和制作人本·艾伦在密西西比州牛津镇录成这张专辑，名字取自马里兰州一座露天演出场地。吉他几乎退场，换上采样器、打击垫和厚重的低音线，海滩男孩一脉的多层和声浮在循环往复的节奏上。它在 2009 年第一周发行，是乐队在排行榜上名次最高的专辑，后来不少迷幻独立流行都循着它的路子走。"
+  },
+  "checked": "2026-12-12"
+}

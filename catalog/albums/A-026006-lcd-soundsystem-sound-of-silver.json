@@ -1,0 +1,46 @@
+{
+  "id": "A-026006",
+  "slug": "lcd-soundsystem-sound-of-silver",
+  "title": {
+    "orig": "Sound of Silver",
+    "en": "Sound of Silver",
+    "zh": "Sound of Silver"
+  },
+  "artist": {
+    "orig": "LCD Soundsystem",
+    "en": "LCD Soundsystem",
+    "zh": "LCD Soundsystem",
+    "mbid": "2aaf7396-6ab8-40f3-9776-a41c42c8e26b"
+  },
+  "year": 2007,
+  "released": "2007-03-07",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "electronic",
+    "dance",
+    "rock"
+  ],
+  "style": {
+    "en": "dance-punk",
+    "zh": "舞曲朋克"
+  },
+  "label": "DFA Records",
+  "tracks": 9,
+  "length": "56:00",
+  "mbid": "5cbcdd9f-4b7d-3b3c-b9f2-6b0e75971157",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/5cbcdd9f-4b7d-3b3c-b9f2-6b0e75971157",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Sound_of_Silver",
+    "wikipedia_zh": null
+  },
+  "start_with": "All My Friends",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "James Murphy, co-founder of the DFA label, played most of the instruments himself and built the songs from long, patient grooves: motorik drums, cowbell and analogue synth lines added one layer at a time. Between the dance tracks sit plainspoken songs about ageing, friendship and loss; Someone Great grew out of his earlier commissioned piece 45:33. The album was nominated for a Grammy and showed that dance music could carry the weight of a songwriter's record.",
+    "zh": "DFA 厂牌的联合创办人詹姆斯·墨菲包办了大部分乐器，歌曲从缓慢推进的律动里长出来：德式摩托节拍的鼓、牛铃、模拟合成器，一层一层往上加。舞曲之间夹着写变老、友情和失去的直白歌曲，《Someone Great》就脱胎于他早先受托写的《45:33》。专辑获得格莱美提名，也说明舞曲撑得起一张唱作专辑的分量。"
+  },
+  "checked": "2026-12-12"
+}

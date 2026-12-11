@@ -1,0 +1,46 @@
+{
+  "id": "A-026008",
+  "slug": "m-i-a-kala",
+  "title": {
+    "orig": "Kala",
+    "en": "Kala",
+    "zh": "Kala"
+  },
+  "artist": {
+    "orig": "M.I.A.",
+    "en": "M.I.A.",
+    "zh": "M.I.A.",
+    "mbid": "7cf0ea9d-86b9-4dad-ba9e-2355a64899ea"
+  },
+  "year": 2007,
+  "released": "2007-08-08",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "hip-hop",
+    "electronic",
+    "world"
+  ],
+  "style": {
+    "en": "global club rap",
+    "zh": "全球俱乐部说唱"
+  },
+  "label": "XL Recordings",
+  "tracks": 12,
+  "length": "47:38",
+  "mbid": "44261ea6-06cf-3fd3-a05c-42dee49c295a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/44261ea6-06cf-3fd3-a05c-42dee49c295a",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Kala_(album)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/Kala"
+  },
+  "start_with": "Paper Planes",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "M.I.A. recorded in several countries, India and Australia among them, mixing Tamil urumee drums, a cover of a Bappi Lahiri disco song and an Aboriginal youth rap group with beats from producers Switch and Diplo. Paper Planes, built on a sample of the Clash, reached the American top five a year after the album came out. Kala widened what a British pop record could draw on and anticipated the globalised club music of the following decade.",
+    "zh": "M.I.A. 在印度、澳大利亚等多地录音，把泰米尔乌鲁米鼓、巴皮·拉希里一首印度迪斯科的翻唱、澳大利亚原住民少年说唱组合，放进 Switch 和 Diplo 的节拍里。采样冲撞乐队的《Paper Planes》在专辑发行一年后打进美国单曲榜前五。它拓宽了英国流行唱片的取材，预示了下一个十年全球化的俱乐部音乐。"
+  },
+  "checked": "2026-12-12"
+}

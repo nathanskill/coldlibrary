@@ -1,0 +1,45 @@
+{
+  "id": "A-025001",
+  "slug": "cartola-cartola",
+  "title": {
+    "orig": "Cartola",
+    "en": "Cartola",
+    "zh": "卡托拉"
+  },
+  "artist": {
+    "orig": "Cartola",
+    "en": "Cartola",
+    "zh": "卡托拉",
+    "mbid": "7c743881-aed4-47d4-93d5-9fdd6e2904bb"
+  },
+  "year": 1976,
+  "released": "1976",
+  "region": "BR",
+  "lang": "pt",
+  "genres": [
+    "latin",
+    "traditional"
+  ],
+  "style": {
+    "en": "samba",
+    "zh": "桑巴"
+  },
+  "label": "Discos Marcus Pereira",
+  "tracks": 12,
+  "length": "35:36",
+  "mbid": "4d1bd640-e295-37c7-839e-e000c4e93910",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/4d1bd640-e295-37c7-839e-e000c4e93910",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Cartola_II",
+    "wikipedia_zh": null
+  },
+  "start_with": "O mundo é um moinho",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Cartola, a founder of the Mangueira samba school, spent long stretches outside music and made his first solo album only in 1974, in his mid-sixties. This second album, again for the independent Marcus Pereira label, sets his songs in small arrangements played by choro musicians on guitars, cavaquinho, flute and saxophone. It includes O mundo é um moinho and As rosas não falam, both of which became standards of the samba repertoire.",
+    "zh": "卡托拉是芒格拉桑巴学校的创始人之一，却长期在音乐圈外谋生，直到1974年、六十多岁时才出第一张个人专辑。这是第二张，仍交给独立厂牌马库斯·佩雷拉，伴奏用吉他、四弦小吉他、长笛和萨克斯。《O mundo é um moinho》和《As rosas não falam》都出自这里，后来成了桑巴的常青曲目。"
+  },
+  "checked": "2026-12-12"
+}

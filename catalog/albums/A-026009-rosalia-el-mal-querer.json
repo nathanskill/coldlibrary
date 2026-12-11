@@ -1,0 +1,46 @@
+{
+  "id": "A-026009",
+  "slug": "rosalia-el-mal-querer",
+  "title": {
+    "orig": "El mal querer",
+    "en": "El mal querer",
+    "zh": "罪爱"
+  },
+  "artist": {
+    "orig": "Rosalía",
+    "en": "Rosalía",
+    "zh": "罗莎莉娅",
+    "mbid": "25f3abd9-63b5-471a-bd25-feb9672dfa11"
+  },
+  "year": 2018,
+  "released": "2018-11-02",
+  "region": "ES",
+  "lang": "es",
+  "genres": [
+    "latin",
+    "pop",
+    "electronic"
+  ],
+  "style": {
+    "en": "flamenco pop",
+    "zh": "弗拉明戈流行"
+  },
+  "label": "Sony Music",
+  "tracks": 11,
+  "length": "30:14",
+  "mbid": "bb525db3-81e4-4c05-b529-23fa05f35c12",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/bb525db3-81e4-4c05-b529-23fa05f35c12",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/El_mal_querer",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E7%BD%AA%E6%84%9B_(%E8%98%BF%E8%8E%8E%E8%8E%89%E9%9B%85%E5%B0%88%E8%BC%AF)"
+  },
+  "start_with": "Malamente",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Conceived as Rosalía's degree project at the Catalan music college ESMUC and co-produced with El Guincho, the album tells the story of a doomed marriage in eleven numbered chapters, borrowing its frame from the medieval Occitan romance Flamenca. Flamenco handclaps and melisma meet trap beats, revving motorbikes and a reworked Justin Timberlake melody, all within thirty minutes. It won the Latin Grammy for album of the year and moved flamenco toward the centre of Spanish-language pop.",
+    "zh": "这张唱片起初是罗莎莉娅在加泰罗尼亚高等音乐学院的毕业作品，与 El Guincho 合作制作，借中世纪奥克语传奇《弗拉门卡》的框架，分十一章讲一段走向毁灭的婚姻。弗拉明戈的拍掌和花腔，碰上 trap 节拍、摩托车轰鸣和改写的汀布莱克旋律，只有三十分钟。它拿下拉丁格莱美年度专辑，把弗拉明戈推向西语流行的中心。"
+  },
+  "checked": "2026-12-12"
+}

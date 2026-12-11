@@ -1,0 +1,44 @@
+{
+  "id": "A-025013",
+  "slug": "soda-stereo-cancion-animal",
+  "title": {
+    "orig": "Canción animal",
+    "en": "Canción Animal",
+    "zh": "动物之歌"
+  },
+  "artist": {
+    "orig": "Soda Stereo",
+    "en": "Soda Stereo",
+    "zh": "Soda Stereo",
+    "mbid": "3f8a5e5b-c24b-4068-9f1c-afad8829e06b"
+  },
+  "year": 1990,
+  "released": "1990",
+  "region": "AR",
+  "lang": "es",
+  "genres": [
+    "rock"
+  ],
+  "style": {
+    "en": "Argentine rock",
+    "zh": "阿根廷摇滚"
+  },
+  "label": "CBS",
+  "tracks": 10,
+  "length": "41:37",
+  "mbid": "fdf231ee-2d2b-3238-8adc-352475606e6a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/fdf231ee-2d2b-3238-8adc-352475606e6a",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Canci%C3%B3n_Animal",
+    "wikipedia_zh": null
+  },
+  "start_with": "De música ligera",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "On their fifth studio album Soda Stereo moved away from the new wave and funk of their earlier records toward guitar rock modelled on the Argentine bands of the 1970s they had grown up with, such as Pescado Rabioso. Gustavo Cerati wrote most of it, with contributions from Daniel Melero, and the band recorded it at Criteria Studios in Miami. De música ligera became the group's best-known song, and the album is often listed among the essential records of Spanish-language rock.",
+    "zh": "第五张录音室专辑里，Soda Stereo告别早期的新浪潮和放克，转向吉他摇滚，范本是他们少年时听的70年代阿根廷乐队。古斯塔沃·塞拉蒂执笔大部分歌曲，丹尼尔·梅莱罗参与写作，在迈阿密录音。《De música ligera》成了乐队最知名的歌，专辑也常被列为西语摇滚必听之作。"
+  },
+  "checked": "2026-12-12"
+}

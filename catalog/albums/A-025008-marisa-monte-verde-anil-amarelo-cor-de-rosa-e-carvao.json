@@ -1,0 +1,45 @@
+{
+  "id": "A-025008",
+  "slug": "marisa-monte-verde-anil-amarelo-cor-de-rosa-e-carvao",
+  "title": {
+    "orig": "Verde anil amarelo cor de rosa e carvão",
+    "en": "Verde, Anil, Amarelo, Cor-de-Rosa e Carvão",
+    "zh": "绿、靛、黄、粉与炭"
+  },
+  "artist": {
+    "orig": "Marisa Monte",
+    "en": "Marisa Monte",
+    "zh": "玛丽莎·蒙特",
+    "mbid": "f81f19b9-c76e-43ac-8656-bb56071785fb"
+  },
+  "year": 1994,
+  "released": "1994",
+  "region": "BR",
+  "lang": "pt",
+  "genres": [
+    "latin",
+    "pop"
+  ],
+  "style": {
+    "en": "MPB",
+    "zh": "巴西流行音乐（MPB）"
+  },
+  "label": "EMI Odeon Brazil",
+  "tracks": 13,
+  "length": "53:03",
+  "mbid": "10ee896f-e0ed-3d92-9ec9-095785d6fdef",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/10ee896f-e0ed-3d92-9ec9-095785d6fdef",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Verde,_Anil,_Amarelo,_Cor-de-Rosa_e_Carv%C3%A3o",
+    "wikipedia_zh": null
+  },
+  "start_with": "Maria de verdade",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Marisa Monte's second studio album, issued in the United States as Rose and Charcoal, brought in guests from several generations, among them Gilberto Gil, Paulinho da Viola, Naná Vasconcelos, Carlinhos Brown and the choro group Época de Ouro. New songs written with partners sit beside older sambas and a cover of the Velvet Underground's Pale Blue Eyes. Maria de verdade, Na estrada and De mais ninguém were hits, and the record set the pattern of her later work.",
+    "zh": "玛丽莎·蒙特的第二张录音室专辑，美国版名为《Rose and Charcoal》。客串横跨几代人：吉尔贝托·吉尔、保利尼奥·达·维奥拉、纳纳·瓦斯康塞洛斯、卡林诺斯·布朗。她和搭档合写的新歌，与老桑巴、翻唱地下丝绒的《Pale Blue Eyes》放在一起。这张唱片定下了她此后的路子。"
+  },
+  "checked": "2026-12-12"
+}

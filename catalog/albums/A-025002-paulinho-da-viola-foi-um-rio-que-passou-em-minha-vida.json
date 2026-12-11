@@ -1,0 +1,45 @@
+{
+  "id": "A-025002",
+  "slug": "paulinho-da-viola-foi-um-rio-que-passou-em-minha-vida",
+  "title": {
+    "orig": "Foi um rio que passou em minha vida",
+    "en": "Foi um Rio que Passou em Minha Vida",
+    "zh": "一条流过我生命的河"
+  },
+  "artist": {
+    "orig": "Paulinho da Viola",
+    "en": "Paulinho da Viola",
+    "zh": "保利尼奥·达·维奥拉",
+    "mbid": "087fc778-c1ed-4f32-bff7-19f8eeba9e57"
+  },
+  "year": 1970,
+  "released": "1970",
+  "region": "BR",
+  "lang": "pt",
+  "genres": [
+    "latin",
+    "traditional"
+  ],
+  "style": {
+    "en": "samba and choro",
+    "zh": "桑巴与肖罗"
+  },
+  "label": "EMI Odeon Brazil",
+  "tracks": 11,
+  "length": "27:33",
+  "mbid": "8b1738a0-e9aa-4be9-bb20-678f7a30bb3e",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8b1738a0-e9aa-4be9-bb20-678f7a30bb3e",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Foi um rio que passou em minha vida",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Paulinho da Viola came up through the Portela samba school, and his father was a choro guitarist. This 1970 album takes its name from a samba he wrote in tribute to Portela, which became one of his best-known songs. The arrangements are compact, built on samba and choro, with his cavaquinho and voice at the centre. It set the course of a long career spent writing within the older forms.",
+    "zh": "保利尼奥·达·维奥拉出身波特拉桑巴学校，父亲是肖罗吉他手。这张1970年的专辑以他献给波特拉的一首桑巴命名，那首歌也成了他最知名的作品之一。编曲紧凑，以桑巴和肖罗为底，四弦小吉他和他的演唱居中。此后几十年，他一直守在这些老形式里写歌。"
+  },
+  "checked": "2026-12-12"
+}

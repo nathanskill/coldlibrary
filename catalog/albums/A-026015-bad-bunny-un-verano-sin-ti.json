@@ -1,0 +1,45 @@
+{
+  "id": "A-026015",
+  "slug": "bad-bunny-un-verano-sin-ti",
+  "title": {
+    "orig": "Un verano sin ti",
+    "en": "Un Verano Sin Ti",
+    "zh": "Un Verano Sin Ti"
+  },
+  "artist": {
+    "orig": "Bad Bunny",
+    "en": "Bad Bunny",
+    "zh": "坏兔子",
+    "mbid": "89aa5ecb-59ad-46f5-b3eb-2d424e941f19"
+  },
+  "year": 2022,
+  "released": "2022-05-06",
+  "region": "PR",
+  "lang": "es",
+  "genres": [
+    "latin",
+    "pop"
+  ],
+  "style": {
+    "en": "reggaeton",
+    "zh": "雷鬼动"
+  },
+  "label": "Rimas Entertainment",
+  "tracks": 23,
+  "length": "81:39",
+  "mbid": "e992b449-141b-4aea-b07b-9b2a478a8570",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/e992b449-141b-4aea-b07b-9b2a478a8570",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Un_Verano_Sin_Ti",
+    "wikipedia_zh": null
+  },
+  "start_with": "Tití me preguntó",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "Twenty-three tracks and more than eighty minutes move through reggaeton, dembow, bachata, mambo and indie pop, with guests ranging from Bomba Estéreo to the Marías. El Apagón turns the party record toward Puerto Rico's power cuts and displacement. It spent thirteen weeks at number one in America, was Spotify's most-streamed album worldwide in 2022, and became the first all-Spanish album nominated for the Grammy for album of the year. Its sprawl is both its point and its weakness.",
+    "zh": "二十三首、八十多分钟，雷鬼动、登波、巴恰塔、曼波和独立流行轮番出现。《El Apagón》把派对唱片的话头转向波多黎各的停电和居民外迁。专辑在美国榜首停留十三周，是 2022 年 Spotify 全球播放最多的专辑，也是首张入围格莱美年度专辑的全西语专辑。铺得这么开，是用意也是软肋。"
+  },
+  "checked": "2026-12-12"
+}

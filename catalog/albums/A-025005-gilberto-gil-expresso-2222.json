@@ -1,0 +1,45 @@
+{
+  "id": "A-025005",
+  "slug": "gilberto-gil-expresso-2222",
+  "title": {
+    "orig": "Expresso 2222",
+    "en": "Expresso 2222",
+    "zh": "Expresso 2222"
+  },
+  "artist": {
+    "orig": "Gilberto Gil",
+    "en": "Gilberto Gil",
+    "zh": "吉尔贝托·吉尔",
+    "mbid": "cf6b70f6-2616-481c-912c-0263cabfc974"
+  },
+  "year": 1972,
+  "released": "1972",
+  "region": "BR",
+  "lang": "pt",
+  "genres": [
+    "latin",
+    "rock"
+  ],
+  "style": {
+    "en": "MPB, forró and rock",
+    "zh": "MPB、弗罗与摇滚"
+  },
+  "label": "Philips",
+  "tracks": 9,
+  "length": "34:35",
+  "mbid": "24c322d2-aa12-3def-85b3-693fa3f1629f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/24c322d2-aa12-3def-85b3-693fa3f1629f",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Expresso_2222",
+    "wikipedia_zh": null
+  },
+  "start_with": "Back in Bahia",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Expresso 2222 was Gilberto Gil's first album after three years of exile in London, and its title recalls a train he took from his home town towards Salvador. It opens with a fife-and-drum piece from the Northeast and moves through forró, samba and electric rock. Back in Bahia describes the return, and Chiclete com banana, a song Jackson do Pandeiro made famous, jokes about mixing Brazilian and American music. Rolling Stone Brasil ranked it 26th among Brazilian albums.",
+    "zh": "《Expresso 2222》是吉尔贝托·吉尔在伦敦流亡三年后回国的第一张专辑，名字来自他从家乡去萨尔瓦多常坐的一趟火车。开场是一段东北部的横笛鼓乐，随后在弗罗、桑巴和电声摇滚之间来回。《Back in Bahia》写回家；《Chiclete com banana》拿巴西和美国音乐的混搭打趣。"
+  },
+  "checked": "2026-12-12"
+}

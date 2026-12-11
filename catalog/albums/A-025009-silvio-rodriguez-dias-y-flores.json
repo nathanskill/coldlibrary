@@ -1,0 +1,44 @@
+{
+  "id": "A-025009",
+  "slug": "silvio-rodriguez-dias-y-flores",
+  "title": {
+    "orig": "Días y flores",
+    "en": "Días y Flores",
+    "zh": "日子与花"
+  },
+  "artist": {
+    "orig": "Silvio Rodríguez",
+    "en": "Silvio Rodríguez",
+    "zh": "西尔维奥·罗德里格斯",
+    "mbid": "42e1a761-429e-403c-971a-e85c2f748cfa"
+  },
+  "year": 1975,
+  "released": "1975",
+  "region": "CU",
+  "lang": "es",
+  "genres": [
+    "singer-songwriter",
+    "folk"
+  ],
+  "style": {
+    "en": "nueva trova",
+    "zh": "新游吟"
+  },
+  "label": "EGREM",
+  "tracks": 11,
+  "mbid": "9758e293-755f-33b7-a9dc-1920f2a18abc",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9758e293-755f-33b7-a9dc-1920f2a18abc",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/D%C3%ADas_y_Flores",
+    "wikipedia_zh": null
+  },
+  "start_with": "Sueño con serpientes",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Días y flores was Silvio Rodríguez's debut studio album and an early landmark of Cuban nueva trova. Made for EGREM with players including the pianist Emiliano Salvador, it frames his guitar and voice with restrained band arrangements. Santiago de Chile responds to the 1973 coup in Chile, and Sueño con serpientes became one of his most performed songs. In Spain the album was issued in altered form as Te doy una canción, without Santiago de Chile and the title song.",
+    "zh": "《日子与花》是西尔维奥·罗德里格斯的首张录音室专辑，也是古巴「新游吟」早期的代表作。乐队编配克制，衬着他的吉他和嗓音。《Santiago de Chile》写1973年智利政变。西班牙曾发行删改版，改名《Te doy una canción》，删去了这首和同名曲。"
+  },
+  "checked": "2026-12-12"
+}

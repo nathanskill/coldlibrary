@@ -1,0 +1,45 @@
+{
+  "id": "A-025012",
+  "slug": "charly-garcia-clics-modernos",
+  "title": {
+    "orig": "Clics modernos",
+    "en": "Clics Modernos",
+    "zh": "摩登点击"
+  },
+  "artist": {
+    "orig": "Charly García",
+    "en": "Charly García",
+    "zh": "查理·加西亚",
+    "mbid": "dd999ced-1dd4-44b8-ab67-ee5ec23e52b7"
+  },
+  "year": 1983,
+  "released": "1983-11-05",
+  "region": "AR",
+  "lang": "es",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "style": {
+    "en": "new wave",
+    "zh": "新浪潮"
+  },
+  "label": "SG Discos",
+  "tracks": 9,
+  "length": "34:28",
+  "mbid": "33eaf398-1164-32e3-9055-3bcbff8f3b12",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/33eaf398-1164-32e3-9055-3bcbff8f3b12",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Clics_modernos",
+    "wikipedia_zh": null
+  },
+  "start_with": "Los dinosaurios",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Charly García recorded Clics modernos mostly at Electric Lady Studios in New York and released it in November 1983, weeks before an elected government took office in Argentina after seven years of military rule. He set aside the guitar-led rock of his earlier bands for drum machines, synthesizers and early sampling. Los dinosaurios is widely read as a song about those who disappeared under the dictatorship. Rolling Stone Argentina ranked it second among the greatest albums of Argentine rock.",
+    "zh": "《摩登点击》大部分在纽约电子女士录音室录成，1983年11月发行，几周后阿根廷结束七年军政府统治，民选政府就职。查理·加西亚放下早年乐队以吉他为主的摇滚，改用鼓机、合成器和早期采样。《Los dinosaurios》普遍被理解为写独裁时期的失踪者。阿根廷版《滚石》把它排在阿根廷摇滚最伟大专辑的第二位。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-025006",
+  "slug": "tom-ze-estudando-o-samba",
+  "title": {
+    "orig": "Estudando o samba",
+    "en": "Estudando o Samba",
+    "zh": "研究桑巴"
+  },
+  "artist": {
+    "orig": "Tom Zé",
+    "en": "Tom Zé",
+    "zh": "汤姆·泽",
+    "mbid": "9f284484-c949-4199-8741-aba416a497a8"
+  },
+  "year": 1976,
+  "released": "1976",
+  "region": "BR",
+  "lang": "pt",
+  "genres": [
+    "latin",
+    "experimental"
+  ],
+  "style": {
+    "en": "deconstructed samba",
+    "zh": "解构桑巴"
+  },
+  "label": "Continental",
+  "tracks": 12,
+  "length": "37:45",
+  "mbid": "27102f2d-238e-3d58-aaa0-6879eca06596",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/27102f2d-238e-3d58-aaa0-6879eca06596",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Estudando_o_Samba",
+    "wikipedia_zh": null
+  },
+  "start_with": "Mã",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "On this 1976 concept album Tom Zé takes samba apart, cutting its rhythms into repeated cells and pairing them with unusual instrumental colours; most song titles are a single short word. The almost blank cover shows a rope and barbed wire, which he meant as references to the dictatorship and to the strict rules of samba schools. The record drew little attention until David Byrne bought a copy years later and revived Zé's career through his Luaka Bop label.",
+    "zh": "这张1976年的概念专辑里，汤姆·泽把桑巴拆开，节奏切成反复的小单元，再配上不寻常的器乐色彩；多数曲名只是一个短词。封面几乎全白，只在底部画了绳子和铁丝网，他说一指当时的独裁，一指桑巴学校的森严规矩。唱片起初少人问津，多年后大卫·伯恩买到一张，通过自己的Luaka Bop厂牌让他重回视野。"
+  },
+  "checked": "2026-12-12"
+}

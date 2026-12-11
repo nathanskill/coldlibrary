@@ -1,0 +1,46 @@
+{
+  "id": "A-026004",
+  "slug": "joanna-newsom-ys",
+  "title": {
+    "orig": "Ys",
+    "en": "Ys",
+    "zh": "Ys"
+  },
+  "artist": {
+    "orig": "Joanna Newsom",
+    "en": "Joanna Newsom",
+    "zh": "乔安娜·纽森",
+    "mbid": "cb69e1f1-bc76-4df5-93c9-cf97dd8a3b5c"
+  },
+  "year": 2006,
+  "released": "2006-11-14",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "folk",
+    "singer-songwriter",
+    "experimental"
+  ],
+  "style": {
+    "en": "chamber folk",
+    "zh": "室内民谣"
+  },
+  "label": "Drag City",
+  "tracks": 5,
+  "length": "55:38",
+  "mbid": "34315f68-08a5-3637-8da7-deaad8f45514",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/34315f68-08a5-3637-8da7-deaad8f45514",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Ys_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Emily",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Five songs, the shortest about seven minutes and the longest nearly seventeen, built on Newsom's pedal harp and voice. Steve Albini recorded the harp and vocals, Van Dyke Parks wrote orchestral arrangements around them, and Jim O'Rourke mixed. The lyrics are dense with archaic words, natural imagery and narrative digression, and the title points to a drowned city of Breton legend. Few records of its decade attempted such scale within folk song.",
+    "zh": "全片五首歌，最短的约七分钟，最长的近十七分钟，骨架是纽森的踏板竖琴和人声。竖琴与人声由史蒂夫·阿尔比尼录音，范·戴克·帕克斯在外面写了管弦编曲，混音交给吉姆·奥鲁克。歌词里满是古旧词汇、自然意象和叙事枝蔓，专辑名取自布列塔尼传说中沉入海底的城市。在民谣歌曲里铺开这样的规模，同时代很少有人尝试。"
+  },
+  "checked": "2026-12-12"
+}

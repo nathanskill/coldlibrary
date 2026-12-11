@@ -1,0 +1,45 @@
+{
+  "id": "A-025007",
+  "slug": "novos-baianos-acabou-chorare",
+  "title": {
+    "orig": "Acabou chorare",
+    "en": "Acabou Chorare",
+    "zh": "不再哭泣"
+  },
+  "artist": {
+    "orig": "Novos Baianos",
+    "en": "Novos Baianos",
+    "zh": "新巴伊亚人",
+    "mbid": "7b543eba-995a-4c30-a37e-f8cac424f167"
+  },
+  "year": 1972,
+  "released": "1972",
+  "region": "BR",
+  "lang": "pt",
+  "genres": [
+    "latin",
+    "rock"
+  ],
+  "style": {
+    "en": "samba rock",
+    "zh": "桑巴摇滚"
+  },
+  "label": "Som Livre",
+  "tracks": 10,
+  "length": "39:39",
+  "mbid": "65790705-6d7b-3596-a427-fe5b8ab6481d",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/65790705-6d7b-3596-a427-fe5b8ab6481d",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Acabou_Chorare",
+    "wikipedia_zh": null
+  },
+  "start_with": "Preta pretinha",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Novos Baianos were living together as a commune when João Gilberto began visiting and urged them back toward samba and older Brazilian songs. Acabou Chorare mixes that advice with electric guitar, choro and frevo, opening with Assis Valente's samba Brasil pandeiro. Pepeu Gomes's guitar and the voices of Moraes Moreira, Baby Consuelo and Paulinho Boca de Cantor share the spotlight. In 2007 Rolling Stone Brasil placed it first on its list of the 100 greatest Brazilian albums.",
+    "zh": "新巴伊亚人乐队当时同吃同住，若昂·吉尔贝托常来做客，劝他们回头去听桑巴和巴西老歌。《不再哭泣》把这番话和电吉他、肖罗、弗雷沃揉在一起，开场就是阿西斯·瓦伦特的桑巴《Brasil pandeiro》。佩佩乌·戈麦斯的吉他之外，几位主唱轮流挑大梁。2007年巴西版《滚石》评百佳巴西专辑，把它排在第一。"
+  },
+  "checked": "2026-12-12"
+}

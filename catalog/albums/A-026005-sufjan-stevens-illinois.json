@@ -1,0 +1,46 @@
+{
+  "id": "A-026005",
+  "slug": "sufjan-stevens-illinois",
+  "title": {
+    "orig": "Illinois",
+    "en": "Illinois",
+    "zh": "伊利诺伊"
+  },
+  "artist": {
+    "orig": "Sufjan Stevens",
+    "en": "Sufjan Stevens",
+    "zh": "苏夫扬·史蒂文斯",
+    "mbid": "01d3c51b-9b98-418a-8d8e-37f6fab59d8c"
+  },
+  "year": 2005,
+  "released": "2005-07-04",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "indie",
+    "folk",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "chamber pop",
+    "zh": "室内流行"
+  },
+  "label": "Asthmatic Kitty Records",
+  "tracks": 22,
+  "length": "74:13",
+  "mbid": "1fb75447-c513-38c4-ad8f-1bfc441aa74c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1fb75447-c513-38c4-ad8f-1bfc441aa74c",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Illinois_(Sufjan_Stevens_album)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E5%88%A9%E8%AF%BA%E4%BC%8A%E5%B7%9E_(%E8%8B%8F%E5%A4%AB%E6%89%AC%C2%B7%E5%8F%B2%E8%92%82%E6%96%87%E6%96%AF%E4%B8%93%E8%BE%91)"
+  },
+  "start_with": "Chicago",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "The second album, after Michigan, in Stevens's announced and later abandoned plan to write one for every American state. Twenty-two tracks with famously long titles move through Illinois history and lore, from the 1893 World's Columbian Exposition and Carl Sandburg to a serial killer and Superman's namesake town, scored for banjo, piano, glockenspiel, horns and choir, much of it played by Stevens himself. In 2024 it reached Broadway as the dance musical Illinoise.",
+    "zh": "史蒂文斯曾宣布要给美国每个州各写一张专辑，这是继《Michigan》后的第二张，计划后来作罢。二十二首曲子标题极长，写伊利诺伊的历史和传说，从 1893 年芝加哥世博会、桑德堡，到一名连环杀手和与超人故乡同名的小城，配器有班卓琴、钢琴、钟琴、铜管和合唱。2024 年它被改编成舞蹈音乐剧登上百老汇。"
+  },
+  "checked": "2026-12-12"
+}

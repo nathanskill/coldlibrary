@@ -1,0 +1,45 @@
+{
+  "id": "A-026003",
+  "slug": "amy-winehouse-back-to-black",
+  "title": {
+    "orig": "Back to Black",
+    "en": "Back to Black",
+    "zh": "Back to Black"
+  },
+  "artist": {
+    "orig": "Amy Winehouse",
+    "en": "Amy Winehouse",
+    "zh": "艾米·怀恩豪斯",
+    "mbid": "dfe9a7c4-8cf2-47f4-9dcb-d233c2b86ec3"
+  },
+  "year": 2006,
+  "released": "2006-10-30",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "soul",
+    "rnb",
+    "pop"
+  ],
+  "style": {
+    "en": "retro soul",
+    "zh": "复古灵魂乐"
+  },
+  "tracks": 11,
+  "length": "34:56",
+  "mbid": "6eac2e57-ee50-36f8-b0c4-c4c847a2c098",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6eac2e57-ee50-36f8-b0c4-c4c847a2c098",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Back_to_Black",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%89%B2%E6%9C%83"
+  },
+  "start_with": "Back to Black",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Mark Ronson and Salaam Remi split the production, and on Ronson's half the Brooklyn soul band the Dap-Kings supplied horns, tight drums and arrangements modelled on 1960s girl-group records. Winehouse wrote or co-wrote every song, setting blunt, wry, contemporary lyrics inside that older frame and drawing on her grounding in jazz. The album brought her five Grammys in 2008, is one of the best-selling albums in Britain this century, and opened the way for a run of UK soul singers.",
+    "zh": "制作由马克·朗森和萨拉姆·雷米分担，朗森那一半请来布鲁克林灵魂乐队 Dap-Kings，铜管、紧实的鼓和取法六十年代女子组合的编曲都出自他们。歌都由怀恩豪斯写或合写，直白带自嘲的当代词句放进老框架，唱法承接她早年的爵士底子。专辑让她在 2008 年拿下五座格莱美，也是本世纪在英国卖得最多的专辑里的一张。"
+  },
+  "checked": "2026-12-12"
+}

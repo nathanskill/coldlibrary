@@ -1,0 +1,44 @@
+{
+  "id": "A-025011",
+  "slug": "los-jaivas-alturas-de-macchu-picchu",
+  "title": {
+    "orig": "Alturas de Macchu Picchu",
+    "en": "Alturas de Macchu Picchu",
+    "zh": "马丘比丘之巅"
+  },
+  "artist": {
+    "orig": "Los Jaivas",
+    "en": "Los Jaivas",
+    "zh": "Los Jaivas",
+    "mbid": "e3d766c2-aad2-469e-ac94-c90939f4a294"
+  },
+  "year": 1981,
+  "released": "1981",
+  "region": "CL",
+  "lang": "es",
+  "genres": [
+    "rock",
+    "folk"
+  ],
+  "style": {
+    "en": "Andean progressive rock",
+    "zh": "安第斯前卫摇滚"
+  },
+  "label": "SyM",
+  "tracks": 7,
+  "mbid": "cb1a3247-849c-3696-8afe-c96fe834d729",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/cb1a3247-849c-3696-8afe-c96fe834d729",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Alturas_de_Macchu_Picchu",
+    "wikipedia_zh": null
+  },
+  "start_with": "Del aire al aire",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Los Jaivas, a Chilean band that had moved to Argentina and then, in 1977, to France, set Pablo Neruda's poem Alturas de Macchu Picchu from Canto General on this 1981 concept album. The idea came from the Peruvian producer Daniel Camino, and the music joins progressive rock with Andean instruments such as quena, charango and panpipes. Before release, a television special filmed among the Inca ruins was broadcast in Chile and Peru. It remains one of the best-known Chilean rock albums.",
+    "zh": "Los Jaivas是智利乐队，先迁往阿根廷，1977年又移居法国。这张1981年的概念专辑给聂鲁达《漫歌》里的长诗《马丘比丘之巅》谱曲，起意于秘鲁制作人丹尼尔·卡米诺，前卫摇滚与盖那笛、恰朗戈、排箫等安第斯乐器并用。发行前，在印加遗址拍摄的电视特辑已在智利和秘鲁播出。至今仍是智利摇滚的名作。"
+  },
+  "checked": "2026-12-12"
+}

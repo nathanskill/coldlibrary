@@ -1,0 +1,45 @@
+{
+  "id": "A-026013",
+  "slug": "solange-a-seat-at-the-table",
+  "title": {
+    "orig": "A Seat at the Table",
+    "en": "A Seat at the Table",
+    "zh": "A Seat at the Table"
+  },
+  "artist": {
+    "orig": "Solange",
+    "en": "Solange",
+    "zh": "索兰芝",
+    "mbid": "410e7fd3-b865-4fa0-bb18-1b7fd53382ca"
+  },
+  "year": 2016,
+  "released": "2016-09-30",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "rnb",
+    "soul"
+  ],
+  "style": {
+    "en": "alternative R&B",
+    "zh": "另类节奏布鲁斯"
+  },
+  "label": "Columbia",
+  "tracks": 21,
+  "length": "51:43",
+  "mbid": "331a7ba1-fae2-4881-b434-554f46c13746",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/331a7ba1-fae2-4881-b434-554f46c13746",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/A_Seat_at_the_Table",
+    "wikipedia_zh": null
+  },
+  "start_with": "Cranes in the Sky",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Solange worked on the album for several years and recorded much of it in New Iberia, Louisiana, with Raphael Saadiq as a key collaborator. Twenty-one tracks alternate soft, unhurried songs with spoken interludes in which Master P and members of her family talk about pride, anger and belonging. It was her first number one in America and Cranes in the Sky won a Grammy; the album became a reference point for quiet, conceptual R&B about Black life.",
+    "zh": "索兰芝为这张专辑花了好几年，多在路易斯安那州新伊比利亚录成，拉斐尔·萨迪克是重要合作者。二十一首曲目里，柔缓的歌和口述间奏交替，Master P 和几位家人在间奏里谈骄傲、愤怒和归属。它是她第一张美国冠军专辑，《Cranes in the Sky》拿了格莱美，也成了安静讲述黑人生活的概念型节奏布鲁斯的参照。"
+  },
+  "checked": "2026-12-12"
+}

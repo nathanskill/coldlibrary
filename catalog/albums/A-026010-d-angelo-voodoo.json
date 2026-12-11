@@ -1,0 +1,46 @@
+{
+  "id": "A-026010",
+  "slug": "d-angelo-voodoo",
+  "title": {
+    "orig": "Voodoo",
+    "en": "Voodoo",
+    "zh": "Voodoo"
+  },
+  "artist": {
+    "orig": "D’Angelo",
+    "en": "D'Angelo",
+    "zh": "迪安杰洛",
+    "mbid": "b66771cc-45fa-4a32-b14f-5337d7223d7a"
+  },
+  "year": 2000,
+  "released": "2000-01-25",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "soul",
+    "rnb",
+    "funk"
+  ],
+  "style": {
+    "en": "neo soul",
+    "zh": "新灵魂乐"
+  },
+  "label": "Virgin",
+  "tracks": 13,
+  "length": "79:00",
+  "mbid": "9605c075-c64c-366b-ad7f-ec98523fc162",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9605c075-c64c-366b-ad7f-ec98523fc162",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Voodoo_(D%27Angelo_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Untitled (How Does It Feel)",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Made over several years at Electric Lady Studios in New York with a circle that included Questlove, James Poyser, Pino Palladino, Roy Hargrove and Charlie Hunter, the album was cut largely from live jams onto analogue tape. Drums sit deliberately behind the beat, bass and keys lean against them, and the vocals are stacked low in the mix. It won the Grammy for best R&B album, and its loose, unquantised timing became a reference for players in soul, hip hop and jazz.",
+    "zh": "专辑在纽约电子淑女录音室断续做了几年，Questlove、詹姆斯·波伊瑟、皮诺·帕拉迪诺、罗伊·哈格罗夫等人参与，多从现场即兴截取，录在模拟磁带上。鼓故意落在拍点后面，贝斯和键盘贴着它走，人声压在混音深处。它拿下格莱美最佳节奏布鲁斯专辑，这种不对齐网格的律动成了灵魂、嘻哈和爵士乐手共同的参照。"
+  },
+  "checked": "2026-12-12"
+}

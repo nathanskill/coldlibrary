@@ -1,0 +1,45 @@
+{
+  "id": "A-026014",
+  "slug": "sza-ctrl",
+  "title": {
+    "orig": "Ctrl",
+    "en": "Ctrl",
+    "zh": "Ctrl"
+  },
+  "artist": {
+    "orig": "SZA",
+    "en": "SZA",
+    "zh": "SZA",
+    "mbid": "272989c8-5535-492d-a25c-9f58803e027f"
+  },
+  "year": 2017,
+  "released": "2017-06-09",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "rnb",
+    "pop"
+  ],
+  "style": {
+    "en": "alternative R&B",
+    "zh": "另类节奏布鲁斯"
+  },
+  "label": "Top Dawg Entertainment",
+  "tracks": 14,
+  "length": "49:05",
+  "mbid": "8f892c1b-0709-4cf4-9711-493892a9eb9b",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8f892c1b-0709-4cf4-9711-493892a9eb9b",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Ctrl_(SZA_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Drew Barrymore",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "SZA's debut studio album, released by Top Dawg Entertainment, sets frank songs about desire, insecurity and life in one's twenties in loose, guitar-tinged R&B production. The writing is conversational and specific, and guests such as Kendrick Lamar and Travis Scott stay in the background. It reached number three in America and earned five Grammy nominations, and its candid, diaristic tone shaped much of the R&B and pop that came after.",
+    "zh": "这是 SZA 在 Top Dawg 厂牌的首张录音室专辑，坦白地写欲望、不安和二十几岁的日子，制作是松散、带吉他色彩的节奏布鲁斯。词写得像说话，细节具体，肯德里克·拉马尔、特拉维斯·斯科特等客串者都退在后面。专辑最高到美国榜第三，获五项格莱美提名，那种日记式的坦白口吻影响了之后不少节奏布鲁斯和流行歌手。"
+  },
+  "checked": "2026-12-12"
+}

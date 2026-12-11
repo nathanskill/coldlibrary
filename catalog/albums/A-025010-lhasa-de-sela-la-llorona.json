@@ -1,0 +1,45 @@
+{
+  "id": "A-025010",
+  "slug": "lhasa-de-sela-la-llorona",
+  "title": {
+    "orig": "La Llorona",
+    "en": "La Llorona",
+    "zh": "哭泣的女人"
+  },
+  "artist": {
+    "orig": "Lhasa de Sela",
+    "en": "Lhasa de Sela",
+    "zh": "拉萨·德·塞拉",
+    "mbid": "95db1c7c-21b8-4956-82ad-20217cd5d395"
+  },
+  "year": 1997,
+  "released": "1997-02",
+  "region": "CA",
+  "lang": "es",
+  "genres": [
+    "singer-songwriter",
+    "world"
+  ],
+  "style": {
+    "en": "ranchera and bolero noir",
+    "zh": "兰切拉与波莱罗"
+  },
+  "label": "Audiogram",
+  "tracks": 11,
+  "length": "44:20",
+  "mbid": "8040b090-805a-4e06-9c41-98ef596c3119",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8040b090-805a-4e06-9c41-98ef596c3119",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/La_Llorona_(Lhasa_de_Sela_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "De cara a la pared",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Lhasa de Sela grew up between Mexico and the United States and settled in Montreal, where she made this debut with the multi-instrumentalist Yves Desrosiers. Sung in Spanish, it starts from ranchera and bolero, while accordion, lap steel, saw and banjo take the arrangements beyond Mexican forms. The title comes from the Mexican legend of the weeping woman, which her father, a scholar of the Spanish conquest, had taught her. It sold well in Canada and even more in France.",
+    "zh": "拉萨·德·塞拉在墨西哥和美国之间长大，后来定居蒙特利尔，与多面手伊夫·德罗西耶一起做了这张首专。全用西班牙语演唱，底子是兰切拉和波莱罗，手风琴、滑棒吉他、锯琴和班卓琴又把编配带出墨西哥传统之外。专辑名取自墨西哥「哭泣的女人」传说，是研究西班牙征服史的父亲讲给她的。唱片在加拿大卖得好，在法国更好。"
+  },
+  "checked": "2026-12-12"
+}

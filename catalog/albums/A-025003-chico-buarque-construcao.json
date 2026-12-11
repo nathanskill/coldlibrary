@@ -1,0 +1,45 @@
+{
+  "id": "A-025003",
+  "slug": "chico-buarque-construcao",
+  "title": {
+    "orig": "Construção",
+    "en": "Construção",
+    "zh": "建造"
+  },
+  "artist": {
+    "orig": "Chico Buarque",
+    "en": "Chico Buarque",
+    "zh": "奇科·布阿尔克",
+    "mbid": "3a5d1cc7-627e-48ea-aba3-fdd20d782c33"
+  },
+  "year": 1971,
+  "released": "1971",
+  "region": "BR",
+  "lang": "pt",
+  "genres": [
+    "singer-songwriter",
+    "latin"
+  ],
+  "style": {
+    "en": "MPB",
+    "zh": "巴西流行音乐（MPB）"
+  },
+  "label": "Philips",
+  "tracks": 10,
+  "length": "31:20",
+  "mbid": "5da13507-7e60-3dec-b2e7-0e75dba03997",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/5da13507-7e60-3dec-b2e7-0e75dba03997",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Constru%C3%A7%C3%A3o",
+    "wikipedia_zh": null
+  },
+  "start_with": "Construção",
+  "score": {
+    "value": 9.2
+  },
+  "review": {
+    "en": "Chico Buarque made Construção in 1971, after returning from more than a year in Italy, at a time of strict censorship under Brazil's military government. The title song follows a building worker's last day in lines that each end on a word stressed on the third-last syllable, then reshuffles those endings, over an orchestral arrangement by Rogério Duprat. Deus lhe pague and Cotidiano are built with similar care. It is regularly ranked among the most important Brazilian albums.",
+    "zh": "奇科·布阿尔克在意大利住了一年多后回国，1971年录下这张唱片，当时巴西军政府审查严格。同名曲写建筑工人的最后一天，每行都落在倒数第三音节重读的词上，后几段再把这些词调换位置，管弦编曲出自罗热里奥·杜普拉。它常被列为最重要的巴西专辑之一。"
+  },
+  "checked": "2026-12-12"
+}
