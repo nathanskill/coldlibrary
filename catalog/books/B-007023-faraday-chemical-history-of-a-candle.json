@@ -1,0 +1,51 @@
+{
+  "id": "B-007023",
+  "slug": "faraday-chemical-history-of-a-candle",
+  "category": "science",
+  "title": {
+    "orig": "The Chemical History of a Candle",
+    "en": "The Chemical History of a Candle",
+    "zh": "蜡烛的故事"
+  },
+  "author": {
+    "orig": "Michael Faraday",
+    "en": "Michael Faraday",
+    "zh": "法拉第",
+    "dates": "1791 – 1867",
+    "dates_zh": "1791 – 1867"
+  },
+  "year": 1861,
+  "year_display": {
+    "en": "1861",
+    "zh": "1861 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "London, England",
+    "zh": "英格兰伦敦"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/14474",
+      "note": {
+        "en": "The six lectures as edited by William Crookes",
+        "zh": "克鲁克斯整理的六讲本"
+      }
+    }
+  ],
+  "stacks": [
+    "S-006013"
+  ],
+  "wikidata": "Q900752",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Six Christmas lectures for young people at the Royal Institution, taken down and edited by William Crookes. Starting from a single candle, Faraday shows why the flame has its shape, where the wax goes, what water and carbon dioxide are made of, and how breathing resembles burning. Every point is made with a demonstration on the bench, and the book remains a model of explaining science from one ordinary object.",
+    "zh": "这是法拉第在皇家研究所给青少年做的六场圣诞讲座，由克鲁克斯记录整理。他从一支蜡烛讲起：火焰为什么是这个形状，蜡去了哪里，水和二氧化碳由什么组成，呼吸又为何像燃烧。每一点都配着台上的演示。从一件日常小物讲透科学，这本书至今仍是范本。"
+  },
+  "checked": "2026-12-12"
+}

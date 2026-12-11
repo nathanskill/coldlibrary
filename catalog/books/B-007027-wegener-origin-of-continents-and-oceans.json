@@ -1,0 +1,49 @@
+{
+  "id": "B-007027",
+  "slug": "wegener-origin-of-continents-and-oceans",
+  "category": "science",
+  "title": {
+    "orig": "Die Entstehung der Kontinente und Ozeane",
+    "en": "The Origin of Continents and Oceans",
+    "zh": "海陆的起源"
+  },
+  "author": {
+    "orig": "Alfred Wegener",
+    "en": "Alfred Wegener",
+    "zh": "魏格纳",
+    "dates": "1880 – 1930",
+    "dates_zh": "1880 – 1930"
+  },
+  "year": 1915,
+  "year_display": {
+    "en": "1915",
+    "zh": "1915 年"
+  },
+  "lang": "de",
+  "origin": {
+    "en": "Germany",
+    "zh": "德国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/45460",
+      "note": {
+        "en": "Second, revised German edition (1920)",
+        "zh": "德文第二版修订本（1920）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q3027316",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "A meteorologist argued that the continents were once joined and have drifted apart, drawing on the fit of their coastlines, matching rock formations and fossils on opposite sides of oceans, and traces of ancient climates. He revised the book through four editions. Most geologists rejected it, chiefly because he could not give a convincing force to move continents, and drift itself was confirmed only by the plate tectonics of the 1960s, with a different mechanism.",
+    "zh": "作者是一位气象学家。他主张各大陆曾连成一片，后来漂移分开，证据包括海岸线的吻合、大洋两岸相同的岩层和化石，以及古气候留下的痕迹。此书前后改了四版。多数地质学家不接受，主要因为他说不清是什么力量推动大陆，直到 1960 年代板块构造理论出现，大陆移动的看法才得到证实，只是机制与他设想的不同。"
+  },
+  "checked": "2026-12-12"
+}

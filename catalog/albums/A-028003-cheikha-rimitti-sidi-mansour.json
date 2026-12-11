@@ -1,0 +1,45 @@
+{
+  "id": "A-028003",
+  "slug": "cheikha-rimitti-sidi-mansour",
+  "title": {
+    "orig": "Sidi Mansour",
+    "en": "Sidi Mansour",
+    "zh": "西迪·曼苏尔"
+  },
+  "artist": {
+    "orig": "Cheikha Rimitti",
+    "en": "Cheikha Rimitti",
+    "zh": "谢哈·里米蒂",
+    "mbid": "ff349142-da16-4e3a-86c7-700c83888d18"
+  },
+  "year": 1994,
+  "released": "1994",
+  "region": "DZ",
+  "lang": "ar",
+  "genres": [
+    "world",
+    "rock"
+  ],
+  "style": {
+    "en": "raï",
+    "zh": "拉伊"
+  },
+  "label": "Absolute Records",
+  "tracks": 8,
+  "length": "65:44",
+  "mbid": "756606b3-0ff9-304c-a36c-33cf13db3720",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/756606b3-0ff9-304c-a36c-33cf13db3720",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Sidi mansour",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Rimitti had been singing raï in western Algeria since the 1940s, in plain dialect about love, drink and hard living, long before the genre reached pop charts. Past seventy, she made this record with rock players including Robert Fripp and Flea. The eight long tracks keep her voice at the centre, with the guests working around her. The pairing drew mixed responses, yet it brought the elder of raï to listeners who knew only its younger stars.",
+    "zh": "里米蒂从上世纪四十年代起就在阿尔及利亚西部唱拉伊，用街头土话唱爱情、酒和苦日子，比这种音乐上流行榜早得多。年过七十，她和罗伯特·弗里普、Flea 等摇滚乐手录了这张唱片。八首长歌都以她的演唱为中心，客串乐手围着她转。这种搭配褒贬不一，但让只认识拉伊年轻明星的听众见到了这位前辈。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-028006",
+  "slug": "le-trio-joubran-majaz",
+  "title": {
+    "orig": "مجاز",
+    "en": "Majâz",
+    "zh": "隐喻"
+  },
+  "artist": {
+    "orig": "الثلاثي جبران",
+    "en": "Le Trio Joubran",
+    "zh": "朱布兰三重奏",
+    "mbid": "a205ab49-6884-4233-bc71-7e6df54512bf"
+  },
+  "year": 2007,
+  "released": "2007-10-29",
+  "region": "PS",
+  "lang": "zxx",
+  "genres": [
+    "world",
+    "traditional"
+  ],
+  "style": {
+    "en": "oud trio",
+    "zh": "乌德琴三重奏"
+  },
+  "label": "Randana",
+  "tracks": 11,
+  "length": "50:45",
+  "mbid": "6157a525-f172-33a6-96d8-b3ecac06ddfd",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6157a525-f172-33a6-96d8-b3ecac06ddfd",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Majâz",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "The Joubran brothers from Nazareth, sons of an oud maker, are often described as the first trio built only on that instrument. On their second studio album as a trio the three ouds trade melody and accompaniment, with written ensemble pieces between three solo improvisations, one for each brother. The title is the Arabic word for metaphor. It extends the solo taqsim tradition into chamber music and helped carry Palestinian instrumental music onto European concert stages.",
+    "zh": "朱布兰三兄弟来自拿撒勒，父亲是乌德琴制琴师，他们常被称为第一个只用乌德琴的三重奏。这是三人以三重奏名义的第二张录音室专辑，三把琴轮流担任旋律和伴奏，合奏曲之间穿插三段即兴独奏，每人一段。标题是阿拉伯语的「隐喻」。它把独奏塔克西姆的传统拓展成室内乐，也让巴勒斯坦器乐更多地走上欧洲的音乐厅。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-028014",
+  "slug": "brenda-fassie-memeza",
+  "title": {
+    "orig": "Memeza",
+    "en": "Memeza",
+    "zh": "Memeza"
+  },
+  "artist": {
+    "orig": "Brenda Fassie",
+    "en": "Brenda Fassie",
+    "zh": "布伦达·法西",
+    "mbid": "91838da6-e1cc-46ff-b235-2a2b83814608"
+  },
+  "year": 1998,
+  "released": "1998",
+  "region": "ZA",
+  "lang": "xh",
+  "genres": [
+    "pop",
+    "dance"
+  ],
+  "style": {
+    "en": "kwaito-pop",
+    "zh": "克瓦伊托流行"
+  },
+  "label": "CCP Record Company",
+  "tracks": 8,
+  "length": "36:17",
+  "mbid": "6db5ba63-2e23-3012-8083-c07a33ab9a2a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6db5ba63-2e23-3012-8083-c07a33ab9a2a",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Memeza",
+    "wikipedia_zh": null
+  },
+  "start_with": "Vuli ndlela",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Fassie had been a township pop star since the 1980s, and this comeback, written with producer Sello Twala, set her voice over the slower house tempos of kwaito, the sound of young post-apartheid South Africa. Five songs and three remixes make it short. Vuli Ndlela, whose title means clear the way, became a fixture at South African weddings, and the album was the country's best seller of 1998.",
+    "zh": "法西从八十年代起就是南非城镇的流行巨星。这张复出之作与制作人塞洛·特瓦拉合写，把她的嗓音放进克瓦伊托较慢的浩室节奏里，那是种族隔离结束后南非年轻人的声音。五首歌加三首混音，篇幅不长。《Vuli Ndlela》意为「让开路」，成了南非婚礼上的常备曲目，专辑也是 1998 年南非最畅销的唱片。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "B-007022",
+  "slug": "lyell-principles-of-geology",
+  "category": "science",
+  "title": {
+    "orig": "Principles of Geology",
+    "en": "Principles of Geology",
+    "zh": "地质学原理"
+  },
+  "author": {
+    "orig": "Charles Lyell",
+    "en": "Charles Lyell",
+    "zh": "莱尔",
+    "dates": "1797 – 1875",
+    "dates_zh": "1797 – 1875"
+  },
+  "year": 1830,
+  "year_display": {
+    "en": "1830–1833",
+    "zh": "1830–1833 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "London, England",
+    "zh": "英格兰伦敦"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/33224",
+      "note": {
+        "en": "Ninth edition (1853)",
+        "zh": "第九版（1853）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q1348323",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Lyell argued that the Earth's surface was shaped by the same slow causes we can watch today, rain, rivers, volcanoes and earthquakes, working over immense spans of time, rather than by sudden catastrophes. He built the case from field observations in Italy, France and Sicily. Darwin took the first volume with him on the Beagle, and its sense of deep time underlies much of what he later wrote.",
+    "zh": "莱尔认为，地表的样子不是由突然的大灾变造成的，而是今天仍能看到的那些缓慢作用，雨水、河流、火山和地震，在极其漫长的时间里一点点塑造出来的。他的论证来自在意大利、法国和西西里的野外考察。达尔文登上小猎犬号时带着第一卷，书中那种深远的时间感，贯穿了他后来的很多著作。"
+  },
+  "checked": "2026-12-12"
+}

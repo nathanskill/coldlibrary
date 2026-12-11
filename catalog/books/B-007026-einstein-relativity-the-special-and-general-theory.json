@@ -1,0 +1,49 @@
+{
+  "id": "B-007026",
+  "slug": "einstein-relativity-the-special-and-general-theory",
+  "category": "science",
+  "title": {
+    "orig": "Über die spezielle und die allgemeine Relativitätstheorie (Gemeinverständlich)",
+    "en": "Relativity: The Special and the General Theory",
+    "zh": "狭义与广义相对论浅说"
+  },
+  "author": {
+    "orig": "Albert Einstein",
+    "en": "Albert Einstein",
+    "zh": "爱因斯坦",
+    "dates": "1879 – 1955",
+    "dates_zh": "1879 – 1955"
+  },
+  "year": 1917,
+  "year_display": {
+    "en": "1917",
+    "zh": "1917 年"
+  },
+  "lang": "de",
+  "origin": {
+    "en": "Berlin, Germany",
+    "zh": "德国柏林"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/77850",
+      "note": {
+        "en": "German text of the 1917 Vieweg edition",
+        "zh": "1917 年维韦格版德文原文"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q114571573",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Einstein's own explanation of both theories for readers with school mathematics, written while the general theory was barely a year old. Trains, embankments and lightning flashes carry the argument about simultaneity, and a chest hauled steadily upward through empty space by a rope carries the step from inertia to gravity. It asks for close attention rather than technical skill, and later editions added notes on the experimental evidence.",
+    "zh": "爱因斯坦亲自为只学过中学数学的读者讲解两套相对论，写时广义相对论发表才一年左右。关于同时性的论证靠火车、路基和闪电来展开，从惯性到引力的那一步，则靠一只在太空中被绳子匀速加力往上拉的箱子。读它不需要专业技巧，但要专心。后来的版本还补充了实验证据的说明。"
+  },
+  "checked": "2026-12-12"
+}

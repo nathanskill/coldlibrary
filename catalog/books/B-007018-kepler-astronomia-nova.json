@@ -1,0 +1,49 @@
+{
+  "id": "B-007018",
+  "slug": "kepler-astronomia-nova",
+  "category": "science",
+  "title": {
+    "orig": "Astronomia nova",
+    "en": "Astronomia Nova (New Astronomy)",
+    "zh": "新天文学"
+  },
+  "author": {
+    "orig": "Johannes Kepler",
+    "en": "Johannes Kepler",
+    "zh": "开普勒",
+    "dates": "1571 – 1630",
+    "dates_zh": "1571 – 1630"
+  },
+  "year": 1609,
+  "year_display": {
+    "en": "1609",
+    "zh": "1609 年"
+  },
+  "lang": "la",
+  "origin": {
+    "en": "Prague, Bohemia",
+    "zh": "波希米亚布拉格"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/astronomianovaai00kepl",
+      "note": {
+        "en": "Scan of the first edition (1609)",
+        "zh": "1609 年初版扫描本"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q779311",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Working from Tycho Brahe's observations of Mars, Kepler spent years trying circles and combinations of circles before accepting that the orbit is an ellipse, with the Sun at one focus and the planet sweeping equal areas in equal times. Unusually, he left his wrong turns and abandoned models in the book. As its Greek subtitle promises, it treats planetary motion as a matter of physical causes, a force from the Sun, rather than of geometry alone.",
+    "zh": "开普勒以第谷留下的火星观测为底，花了多年时间试过圆和各种圆的组合，最后才接受轨道是椭圆：太阳在一个焦点上，行星在相等时间里扫过相等的面积。少见的是，他把走过的弯路和放弃的模型都留在书里。正如书名副题所示，它把行星运动当作有物理原因的事来讲，设想有一种来自太阳的力，而不只是几何问题。"
+  },
+  "checked": "2026-12-12"
+}

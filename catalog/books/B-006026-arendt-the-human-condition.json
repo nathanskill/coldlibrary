@@ -1,0 +1,40 @@
+{
+  "id": "B-006026",
+  "slug": "arendt-the-human-condition",
+  "category": "thought",
+  "title": {
+    "orig": "The Human Condition",
+    "en": "The Human Condition",
+    "zh": "人的境况"
+  },
+  "author": {
+    "orig": "Hannah Arendt",
+    "en": "Hannah Arendt",
+    "zh": "汉娜·阿伦特",
+    "dates": "1906 – 1975",
+    "dates_zh": "1906 – 1975"
+  },
+  "year": 1958,
+  "year_display": {
+    "en": "1958",
+    "zh": "1958 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q2006866",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Arendt divides active life into labour, which sustains the body, work, which makes a durable world of things, and action, in which people appear to one another in speech and deed. Tracing the ancient line between household and polis, she argues that modern society has let labour and consumption crowd out the space for action. The book draws on Greek, Roman and Christian sources, and its distinctions are still used in political theory and the study of work.",
+    "zh": "阿伦特把积极生活分为三种：维持身体的劳动，造出持久物品世界的工作，以及人们以言行彼此显现的行动。她从古代家庭与城邦的分界讲起，认为现代社会让劳动和消费挤掉了行动的空间。书中大量取材于希腊、罗马和基督教文献，这三个区分至今仍被政治理论和劳动研究沿用。"
+  },
+  "checked": "2026-12-12"
+}

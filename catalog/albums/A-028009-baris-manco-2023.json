@@ -1,0 +1,45 @@
+{
+  "id": "A-028009",
+  "slug": "baris-manco-2023",
+  "title": {
+    "orig": "2023",
+    "en": "2023",
+    "zh": "2023"
+  },
+  "artist": {
+    "orig": "Barış Manço",
+    "en": "Barış Manço",
+    "zh": "巴里什·曼乔",
+    "mbid": "33736d61-e2a2-4070-88dd-ad2e173d174c"
+  },
+  "year": 1975,
+  "released": "1975",
+  "region": "TR",
+  "lang": "tr",
+  "genres": [
+    "rock",
+    "folk"
+  ],
+  "style": {
+    "en": "Anatolian rock",
+    "zh": "安纳托利亚摇滚"
+  },
+  "label": "Yavuz Asöcal Plakçılık",
+  "tracks": 13,
+  "length": "47:35",
+  "mbid": "6429dca2-59c4-3dc0-91a4-7a9888086655",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6429dca2-59c4-3dc0-91a4-7a9888086655",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Kayaların Oğlu",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "Named for the centenary of the Turkish Republic, then nearly fifty years away, this album finds Manço and his band Kurtalan Ekspres pushing Anatolian rock toward longer forms. Folk songs, among them Âşık Veysel's Uzun İnce Bir Yoldayım, sit beside his own pieces, and a five-part suite, the Baykoca Destanı, retells a folk epic. Uneven in places, it is the most ambitious record of his seventies work and a marker of how far the genre reached.",
+    "zh": "专辑以土耳其共和国建国一百周年命名，当时离那年还有近五十年。曼乔和库尔塔兰快车乐队在这里把安纳托利亚摇滚推向更长的结构：民歌改编（包括阿谢克·维塞尔的《我走在漫长的路上》）和自作曲并列，还有五段的《巴伊科贾史诗》，重讲一段民间叙事。有些地方不够匀称，但这是他七十年代最有野心的一张。"
+  },
+  "checked": "2026-12-12"
+}

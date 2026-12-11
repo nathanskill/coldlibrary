@@ -1,0 +1,46 @@
+{
+  "id": "A-028011",
+  "slug": "angelique-kidjo-logozo",
+  "title": {
+    "orig": "Logozo",
+    "en": "Logozo",
+    "zh": "Logozo"
+  },
+  "artist": {
+    "orig": "Angélique Kidjo",
+    "en": "Angélique Kidjo",
+    "zh": "安洁莉克·琪蒂欧",
+    "mbid": "80fe34d0-6b4f-4ccd-81c3-281ab37f0451"
+  },
+  "year": 1991,
+  "released": "1991",
+  "region": "BJ",
+  "lang": "fon",
+  "genres": [
+    "world",
+    "pop",
+    "funk"
+  ],
+  "style": {
+    "en": "Afropop",
+    "zh": "非洲流行"
+  },
+  "label": "Mango",
+  "tracks": 10,
+  "length": "40:36",
+  "mbid": "bb212e69-9e70-355a-8cb1-9a8aa3eeef4c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/bb212e69-9e70-355a-8cb1-9a8aa3eeef4c",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Batonga",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "The Beninese singer had moved to Paris in 1983, and this album, her first for Island's Mango imprint, was recorded between Miami and Paris. It sets songs in Fon and other languages of Benin over a dense production of funk, jazz horns and programmed beats. Batonga, named for a word she coined as a girl against those who said girls did not belong in school, became her signature. The record topped Billboard's world albums chart and set the template for her career.",
+    "zh": "这位贝宁歌手 1983 年移居巴黎。这是她在 Island 旗下 Mango 厂牌的首张专辑，在迈阿密和巴黎两地录成。她用丰语等贝宁语言唱，配上放克、爵士铜管和编程节拍。《Batonga》得名于她小时候为回击「女孩不该上学」而自造的一个词，成了她的代表作。专辑登上公告牌世界音乐榜首位，为她此后的路定了样。"
+  },
+  "checked": "2026-12-12"
+}

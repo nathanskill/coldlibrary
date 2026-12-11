@@ -1,0 +1,40 @@
+{
+  "id": "B-007030",
+  "slug": "hawking-a-brief-history-of-time",
+  "category": "science",
+  "title": {
+    "orig": "A Brief History of Time",
+    "en": "A Brief History of Time",
+    "zh": "时间简史"
+  },
+  "author": {
+    "orig": "Stephen Hawking",
+    "en": "Stephen Hawking",
+    "zh": "霍金",
+    "dates": "1942 – 2018",
+    "dates_zh": "1942 – 2018"
+  },
+  "year": 1988,
+  "year_display": {
+    "en": "1988",
+    "zh": "1988 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "Cambridge, England",
+    "zh": "英格兰剑桥"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q471726",
+  "score": {
+    "value": 7.6
+  },
+  "review": {
+    "en": "A Cambridge cosmologist's account, for general readers, of the expanding universe, the big bang, black holes and the search for a theory joining relativity and quantum mechanics, written with almost no equations. It includes his own work on black hole radiation and on a universe without a boundary in time. It sold in the millions and stayed on bestseller lists for years, though many readers found its later chapters hard going.",
+    "zh": "剑桥一位宇宙学家写给普通读者的书，讲宇宙膨胀、大爆炸、黑洞，以及把相对论和量子力学合在一起的理论探索，几乎不用方程。书里也介绍了他本人关于黑洞辐射和时间上无边界宇宙的工作。此书销量以百万计，在畅销榜上停留多年，不过不少读者觉得后面几章读起来吃力。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "B-006018",
+  "slug": "zhuangzi",
+  "category": "thought",
+  "title": {
+    "orig": "莊子",
+    "en": "Zhuangzi",
+    "zh": "庄子"
+  },
+  "author": {
+    "orig": "莊周",
+    "en": "Zhuang Zhou (Zhuangzi)",
+    "zh": "庄周（庄子）",
+    "dates": "c. 369 – c. 288 BCE",
+    "dates_zh": "约前 369 – 约前 288"
+  },
+  "year": -290,
+  "year_display": {
+    "en": "c. 4th–3rd century BCE",
+    "zh": "约公元前 4 至前 3 世纪"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/莊子",
+      "note": {
+        "en": "Classical Chinese text, inner, outer and miscellaneous chapters",
+        "zh": "文言原文，内篇、外篇、杂篇"
+      }
+    }
+  ],
+  "stacks": [
+    "S-002002",
+    "S-002003",
+    "S-002004"
+  ],
+  "wikidata": "Q1074987",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Thirty-three chapters, of which the seven inner chapters are usually credited to Zhuang Zhou himself and the rest to followers. Through fables of a giant bird, a butterfly dream and a cook who never dulls his knife, it questions fixed distinctions between right and wrong, self and thing, life and death. Its prose is among the freest in classical Chinese, and it shaped Chan Buddhism, landscape painting and the poets' sense of retreat.",
+    "zh": "全书三十三篇，内七篇一般认为出自庄周本人，外篇、杂篇多为后学所作。大鹏、梦蝶、庖丁解牛这些寓言，把是非、物我、生死之间的界限一一松开。文字之自由，在先秦散文里少见。禅宗、山水画和历代诗人的隐逸情怀，都从这里汲取了不少东西。"
+  },
+  "checked": "2026-12-12"
+}

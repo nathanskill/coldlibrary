@@ -1,0 +1,46 @@
+{
+  "id": "A-028012",
+  "slug": "bassekou-kouyate-and-ngoni-ba-segu-blue",
+  "title": {
+    "orig": "Segu Blue",
+    "en": "Segu Blue",
+    "zh": "塞古蓝调"
+  },
+  "artist": {
+    "orig": "Bassekou Kouyate & Ngoni ba",
+    "en": "Bassekou Kouyaté & Ngoni ba",
+    "zh": "巴塞库·库亚特与恩戈尼巴乐队",
+    "mbid": "101d5966-9854-4257-8aed-8da4ac1070cd"
+  },
+  "year": 2006,
+  "released": "2006",
+  "region": "ML",
+  "lang": "bm",
+  "genres": [
+    "world",
+    "blues",
+    "traditional"
+  ],
+  "style": {
+    "en": "Malian ngoni music",
+    "zh": "马里恩戈尼音乐"
+  },
+  "label": "Out Here Records",
+  "tracks": 14,
+  "length": "62:46",
+  "mbid": "1b4c2852-0107-389c-8938-b46c66ea5568",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1b4c2852-0107-389c-8938-b46c66ea5568",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Segu Blue (Poyi)",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Kouyaté built his band around the ngoni, the small lute of the Mande griots, giving it the lead role usually taken by kora or balafon and using several ngonis of different sizes. His wife Amy Sacko is among the singers. Produced by Lucy Durán, the debut closes with a lament for Ali Farka Touré, who had died that year, before the title track. It made the ngoni a front-line instrument and opened a long international career for the group.",
+    "zh": "库亚特以曼丁格格里奥的小鲁特琴恩戈尼为核心组建乐队，让它承担通常由科拉琴或巴拉风担任的领奏，还用上大小不一的几把恩戈尼。他的妻子艾米·萨科也在演唱者之列。这张首作由露西·杜兰制作，收有一首悼念当年去世的阿里·法尔卡·图雷的曲子。它让恩戈尼走到了台前，也开启了乐队长久的国际巡演生涯。"
+  },
+  "checked": "2026-12-12"
+}

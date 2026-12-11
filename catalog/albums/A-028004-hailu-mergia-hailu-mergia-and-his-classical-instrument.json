@@ -1,0 +1,45 @@
+{
+  "id": "A-028004",
+  "slug": "hailu-mergia-hailu-mergia-and-his-classical-instrument",
+  "title": {
+    "orig": "Hailu Mergia & His Classical Instrument: Shemonmuanaye",
+    "en": "Hailu Mergia & His Classical Instrument: Shemonmuanaye",
+    "zh": "海卢·梅尔吉亚与他的古典乐器"
+  },
+  "artist": {
+    "orig": "Hailu Mergia",
+    "en": "Hailu Mergia",
+    "zh": "海卢·梅尔吉亚",
+    "mbid": "0b40d946-2362-4445-90f6-a3a5f333bd30"
+  },
+  "year": 1985,
+  "released": "1985",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "world",
+    "jazz"
+  ],
+  "style": {
+    "en": "Ethiopian instrumental",
+    "zh": "埃塞俄比亚器乐"
+  },
+  "label": "Kaifa Records",
+  "tracks": 11,
+  "length": "59:19",
+  "mbid": "fa3aba8d-cf8e-4030-8fc3-1e992d63d93e",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/fa3aba8d-cf8e-4030-8fc3-1e992d63d93e",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Hailu_Mergia_%26_His_Classical_Instrument",
+    "wikipedia_zh": null
+  },
+  "start_with": "Shemonmuanaye",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "After the Walias Band broke up, the Ethiopian keyboardist settled in Washington and recorded this cassette largely alone, playing accordion, Rhodes piano and synthesiser over a drum machine. The accordion had faded from Ethiopian music, and he set out to restore it with modern tools. Released in Ethiopia by Kaifa, it found an audience there, then waited until a 2013 reissue by Awesome Tapes from Africa made it known abroad and restarted his career.",
+    "zh": "瓦利亚斯乐队解散后，这位埃塞俄比亚键盘手定居华盛顿，几乎独自录下这盘磁带：手风琴、罗兹电钢琴、合成器加鼓机。手风琴在埃塞俄比亚早已退场，他想借新设备把它找回来。磁带在埃塞俄比亚出版后颇受欢迎；2013 年 Awesome Tapes from Africa 再版，它才在海外为人所知，他的演出生涯也随之重启。"
+  },
+  "checked": "2026-12-12"
+}

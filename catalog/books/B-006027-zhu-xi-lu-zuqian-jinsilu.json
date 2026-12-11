@@ -1,0 +1,49 @@
+{
+  "id": "B-006027",
+  "slug": "zhu-xi-lu-zuqian-jinsilu",
+  "category": "thought",
+  "title": {
+    "orig": "近思錄",
+    "en": "Reflections on Things at Hand",
+    "zh": "近思录"
+  },
+  "author": {
+    "orig": "朱熹、呂祖謙（編）",
+    "en": "Zhu Xi and Lü Zuqian (compilers)",
+    "zh": "朱熹、吕祖谦（编）",
+    "dates": "1130 – 1200; 1137 – 1181",
+    "dates_zh": "1130 – 1200；1137 – 1181"
+  },
+  "year": 1175,
+  "year_display": {
+    "en": "1175",
+    "zh": "1175 年"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China (Southern Song)",
+    "zh": "中国（南宋）"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/近思錄",
+      "note": {
+        "en": "Classical Chinese text, all fourteen chapters",
+        "zh": "文言原文，十四卷俱全"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q5367777",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "In the summer of 1175 Zhu Xi and his friend Lü Zuqian chose more than six hundred passages from Zhou Dunyi, Cheng Hao, Cheng Yi and Zhang Zai and arranged them in fourteen chapters, from the nature of the Way through learning, self-cultivation, family and government to the bearing of sages. It was meant as a way in for beginners. It became the standard primer of Neo-Confucianism in China, Korea and Japan, and many commentaries were written on it.",
+    "zh": "1175 年夏，朱熹与吕祖谦从周敦颐、程颢、程颐、张载的著作中选出六百多条，分十四卷编排，从道体、为学、存养，到齐家、治国，最后是圣贤气象。本意是给初学者一个入门的路径。后来它成了理学最通行的入门书，在中国、朝鲜和日本都有大量注本。"
+  },
+  "checked": "2026-12-12"
+}

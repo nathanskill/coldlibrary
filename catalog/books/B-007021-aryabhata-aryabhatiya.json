@@ -1,0 +1,49 @@
+{
+  "id": "B-007021",
+  "slug": "aryabhata-aryabhatiya",
+  "category": "science",
+  "title": {
+    "orig": "आर्यभटीय",
+    "en": "Aryabhatiya",
+    "zh": "阿耶波多历算书"
+  },
+  "author": {
+    "orig": "आर्यभट",
+    "en": "Aryabhata",
+    "zh": "阿耶波多",
+    "dates": "476 – c. 550",
+    "dates_zh": "476 – 约 550"
+  },
+  "year": 499,
+  "year_display": {
+    "en": "c. 499",
+    "zh": "约 499 年"
+  },
+  "lang": "sa",
+  "origin": {
+    "en": "Kusumapura (Pataliputra), India",
+    "zh": "印度华氏城"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/aryabhatiyawithc00arya",
+      "note": {
+        "en": "Sanskrit text with Paramesvara's commentary, edited by Hendrik Kern (Leiden, 1874)",
+        "zh": "梵文原文附波罗弥室伐罗注，克恩校订（莱顿，1874）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q3518429",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "A treatise of about 120 compressed Sanskrit verses on arithmetic, algebra, trigonometry and astronomy, composed when its author says he was twenty-three. It gives a table of sine differences, a value of pi of 3.1416, rules for series and indeterminate equations, and the view that the Earth turns on its axis while the stars stay fixed. Its brevity meant it lived through commentaries, which carried its methods across India for a thousand years.",
+    "zh": "全书约一百二十节梵文诗句，极为凝练，讲算术、代数、三角和天文，作者自述写成时二十三岁。书里有正弦差表、3.1416 的圆周率、级数与不定方程的算法，还主张是地球自转，而不是星空在转。因为写得太简，它主要靠历代注释流传，这些方法由此在印度用了上千年。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "B-007017",
+  "slug": "harvey-on-the-motion-of-the-heart-and-blood",
+  "category": "science",
+  "title": {
+    "orig": "Exercitatio anatomica de motu cordis et sanguinis in animalibus",
+    "en": "On the Motion of the Heart and Blood in Animals",
+    "zh": "心血运动论"
+  },
+  "author": {
+    "orig": "William Harvey",
+    "en": "William Harvey",
+    "zh": "哈维",
+    "dates": "1578 – 1657",
+    "dates_zh": "1578 – 1657"
+  },
+  "year": 1628,
+  "year_display": {
+    "en": "1628",
+    "zh": "1628 年"
+  },
+  "lang": "la",
+  "origin": {
+    "en": "Frankfurt (written in England)",
+    "zh": "法兰克福（成书于英格兰）"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/67065",
+      "note": {
+        "en": "Robert Willis's translation (Everyman edition, 1906)",
+        "zh": "威利斯英译本（人人文库版，1906）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q5232968",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "A short Latin book in which an English physician argued that the heart is a pump and that the blood goes round the body in a circuit. Harvey reasoned from vivisection, from the valves in the veins, from tying off the arm, and from a simple sum: the heart sends out far more blood in an hour than food could ever replace. That piece of arithmetic is what made the argument hard to answer.",
+    "zh": "一位英国医生用拉丁文写的薄薄一册，主张心脏是一台泵，血液在全身循环往复。哈维的依据来自活体解剖、静脉里的瓣膜、扎紧手臂的实验，还有一笔简单的账：心脏一小时送出的血，远多于饮食所能补充。正是这笔账，让旧说很难再辩下去。"
+  },
+  "checked": "2026-12-12"
+}

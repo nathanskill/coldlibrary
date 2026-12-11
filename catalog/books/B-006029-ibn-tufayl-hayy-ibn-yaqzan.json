@@ -1,0 +1,57 @@
+{
+  "id": "B-006029",
+  "slug": "ibn-tufayl-hayy-ibn-yaqzan",
+  "category": "thought",
+  "title": {
+    "orig": "حي بن يقظان",
+    "en": "Hayy ibn Yaqzan",
+    "zh": "哈伊·本·叶克赞"
+  },
+  "author": {
+    "orig": "ابن طفيل",
+    "en": "Ibn Tufayl",
+    "zh": "伊本·图斐利",
+    "dates": "c. 1110 – 1185",
+    "dates_zh": "约 1110 – 1185"
+  },
+  "year": 1170,
+  "year_display": {
+    "en": "12th century",
+    "zh": "12 世纪"
+  },
+  "lang": "ar",
+  "origin": {
+    "en": "Al-Andalus and Morocco (Almohad Caliphate)",
+    "zh": "安达卢斯与摩洛哥（穆瓦希德王朝）"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/16831",
+      "note": {
+        "en": "Simon Ockley's English translation (1708)",
+        "zh": "奥克利英译本（1708）"
+      }
+    },
+    {
+      "name": "Wikisource",
+      "url": "https://ar.wikisource.org/wiki/حي_بن_يقظان",
+      "note": {
+        "en": "Arabic text",
+        "zh": "阿拉伯文原文"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q3296813",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "A philosophical tale of a boy raised by a gazelle on an uninhabited island. By observation and reasoning alone Hayy works out anatomy, physics, the existence of a creator and at last a mystical union, then meets a man from a religious society and finds that their truths agree but most people cannot bear the plain version. Translated into Latin and English in the seventeenth and eighteenth centuries, it was widely read in Europe.",
+    "zh": "一部哲理小说：孤儿哈伊在荒岛上由羚羊养大，单凭观察和推理，弄明白了解剖、自然、造物主的存在，最后进入神秘的合一。后来他遇到一位来自宗教社会的人，发现两人所知的真理一致，只是大多数人受不了不加修饰的说法。17、18 世纪它被译成拉丁文和英文，在欧洲流传甚广。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-028002",
+  "slug": "rachid-taha-diwan",
+  "title": {
+    "orig": "Diwân",
+    "en": "Diwân",
+    "zh": "诗集"
+  },
+  "artist": {
+    "orig": "Rachid Taha",
+    "en": "Rachid Taha",
+    "zh": "拉希德·塔哈",
+    "mbid": "04dd1f61-c21b-4d6a-b110-55b3c1309fa0"
+  },
+  "year": 1998,
+  "released": "1998-05-26",
+  "region": "FR",
+  "lang": "ar",
+  "genres": [
+    "world",
+    "rock"
+  ],
+  "style": {
+    "en": "raï and chaabi covers",
+    "zh": "翻唱拉伊与沙比"
+  },
+  "label": "Barclay",
+  "tracks": 11,
+  "length": "69:16",
+  "mbid": "8d055564-307d-39e6-909b-15906b652848",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8d055564-307d-39e6-909b-15906b652848",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Diw%C3%A2n",
+    "wikipedia_zh": null
+  },
+  "start_with": "Ya Rayah",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "After years of mixing punk and electronics with Algerian music, Taha turned here to songs he had grown up with: raï, chaabi and Arabic standards, most famously Dahmane El Harrachi's emigrant song Ya Rayah. Steve Hillage produced, setting oud, banjo, strings and percussion beside guitars and programming. Sung mostly in Arabic with some French, it became his widest success and a bridge between North African migrants in France and the older repertoire.",
+    "zh": "塔哈此前一直把朋克、电子和阿尔及利亚音乐混在一起，这张却回头唱从小听到大的拉伊、沙比和阿拉伯老歌，最出名的是哈拉希写离乡人的《Ya Rayah》。制作人史蒂夫·希拉奇让乌德琴、班卓、弦乐、打击乐和吉他、编程并置。专辑以阿拉伯语为主，是他传得最广的一张，也让在法国的北非移民重新接上了老曲目。"
+  },
+  "checked": "2026-12-12"
+}

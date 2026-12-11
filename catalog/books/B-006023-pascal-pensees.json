@@ -1,0 +1,51 @@
+{
+  "id": "B-006023",
+  "slug": "pascal-pensees",
+  "category": "thought",
+  "title": {
+    "orig": "Pensées",
+    "en": "Pensées",
+    "zh": "思想录"
+  },
+  "author": {
+    "orig": "Blaise Pascal",
+    "en": "Blaise Pascal",
+    "zh": "布莱兹·帕斯卡",
+    "dates": "1623 – 1662",
+    "dates_zh": "1623 – 1662"
+  },
+  "year": 1670,
+  "year_display": {
+    "en": "written c. 1656–1662; published 1670",
+    "zh": "约 1656–1662 年写；1670 年出版"
+  },
+  "lang": "fr",
+  "origin": {
+    "en": "France",
+    "zh": "法国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts",
+      "note": {
+        "en": "W. F. Trotter's English translation, Harvard Classics edition (1910), all fourteen sections",
+        "zh": "特罗特英译本，哈佛经典版（1910），十四部分俱全"
+      }
+    }
+  ],
+  "stacks": [
+    "S-005203"
+  ],
+  "wikidata": "Q17360856",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Notes for a defence of Christianity that Pascal did not live to write, found after his death as hundreds of fragments and arranged differently by every editor since. They include the wager, the thinking reed, the two infinities, and the remark that human unhappiness comes from one thing, being unable to sit quietly in a room. The mathematician's precision and the believer's unrest sit side by side, which is why sceptics read it as closely as the devout.",
+    "zh": "帕斯卡本想写一部为基督教辩护的书，没写成就去世了，留下数百则札记，后来每位编者排的顺序都不一样。赌注说、会思想的芦苇、两种无限，还有「人的不幸都源于一件事：不能安静地待在房间里」，都在其中。数学家的精确和信徒的不安并存，所以怀疑者读它，和虔信者一样认真。"
+  },
+  "checked": "2026-12-12"
+}

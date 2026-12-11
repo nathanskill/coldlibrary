@@ -1,0 +1,45 @@
+{
+  "id": "A-028008",
+  "slug": "sezen-aksu-isik-dogudan-yukselir",
+  "title": {
+    "orig": "Işık Doğudan Yükselir",
+    "en": "Işık Doğudan Yükselir (Ex Oriente Lux)",
+    "zh": "光从东方升起"
+  },
+  "artist": {
+    "orig": "Sezen Aksu",
+    "en": "Sezen Aksu",
+    "zh": "塞赞·阿克苏",
+    "mbid": "635e2a34-a566-47c4-b61d-fa5d203856aa"
+  },
+  "year": 1995,
+  "released": "1995-06-28",
+  "region": "TR",
+  "lang": "tr",
+  "genres": [
+    "pop",
+    "folk"
+  ],
+  "style": {
+    "en": "Turkish pop with Anatolian folk",
+    "zh": "融合安纳托利亚民歌的土耳其流行"
+  },
+  "label": "Tempa Foneks",
+  "tracks": 12,
+  "length": "52:02",
+  "mbid": "0c317a5b-1731-3e30-bff8-602c41ea9899",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/0c317a5b-1731-3e30-bff8-602c41ea9899",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/I%C5%9F%C4%B1k_Do%C4%9Fudan_Y%C3%BCkselir",
+    "wikipedia_zh": null
+  },
+  "start_with": "Son Sardunyalar",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "The leading songwriter of Turkish pop turned here to the regional music of Anatolia, working with composers including Onno Tunç, Fahir Atakoğlu and Arto Tunçboyacıyan. The twelve tracks take in a Mevlânâ text, a song by the minstrel Âşık Dâimî and the folk tune Bingöl, sung with Armenian lyrics, beside new pieces. Its range across languages and regions drew a large audience, and it stands as the turning point of her middle career.",
+    "zh": "土耳其流行乐最重要的词曲作者在这张专辑里转向安纳托利亚各地的民间音乐，合作者有翁诺·通奇、法希尔·阿塔科鲁、阿尔托·通奇博亚吉扬等人。十二首里有鲁米的诗、游吟诗人阿谢克·达伊米的歌、用亚美尼亚语歌词唱的民谣《宾格尔》，也有新写的作品。它横跨多种语言和地域，在土耳其卖得极好，是她创作中期的转折点。"
+  },
+  "checked": "2026-12-12"
+}

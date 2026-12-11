@@ -1,0 +1,49 @@
+{
+  "id": "B-006024",
+  "slug": "kierkegaard-fear-and-trembling",
+  "category": "thought",
+  "title": {
+    "orig": "Frygt og Bæven",
+    "en": "Fear and Trembling",
+    "zh": "恐惧与战栗"
+  },
+  "author": {
+    "orig": "Søren Kierkegaard",
+    "en": "Søren Kierkegaard",
+    "zh": "索伦·克尔凯郭尔",
+    "dates": "1813 – 1855",
+    "dates_zh": "1813 – 1855"
+  },
+  "year": 1843,
+  "year_display": {
+    "en": "1843",
+    "zh": "1843 年"
+  },
+  "lang": "da",
+  "origin": {
+    "en": "Denmark",
+    "zh": "丹麦"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/samledevaerkerud03kieruoft",
+      "note": {
+        "en": "Danish original in vol. 3 of the second edition of the Samlede Værker (Copenhagen, 1921), a scan of the whole volume; Fear and Trembling begins on p. 63",
+        "zh": "丹麦文原文，《全集》第二版第三卷（哥本哈根，1921）整卷扫描，《恐惧与战栗》从第 63 页起"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q1193229",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Published under the pseudonym Johannes de silentio, it returns again and again to Abraham's journey to sacrifice Isaac. If ethics is universal, Abraham is a murderer; if he is the father of faith, there must be a teleological suspension of the ethical. The narrator admits he cannot make that movement himself. The short book set problems of faith, the single individual and silence that existentialists and theologians took up in the twentieth century.",
+    "zh": "此书以「沉默的约翰尼斯」为笔名出版，反复回到亚伯拉罕带以撒上山献祭的故事。如果伦理是普遍的，亚伯拉罕就是凶手；如果他是信仰之父，就得有对伦理的目的论悬置。叙述者承认自己做不到那一跃。书不长，提出的信仰、单个人和沉默的问题，到二十世纪被存在主义者和神学家接了过去。"
+  },
+  "checked": "2026-12-12"
+}

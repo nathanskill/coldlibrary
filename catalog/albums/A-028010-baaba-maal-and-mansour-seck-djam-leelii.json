@@ -1,0 +1,45 @@
+{
+  "id": "A-028010",
+  "slug": "baaba-maal-and-mansour-seck-djam-leelii",
+  "title": {
+    "orig": "Djam Leelii",
+    "en": "Djam Leelii",
+    "zh": "Djam Leelii"
+  },
+  "artist": {
+    "orig": "Baaba Maal & Mansour Seck",
+    "en": "Baaba Maal & Mansour Seck",
+    "zh": "巴巴·马尔与曼苏尔·塞克",
+    "mbid": "cec7447d-a39c-41c5-ba74-5d7057e5c731"
+  },
+  "year": 1989,
+  "released": "1989",
+  "region": "SN",
+  "lang": "ff",
+  "genres": [
+    "world",
+    "folk"
+  ],
+  "style": {
+    "en": "acoustic Pulaar song",
+    "zh": "普拉尔语原声歌谣"
+  },
+  "label": "Rogue Records",
+  "tracks": 9,
+  "length": "53:20",
+  "mbid": "4c5e106d-a6bd-30d1-a946-879b267287e8",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/4c5e106d-a6bd-30d1-a946-879b267287e8",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Djam_Leelii",
+    "wikipedia_zh": null
+  },
+  "start_with": "Lam Tooro",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Recorded in 1984 and issued in Britain five years later, this is a largely acoustic record: Maal and Seck sing and play acoustic guitars, joined by kora, balafon, electric guitar and percussion. The songs are in Pulaar and come from the Fouta Tooro region along the Senegal River where both men grew up. Folk Roots named it the best album of 1989, and it remains among the most admired acoustic recordings from West Africa.",
+    "zh": "这张唱片 1984 年录成，五年后才在英国出版。编制以原声为主：马尔和塞克演唱并弹木吉他，另有科拉琴、巴拉风、电吉他和打击乐。歌用普拉尔语唱，取自两人长大的塞内加尔河沿岸富塔托罗地区。《Folk Roots》评它为 1989 年最佳专辑，至今仍是西非原声录音中备受推崇的一张。"
+  },
+  "checked": "2026-12-12"
+}

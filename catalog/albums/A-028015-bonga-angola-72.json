@@ -1,0 +1,45 @@
+{
+  "id": "A-028015",
+  "slug": "bonga-angola-72",
+  "title": {
+    "orig": "Angola 72",
+    "en": "Angola 72",
+    "zh": "安哥拉 72"
+  },
+  "artist": {
+    "orig": "Bonga",
+    "en": "Bonga",
+    "zh": "邦加",
+    "mbid": "15b1dbc3-f113-44d5-88b0-7a258ae57dca"
+  },
+  "year": 1972,
+  "released": "1972",
+  "region": "AO",
+  "lang": "kmb",
+  "genres": [
+    "world",
+    "folk"
+  ],
+  "style": {
+    "en": "semba",
+    "zh": "森巴"
+  },
+  "label": "Morabeza Records",
+  "tracks": 10,
+  "length": "42:25",
+  "mbid": "ffcf3732-a97e-37cc-b5ff-e7a82c814806",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/ffcf3732-a97e-37cc-b5ff-e7a82c814806",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Mona Ki Ngi Xiça",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Bonga, a former Portuguese national record holder in the 400 metres, recorded this debut in Rotterdam, where he had gone into exile after the Portuguese political police linked him to the cause of Angolan independence. With guitar, dikanza scraper and percussion behind his voice, he sang semba mostly in Kimbundu, and Mona Ki Ngi Xiça became its best-known song. Spare and direct, it is a founding record of modern Angolan music.",
+    "zh": "邦加曾保持葡萄牙 400 米纪录，后因葡萄牙政治警察查出他与安哥拉独立运动有关，流亡鹿特丹，在那里录下这张首作。吉他、迪坎扎刮器和打击乐伴着他的演唱，唱的是森巴，大多用金本杜语，《Mona Ki Ngi Xiça》是其中流传最广的一首。它朴素直接，是现代安哥拉音乐的奠基之作。"
+  },
+  "checked": "2026-12-12"
+}

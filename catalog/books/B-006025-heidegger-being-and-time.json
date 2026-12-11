@@ -1,0 +1,40 @@
+{
+  "id": "B-006025",
+  "slug": "heidegger-being-and-time",
+  "category": "thought",
+  "title": {
+    "orig": "Sein und Zeit",
+    "en": "Being and Time",
+    "zh": "存在与时间"
+  },
+  "author": {
+    "orig": "Martin Heidegger",
+    "en": "Martin Heidegger",
+    "zh": "马丁·海德格尔",
+    "dates": "1889 – 1976",
+    "dates_zh": "1889 – 1976"
+  },
+  "year": 1927,
+  "year_display": {
+    "en": "1927",
+    "zh": "1927 年"
+  },
+  "lang": "de",
+  "origin": {
+    "en": "Germany",
+    "zh": "德国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q404567",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Heidegger asks what it means for anything to be, and approaches the question through the one being for whom it is an issue, which he calls Dasein. He describes everyday life as being-in-the-world among tools and other people, then turns to anxiety, being-toward-death and time as the horizon of understanding. The book was left unfinished at its first half. Its vocabulary passed into existentialism, hermeneutics and deconstruction, and its difficulty is legendary.",
+    "zh": "海德格尔追问「存在」是什么意思，入手处是唯一会关心这个问题的存在者，他称之为「此在」。他先描写日常的「在世界之中存在」：与用具、与他人打交道；再转向畏、向死而在，以及作为理解视野的时间。原计划的后半部始终没有写出。书中的术语进入了存在主义、诠释学和解构，它的难读也出了名。"
+  },
+  "checked": "2026-12-12"
+}

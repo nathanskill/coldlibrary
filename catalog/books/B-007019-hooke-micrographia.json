@@ -1,0 +1,51 @@
+{
+  "id": "B-007019",
+  "slug": "hooke-micrographia",
+  "category": "science",
+  "title": {
+    "orig": "Micrographia",
+    "en": "Micrographia",
+    "zh": "显微图谱"
+  },
+  "author": {
+    "orig": "Robert Hooke",
+    "en": "Robert Hooke",
+    "zh": "胡克",
+    "dates": "1635 – 1703",
+    "dates_zh": "1635 – 1703"
+  },
+  "year": 1665,
+  "year_display": {
+    "en": "1665",
+    "zh": "1665 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "London, England",
+    "zh": "英格兰伦敦"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/15491",
+      "note": {
+        "en": "Hooke's English text",
+        "zh": "胡克英文原文"
+      }
+    }
+  ],
+  "stacks": [
+    "S-006008"
+  ],
+  "wikidata": "Q2469465",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "The Royal Society's curator of experiments put a needle point, a razor edge, cork, mould, a fly's eye and a flea under his microscope and engraved what he saw on large folding plates. Looking at thin slices of cork, he called the small boxes he found cells, a use of the word that biology later kept. The pictures carried the book to readers who never touched a lens, Samuel Pepys among them.",
+    "zh": "胡克是皇家学会的实验主管。他把针尖、剃刀刃、软木、霉菌、苍蝇的复眼和跳蚤放到显微镜下，再把所见刻成大幅折页插图。看软木薄片时，他把那些小格子叫作 cell，这个词由此有了今天“细胞”的意思。凭着这些图，书传到了从没摸过镜片的读者手里，佩皮斯就是其中一个。"
+  },
+  "checked": "2026-12-12"
+}

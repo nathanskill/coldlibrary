@@ -1,0 +1,49 @@
+{
+  "id": "B-006019",
+  "slug": "boethius-consolation-of-philosophy",
+  "category": "thought",
+  "title": {
+    "orig": "De consolatione philosophiae",
+    "en": "The Consolation of Philosophy",
+    "zh": "哲学的慰藉"
+  },
+  "author": {
+    "orig": "Anicius Manlius Severinus Boethius",
+    "en": "Boethius",
+    "zh": "波爱修斯",
+    "dates": "c. 480 – 524",
+    "dates_zh": "约 480 – 524"
+  },
+  "year": 524,
+  "year_display": {
+    "en": "c. 524",
+    "zh": "约 524 年"
+  },
+  "lang": "la",
+  "origin": {
+    "en": "Pavia, Ostrogothic Italy",
+    "zh": "帕维亚（东哥特意大利）"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/14328",
+      "note": {
+        "en": "H. R. James's English translation (1897)",
+        "zh": "詹姆斯英译本（1897）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q861927",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Written in prison while Boethius awaited execution on a charge of treason, it stages a dialogue with Lady Philosophy, alternating prose with verse. She argues that fortune's gifts were never his, that true happiness lies in the highest good, and that divine foreknowledge leaves human choice free. Alfred the Great, Chaucer and Elizabeth I each translated it, and it was one of the most copied books of the Latin Middle Ages.",
+    "zh": "波爱修斯以叛国罪下狱、等候处决时写成此书。全书散文与诗歌交替，写他与「哲学女神」的对话：命运给的东西本不属于他，真正的幸福在至善之中，神的预知也不取消人的自由选择。阿尔弗雷德大王、乔叟和伊丽莎白一世都译过它，中世纪拉丁世界抄写它的次数少有书能比。"
+  },
+  "checked": "2026-12-12"
+}

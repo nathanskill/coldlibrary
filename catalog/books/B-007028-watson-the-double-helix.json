@@ -1,0 +1,40 @@
+{
+  "id": "B-007028",
+  "slug": "watson-the-double-helix",
+  "category": "science",
+  "title": {
+    "orig": "The Double Helix",
+    "en": "The Double Helix",
+    "zh": "双螺旋"
+  },
+  "author": {
+    "orig": "James D. Watson",
+    "en": "James D. Watson",
+    "zh": "沃森",
+    "dates": "1928 – 2025",
+    "dates_zh": "1928 – 2025"
+  },
+  "year": 1968,
+  "year_display": {
+    "en": "1968",
+    "zh": "1968 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q1211984",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "A personal memoir of the race, between 1951 and 1953, to find the structure of DNA, told from the point of view of one of the two young men who proposed the double helix. It shows how much of science runs on rivalry, gossip and guesswork as well as on data. Several of those involved objected to it, and its portrait of Rosalind Franklin, whose X-ray work was essential to the discovery, has drawn particular criticism, so it is best read alongside other accounts.",
+    "zh": "这是一部个人回忆录，讲 1951 到 1953 年间测定 DNA 结构的竞赛，叙述者是提出双螺旋的两位年轻人之一。书里能看到科学除了数据，也靠竞争、闲话和猜测推进。几位当事人对它提出异议，书中对富兰克林的描写尤其引起争议，而她的 X 射线衍射工作是这项发现不可缺少的。最好和其他人的记述对照着读。"
+  },
+  "checked": "2026-12-12"
+}

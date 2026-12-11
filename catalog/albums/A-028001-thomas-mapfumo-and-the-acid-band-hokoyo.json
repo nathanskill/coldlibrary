@@ -1,0 +1,44 @@
+{
+  "id": "A-028001",
+  "slug": "thomas-mapfumo-and-the-acid-band-hokoyo",
+  "title": {
+    "orig": "Hokoyo!",
+    "en": "Hokoyo!",
+    "zh": "小心"
+  },
+  "artist": {
+    "orig": "Thomas Mapfumo & The Acid Band",
+    "en": "Thomas Mapfumo & The Acid Band",
+    "zh": "托马斯·马普福莫与酸性乐队",
+    "mbid": "c17caac7-7667-4c8c-b54e-0aac360b37b6"
+  },
+  "year": 1978,
+  "released": "1978",
+  "region": "ZW",
+  "lang": "sn",
+  "genres": [
+    "world",
+    "rock"
+  ],
+  "style": {
+    "en": "chimurenga",
+    "zh": "奇穆伦加音乐"
+  },
+  "label": "Chimurenga Music",
+  "tracks": 10,
+  "mbid": "afd6e088-62bd-4508-92c2-ccd4d028b2e1",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/afd6e088-62bd-4508-92c2-ccd4d028b2e1",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Hokoyo!",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Recorded in Rhodesia during the liberation war, this album sets Shona songs over electric guitars that carry patterns taken from the mbira, the thumb piano of Shona ceremony. Mapfumo called the style chimurenga, the Shona word for struggle, and its Shona lyrics carried veiled comment on the war. The Rhodesian government later detained him without charge. The record fixed a sound that Zimbabwean bands built on for decades.",
+    "zh": "这张唱片录于独立战争时期的罗得西亚。马普福莫把绍纳人仪式上姆比拉拇指琴的音型搬到电吉他上，用绍纳语唱，歌词里暗含对战事的评说。他把这种风格叫作奇穆伦加，绍纳语里就是「斗争」。罗得西亚政府后来未经起诉将他拘押。它定下的声音，津巴布韦乐队沿用了几十年。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-007029",
+  "slug": "kuhn-structure-of-scientific-revolutions",
+  "category": "science",
+  "title": {
+    "orig": "The Structure of Scientific Revolutions",
+    "en": "The Structure of Scientific Revolutions",
+    "zh": "科学革命的结构"
+  },
+  "author": {
+    "orig": "Thomas S. Kuhn",
+    "en": "Thomas S. Kuhn",
+    "zh": "库恩",
+    "dates": "1922 – 1996",
+    "dates_zh": "1922 – 1996"
+  },
+  "year": 1962,
+  "year_display": {
+    "en": "1962",
+    "zh": "1962 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q951060",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "A physicist turned historian argued that science does not advance by steady accumulation. Most of the time researchers do normal science within a shared paradigm; anomalies build up until a crisis, and a new paradigm replaces the old in a change that cannot be settled by logic and data alone. The book made paradigm a common word, drew sharp objections from philosophers, and changed how the history of science is written.",
+    "zh": "作者原是物理学家，后来转治科学史。他认为科学并不是稳步累积前进的。大多数时候，研究者在共同的范式里做常规科学；反常现象积累到一定程度引发危机，新范式取代旧范式，而这种转换不能单靠逻辑和数据来裁决。此书让“范式”成了常用词，也招来哲学家的尖锐反驳，并改变了科学史的写法。"
+  },
+  "checked": "2026-12-12"
+}

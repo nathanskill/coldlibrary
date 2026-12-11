@@ -1,0 +1,49 @@
+{
+  "id": "B-006028",
+  "slug": "kautilya-arthashastra",
+  "category": "thought",
+  "title": {
+    "orig": "अर्थशास्त्र",
+    "en": "Arthashastra",
+    "zh": "政事论"
+  },
+  "author": {
+    "orig": "कौटिल्य",
+    "en": "Kautilya (traditionally attributed)",
+    "zh": "考底利耶（相传）",
+    "dates": "4th century BCE (traditional)",
+    "dates_zh": "公元前 4 世纪（传统说法）"
+  },
+  "year": -300,
+  "year_display": {
+    "en": "attributed to the 4th century BCE; the surviving text was probably compiled later",
+    "zh": "相传成于公元前 4 世纪，今本可能编定较晚"
+  },
+  "lang": "sa",
+  "origin": {
+    "en": "India",
+    "zh": "印度"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/Arthashastra",
+      "note": {
+        "en": "R. Shamasastry's English translation (1915)",
+        "zh": "沙玛沙斯特里英译本（1915）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q323133",
+  "score": {
+    "value": 8.1
+  },
+  "review": {
+    "en": "A manual of statecraft in fifteen books, covering the training of a king, the duties of superintendents, law, taxation, espionage, diplomacy and war. It treats the state as an enterprise to be run with method, and its theory of the circle of states, in which a neighbour is a natural rival and the neighbour's neighbour an ally, is often cited. Lost for centuries, a manuscript surfaced in 1905, and it is now a main source for early Indian administration.",
+    "zh": "一部讲治国的手册，十五卷，从君主的教养、各部官员的职责，讲到法律、赋税、间谍、外交和战争。它把国家当作一项要讲方法的经营，其中「国家圈」理论，即邻国是天然对手、邻国的邻国是盟友，常被引用。此书失传多年，1905 年才重新发现一部写本，如今是研究古印度行政的主要材料。"
+  },
+  "checked": "2026-12-12"
+}

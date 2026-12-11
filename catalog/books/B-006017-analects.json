@@ -1,0 +1,52 @@
+{
+  "id": "B-006017",
+  "slug": "analects",
+  "category": "thought",
+  "title": {
+    "orig": "論語",
+    "en": "The Analects",
+    "zh": "论语"
+  },
+  "author": {
+    "orig": "孔子弟子及再傳弟子（編）",
+    "en": "Disciples of Confucius (compilers)",
+    "zh": "孔子弟子及再传弟子（编）",
+    "dates": "Confucius c. 551 – 479 BCE",
+    "dates_zh": "孔子 约前 551 – 前 479"
+  },
+  "year": -400,
+  "year_display": {
+    "en": "compiled c. 5th–4th century BCE",
+    "zh": "约公元前 5 至前 4 世纪编成"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/論語",
+      "note": {
+        "en": "Classical Chinese text, all twenty books",
+        "zh": "文言原文，二十篇俱全"
+      }
+    }
+  ],
+  "stacks": [
+    "S-002005",
+    "S-005015"
+  ],
+  "wikidata": "Q276015",
+  "score": {
+    "value": 9.4
+  },
+  "review": {
+    "en": "Twenty short books of sayings and brief exchanges, set down by Confucius's followers after his death. Its subjects are learning, ritual, filial conduct and humaneness (ren), and the figure of the gentleman who governs himself before others. Nothing is argued at length, yet the voice of a teacher who could be impatient, wry and moved comes through. For two thousand years it was a book every Chinese student memorised, and Korea, Japan and Vietnam read it as closely.",
+    "zh": "二十篇，多是孔子与弟子的短句问答，由门人在他身后辑录。谈学习、礼、孝和仁，也谈君子如何先修己再治人。书中几乎没有长篇论证，但一位会急、会打趣、也会动情的老师跃然纸上。两千年来它是中国读书人必背的书，朝鲜、日本、越南的士人同样细读。"
+  },
+  "checked": "2026-12-12"
+}

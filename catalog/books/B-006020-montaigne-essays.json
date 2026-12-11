@@ -1,0 +1,53 @@
+{
+  "id": "B-006020",
+  "slug": "montaigne-essays",
+  "category": "thought",
+  "title": {
+    "orig": "Essais",
+    "en": "Essays",
+    "zh": "随笔集"
+  },
+  "author": {
+    "orig": "Michel de Montaigne",
+    "en": "Michel de Montaigne",
+    "zh": "米歇尔·德·蒙田",
+    "dates": "1533 – 1592",
+    "dates_zh": "1533 – 1592"
+  },
+  "year": 1580,
+  "year_display": {
+    "en": "1580; enlarged 1588, posthumous edition 1595",
+    "zh": "1580 年；1588 年增订，1595 年身后版"
+  },
+  "lang": "fr",
+  "origin": {
+    "en": "France",
+    "zh": "法国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/3600",
+      "note": {
+        "en": "Charles Cotton's translation, edited by W. C. Hazlitt (1877)",
+        "zh": "科顿英译，哈兹利特编订（1877）"
+      }
+    }
+  ],
+  "stacks": [
+    "S-005009",
+    "S-005010",
+    "S-005011"
+  ],
+  "wikidata": "Q624852",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Montaigne retired to his tower and spent twenty years writing short pieces on anything from cannibals and coaches to friendship, cruelty and his own kidney stones. He named them essais, trials, and the word became a genre. His method is to test opinions against his own experience and admit what he does not know, and he kept adding to the text until he died. Shakespeare, Pascal, Emerson and Nietzsche all read him closely.",
+    "zh": "蒙田退居自家塔楼，花了二十年写下长短不一的篇章，从食人族、马车写到友谊、残忍和自己的肾结石。他称之为 essais，意思是「试」，这个词后来成了一种文体的名字。他的办法是拿自己的经验去检验各种意见，坦白自己不知道的东西，书稿一直增补到去世。莎士比亚、帕斯卡、爱默生、尼采都细读过他。"
+  },
+  "checked": "2026-12-12"
+}

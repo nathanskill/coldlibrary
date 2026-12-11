@@ -1,0 +1,49 @@
+{
+  "id": "B-007020",
+  "slug": "li-shizhen-compendium-of-materia-medica",
+  "category": "science",
+  "title": {
+    "orig": "本草綱目",
+    "en": "Compendium of Materia Medica (Bencao Gangmu)",
+    "zh": "本草纲目"
+  },
+  "author": {
+    "orig": "李時珍",
+    "en": "Li Shizhen",
+    "zh": "李时珍",
+    "dates": "1518 – 1593",
+    "dates_zh": "1518 – 1593"
+  },
+  "year": 1578,
+  "year_display": {
+    "en": "completed 1578, printed 1596",
+    "zh": "1578 年成书，1596 年刊行"
+  },
+  "lang": "zh",
+  "origin": {
+    "en": "Ming China",
+    "zh": "明代中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/%E6%9C%AC%E8%8D%89%E7%B6%B1%E7%9B%AE",
+      "note": {
+        "en": "Classical Chinese text by chapter (marked as not fully proofread)",
+        "zh": "文言原文，分卷（维基文库标注校订不足）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q816658",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Li Shizhen spent nearly three decades revising the older herbals, travelling to collect specimens and correcting earlier errors, and finished fifty-two chapters in 1578. He arranged close to two thousand drugs into classes from water and earth through plants to animals and people, with names, sources, preparation and prescriptions for each. The first edition appeared in Nanjing three years after his death and was soon read in Japan and later in Europe.",
+    "zh": "李时珍用了近三十年修订前代本草，四处采药、核实标本，纠正旧书里的错误，1578 年写成五十二卷。他把将近两千种药物按水、土、金石、草木、虫鱼禽兽直到人部分门别类，每种都写明名称、产地、炮制和方剂。他去世三年后，此书在南京初刻，不久传到日本，后来又传入欧洲。"
+  },
+  "checked": "2026-12-12"
+}

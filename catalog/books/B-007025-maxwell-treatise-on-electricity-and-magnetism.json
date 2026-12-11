@@ -1,0 +1,57 @@
+{
+  "id": "B-007025",
+  "slug": "maxwell-treatise-on-electricity-and-magnetism",
+  "category": "science",
+  "title": {
+    "orig": "A Treatise on Electricity and Magnetism",
+    "en": "A Treatise on Electricity and Magnetism",
+    "zh": "电磁通论"
+  },
+  "author": {
+    "orig": "James Clerk Maxwell",
+    "en": "James Clerk Maxwell",
+    "zh": "麦克斯韦",
+    "dates": "1831 – 1879",
+    "dates_zh": "1831 – 1879"
+  },
+  "year": 1873,
+  "year_display": {
+    "en": "1873",
+    "zh": "1873 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "Cambridge and Glenlair, Britain",
+    "zh": "英国剑桥与格伦莱尔"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/electricandmagne01maxwrich",
+      "note": {
+        "en": "First edition, volume 1 (Oxford, 1873)",
+        "zh": "初版第一卷（牛津，1873）"
+      }
+    },
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/electricandmagne02maxwrich",
+      "note": {
+        "en": "First edition, volume 2 (Oxford, 1873)",
+        "zh": "初版第二卷（牛津，1873）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q4660281",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Two volumes that gathered electrostatics, currents, magnetism and induction into a single mathematical theory of the field, building on Faraday's lines of force. Maxwell concluded that light is an electromagnetic wave and that it presses on whatever it strikes. The book is long and hard, and later physicists, Heaviside and Hertz among them, recast and tested its equations, but the field theory it sets out is the base of modern electromagnetism.",
+    "zh": "全书两卷，在法拉第力线思想的基础上，把静电、电流、磁和电磁感应收进一套统一的场论数学。麦克斯韦由此推断，光是一种电磁波，照到物体上还会产生压力。书写得长而艰深，后来亥维赛、赫兹等人重新整理并用实验检验了其中的方程，但现代电磁理论正是建立在书中这套场论之上。"
+  },
+  "checked": "2026-12-12"
+}

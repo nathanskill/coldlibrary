@@ -1,0 +1,45 @@
+{
+  "id": "A-028013",
+  "slug": "femi-kuti-shoki-shoki",
+  "title": {
+    "orig": "Shoki Shoki",
+    "en": "Shoki Shoki",
+    "zh": "Shoki Shoki"
+  },
+  "artist": {
+    "orig": "Femi Kuti",
+    "en": "Femi Kuti",
+    "zh": "费米·库蒂",
+    "mbid": "702d2b90-eef0-4354-b2c4-6366eba92b7f"
+  },
+  "year": 1998,
+  "released": "1998-01-01",
+  "region": "NG",
+  "lang": "en",
+  "genres": [
+    "funk",
+    "world"
+  ],
+  "style": {
+    "en": "Afrobeat",
+    "zh": "非洲节拍"
+  },
+  "label": "Barclay",
+  "tracks": 9,
+  "length": "56:46",
+  "mbid": "b1781d5b-2e2b-3c12-bb54-65020c864b69",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/b1781d5b-2e2b-3c12-bb54-65020c864b69",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Shoki_Shoki",
+    "wikipedia_zh": null
+  },
+  "start_with": "Truth Don Die",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Fela's eldest son released this with his band Positive Force the year after his father's death, keeping Afrobeat's interlocking horns and bass but cutting songs tighter and adding touches of hip-hop and dance production. The lyrics continue the family's attacks on corruption and complacency, and Nigeria's military government banned Beng Beng Beng over its sexual content. A US release in 2000 and a remix album brought him a wide audience outside Africa.",
+    "zh": "费拉的长子在父亲去世后的第二年，和自己的 Positive Force 乐队推出这张专辑。他保留非洲节拍交错的铜管和贝斯，把歌压得更紧凑，又加了些嘻哈和舞曲元素。歌词延续家族对腐败的抨击；尼日利亚军政府以涉性为由禁了《Beng Beng Beng》。2000 年的美国版和混音专辑让他在非洲以外有了大批听众。"
+  },
+  "checked": "2026-12-12"
+}

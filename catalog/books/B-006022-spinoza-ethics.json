@@ -1,0 +1,51 @@
+{
+  "id": "B-006022",
+  "slug": "spinoza-ethics",
+  "category": "thought",
+  "title": {
+    "orig": "Ethica ordine geometrico demonstrata",
+    "en": "Ethics",
+    "zh": "伦理学"
+  },
+  "author": {
+    "orig": "Benedictus de Spinoza",
+    "en": "Baruch Spinoza",
+    "zh": "巴鲁赫·斯宾诺莎",
+    "dates": "1632 – 1677",
+    "dates_zh": "1632 – 1677"
+  },
+  "year": 1677,
+  "year_display": {
+    "en": "1677, published after his death",
+    "zh": "1677 年，身后出版"
+  },
+  "lang": "la",
+  "origin": {
+    "en": "Dutch Republic",
+    "zh": "荷兰共和国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/3800",
+      "note": {
+        "en": "R. H. M. Elwes's English translation (1880s)",
+        "zh": "埃尔维斯英译本（19 世纪 80 年代）"
+      }
+    }
+  ],
+  "stacks": [
+    "S-005202"
+  ],
+  "wikidata": "Q862816",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Built like Euclid, with definitions, axioms, propositions and proofs, the Ethics moves from God to the human mind, the emotions, bondage to them and freedom from them. God is identified with nature, and freedom is understanding what necessarily follows rather than choosing against it. Spinoza kept it unpublished for fear of the reaction; friends printed it months after he died. Its rigour and calm have drawn readers from Goethe to Einstein.",
+    "zh": "全书仿欧几里得，用界说、公理、命题和证明层层推进，从神讲到人心、情感、人受情感奴役以及如何得自由。神即自然；自由不在于违背必然去选择，而在于理解什么必然发生。斯宾诺莎担心招来攻击，生前没有出版，去世几个月后由朋友刊行。它的严密和平静吸引过从歌德到爱因斯坦的许多读者。"
+  },
+  "checked": "2026-12-12"
+}

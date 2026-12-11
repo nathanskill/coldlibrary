@@ -1,0 +1,49 @@
+{
+  "id": "B-006021",
+  "slug": "descartes-meditations-on-first-philosophy",
+  "category": "thought",
+  "title": {
+    "orig": "Meditationes de prima philosophia",
+    "en": "Meditations on First Philosophy",
+    "zh": "第一哲学沉思集"
+  },
+  "author": {
+    "orig": "René Descartes",
+    "en": "René Descartes",
+    "zh": "勒内·笛卡尔",
+    "dates": "1596 – 1650",
+    "dates_zh": "1596 – 1650"
+  },
+  "year": 1641,
+  "year_display": {
+    "en": "1641",
+    "zh": "1641 年"
+  },
+  "lang": "la",
+  "origin": {
+    "en": "Dutch Republic",
+    "zh": "荷兰共和国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/Meditations_on_First_Philosophy",
+      "note": {
+        "en": "John Veitch's English translation",
+        "zh": "维奇英译本"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q605790",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Six meditations, set out as six days of private thought. Descartes doubts everything he can, up to an all-powerful deceiver, finds that his own thinking survives the doubt, and from there argues for God's existence and the real distinction between mind and body. He circulated the manuscript to Hobbes, Gassendi, Arnauld and others and printed their objections with his replies, so the book arrived with its first debate attached.",
+    "zh": "六篇沉思，写成六天的独自思索。笛卡尔怀疑一切能怀疑的，直到设想一个全能的骗子，然后发现「我在思考」经得住怀疑，再由此论证上帝存在、心与身确实有别。出版前他把书稿寄给霍布斯、伽桑狄、阿尔诺等人，连同他们的反驳和自己的答辩一起印出，书一问世就附带了第一场论战。"
+  },
+  "checked": "2026-12-12"
+}

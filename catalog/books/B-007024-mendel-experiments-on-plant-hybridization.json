@@ -1,0 +1,59 @@
+{
+  "id": "B-007024",
+  "slug": "mendel-experiments-on-plant-hybridization",
+  "category": "science",
+  "title": {
+    "orig": "Versuche über Pflanzen-Hybriden",
+    "en": "Experiments on Plant Hybridization",
+    "zh": "植物杂交实验"
+  },
+  "author": {
+    "orig": "Gregor Mendel",
+    "en": "Gregor Mendel",
+    "zh": "孟德尔",
+    "dates": "1822 – 1884",
+    "dates_zh": "1822 – 1884"
+  },
+  "year": 1866,
+  "year_display": {
+    "en": "1866",
+    "zh": "1866 年"
+  },
+  "lang": "de",
+  "origin": {
+    "en": "Brno, Moravia",
+    "zh": "摩拉维亚布尔诺"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/versucheberpflan00mend",
+      "note": {
+        "en": "Offprint of the original German paper (Brünn, 1866)",
+        "zh": "德文原刊单行本（布吕恩，1866）"
+      }
+    },
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/69362",
+      "note": {
+        "en": "William Bateson's translation, in his Mendel's Principles of Heredity (1902)",
+        "zh": "贝特森英译，收在其《孟德尔遗传原理》（1902）"
+      }
+    }
+  ],
+  "stacks": [
+    "S-006014"
+  ],
+  "wikidata": "Q5421194",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "An Augustinian friar reported eight years of crossing garden peas, following seven pairs of contrasting traits through several generations and counting the offspring. The steady ratios he found led him to propose that each trait is passed on by paired factors that separate and recombine independently. Read to the natural history society of Brünn in 1865 and printed in its proceedings in 1866, the paper was little noticed until three botanists reached the same results in 1900.",
+    "zh": "一位奥古斯丁会修士报告了八年的豌豆杂交实验。他追踪七对相对性状，跨越几代，一株株计数后代。稳定出现的比例让他提出：每种性状由成对的因子传递，这些因子会分离，并各自独立地重新组合。论文 1865 年在布吕恩博物学会宣读，次年刊于该会会刊，却几乎无人注意，直到 1900 年三位植物学家各自得出同样的结果。"
+  },
+  "checked": "2026-12-12"
+}

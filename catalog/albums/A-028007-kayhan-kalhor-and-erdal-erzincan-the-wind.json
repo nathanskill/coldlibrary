@@ -1,0 +1,42 @@
+{
+  "id": "A-028007",
+  "slug": "kayhan-kalhor-and-erdal-erzincan-the-wind",
+  "title": {
+    "orig": "The Wind",
+    "en": "The Wind",
+    "zh": "风"
+  },
+  "artist": {
+    "orig": "Kayhan Kalhor & Erdal Erzincan",
+    "en": "Kayhan Kalhor & Erdal Erzincan",
+    "zh": "凯汉·卡尔霍尔与埃尔达尔·埃尔津詹",
+    "mbid": "dd2a84cc-0d01-45fd-ba64-a0f7df21a226"
+  },
+  "year": 2006,
+  "released": "2006",
+  "region": "IR",
+  "lang": "zxx",
+  "genres": [
+    "world",
+    "traditional"
+  ],
+  "style": {
+    "en": "Persian and Anatolian improvisation",
+    "zh": "波斯与安纳托利亚即兴"
+  },
+  "mbid": "ce6f731f-648c-4d53-8de1-51d41899a833",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/ce6f731f-648c-4d53-8de1-51d41899a833",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Part I",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Kalhor, an Iranian Kurdish player of the kamancheh spike fiddle, meets Erzincan, a Turkish master of the long-necked bağlama, in a suite of numbered parts with no titles. Persian modal improvisation and Anatolian folk melody take turns leading, and the bowed and plucked lines answer each other at length, sometimes in unison, sometimes in close counterpoint. It shows how close two neighbouring musics remain beneath their national names.",
+    "zh": "伊朗库尔德人卡尔霍尔拉卡曼切琴，土耳其人埃尔津詹弹长颈的巴格拉玛，两人合作一组只编号、不命名的组曲。波斯调式即兴与安纳托利亚民歌旋律轮流领奏，拉弦与拨弦长时间你来我往，时而齐奏，时而交错成对位。它让人看到，两种相邻的音乐在国名之下依然离得很近。"
+  },
+  "checked": "2026-12-12"
+}

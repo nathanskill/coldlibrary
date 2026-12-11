@@ -1,0 +1,40 @@
+{
+  "id": "B-006030",
+  "slug": "zera-yacob-hatata",
+  "category": "thought",
+  "title": {
+    "orig": "ሐተታ",
+    "en": "Hatata (The Inquiry)",
+    "zh": "哈塔塔（探究）"
+  },
+  "author": {
+    "orig": "ዘርአ ያዕቆብ",
+    "en": "Zera Yacob",
+    "zh": "泽拉·雅各布",
+    "dates": "1599 – 1693",
+    "dates_zh": "1599 – 1693"
+  },
+  "year": 1667,
+  "year_display": {
+    "en": "1667",
+    "zh": "1667 年"
+  },
+  "lang": "gez",
+  "origin": {
+    "en": "Ethiopia",
+    "zh": "埃塞俄比亚"
+  },
+  "tradition": null,
+  "full_text": "pd",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q3378120",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "A short treatise in Ge'ez in which the narrator tells how, hiding in a cave during religious persecution, he examined the competing claims of Christians, Muslims and Jews and resolved to accept only what reason and the order of creation confirm. He argues that God made all people equal and rejects practices that contradict this. In 1920 the Italian scholar Carlo Conti Rossini argued that it was a forgery by Giusto d'Urbino, the Capuchin missionary who supplied the manuscript; others defend Ethiopian authorship, and the question remains open.",
+    "zh": "一篇吉兹文短论。叙述者说自己在宗教迫害中躲进山洞，比较基督徒、穆斯林和犹太人的说法，决定只接受理性和造物秩序能印证的东西。他主张神造人一律平等，凡与此相悖的习俗都不取。1920 年意大利学者孔蒂·罗西尼认为，它是提供抄本的传教士朱斯托·达乌尔比诺的伪作；也有人认为确出埃塞俄比亚人之手，尚无定论。"
+  },
+  "checked": "2026-12-12"
+}
