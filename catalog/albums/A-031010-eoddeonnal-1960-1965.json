@@ -1,0 +1,44 @@
+{
+  "id": "A-031010",
+  "slug": "eoddeonnal-1960-1965",
+  "title": {
+    "orig": "1960・1965",
+    "en": "1960·1965",
+    "zh": "1960·1965"
+  },
+  "artist": {
+    "orig": "어떤날",
+    "en": "Eoddeonnal",
+    "zh": "어떤날",
+    "mbid": "a8f4bedf-3d40-47ec-afc6-435357491761"
+  },
+  "year": 1986,
+  "released": "1986-12-10",
+  "region": "KR",
+  "lang": "ko",
+  "genres": [
+    "folk",
+    "pop"
+  ],
+  "style": {
+    "en": "Korean soft rock",
+    "zh": "韩国软摇滚"
+  },
+  "label": "SRB Records",
+  "tracks": 10,
+  "mbid": "2c4ae605-ff81-4fd1-9845-1e228cff561a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/2c4ae605-ff81-4fd1-9845-1e228cff561a",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "오후만 있던 日曜日",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Eoddeonnal was a project of two session players and arrangers, bassist Cho Dong-ik and guitarist Lee Byung-woo; the numbers on the cover are the years they were born. Their first album sets quiet, understated songs in carefully worked arrangements, with a state-mandated 'healthy song' appended at the end as rules then required. It was not a big seller, yet Kyunghyang Shinmun's 2007 poll ranked it fourth, and Cho went on to oversee the arrangements on Kim Kwang-seok's fourth album in 1994.",
+    "zh": "어떤날（意为「某一天」）是两位录音室乐手兼编曲人的合作项目：贝斯手赵东益和吉他手李丙雨，封面上的两个年份就是他们的出生年。首专的歌安静、克制，编曲很细；按当时规定，碟尾附了一首「健全歌谣」。它当年卖得不多，2007 年《京乡新闻》评选却排到第四。赵东益后来还主持了金光石 1994 年第四张专辑的编曲。"
+  },
+  "checked": "2026-12-12"
+}

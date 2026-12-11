@@ -1,0 +1,45 @@
+{
+  "id": "A-031006",
+  "slug": "number-girl-sappukei",
+  "title": {
+    "orig": "SAPPUKEI",
+    "en": "Sappukei",
+    "zh": "杀风景"
+  },
+  "artist": {
+    "orig": "NUMBER GIRL",
+    "en": "Number Girl",
+    "zh": "Number Girl",
+    "mbid": "808fe413-ff00-4a68-99fe-0ab265a7e2be"
+  },
+  "year": 2000,
+  "released": "2000-07-19",
+  "region": "JP",
+  "lang": "ja",
+  "genres": [
+    "rock",
+    "indie"
+  ],
+  "style": {
+    "en": "noise-edged alternative rock",
+    "zh": "另类摇滚"
+  },
+  "label": "Parlophone Records TOKYO",
+  "tracks": 11,
+  "length": "39:01",
+  "mbid": "e03980e4-3194-3a71-b4af-93a6d0d6f139",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/e03980e4-3194-3a71-b4af-93a6d0d6f139",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Sappukei",
+    "wikipedia_zh": null
+  },
+  "start_with": "URBAN GUITAR SAYONARA",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Number Girl came from Fukuoka: Shutoku Mukai, Hisako Tabuchi, Kentaro Nakao and Ahito Inazawa, with two guitars given clearly separate roles. For its second major-label album the band brought in Dave Fridmann, known for his work with the Flaming Lips and Mercury Rev. Mukai's lyrics use Hakata dialect and Fukuoka place names. It reached only 82nd on the Oricon chart, yet Snoozer magazine ranked it 37th in its 2007 list of the greatest Japanese albums.",
+    "zh": "Number Girl 来自福冈，成员向井秀德、田渊久子、中尾宪太郎、アヒト·イナザワ，两把吉他分工明确。第二张主流厂牌专辑请 Flaming Lips 的制作人戴夫·弗里德曼操刀。向井的词夹着博多方言和福冈地名。当年公信榜只到第 82 位，2007 年 snoozer 杂志的日本专辑榜把它排第 37。"
+  },
+  "checked": "2026-12-12"
+}

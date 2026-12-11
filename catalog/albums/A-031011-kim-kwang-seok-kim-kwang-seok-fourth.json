@@ -1,0 +1,45 @@
+{
+  "id": "A-031011",
+  "slug": "kim-kwang-seok-kim-kwang-seok-fourth",
+  "title": {
+    "orig": "김광석 네번째",
+    "en": "Kim Kwang-seok Fourth",
+    "zh": "金光石 第四张"
+  },
+  "artist": {
+    "orig": "김광석",
+    "en": "Kim Kwang-seok",
+    "zh": "金光石",
+    "mbid": "b2ba5630-972f-400b-9c6b-e98bcf4137a8"
+  },
+  "year": 1994,
+  "released": "1994-06-25",
+  "region": "KR",
+  "lang": "ko",
+  "genres": [
+    "folk",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "Korean folk",
+    "zh": "韩国民谣"
+  },
+  "label": "King Records",
+  "tracks": 10,
+  "length": "43:22",
+  "mbid": "e12d2454-2f73-41d2-8c40-122db13ae3d8",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/e12d2454-2f73-41d2-8c40-122db13ae3d8",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Kim_Kwang-Seok_Fourth",
+    "wikipedia_zh": null
+  },
+  "start_with": "서른 즈음에",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Kim Kwang-seok's fourth album was the last studio album released in his lifetime; he died in January 1996. It pairs his own songs with new material by contemporaries, including Kang Seung-won's 'Around Thirty' and a song set to a poem by Ryu Geun. Cho Dong-ik directed the recording and arrangements, and Kim played harmonica and melodica himself. It came out while his Dasi Bureugi cover series was drawing a wide audience, and Kyunghyang Shinmun's 2007 poll ranked it 74th.",
+    "zh": "这是金光石生前最后一张录音室专辑，他在 1996 年 1 月去世。专辑把自作曲和同代人的新歌并排，有音乐人강승원写的《三十岁左右》，也有用诗人柳根的诗谱成的歌。录音和编曲由赵东益主持，口琴和口风琴是他自己吹的。当时他的翻唱系列《다시 부르기》（意为「再唱」）正广受欢迎；2007 年《京乡新闻》评选排第 74。"
+  },
+  "checked": "2026-12-12"
+}

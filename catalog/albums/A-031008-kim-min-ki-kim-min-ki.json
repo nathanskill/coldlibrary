@@ -1,0 +1,43 @@
+{
+  "id": "A-031008",
+  "slug": "kim-min-ki-kim-min-ki",
+  "title": {
+    "orig": "김민기",
+    "en": "Kim Min-ki",
+    "zh": "金敏基"
+  },
+  "artist": {
+    "orig": "김민기",
+    "en": "Kim Min-ki",
+    "zh": "金敏基",
+    "mbid": "8174d104-521b-46e6-859a-bf6b0f528dbc"
+  },
+  "year": 1971,
+  "released": "1971",
+  "region": "KR",
+  "lang": "ko",
+  "genres": [
+    "folk",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "Korean folk",
+    "zh": "韩国民谣"
+  },
+  "tracks": 10,
+  "mbid": "fe71f683-63c6-46d3-950e-a5c37d04fa2e",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/fe71f683-63c6-46d3-950e-a5c37d04fa2e",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "아침이슬",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Kim Min-ki was a fine-arts student at Seoul National University when he made this debut, mostly his own songs plus one foreign tune he set to Korean words. It includes his own recording of 'Morning Dew', which Yang Hee-eun had released the same year. In 1972 police detained him after he sang protest songs at a student event, the album's stock was confiscated and his songs were barred from broadcast; 'Morning Dew' was formally banned in 1975 and cleared in 1988. Kyunghyang Shinmun's 2007 poll ranked the album third.",
+    "zh": "金敏基录这张首专时还在首尔大学读美术，收的多是自作曲，另有一首外国曲由他填词。其中有他自唱的《晨露》，此歌同年先由杨熙银发表。1972 年他在学生活动上唱抗议歌被警方带走，这张唱片随即被全部收缴，他的歌也被禁止播出；《晨露》1975 年被正式列为禁歌，1988 年才解禁。2007 年《京乡新闻》排它第三。"
+  },
+  "checked": "2026-12-12"
+}

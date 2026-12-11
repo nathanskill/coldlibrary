@@ -1,0 +1,45 @@
+{
+  "id": "A-031009",
+  "slug": "cho-yong-pil-cho-yong-pil-1",
+  "title": {
+    "orig": "조용필 1집",
+    "en": "Cho Yong-pil 1",
+    "zh": "赵容弼 1 辑"
+  },
+  "artist": {
+    "orig": "조용필",
+    "en": "Cho Yong-pil",
+    "zh": "赵容弼",
+    "mbid": "f1fa5a60-33f7-42fb-8c59-de7a0765e6d0"
+  },
+  "year": 1980,
+  "released": "1980-03-20",
+  "region": "KR",
+  "lang": "ko",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "style": {
+    "en": "Korean pop",
+    "zh": "韩国流行"
+  },
+  "label": "Jigu Records",
+  "tracks": 11,
+  "length": "37:20",
+  "mbid": "0a60161d-e5d0-46aa-a819-1f6187ca3946",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/0a60161d-e5d0-46aa-a819-1f6187ca3946",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "창밖의 여자",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Cho Yong-pil had a national hit with 'Come Back to Busan Port' in 1976, then was barred from performing from 1977 to 1979 after a marijuana charge. This first full album, released once the ban ended, sets band-driven rock and pop next to ballads, the Busan hit and the traditional folk song 'Han Obaengnyeon'. As the rules of the time required, the LP also carried a state-approved march. It opened the decade in which he topped Korean charts, and Kyunghyang Shinmun's 2007 poll ranked it 29th.",
+    "zh": "赵容弼 1976 年凭《回来吧釜山港》红遍全国，1977 年因大麻案被禁演，1979 年解禁。解禁后的这张正式首专，把乐队编制的摇滚和流行、抒情歌、釜山港这首老歌和民谣《恨五百年》放在一起。按当时规定，唱片附了一首列为「健全歌谣」的军歌。他称雄榜单的八十年代由此开始；2007 年《京乡新闻》评选排第 29。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "A-031005",
+  "slug": "shonen-knife-pretty-little-baka-guy",
+  "title": {
+    "orig": "PRETTY LITTLE BAKA GUY",
+    "en": "Pretty Little Baka Guy",
+    "zh": "Pretty Little Baka Guy"
+  },
+  "artist": {
+    "orig": "少年ナイフ",
+    "en": "Shonen Knife",
+    "zh": "少年小刀",
+    "mbid": "5089b746-7612-4a13-9153-33ff2560e161"
+  },
+  "year": 1986,
+  "released": "1986-06-20",
+  "region": "JP",
+  "lang": "ja",
+  "genres": [
+    "punk",
+    "indie",
+    "pop"
+  ],
+  "style": {
+    "en": "pop punk",
+    "zh": "流行朋克"
+  },
+  "label": "Zero Records",
+  "tracks": 10,
+  "length": "21:28",
+  "mbid": "65b1f33d-174f-3ae1-b421-c8557a695fc1",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/65b1f33d-174f-3ae1-b421-c8557a695fc1",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Pretty_Little_Baka_Guy",
+    "wikipedia_zh": null
+  },
+  "start_with": "アイスクリーム・シティ",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "Shonen Knife formed in Osaka in 1981: sisters Naoko and Atsuko Yamano and their friend Michie Nakatani. This short album collects cheerful songs about snacks, public baths and cartoon-like characters, played with basic punk and girl-group means. In 1989 American indie bands recorded a tribute album to the trio, and in 1991 Nirvana took them on a British tour. Its appeal is plain charm rather than ambition.",
+    "zh": "少年小刀 1981 年在大阪成立，成员是山野直子、山野敦子姐妹和她们的朋友中谷美智枝。这张专辑很短，唱零食、澡堂和卡通式的人物，用的是最基础的朋克和女子组合手法。1989 年美国独立乐队为这支三人组出了致敬合辑，1991 年涅槃带她们巡演英国。它胜在朴素可爱，不在野心。"
+  },
+  "checked": "2026-12-12"
+}

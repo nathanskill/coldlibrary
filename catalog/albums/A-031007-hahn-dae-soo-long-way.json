@@ -1,0 +1,45 @@
+{
+  "id": "A-031007",
+  "slug": "hahn-dae-soo-long-way",
+  "title": {
+    "orig": "멀고 먼 길",
+    "en": "Long Way",
+    "zh": "远远的路"
+  },
+  "artist": {
+    "orig": "한대수",
+    "en": "Hahn Dae-soo",
+    "zh": "韩大洙",
+    "mbid": "0948d7ec-5b21-4b1b-92e2-551732ed183c"
+  },
+  "year": 1974,
+  "released": "1974",
+  "region": "KR",
+  "lang": "ko",
+  "genres": [
+    "folk",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "Korean folk rock",
+    "zh": "韩国民谣摇滚"
+  },
+  "label": "Shinsegye Record Co.",
+  "tracks": 8,
+  "length": "31:10",
+  "mbid": "72f06a2e-1c7a-401d-a026-4d55b6625cc2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/72f06a2e-1c7a-401d-a026-4d55b6625cc2",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "물 좀 주소!",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Hahn Dae-soo grew up between Busan and New York and came home with his own songs when Korean folk still leaned on translated Western material. His debut was cut in one eight-hour session on four tracks with a borrowed guitar and a small band including cello and flute. In 1975 the government ordered his second album withdrawn, and several of his songs, among them 'Give Me Water' and 'To the Land of Happiness', were banned; he soon left for the United States. Kyunghyang Shinmun's 2007 poll ranked this album eighth.",
+    "zh": "韩大洙在釜山和纽约两地长大，回国时韩国民谣多唱译配的西方歌，他唱的是自己写的歌。首专只给了八小时，四轨同期录音，吉他是借的，伴奏有大提琴和长笛。1975 年第二张专辑被文化公报部下令收回，《给我点水》《去幸福的国度》等歌被列为禁歌，他不久又去了美国。2007 年《京乡新闻》百大专辑评选排第八。"
+  },
+  "checked": "2026-12-12"
+}

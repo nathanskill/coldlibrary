@@ -1,0 +1,45 @@
+{
+  "id": "A-031001",
+  "slug": "eiichi-ohtaki-a-long-vacation",
+  "title": {
+    "orig": "A LONG VACATION",
+    "en": "A Long Vacation",
+    "zh": "A Long Vacation"
+  },
+  "artist": {
+    "orig": "大滝詠一",
+    "en": "Eiichi Ohtaki",
+    "zh": "大泷咏一",
+    "mbid": "e4aa4f0c-3d21-4ad2-ad2a-7d34da50373e"
+  },
+  "year": 1981,
+  "released": "1981-03-21",
+  "region": "JP",
+  "lang": "ja",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "style": {
+    "en": "Wall of Sound pop",
+    "zh": "音墙流行"
+  },
+  "label": "Niagara Records",
+  "tracks": 10,
+  "length": "40:29",
+  "mbid": "72f4f65e-18be-4d99-8dae-72a652deb98c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/72f4f65e-18be-4d99-8dae-72a652deb98c",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/A_Long_Vacation",
+    "wikipedia_zh": null
+  },
+  "start_with": "君は天然色",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "After years of running his own Niagara label, Ohtaki made this album of densely layered pop modelled on Phil Spector's Wall of Sound. His former Happy End bandmates returned: Takashi Matsumoto wrote nearly all the lyrics, Shigeru Suzuki played guitar and Haruomi Hosono bass. It sold more than a million copies, won Best Album at the Japan Record Awards and in 1982 was among the first albums issued on CD. Hiroshi Nagai's poolside cover art became an emblem of the era.",
+    "zh": "大泷咏一经营自己的 Niagara 厂牌多年之后，做了这张仿照菲尔·斯佩克特「音墙」的流行专辑。Happy End 的旧队友都来了：松本隆包办几乎全部歌词，铃木茂弹吉他，细野晴臣弹贝斯。它卖出一百多万张，拿下日本唱片大奖最佳专辑，1982 年又成了最早发行 CD 的专辑之一。永井博的泳池封面成了时代标志。"
+  },
+  "checked": "2026-12-12"
+}

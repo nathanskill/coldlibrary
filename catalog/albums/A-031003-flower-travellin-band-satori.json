@@ -1,0 +1,45 @@
+{
+  "id": "A-031003",
+  "slug": "flower-travellin-band-satori",
+  "title": {
+    "orig": "SATORI",
+    "en": "Satori",
+    "zh": "Satori"
+  },
+  "artist": {
+    "orig": "Flower Travellin' Band",
+    "en": "Flower Travellin' Band",
+    "zh": "Flower Travellin' Band",
+    "mbid": "50341127-f60e-4550-bccf-4b0ca1cc754f"
+  },
+  "year": 1971,
+  "released": "1971",
+  "region": "JP",
+  "lang": "en",
+  "genres": [
+    "rock",
+    "metal"
+  ],
+  "style": {
+    "en": "heavy psychedelic rock",
+    "zh": "重型迷幻摇滚"
+  },
+  "label": "Atlantic",
+  "tracks": 5,
+  "length": "41:56",
+  "mbid": "6eb2d39e-69f0-3db4-9d1e-c547069998e2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6eb2d39e-69f0-3db4-9d1e-c547069998e2",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Satori_(Flower_Travellin%27_Band_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Satori, Part 2",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Flower Travellin' Band's first album had been made of Western blues and rock covers. Satori is its first set of original material, recorded in two days so the group would have something to take to Canada. Hideki Ishima's guitar riffs, shaped by his interest in Indian music, drive five long parts, while Joe Yamanaka sings sparingly to leave room for improvisation. Julian Cope put it first in his 2007 book on Japanese rock, and Rolling Stone Japan ranked it 71st among the country's rock albums.",
+    "zh": "这支乐队的首张专辑全是西方布鲁斯和摇滚的翻唱，《Satori》才是第一批原创，为了带去加拿大，两天录完。石间秀机对印度音乐的兴趣进了他的吉他段落，全碟分成五个长段；乔·山中唱得很少，把空间留给即兴。朱利安·科普 2007 年的日本摇滚专著把它排第一，日本版《滚石》排第 71。"
+  },
+  "checked": "2026-12-12"
+}

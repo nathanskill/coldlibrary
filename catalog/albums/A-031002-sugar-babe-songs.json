@@ -1,0 +1,45 @@
+{
+  "id": "A-031002",
+  "slug": "sugar-babe-songs",
+  "title": {
+    "orig": "SONGS",
+    "en": "Songs",
+    "zh": "Songs"
+  },
+  "artist": {
+    "orig": "シュガー・ベイブ",
+    "en": "Sugar Babe",
+    "zh": "Sugar Babe",
+    "mbid": "08614e29-9470-4547-9d2c-d13287727173"
+  },
+  "year": 1975,
+  "released": "1975-04-25",
+  "region": "JP",
+  "lang": "ja",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "style": {
+    "en": "city pop",
+    "zh": "城市流行"
+  },
+  "label": "Niagara Records",
+  "tracks": 11,
+  "length": "42:19",
+  "mbid": "6013ee8a-9438-4e99-92f2-bedd39b7ada6",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6013ee8a-9438-4e99-92f2-bedd39b7ada6",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Down Town",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Songs is the only studio album by Sugar Babe, the Tokyo band fronted by Tatsuro Yamashita and Taeko Ohnuki, and the first release on Eiichi Ohtaki's new Niagara label. Ohtaki produced it, Yamashita wrote most of the songs and arrangements, including 'Down Town', and Ohnuki contributed several of her own. The band broke up in 1976, both singers went on to long solo careers, and the album is now often named as a starting point of Japanese city pop.",
+    "zh": "《SONGS》是山下达郎和大贯妙子领唱的东京乐队 Sugar Babe 唯一的录音室专辑，也是大泷咏一新办的 Niagara 厂牌第一张唱片。大泷任制作人，《Down Town》等多数歌曲和编曲出自山下，大贯也写了几首。乐队 1976 年解散，两位主唱都有很长的个人生涯，这张专辑常被看作日本城市流行的起点之一。"
+  },
+  "checked": "2026-12-12"
+}

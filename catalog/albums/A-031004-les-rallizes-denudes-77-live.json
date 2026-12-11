@@ -1,0 +1,45 @@
+{
+  "id": "A-031004",
+  "slug": "les-rallizes-denudes-77-live",
+  "title": {
+    "orig": "’77 LIVE",
+    "en": "'77 Live",
+    "zh": "'77 Live"
+  },
+  "artist": {
+    "orig": "裸のラリーズ",
+    "en": "Les Rallizes Dénudés",
+    "zh": "裸之拉利兹",
+    "mbid": "1ba797b6-b445-4c04-b6b3-458ba9730ad9"
+  },
+  "year": 1991,
+  "released": "1991-08-15",
+  "region": "JP",
+  "lang": "ja",
+  "genres": [
+    "rock",
+    "experimental"
+  ],
+  "style": {
+    "en": "noise-drenched psychedelic rock",
+    "zh": "噪音迷幻摇滚"
+  },
+  "label": "RIVISTA INC.",
+  "tracks": 7,
+  "length": "97:06",
+  "mbid": "bb9f0f5c-f2ab-3814-9c21-3701d5173be1",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/bb9f0f5c-f2ab-3814-9c21-3701d5173be1",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/%2777_Live",
+    "wikipedia_zh": null
+  },
+  "start_with": "夜、暗殺者の夜",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Les Rallizes Dénudés, led by guitarist Takashi Mizutani, played on and off for decades without making a conventional studio album, so archival tapes like this one form the core of its official catalogue. The concert was captured at Tachikawa Social Education Hall on 12 March 1977 with a single microphone, and the pieces run from about eight to more than twenty minutes. The 1991 double CD was later bootlegged in Europe, and a remastered edition by Makoto Kubota followed in 2022.",
+    "zh": "裸之拉利兹由吉他手水谷孝带领，断断续续演了几十年，始终没做过一张常规的录音室专辑，正式目录主要靠这类现场档案。这场演出 1977 年 3 月 12 日在立川社会教育会馆录下，只用一支麦克风，每首从八分钟左右拉到二十多分钟。1991 年的双 CD 后来在欧洲被盗版，2022 年才有久保田麻琴重做母带的再版。"
+  },
+  "checked": "2026-12-12"
+}
