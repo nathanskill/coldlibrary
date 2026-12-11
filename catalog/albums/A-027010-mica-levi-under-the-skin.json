@@ -1,0 +1,45 @@
+{
+  "id": "A-027010",
+  "slug": "mica-levi-under-the-skin",
+  "title": {
+    "orig": "Under the Skin",
+    "en": "Under the Skin",
+    "zh": "皮囊之下"
+  },
+  "artist": {
+    "orig": "Mica Levi",
+    "en": "Mica Levi",
+    "zh": "米卡·列维",
+    "mbid": "996d6c0c-c27e-4c08-8307-ca341f65147e"
+  },
+  "year": 2014,
+  "released": "2014-04-01",
+  "region": "GB",
+  "lang": "zxx",
+  "genres": [
+    "soundtrack",
+    "experimental"
+  ],
+  "style": {
+    "en": "avant-garde string score",
+    "zh": "先锋弦乐配乐"
+  },
+  "label": "Milan",
+  "tracks": 12,
+  "length": "46:57",
+  "mbid": "7e8e8890-95b2-4568-9454-2e627ebdc222",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/7e8e8890-95b2-4568-9454-2e627ebdc222",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Under_the_Skin_(soundtrack)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Love",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Mica Levi's first film score is built mainly from strings that slide between pitches, slowed and layered until they no longer resemble a conventional string section, with sparse percussion pulsing beneath. In a film with little dialogue, the music carries the strangeness of an outsider studying human life, and turns briefly tender when that view shifts. It won the European Film Award for best composer and the Los Angeles Film Critics award for music.",
+    "zh": "这是米卡·列维的第一部电影配乐，主体是在音高之间滑动的弦乐，被放慢、叠加到不再像寻常的弦乐组，底下只有稀疏的打击乐脉动。影片对白很少，音乐承担了外来者打量人类生活的那种陌生感，视角转变时又短暂地变得柔和。它获得欧洲电影奖最佳作曲和洛杉矶影评人协会最佳音乐奖。"
+  },
+  "checked": "2026-12-12"
+}

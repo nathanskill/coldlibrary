@@ -153,6 +153,7 @@
 /* tribute lamps (rate.js shows them) */
 .tribute { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3); margin-top: var(--s6); }
 .tribute[hidden] { display: none; }
+.lamp-btn { white-space: normal; max-width: 100%; text-align: left; padding-block: var(--s2); }
 .lamp-btn .lamp-mark { width: 14px; height: 14px; color: var(--lamp); flex: none; }
 .tribute.lit .lamp-btn { border-color: color-mix(in srgb, var(--lamp) 60%, var(--line-2)); }
 .tribute.lit .lamp-btn .lamp-mark { filter: drop-shadow(0 0 3px color-mix(in srgb, var(--lamp) 70%, transparent)); }

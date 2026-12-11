@@ -1,0 +1,43 @@
+{
+  "id": "A-027008",
+  "slug": "michel-legrand-les-parapluies-de-cherbourg",
+  "title": {
+    "orig": "Les Parapluies de Cherbourg",
+    "en": "The Umbrellas of Cherbourg",
+    "zh": "瑟堡的雨伞"
+  },
+  "artist": {
+    "orig": "Michel Legrand",
+    "en": "Michel Legrand",
+    "zh": "米歇尔·勒格朗",
+    "mbid": "2c330f54-9245-488b-b678-dc8a236d06b3"
+  },
+  "year": 1964,
+  "released": "1964",
+  "region": "FR",
+  "lang": "fr",
+  "genres": [
+    "soundtrack",
+    "jazz"
+  ],
+  "style": {
+    "en": "sung-through film musical",
+    "zh": "全唱式电影歌舞片"
+  },
+  "label": "Philips",
+  "mbid": "33399942-1b49-3ed0-b178-0feb579f7e2d",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/33399942-1b49-3ed0-b178-0feb579f7e2d",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Devant le garage",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Every line of dialogue in Demy's film is sung, and Legrand wrote it as one continuous score that moves between jazz phrasing, recitative and broad romantic melody. Ordinary talk about car repairs and debts gets the same musical attention as the love story, which is the film's quiet daring. It won the Palme d'Or, earned Academy Award nominations for its music, and its main theme travelled the world in English as I Will Wait for You.",
+    "zh": "德米这部电影里每一句对白都是唱出来的，勒格朗把它写成一部连贯的配乐，在爵士乐句、宣叙调和宽阔的抒情旋律之间转换。修车、欠账这类日常对话，和爱情一样得到认真的音乐处理，这正是影片低调的大胆之处。电影拿下戛纳金棕榈，配乐获得奥斯卡提名，主旋律以英文版《I Will Wait for You》传遍世界。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-027005",
+  "slug": "ryuichi-sakamoto-merry-christmas-mr-lawrence",
+  "title": {
+    "orig": "Merry Christmas Mr. Lawrence",
+    "en": "Merry Christmas Mr. Lawrence",
+    "zh": "圣诞快乐，劳伦斯先生"
+  },
+  "artist": {
+    "orig": "坂本龍一",
+    "en": "Ryuichi Sakamoto",
+    "zh": "坂本龙一",
+    "mbid": "a7f7df4a-77d8-4f12-8acd-5c60c93f4de8"
+  },
+  "year": 1983,
+  "released": "1983-05",
+  "region": "JP",
+  "lang": "zxx",
+  "genres": [
+    "soundtrack",
+    "electronic"
+  ],
+  "style": {
+    "en": "synthesizer film score",
+    "zh": "合成器电影配乐"
+  },
+  "label": "London Records",
+  "tracks": 19,
+  "mbid": "3870eb3e-3447-384e-8d8a-aeddab4ef00b",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/3870eb3e-3447-384e-8d8a-aeddab4ef00b",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Merry_Christmas_Mr._Lawrence_(soundtrack)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Merry Christmas Mr. Lawrence",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Sakamoto, who also played the camp commandant opposite David Bowie, scored the film largely on synthesizers, with bell-like timbres and pentatonic turns that sit between East and West, as the story's prisoners and captors do. The main theme became his best-known melody, later reworked for solo piano. The album also carries Forbidden Colours, a vocal version with David Sylvian. The score won Sakamoto a BAFTA for film music.",
+    "zh": "坂本龙一在片中与大卫·鲍伊对戏，演战俘营的日本军官，同时包办配乐。他主要用合成器，多用钟声般的音色，旋律带五声音阶的转折，像片中的人物一样夹在东西方之间。主题曲成了他最有名的旋律，后来改编成钢琴独奏；专辑还收了与大卫·西尔维安合作的人声版《Forbidden Colours》。配乐获英国电影学院奖。"
+  },
+  "checked": "2026-12-12"
+}

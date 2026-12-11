@@ -1,0 +1,45 @@
+{
+  "id": "A-027004",
+  "slug": "joe-hisaishi-princess-mononoke",
+  "title": {
+    "orig": "もののけ姫 サウンドトラック",
+    "en": "Princess Mononoke: Soundtrack",
+    "zh": "幽灵公主 原声带"
+  },
+  "artist": {
+    "orig": "久石譲",
+    "en": "Joe Hisaishi",
+    "zh": "久石让",
+    "mbid": "44c64a30-1d58-49c5-b314-6e02fba49526"
+  },
+  "year": 1997,
+  "released": "1997-07-02",
+  "region": "JP",
+  "lang": "zxx",
+  "genres": [
+    "soundtrack",
+    "classical"
+  ],
+  "style": {
+    "en": "animated film score",
+    "zh": "动画电影配乐"
+  },
+  "label": "Studio Ghibli Records",
+  "tracks": 33,
+  "length": "63:08",
+  "mbid": "f2fb9668-c182-3171-9ef8-cf3721f35e1f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f2fb9668-c182-3171-9ef8-cf3721f35e1f",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "アシタカ𦻙記",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Hisaishi scored Miyazaki's forest war for large orchestra, moving between grand battle music and quiet, folk-like themes for the spirits of the woods. The title song is sung by the countertenor Yoshikazu Mera, an unusual choice for a Japanese animated feature. The film became the highest-grossing film in Japan at the time, and its themes are staples of Hisaishi's concert programmes.",
+    "zh": "久石让为宫崎骏这场人与森林的战争写了大编制管弦乐，在恢弘的战斗段落和森林神灵那种民谣般安静的主题之间来回。主题歌由假声男高音米良美一演唱，这在日本动画长片里很少见。影片上映后一度成为日本票房最高的电影，其中几段旋律至今是久石让音乐会的常备曲目。"
+  },
+  "checked": "2026-12-12"
+}

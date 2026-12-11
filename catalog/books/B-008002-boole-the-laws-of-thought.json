@@ -44,8 +44,8 @@
     "value": 8.5
   },
   "review": {
-    "en": "Working in Cork, Boole set out to write the operations of reasoning as algebra, with symbols for classes and the rule that x times x equals x. The first half builds that logical calculus; the second applies it, less durably, to probability. The prose is patient and the ambition is large. Eighty years later Claude Shannon showed that the same algebra describes switching circuits, and every digital machine since has run on it.",
-    "zh": "布尔在科克任教时写成此书，想把推理的运算写成代数：用符号代表类，并定下 x 乘 x 仍等于 x 的规则。前半部建立这套逻辑演算，后半部拿它处理概率，这部分后来影响较小。行文耐心，抱负宏大。八十多年后，香农证明同一套代数能描述开关电路，此后的数字机器都建立在它之上。"
+    "en": "Working in Cork, Boole set out to write the operations of reasoning as algebra, with symbols for classes and the rule that x times x equals x. The first half builds that logical calculus; the second applies it, less durably, to probability. The prose is patient and the ambition is large. Eighty years later Claude Shannon showed that the same algebra describes switching circuits, and digital circuit design has rested on it since.",
+    "zh": "布尔在科克任教时写成此书，想把推理的运算写成代数：用符号代表类，并定下 x 乘 x 仍等于 x 的规则。前半部建立这套逻辑演算，后半部拿它处理概率，这部分后来影响较小。行文耐心，抱负宏大。八十多年后，香农证明同一套代数能描述开关电路，此后的数字电路设计都以它为基础。"
   },
   "checked": "2026-12-12"
 }

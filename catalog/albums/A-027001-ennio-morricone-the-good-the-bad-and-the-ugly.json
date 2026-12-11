@@ -1,0 +1,43 @@
+{
+  "id": "A-027001",
+  "slug": "ennio-morricone-the-good-the-bad-and-the-ugly",
+  "title": {
+    "orig": "Il buono, il brutto, il cattivo",
+    "en": "The Good, the Bad and the Ugly",
+    "zh": "黄金三镖客"
+  },
+  "artist": {
+    "orig": "Ennio Morricone",
+    "en": "Ennio Morricone",
+    "zh": "埃尼奥·莫里康内",
+    "mbid": "a16e47f5-aa54-47fe-87e4-bb8af91a9fdd"
+  },
+  "year": 1966,
+  "released": "1966-12-23",
+  "region": "IT",
+  "lang": "zxx",
+  "genres": [
+    "soundtrack",
+    "classical"
+  ],
+  "style": {
+    "en": "spaghetti western score",
+    "zh": "意大利西部片配乐"
+  },
+  "tracks": 11,
+  "mbid": "791853f8-6054-377f-983f-22b299fabee7",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/791853f8-6054-377f-983f-22b299fabee7",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Good,_the_Bad_and_the_Ugly_(soundtrack)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Il buono, il brutto, il cattivo",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Morricone gives each of the three gunmen a variant of one howling two-note figure, carried by recorder, ocarina-like whistle and human voice, and sets it against electric guitar, whip cracks and chanting male voices. Leone treated the cues as structure, letting long silent stretches run on music alone. The Ecstasy of Gold, with Edda Dell'Orso's wordless soprano, has opened Metallica's concerts since 1983 and is widely quoted in other films.",
+    "zh": "莫里康内用同一个像狼嚎的两音动机分给三个枪手，分别交给竖笛、类似陶笛的哨音和人声，再配上电吉他、鞭响和男声齐唱。莱昂内把音乐当作骨架，许多没有台词的长段落全靠配乐推进。由埃达·德洛尔索无词演唱的《黄金狂喜》从 1983 年起一直是金属乐队演出的开场曲，也常被别的电影借用。"
+  },
+  "checked": "2026-12-12"
+}

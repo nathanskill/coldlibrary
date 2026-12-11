@@ -1,0 +1,46 @@
+{
+  "id": "A-027007",
+  "slug": "angelo-badalamenti-soundtrack-from-twin-peaks",
+  "title": {
+    "orig": "Soundtrack from Twin Peaks",
+    "en": "Soundtrack from Twin Peaks",
+    "zh": "双峰 原声"
+  },
+  "artist": {
+    "orig": "Angelo Badalamenti",
+    "en": "Angelo Badalamenti",
+    "zh": "安杰洛·巴达拉曼蒂",
+    "mbid": "5894dac5-0260-4175-b36e-e34680a859d6"
+  },
+  "year": 1990,
+  "released": "1990-08-31",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "soundtrack",
+    "ambient",
+    "jazz"
+  ],
+  "style": {
+    "en": "television score",
+    "zh": "电视剧配乐"
+  },
+  "label": "Warner Bros. Records",
+  "tracks": 11,
+  "length": "49:50",
+  "mbid": "d76e8ddb-ee99-3f9e-baf5-a66123a18774",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/d76e8ddb-ee99-3f9e-baf5-a66123a18774",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Soundtrack_from_Twin_Peaks",
+    "wikipedia_zh": null
+  },
+  "start_with": "Laura Palmer’s Theme",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Badalamenti and David Lynch built the sound of Twin Peaks from slow synthesizer pads, twangy electric guitar, finger-snapped cool jazz and the voice of Julee Cruise. The music sets the show's mood as much as any image, swinging from sorrow to menace within a single cue. The instrumental theme won a Grammy, and the album's slow tempos and reverb-heavy arrangements left a long mark on dream pop and later television scoring.",
+    "zh": "巴达拉曼蒂和大卫·林奇用缓慢的合成器铺底、电吉他拨弦的颤音、打响指的冷爵士，以及朱莉·克鲁斯的歌声，搭出了《双峰》的声音。音乐和画面一样决定了这部剧的情绪，同一段音乐里能从哀伤转到不安。主题曲器乐版拿下格莱美，这种放慢速度、大量用混响的写法对梦幻流行和后来的电视配乐都影响深远。"
+  },
+  "checked": "2026-12-12"
+}

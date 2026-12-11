@@ -1,0 +1,45 @@
+{
+  "id": "A-027011",
+  "slug": "hildur-gudnadottir-chernobyl",
+  "title": {
+    "orig": "Chernobyl (Music from the Original TV Series)",
+    "en": "Chernobyl (Music from the Original TV Series)",
+    "zh": "切尔诺贝利 原声"
+  },
+  "artist": {
+    "orig": "Hildur Guðnadóttir",
+    "en": "Hildur Guðnadóttir",
+    "zh": "希尔杜·古纳多蒂尔",
+    "mbid": "8a399a51-6b93-448e-82c0-f86c83602605"
+  },
+  "year": 2019,
+  "released": "2019-05-31",
+  "region": "IS",
+  "lang": "zxx",
+  "genres": [
+    "soundtrack",
+    "ambient",
+    "experimental"
+  ],
+  "style": {
+    "en": "field-recording drone score",
+    "zh": "现场采样氛围配乐"
+  },
+  "label": "Deutsche Grammophon",
+  "tracks": 13,
+  "mbid": "6cc7d9a5-abc7-4dd2-a151-982b108172f4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6cc7d9a5-abc7-4dd2-a151-982b108172f4",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Chernobyl_(soundtrack)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Bridge of Death",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "For HBO's five-part miniseries, Guðnadóttir built the score from field recordings she made at a decommissioned nuclear power plant in Lithuania, shaping hums, clanks and the air of empty halls into drones, with her own voice used sparingly. The result works as dread more than melody, and blurs the line between score and sound design. It won an Emmy and the Grammy for best score soundtrack for visual media.",
+    "zh": "为 HBO 五集迷你剧配乐，古纳多蒂尔去立陶宛一座已退役的核电站采录现场声音，把嗡鸣、金属撞击和空荡厂房里的空气做成持续低音，只偶尔加入她自己的人声。这部配乐几乎不靠旋律，靠的是逼近的压迫感，把配乐和声音设计的界线弄模糊了。它赢得了艾美奖，以及格莱美最佳影视配乐专辑。"
+  },
+  "checked": "2026-12-12"
+}

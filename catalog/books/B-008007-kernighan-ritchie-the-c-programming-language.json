@@ -33,8 +33,8 @@
     "value": 9.0
   },
   "review": {
-    "en": "Written by the language's designer and a Bell Labs colleague, this slim book served for a decade as the de facto definition of C, and its examples set habits that later programming manuals copied, beginning with a program that prints hello, world. It explains pointers, arrays and the standard library in short, exact chapters that assume an intelligent reader. The second edition followed the ANSI standard. Few manuals are this short, and fewer still this clear.",
-    "zh": "这本薄书由 C 语言的设计者和他在贝尔实验室的同事合写，此后十年一直是这门语言事实上的定义；书中示例从打印 hello, world 的程序开始，定下了后来许多编程教材照搬的习惯。指针、数组、标准库都在简短精确的几章里讲完，默认读者是聪明人。第二版依照 ANSI 标准改写。这样短而清楚的手册很少见。"
+    "en": "Written by the language's designer and a Bell Labs colleague, this slim book served for a decade as the de facto definition of C, and its examples set habits that later programming manuals copied, beginning with a program that prints hello, world. It explains pointers, arrays and the standard library in short, exact chapters that assume an intelligent reader. The second edition followed the ANSI standard. The second edition is still in print and widely taught.",
+    "zh": "这本薄书由 C 语言的设计者和他在贝尔实验室的同事合写，此后十年一直是这门语言事实上的定义；书中示例从打印 hello, world 的程序开始，定下了后来许多编程教材照搬的习惯。指针、数组、标准库都在简短精确的几章里讲完，默认读者是聪明人。第二版依照 ANSI 标准改写。第二版至今仍在印行，也仍被广泛用作教材。"
   },
   "checked": "2026-12-12"
 }

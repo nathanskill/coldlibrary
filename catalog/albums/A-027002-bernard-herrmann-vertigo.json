@@ -1,0 +1,45 @@
+{
+  "id": "A-027002",
+  "slug": "bernard-herrmann-vertigo",
+  "title": {
+    "orig": "Vertigo",
+    "en": "Vertigo",
+    "zh": "迷魂记"
+  },
+  "artist": {
+    "orig": "Bernard Herrmann",
+    "en": "Bernard Herrmann",
+    "zh": "伯纳德·赫尔曼",
+    "mbid": "74cad662-0eb6-4044-908e-04680457957a"
+  },
+  "year": 1958,
+  "released": "1958-07",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "soundtrack",
+    "classical"
+  ],
+  "style": {
+    "en": "Hollywood orchestral score",
+    "zh": "好莱坞管弦乐配乐"
+  },
+  "label": "Mercury Records",
+  "tracks": 7,
+  "length": "34:21",
+  "mbid": "33309d04-a112-3254-862c-9453811c21a1",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/33309d04-a112-3254-862c-9453811c21a1",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Vertigo_(soundtrack)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Vertigo Prelude and Rooftop",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Herrmann wrote Vertigo around circling, overlapping arpeggios that never quite settle, a musical picture of obsession, and a habanera rhythm tied to the film's painted ghost. The long wordless love scene borrows the harmonic yearning of Wagner's Tristan and Isolde. A musicians' strike meant the score was recorded in London and Vienna under Muir Mathieson rather than by Herrmann. It now ranks among the most admired scores of the Hollywood studio era.",
+    "zh": "赫尔曼用一圈圈交叠、迟迟不肯落定的琶音写出执念，又用一段哈巴涅拉节奏绑住片中那幅画像里的亡魂。没有台词的长篇爱情场面，借用了瓦格纳《特里斯坦与伊索尔德》那种悬而不决的和声。因为美国乐手罢工，配乐改在伦敦和维也纳录音，由缪尔·马西森指挥。如今它常被列为好莱坞片厂时代最好的配乐之一。"
+  },
+  "checked": "2026-12-12"
+}

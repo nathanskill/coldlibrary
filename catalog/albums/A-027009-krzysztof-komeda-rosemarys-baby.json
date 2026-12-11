@@ -1,0 +1,45 @@
+{
+  "id": "A-027009",
+  "slug": "krzysztof-komeda-rosemarys-baby",
+  "title": {
+    "orig": "Rosemary's Baby",
+    "en": "Rosemary's Baby",
+    "zh": "罗斯玛丽的婴儿"
+  },
+  "artist": {
+    "orig": "Krzysztof Komeda",
+    "en": "Krzysztof Komeda",
+    "zh": "克日什托夫·科梅达",
+    "mbid": "85e45b31-ec89-4afc-8b21-2aaa82594478"
+  },
+  "year": 1968,
+  "released": "1968",
+  "region": "PL",
+  "lang": "zxx",
+  "genres": [
+    "soundtrack",
+    "jazz"
+  ],
+  "style": {
+    "en": "horror film score",
+    "zh": "恐怖片配乐"
+  },
+  "label": "Dot Records",
+  "tracks": 12,
+  "length": "24:56",
+  "mbid": "e6e0da84-1847-366e-ab3f-970d27975f5b",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/e6e0da84-1847-366e-ab3f-970d27975f5b",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Lullaby Part 1",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "The Polish jazz pianist Komeda, Polanski's composer since their early films in Poland, opens Rosemary's Baby with a wordless lullaby sung by Mia Farrow, a nursery tune set at the heart of a story of dread. The rest of the score mixes chamber textures with jazz-inflected passages, letting dread seep into everyday scenes. It was one of his last scores before his death the following year, and the lullaby is one of the best-known themes in horror cinema.",
+    "zh": "波兰爵士钢琴家科梅达从波兰时期就为波兰斯基配乐。《罗斯玛丽的婴儿》以米娅·法罗哼唱的无词摇篮曲开场，把一支儿歌放进了一个恐怖故事的中心。其余部分把室内乐的织体和带爵士味的段落交织在一起，让恐惧一点点渗进日常场景。这是科梅达次年去世前的最后几部配乐之一，那首摇篮曲也成了恐怖片里最为人熟知的旋律之一。"
+  },
+  "checked": "2026-12-12"
+}

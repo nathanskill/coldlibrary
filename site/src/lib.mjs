@@ -57,7 +57,8 @@ export function glue(s, { escape = true } = {}) {
   const han = raw.match(/^([\s\S]*?)([㐀-鿿豈-﫿]{2}[　-〿＀-￯」』”’）》〉]*)$/u);
   if (han && han[1]) return `${e(han[1])}<span class="nw">${e(han[2])}</span>`;
   const words = raw.trim().split(/\s+/);
-  if (words.length >= 3 && words.length <= 6 && !/[㐀-鿿]/.test(raw)) return `${e(words.slice(0, -2).join(' '))} <span class="nw">${e(words.slice(-2).join(' '))}</span>`;
+  // Two long words ("Computer Programming") would not fit a 375px line once glued, so only short tails are kept together.
+  if (words.length >= 3 && words.length <= 6 && words.slice(-2).join(' ').length <= 16 && !/[㐀-鿿]/.test(raw)) return `${e(words.slice(0, -2).join(' '))} <span class="nw">${e(words.slice(-2).join(' '))}</span>`;
   return e(raw);
 }
 

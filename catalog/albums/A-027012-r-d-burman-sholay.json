@@ -1,0 +1,45 @@
+{
+  "id": "A-027012",
+  "slug": "r-d-burman-sholay",
+  "title": {
+    "orig": "शोले",
+    "en": "Sholay",
+    "zh": "怒焰骄阳"
+  },
+  "artist": {
+    "orig": "राहुल देव बर्मन",
+    "en": "R. D. Burman",
+    "zh": "R. D. 伯曼",
+    "mbid": "0278f30f-266b-4261-ba3a-67491555eab0"
+  },
+  "year": 1975,
+  "released": "1975",
+  "region": "IN",
+  "lang": "hi",
+  "genres": [
+    "soundtrack",
+    "pop"
+  ],
+  "style": {
+    "en": "Bollywood soundtrack",
+    "zh": "宝莱坞电影原声"
+  },
+  "label": "Polydor",
+  "tracks": 8,
+  "length": "39:42",
+  "mbid": "c1bf340b-69f0-3763-9fe3-0ca0f55f5f33",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/c1bf340b-69f0-3763-9fe3-0ca0f55f5f33",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Mehbooba Mehbooba",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "R. D. Burman wrote Sholay's songs to Anand Bakshi's lyrics, from the friendship duet sung by Kishore Kumar and Manna Dey to the dance number he sang himself, which borrows its hook from Demis Roussos's Say You Love Me. His background music for the film leans on western-style guitar, harmonica and percussion, matching the film's debt to the spaghetti western. Sholay became one of the biggest hits in Indian cinema, and its songs remain widely known.",
+    "zh": "R. D. 伯曼和词作者阿南德·巴克希合写了《怒焰骄阳》的歌曲，从基肖尔·库马尔和曼纳·戴合唱的友情二重唱，到伯曼亲自演唱、旋律借自迪米斯·鲁索斯《Say You Love Me》的舞曲。片中配乐偏重西部片式的吉他、口琴和打击乐，呼应影片对意大利西部片的借鉴。影片成为印度影史最卖座的作品之一，这些歌至今流传。"
+  },
+  "checked": "2026-12-12"
+}

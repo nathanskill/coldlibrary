@@ -33,8 +33,8 @@
     "value": 8.4
   },
   "review": {
-    "en": "This is the standard university reference on algorithms, a thick book that covers sorting, data structures, graph algorithms, dynamic programming, NP-completeness and much else in uniform pseudocode with careful proofs of correctness and running time. It is less a book to read through than one to consult and to teach from, and its breadth has made it the common vocabulary of the field. It lacks the voice of Knuth or Wirth, but it is thorough and reliable.",
-    "zh": "这是大学算法课的标准参考书，厚厚一大本，用统一的伪代码讲排序、数据结构、图算法、动态规划、NP 完全性等，正确性和运行时间都有细致的证明。它不大适合从头读到尾，更适合查阅和教学；覆盖面广，成了这个领域的通用词汇。它没有高德纳或维尔特那样的个人笔调，但周全可靠。"
+    "en": "This is the standard university reference on algorithms, a thick book that covers sorting, data structures, graph algorithms, dynamic programming, NP-completeness and much else in uniform pseudocode with careful proofs of correctness and running time. It is less a book to read through than one to consult and to teach from, and its breadth has made it the common vocabulary of the field. It lacks the voice of Knuth or Wirth. The fourth edition appeared in 2022.",
+    "zh": "这是大学算法课的标准参考书，厚厚一大本，用统一的伪代码讲排序、数据结构、图算法、动态规划、NP 完全性等，正确性和运行时间都有细致的证明。它不大适合从头读到尾，更适合查阅和教学；覆盖面广，成了这个领域的通用词汇。它没有高德纳或维尔特那样的个人笔调。第四版于 2022 年出版。"
   },
   "checked": "2026-12-12"
 }

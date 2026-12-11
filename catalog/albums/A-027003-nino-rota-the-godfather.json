@@ -1,0 +1,44 @@
+{
+  "id": "A-027003",
+  "slug": "nino-rota-the-godfather",
+  "title": {
+    "orig": "The Godfather",
+    "en": "The Godfather",
+    "zh": "教父"
+  },
+  "artist": {
+    "orig": "Nino Rota",
+    "en": "Nino Rota",
+    "zh": "尼诺·罗塔",
+    "mbid": "d52ac009-4ed5-4d01-97d5-8280bb7dd460"
+  },
+  "year": 1972,
+  "released": "1972",
+  "region": "IT",
+  "lang": "zxx",
+  "genres": [
+    "soundtrack",
+    "classical"
+  ],
+  "style": {
+    "en": "orchestral film score",
+    "zh": "管弦乐电影配乐"
+  },
+  "label": "Paramount Records",
+  "tracks": 12,
+  "mbid": "c7a5ab5e-be98-3e85-849d-3862d45cdab2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/c7a5ab5e-be98-3e85-849d-3862d45cdab2",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Godfather_(soundtrack)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Main Title (The Godfather Waltz)",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Rota built the score from a few melodies: a mournful waltz first heard on solo trumpet, a Sicilian love theme, and dance music for the family's celebrations. Their old-world character runs against the violence on screen and gives the Corleones a sense of inherited tradition. The score's Academy Award nomination was withdrawn because the love theme reused material from Rota's earlier Fortunella; he won the Oscar for the sequel two years later.",
+    "zh": "罗塔只用了几段旋律：独奏小号吹出的哀伤华尔兹、西西里风味的爱情主题，还有家族喜宴上的舞曲。这些带着旧大陆气息的音乐和银幕上的暴力形成反差，让柯里昂一家像在承袭一种传统。因为爱情主题沿用了他为《福尔图内拉》写过的素材，这部配乐的奥斯卡提名被取消；两年后他凭续集拿下了这个奖。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "A-027006",
+  "slug": "vangelis-blade-runner",
+  "title": {
+    "orig": "Blade Runner",
+    "en": "Blade Runner",
+    "zh": "银翼杀手"
+  },
+  "artist": {
+    "orig": "Vangelis",
+    "en": "Vangelis",
+    "zh": "范吉利斯",
+    "mbid": "57fca0e2-f9ad-4ae6-af9d-6a6f50cbcd5f"
+  },
+  "year": 1994,
+  "released": "1994-06-21",
+  "region": "GR",
+  "lang": "zxx",
+  "genres": [
+    "soundtrack",
+    "electronic",
+    "ambient"
+  ],
+  "style": {
+    "en": "synthesizer film score",
+    "zh": "合成器电影配乐"
+  },
+  "label": "EastWest",
+  "tracks": 12,
+  "length": "57:37",
+  "mbid": "f393097a-b567-3253-9bdf-df353ee3e9e1",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f393097a-b567-3253-9bdf-df353ee3e9e1",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Blade_Runner_(soundtrack)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Main Titles",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Vangelis performed the score largely himself, chiefly on the Yamaha CS-80, mixing slow brass-like swells, long reverb and a saxophone love theme played by Dick Morrissey. A disagreement kept his own recordings off the shelves for twelve years, during which an orchestral re-recording stood in. The 1994 album, which weaves in dialogue and ambient sound from the film, shaped the scoring of later science fiction on screen and in games.",
+    "zh": "范吉利斯基本独自演奏了这部配乐，主力是雅马哈 CS-80 合成器：缓慢涌起的铜管般音色、拖长的混响，加上迪克·莫里西吹的萨克斯爱情主题。因为纠纷，他本人的录音被搁置了十二年，其间市面上只有一个管弦乐重录版。1994 年的专辑把片中对白和环境声编织进来，影响了此后银幕和游戏里科幻题材的配乐。"
+  },
+  "checked": "2026-12-12"
+}
