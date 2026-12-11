@@ -1,0 +1,40 @@
+{
+  "id": "B-008009",
+  "slug": "hofstadter-godel-escher-bach",
+  "category": "computing",
+  "title": {
+    "orig": "Gödel, Escher, Bach: an Eternal Golden Braid",
+    "en": "Gödel, Escher, Bach",
+    "zh": "哥德尔、艾舍尔、巴赫：集异璧之大成"
+  },
+  "author": {
+    "orig": "Douglas R. Hofstadter",
+    "en": "Douglas R. Hofstadter",
+    "zh": "侯世达",
+    "dates": "b. 1945",
+    "dates_zh": "1945 年生"
+  },
+  "year": 1979,
+  "year_display": {
+    "en": "1979",
+    "zh": "1979 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q831517",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Hofstadter braids Gödel's incompleteness theorem, Escher's drawings and Bach's canons into an argument about how a self, or a mind, might arise from a system that refers to itself. Chapters alternate with dialogues, most of them between Achilles and the Tortoise, many built like the musical or logical form it discusses. It won the Pulitzer Prize for general non-fiction. Some readers find it too long and too pleased with its puns, but it has drawn generations into logic and computing.",
+    "zh": "侯世达把哥德尔不完备定理、埃舍尔的版画和巴赫的卡农编在一起，讨论一个自我指涉的系统里怎样生出「我」或心智。正文各章之间穿插对话，主角多是阿基里斯与乌龟，不少对话照着它所谈的音乐或逻辑形式来搭。此书获普利策奖一般非虚构类。有人嫌它太长、太爱玩文字游戏，但它把好几代人引进了逻辑和计算。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-023013",
+  "slug": "nina-simone-little-girl-blue",
+  "title": {
+    "orig": "Little Girl Blue",
+    "en": "Little Girl Blue",
+    "zh": "Little Girl Blue"
+  },
+  "artist": {
+    "orig": "Nina Simone",
+    "en": "Nina Simone",
+    "zh": "妮娜·西蒙",
+    "mbid": "2944824d-4c26-476f-a981-be849081942f"
+  },
+  "year": 1958,
+  "released": "1958-06-24",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "jazz piano and vocal",
+    "zh": "爵士钢琴弹唱"
+  },
+  "label": "Bethlehem Records",
+  "tracks": 11,
+  "length": "40:59",
+  "mbid": "19ca48c1-af98-3000-bc9a-97ef5fa3e3be",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/19ca48c1-af98-3000-bc9a-97ef5fa3e3be",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Little_Girl_Blue_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "My Baby Just Cares for Me",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Simone recorded her debut album for Bethlehem in New York in late 1957, singing and playing piano with Jimmy Bond on bass and Albert Heath on drums. Her classical training shapes the arrangements, as in the contrapuntal passage inside Love Me or Leave Me. I Loves You, Porgy became her first hit, and My Baby Just Cares for Me became a British hit in 1987 after it was used in a perfume advertisement.",
+    "zh": "西蒙1957年底在纽约为Bethlehem唱片录下这张首张专辑，自弹自唱，贝斯吉米·邦德，鼓手阿尔伯特·希思。她受过古典钢琴训练，这体现在编排上，比如《Love Me or Leave Me》中间那段对位。《I Loves You, Porgy》成了她第一首热门单曲，另一首1987年因香水广告在英国走红。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-023005",
+  "slug": "the-quintet-jazz-at-massey-hall",
+  "title": {
+    "orig": "Jazz at Massey Hall",
+    "en": "Jazz at Massey Hall",
+    "zh": "梅西音乐厅爵士现场"
+  },
+  "artist": {
+    "orig": "The Quintet",
+    "en": "The Quintet",
+    "zh": "The Quintet",
+    "mbid": "6e81c4d7-ba13-4cbc-8d8f-dd694931679c"
+  },
+  "year": 1956,
+  "released": "1956",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "bebop",
+    "zh": "比波普"
+  },
+  "label": "Debut",
+  "tracks": 6,
+  "length": "46:07",
+  "mbid": "f9afcb1d-6674-353e-8a8a-0dbff1054ed7",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f9afcb1d-6674-353e-8a8a-0dbff1054ed7",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Jazz_at_Massey_Hall",
+    "wikipedia_zh": null
+  },
+  "start_with": "Hot House",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Parker, Gillespie, Powell, Mingus and Roach played together on record only once, at Massey Hall in Toronto on 15 May 1953. Mingus and Roach overdubbed the weakly recorded bass in New York and issued the concert later that year on their own Debut label as ten-inch volumes; this single LP of the quintet sets followed in 1956. Parker, under contract elsewhere, was billed as Charlie Chan, and it was his last recorded meeting with Gillespie.",
+    "zh": "帕克、吉莱斯皮、鲍威尔、明格斯和罗奇五人在录音里只同台过一次：1953年5月15日，多伦多梅西音乐厅。明格斯和罗奇在纽约补录了贝斯，同年在自家Debut唱片分册出版十英寸版，1956年才把五重奏部分合成这张LP。帕克因合约在身，署名“Charlie Chan”；这也是他和吉莱斯皮最后一次同场录音。"
+  },
+  "checked": "2026-12-12"
+}

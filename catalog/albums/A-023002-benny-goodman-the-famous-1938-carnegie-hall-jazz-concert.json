@@ -1,0 +1,43 @@
+{
+  "id": "A-023002",
+  "slug": "benny-goodman-the-famous-1938-carnegie-hall-jazz-concert",
+  "title": {
+    "orig": "The Famous 1938 Carnegie Hall Jazz Concert",
+    "en": "The Famous 1938 Carnegie Hall Jazz Concert",
+    "zh": "1938年卡内基音乐厅爵士音乐会"
+  },
+  "artist": {
+    "orig": "Benny Goodman",
+    "en": "Benny Goodman",
+    "zh": "本尼·古德曼",
+    "mbid": "b09ae88f-4156-4caa-b129-1cacb5e1632e"
+  },
+  "year": 1950,
+  "released": "1950",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "swing",
+    "zh": "摇摆乐"
+  },
+  "label": "Columbia",
+  "tracks": 23,
+  "mbid": "d986aa1d-42d2-308a-a54b-d0339339ae01",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/d986aa1d-42d2-308a-a54b-d0339339ae01",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Famous_1938_Carnegie_Hall_Jazz_Concert",
+    "wikipedia_zh": null
+  },
+  "start_with": "Sing Sing Sing (with a Swing)",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "On 16 January 1938 Goodman brought his big band to Carnegie Hall, then a stage for classical music, with a racially mixed lineup that included Teddy Wilson and Lionel Hampton, plus guests from the Basie and Ellington orchestras. The concert was preserved on acetates but not issued until 1950, when it became one of the first jazz double albums on LP. Gene Krupa's long drum feature on Sing Sing Sing is its best-known stretch.",
+    "zh": "1938年1月16日，古德曼带大乐团登上当时属于古典音乐的卡内基音乐厅，阵容黑白混编，有泰迪·威尔逊和莱昂内尔·汉普顿，贝西和艾灵顿乐团也来了客席乐手。演出录在醋酸盘上，搁了十二年，1950年才以双张LP出版，是最早的爵士双专辑之一。吉恩·克鲁帕在《Sing Sing Sing》里的长段鼓奏最为人熟知。"
+  },
+  "checked": "2026-12-12"
+}

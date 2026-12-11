@@ -1,0 +1,44 @@
+{
+  "id": "A-023003",
+  "slug": "charlie-parker-and-dizzy-gillespie-bird-and-diz",
+  "title": {
+    "orig": "Bird and Diz",
+    "en": "Bird and Diz",
+    "zh": "Bird and Diz"
+  },
+  "artist": {
+    "orig": "Charlie Parker & Dizzy Gillespie",
+    "en": "Charlie Parker & Dizzy Gillespie",
+    "zh": "查理·帕克与迪兹·吉莱斯皮",
+    "mbid": null
+  },
+  "year": 1952,
+  "released": "1952",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "bebop",
+    "zh": "比波普"
+  },
+  "label": "Mercury Records",
+  "tracks": 8,
+  "length": "24:56",
+  "mbid": "069a4693-1752-36da-9707-d98b47a57146",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/069a4693-1752-36da-9707-d98b47a57146",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Bird_and_Diz",
+    "wikipedia_zh": null
+  },
+  "start_with": "Bloomdido",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Most of this record comes from one studio date on 6 June 1950, with Thelonious Monk on piano, Curley Russell on bass and Buddy Rich on drums; two 1949 tracks made without Gillespie complete the original ten-inch LP of 1952. It was the last studio meeting of the two players who had built bebop together in the 1940s, and the material is mostly short Parker tunes in the standard quintet format.",
+    "zh": "这张唱片大部分来自1950年6月6日的一次录音，钢琴是塞隆尼斯·蒙克，贝斯柯利·拉塞尔，鼓手巴迪·里奇；1952年的十英寸原版另收了两首1949年没有吉莱斯皮参加的录音。两人在四十年代一起打造了比波普，这是他们最后一次同进录音棚，曲目多是帕克写的短曲，用标准五重奏编制。"
+  },
+  "checked": "2026-12-12"
+}

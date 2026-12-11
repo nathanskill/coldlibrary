@@ -1,0 +1,59 @@
+{
+  "id": "B-008001",
+  "slug": "babbage-passages-from-the-life-of-a-philosopher",
+  "category": "computing",
+  "title": {
+    "orig": "Passages from the Life of a Philosopher",
+    "en": "Passages from the Life of a Philosopher",
+    "zh": "一位哲学家的生平片段"
+  },
+  "author": {
+    "orig": "Charles Babbage",
+    "en": "Charles Babbage",
+    "zh": "查尔斯·巴贝奇",
+    "dates": "1791 – 1871",
+    "dates_zh": "1791 – 1871"
+  },
+  "year": 1864,
+  "year_display": {
+    "en": "1864",
+    "zh": "1864 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United Kingdom",
+    "zh": "英国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/57532",
+      "note": {
+        "en": "London, 1864 edition",
+        "zh": "1864 年伦敦初版"
+      }
+    },
+    {
+      "name": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/Passages_from_the_Life_of_a_Philosopher",
+      "note": {
+        "en": "Transcription of the 1864 edition",
+        "zh": "1864 年版的维基文库录本"
+      }
+    }
+  ],
+  "stacks": [
+    "S-007002"
+  ],
+  "wikidata": "Q42242680",
+  "score": {
+    "value": 7.6
+  },
+  "review": {
+    "en": "Babbage wrote this memoir near the end of his life, and it wanders: boyhood pranks, ciphers, lock-picking, miracles, a long war against street organ-grinders. In the middle sit the chapters on the Difference Engine and the Analytical Engine, the inventor's own account, for ordinary readers, of a general-purpose calculating machine. Much of the rest is aggrieved and settles old scores, which makes it a mixed book but a very human record.",
+    "zh": "巴贝奇晚年写的回忆录，写得相当散漫：少年恶作剧、密码、开锁、神迹，还有他与街头手摇风琴艺人旷日持久的争斗。书的中段是讲差分机和分析机的几章，是这位通用计算机器的发明者亲自向普通读者讲他的机器。其余篇幅不少在发牢骚、算旧账，全书因此参差，却留下了一个真实的人。"
+  },
+  "checked": "2026-12-12"
+}

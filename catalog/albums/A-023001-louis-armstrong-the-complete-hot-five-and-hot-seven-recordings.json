@@ -1,0 +1,43 @@
+{
+  "id": "A-023001",
+  "slug": "louis-armstrong-the-complete-hot-five-and-hot-seven-recordings",
+  "title": {
+    "orig": "The Complete Hot Five and Hot Seven Recordings",
+    "en": "The Complete Hot Five and Hot Seven Recordings",
+    "zh": "The Complete Hot Five and Hot Seven Recordings"
+  },
+  "artist": {
+    "orig": "Louis Armstrong",
+    "en": "Louis Armstrong",
+    "zh": "路易斯·阿姆斯特朗",
+    "mbid": "eea8a864-fcda-4602-9569-38ab446decd6"
+  },
+  "year": 2000,
+  "released": "2000-08-22",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "New Orleans jazz",
+    "zh": "新奥尔良爵士"
+  },
+  "label": "Columbia",
+  "tracks": 93,
+  "mbid": "78b00b36-8cb8-3ae5-86f9-04ed4bae3029",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/78b00b36-8cb8-3ae5-86f9-04ed4bae3029",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "West End Blues",
+  "score": {
+    "value": 9.4
+  },
+  "review": {
+    "en": "Armstrong recorded these sides for OKeh in Chicago between 1925 and 1928 with the Hot Five and Hot Seven, bands assembled for the studio rather than the road. Columbia gathered them, with related sessions, into this four-disc set in 2000. On these records the soloist moved to the centre of jazz: the opening cadenza of West End Blues, the scat chorus on Heebie Jeebies and the 1928 sessions with Earl Hines set terms that improvisers still work within.",
+    "zh": "阿姆斯特朗1925至1928年在芝加哥为OKeh录下这批唱片，两支乐队只为录音而组，不巡演。2000年哥伦比亚把它们和相关录音编成四张CD。爵士乐从合奏转向以独奏为中心，大半发生在这里：《West End Blues》开头的华彩、拟声唱，以及1928年和厄尔·海因斯的合作，至今仍是即兴乐手的功课。"
+  },
+  "checked": "2026-12-12"
+}

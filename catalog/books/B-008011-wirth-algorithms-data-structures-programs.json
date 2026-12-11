@@ -1,0 +1,40 @@
+{
+  "id": "B-008011",
+  "slug": "wirth-algorithms-data-structures-programs",
+  "category": "computing",
+  "title": {
+    "orig": "Algorithms + Data Structures = Programs",
+    "en": "Algorithms + Data Structures = Programs",
+    "zh": "算法 + 数据结构 = 程序"
+  },
+  "author": {
+    "orig": "Niklaus Wirth",
+    "en": "Niklaus Wirth",
+    "zh": "尼克劳斯·维尔特",
+    "dates": "1934 – 2024",
+    "dates_zh": "1934 – 2024"
+  },
+  "year": 1976,
+  "year_display": {
+    "en": "1976",
+    "zh": "1976 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "Switzerland",
+    "zh": "瑞士"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q4724373",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "The designer of Pascal wrote this textbook at ETH Zurich, and its title became a slogan for structured programming: algorithms and data structures have to be designed together. It covers sorting, recursion, lists, trees and hashing with compact Pascal programs, and its last chapter builds a small compiler for a toy language, PL/0. Later books are more complete, but few match its economy or its sense that a program should be as simple as the problem allows.",
+    "zh": "Pascal 语言的设计者在苏黎世联邦理工学院写下这本教材，书名后来成了结构化程序设计的口号：算法和数据结构要放在一起设计。排序、递归、链表、树和散列都配有紧凑的 Pascal 程序，最后一章还为玩具语言 PL/0 搭了一个小编译器。后来的书更全，却很少有它这样精简，也很少这样坚持程序应当和问题一样简单。"
+  },
+  "checked": "2026-12-12"
+}

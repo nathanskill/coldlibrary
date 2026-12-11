@@ -1,0 +1,45 @@
+{
+  "id": "A-023009",
+  "slug": "ella-fitzgerald-ella-fitzgerald-sings-the-cole-porter-song-book",
+  "title": {
+    "orig": "Ella Fitzgerald Sings the Cole Porter Song Book",
+    "en": "Ella Fitzgerald Sings the Cole Porter Song Book",
+    "zh": "艾拉·菲茨杰拉德唱科尔·波特歌本"
+  },
+  "artist": {
+    "orig": "Ella Fitzgerald",
+    "en": "Ella Fitzgerald",
+    "zh": "艾拉·菲茨杰拉德",
+    "mbid": "54799c0e-eb45-4eea-996d-c4d71a63c499"
+  },
+  "year": 1956,
+  "released": "1956-09",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "jazz",
+    "pop"
+  ],
+  "style": {
+    "en": "vocal jazz",
+    "zh": "爵士人声"
+  },
+  "label": "Verve",
+  "tracks": 32,
+  "length": "107:28",
+  "mbid": "dcc0d723-e27f-36e8-8438-dbbde7eb9a67",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/dcc0d723-e27f-36e8-8438-dbbde7eb9a67",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Cole_Porter_Song_Book",
+    "wikipedia_zh": null
+  },
+  "start_with": "Anything Goes",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Norman Granz founded Verve largely to record Fitzgerald, and this double album, arranged and conducted by Buddy Bregman, was the first album the label released. She sings thirty-two Porter songs close to the written melody and lyric, often including the introductory verses. It opened the Song Book series, eight sets through 1964 devoted to Gershwin, Ellington, Arlen and others, which did much to shape the idea of a Great American Songbook.",
+    "zh": "诺曼·格兰兹创办Verve唱片，很大程度上是为了给菲茨杰拉德录音，这套由巴迪·布雷格曼编曲指挥的双张专辑是这家公司发行的第一张专辑。三十二首波特的歌基本照原谱原词来唱，常连开头的引句一起唱。它开启了“歌本”系列，到1964年共八套，涵盖格什温、艾灵顿、阿伦等人，对后来所谓“美国歌本”的形成影响很大。"
+  },
+  "checked": "2026-12-12"
+}

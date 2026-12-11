@@ -1,0 +1,44 @@
+{
+  "id": "A-023008",
+  "slug": "sarah-vaughan-sarah-vaughan",
+  "title": {
+    "orig": "Sarah Vaughan",
+    "en": "Sarah Vaughan",
+    "zh": "Sarah Vaughan"
+  },
+  "artist": {
+    "orig": "Sarah Vaughan",
+    "en": "Sarah Vaughan",
+    "zh": "莎拉·沃恩",
+    "mbid": "351d8bdf-33a1-45e2-8c04-c85fad20da55"
+  },
+  "year": 1955,
+  "released": "1955-04",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "vocal jazz",
+    "zh": "爵士人声"
+  },
+  "label": "EmArcy",
+  "tracks": 9,
+  "length": "45:37",
+  "mbid": "29cd2950-3d0f-3367-a2a7-25acf89ca2cf",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/29cd2950-3d0f-3367-a2a7-25acf89ca2cf",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Sarah_Vaughan_(1955_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Lullaby of Birdland",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Recorded in New York in December 1954, this is the only album Vaughan made with trumpeter Clifford Brown, in a small band that also had Herbie Mann on flute and Paul Quinichette on tenor saxophone. The takes run long for vocal records of the time, leaving room for the horns to solo. Later reissued as Sarah Vaughan with Clifford Brown, Vaughan long named it her favourite among her own records, and it entered the Grammy Hall of Fame in 1999.",
+    "zh": "1954年12月在纽约录音，是沃恩和小号手克利福德·布朗唯一的合作，小乐队里还有长笛赫比·曼和次中音萨克斯保罗·奎尼谢特。按当时人声唱片的标准，每首都录得很长，给管乐独奏留足了地方。后来再版时加上了布朗的名字，沃恩多年里一直说这是自己最喜欢的一张，1999年入选格莱美名人堂。"
+  },
+  "checked": "2026-12-12"
+}

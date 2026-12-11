@@ -1,0 +1,44 @@
+{
+  "id": "A-023006",
+  "slug": "chet-baker-chet-baker-sings",
+  "title": {
+    "orig": "Chet Baker Sings",
+    "en": "Chet Baker Sings",
+    "zh": "Chet Baker Sings"
+  },
+  "artist": {
+    "orig": "Chet Baker",
+    "en": "Chet Baker",
+    "zh": "查特·贝克",
+    "mbid": "1ba1d493-7114-45e2-b163-a36d49a0c065"
+  },
+  "year": 1954,
+  "released": "1954",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "cool jazz vocal",
+    "zh": "酷派爵士人声"
+  },
+  "label": "Pacific Jazz",
+  "tracks": 8,
+  "length": "23:05",
+  "mbid": "a0aabd83-2341-335d-a0d6-e0ea609b0b3f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/a0aabd83-2341-335d-a0d6-e0ea609b0b3f",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Chet_Baker_Sings",
+    "wikipedia_zh": null
+  },
+  "start_with": "My Funny Valentine",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Baker was already known as the trumpeter in Gerry Mulligan's quartet when Pacific Jazz recorded him singing standards in 1953 and 1954, with Russ Freeman on piano. The first ten-inch edition held eight songs, and a 1956 twelve-inch reissue added more. His plain, nearly unornamented singing was far from the jazz vocal norms of the day, yet the album kept selling, and My Funny Valentine stayed in his concerts for the rest of his career.",
+    "zh": "贝克那时已是穆里根四重奏里有名的小号手，1953、1954年太平洋爵士唱片请他唱标准曲，钢琴是拉斯·弗里曼。最早的十英寸版只有八首，1956年的十二英寸版又加了几首。他唱得平实，几乎不加修饰，和当时爵士歌手的路数很不一样，唱片却长销，《My Funny Valentine》也成了他此后演出的常备曲目。"
+  },
+  "checked": "2026-12-12"
+}

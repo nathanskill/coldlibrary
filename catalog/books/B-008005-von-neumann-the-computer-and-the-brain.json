@@ -1,0 +1,40 @@
+{
+  "id": "B-008005",
+  "slug": "von-neumann-the-computer-and-the-brain",
+  "category": "computing",
+  "title": {
+    "orig": "The Computer and the Brain",
+    "en": "The Computer and the Brain",
+    "zh": "计算机与人脑"
+  },
+  "author": {
+    "orig": "John von Neumann",
+    "en": "John von Neumann",
+    "zh": "约翰·冯·诺伊曼",
+    "dates": "1903 – 1957",
+    "dates_zh": "1903 – 1957"
+  },
+  "year": 1958,
+  "year_display": {
+    "en": "1958 (posthumous)",
+    "zh": "1958 年（身后出版）"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q7727248",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Von Neumann prepared these pages for the Silliman Lectures at Yale but was too ill with cancer to give them, and died with the text unfinished. In under a hundred pages he contrasts digital and analogue computing, then sets what was known of neurons against machines of the time. The brain, he notes, is slow and imprecise per part yet massively parallel. It is a sketch rather than a treatise, but a clear-eyed one.",
+    "zh": "这是冯·诺伊曼为耶鲁大学西利曼讲座准备的讲稿，他因癌症病重未能登台，去世时稿子仍未完成。不到一百页里，他先比较数字计算与模拟计算，再拿当时对神经元的认识和机器对照，指出人脑的单个部件又慢又不精确，却是大规模并行的。它是草稿而不是专著，但眼光清醒。"
+  },
+  "checked": "2026-12-12"
+}

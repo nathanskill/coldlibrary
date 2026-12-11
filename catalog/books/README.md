@@ -9,7 +9,7 @@ hold a selection. Metadata is checked against Wikidata (CC0). Read `catalog/SCOR
 
 `catalog/books/<ID>-<slug>.json`, one book per file. IDs are `B-` plus six digits; each batch owns a
 range (B-001xxx faith, B-002xxx history, B-003xxx aesthetics, B-004xxx world literature,
-B-005xxx Chinese literature, B-006xxx thought, B-007xxx science). Slug: lowercase ASCII words joined by `-`, romanised (`dream-of-the-red-chamber`).
+B-005xxx Chinese literature, B-006xxx thought, B-007xxx science, B-008xxx computing). Slug: lowercase ASCII words joined by `-`, romanised (`dream-of-the-red-chamber`).
 
 ```json
 {
@@ -35,7 +35,7 @@ B-005xxx Chinese literature, B-006xxx thought, B-007xxx science). Slug: lowercas
 }
 ```
 
-- `category`: `faith`, `history`, `aesthetics`, `literature`, `thought` or `science` (see `../categories.json`).
+- `category`: `faith`, `history`, `aesthetics`, `literature`, `thought`, `science` or `computing` (see `../categories.json`).
 - `author`: `null` for scripture and anonymous traditional works; then fill `tradition` for faith texts
   (`{ "en": "Islam", "zh": "伊斯兰教" }`) and say "traditional" in `year_display` where dates are uncertain.
 - `year`: a single number for sorting (negative for BCE); `year_display` says it properly.

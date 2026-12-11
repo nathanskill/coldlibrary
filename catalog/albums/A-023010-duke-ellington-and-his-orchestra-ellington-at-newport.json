@@ -1,0 +1,43 @@
+{
+  "id": "A-023010",
+  "slug": "duke-ellington-and-his-orchestra-ellington-at-newport",
+  "title": {
+    "orig": "Ellington at Newport",
+    "en": "Ellington at Newport",
+    "zh": "艾灵顿在新港"
+  },
+  "artist": {
+    "orig": "Duke Ellington & His Orchestra",
+    "en": "Duke Ellington & His Orchestra",
+    "zh": "艾灵顿公爵乐团",
+    "mbid": "c01557ad-d41e-4316-a285-605769e2ab3b"
+  },
+  "year": 1956,
+  "released": "1956-09",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "big band",
+    "zh": "大乐团"
+  },
+  "label": "Columbia",
+  "tracks": 3,
+  "mbid": "c7af2ab6-81b0-3f92-8253-9417d00f1361",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/c7af2ab6-81b0-3f92-8253-9417d00f1361",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Ellington_at_Newport",
+    "wikipedia_zh": null
+  },
+  "start_with": "Diminuendo and Crescendo in Blue",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Ellington's band was in a commercial slump when it played the Newport Jazz Festival on 7 July 1956. In the middle of Diminuendo and Crescendo in Blue, Paul Gonsalves took a solo of twenty-seven choruses and the crowd rose to its feet; within weeks Ellington was on the cover of Time. Ellington was unhappy with parts of the performance, so much of the original LP was re-recorded in the studio with added applause; the full concert tapes were issued only in 1999.",
+    "zh": "1956年7月7日艾灵顿乐团登上新港爵士音乐节时，正处在商业低谷。一首蓝调长曲中间，保罗·冈萨尔维斯一口气吹了二十七个回合，全场起立，几周后艾灵顿就上了《时代》周刊封面。艾灵顿对部分演奏不满意，原版LP有不少是事后在录音室重录、再混入掌声的，完整的现场录音到1999年才出版。"
+  },
+  "checked": "2026-12-12"
+}

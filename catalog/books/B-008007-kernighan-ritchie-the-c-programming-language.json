@@ -1,0 +1,40 @@
+{
+  "id": "B-008007",
+  "slug": "kernighan-ritchie-the-c-programming-language",
+  "category": "computing",
+  "title": {
+    "orig": "The C Programming Language",
+    "en": "The C Programming Language",
+    "zh": "C 程序设计语言"
+  },
+  "author": {
+    "orig": "Brian W. Kernighan and Dennis M. Ritchie",
+    "en": "Brian W. Kernighan and Dennis M. Ritchie",
+    "zh": "布莱恩·柯林汉、丹尼斯·里奇",
+    "dates": "b. 1942; 1941 – 2011",
+    "dates_zh": "1942 年生；1941 – 2011"
+  },
+  "year": 1978,
+  "year_display": {
+    "en": "1978; 2nd edition (ANSI C) 1988",
+    "zh": "1978 年；1988 年第二版（ANSI C）"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q1137974",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Written by the language's designer and a Bell Labs colleague, this slim book served for a decade as the de facto definition of C, and its examples set habits that later programming manuals copied, beginning with a program that prints hello, world. It explains pointers, arrays and the standard library in short, exact chapters that assume an intelligent reader. The second edition followed the ANSI standard. Few manuals are this short, and fewer still this clear.",
+    "zh": "这本薄书由 C 语言的设计者和他在贝尔实验室的同事合写，此后十年一直是这门语言事实上的定义；书中示例从打印 hello, world 的程序开始，定下了后来许多编程教材照搬的习惯。指针、数组、标准库都在简短精确的几章里讲完，默认读者是聪明人。第二版依照 ANSI 标准改写。这样短而清楚的手册很少见。"
+  },
+  "checked": "2026-12-12"
+}

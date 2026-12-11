@@ -1,0 +1,40 @@
+{
+  "id": "B-008010",
+  "slug": "abelson-sussman-structure-and-interpretation-of-computer-programs",
+  "category": "computing",
+  "title": {
+    "orig": "Structure and Interpretation of Computer Programs",
+    "en": "Structure and Interpretation of Computer Programs",
+    "zh": "计算机程序的构造和解释"
+  },
+  "author": {
+    "orig": "Harold Abelson and Gerald Jay Sussman",
+    "en": "Harold Abelson and Gerald Jay Sussman",
+    "zh": "哈尔·阿伯尔森、杰拉德·杰伊·萨斯曼",
+    "dates": "b. 1947; b. 1947",
+    "dates_zh": "1947 年生；1947 年生"
+  },
+  "year": 1985,
+  "year_display": {
+    "en": "1985; 2nd edition 1996",
+    "zh": "1985 年；1996 年第二版"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q1249747",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "The textbook of MIT's introductory course for many years, it teaches programming as a way of building and controlling abstractions, using the small language Scheme. Readers move from procedures and data to state, streams and concurrency, and in the fourth chapter write an interpreter for the language they have been using. The exercises are hard and the tone is exacting. It assumes more mathematics than most beginners have, and it rewards those who stay.",
+    "zh": "这本书多年来是麻省理工学院入门课的教材，用小巧的 Scheme 语言，把编程讲成搭建和驾驭抽象的方法。读者从过程和数据一路走到状态、流与并发，到第四章亲手为一直在用的语言写一个解释器。习题难，要求严，所需的数学也多于一般初学者的底子，肯坚持下去的人收获很大。"
+  },
+  "checked": "2026-12-12"
+}

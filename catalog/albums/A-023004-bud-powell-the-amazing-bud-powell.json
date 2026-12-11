@@ -1,0 +1,44 @@
+{
+  "id": "A-023004",
+  "slug": "bud-powell-the-amazing-bud-powell",
+  "title": {
+    "orig": "The Amazing Bud Powell",
+    "en": "The Amazing Bud Powell",
+    "zh": "The Amazing Bud Powell"
+  },
+  "artist": {
+    "orig": "Bud Powell",
+    "en": "Bud Powell",
+    "zh": "巴德·鲍威尔",
+    "mbid": "dbc5809c-7837-4b6f-961e-340d64fbb41c"
+  },
+  "year": 1952,
+  "released": "1952-04",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "bebop piano",
+    "zh": "比波普钢琴"
+  },
+  "label": "Blue Note",
+  "tracks": 8,
+  "length": "26:35",
+  "mbid": "34887975-3564-3094-831f-2476fe3b64e9",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/34887975-3564-3094-831f-2476fe3b64e9",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Amazing_Bud_Powell",
+    "wikipedia_zh": null
+  },
+  "start_with": "Un poco loco",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Blue Note drew this ten-inch LP from two sessions: an August 1949 quintet date with Fats Navarro and the eighteen-year-old Sonny Rollins, and a May 1951 trio date with Curley Russell and Max Roach. The 1951 session produced Un Poco Loco, an original set over a cowbell pattern from Roach. Powell carried Parker's horn language onto the keyboard, and these trio pieces became a model for bebop pianists.",
+    "zh": "蓝调音符从两次录音里编出这张十英寸LP：1949年8月与法茨·纳瓦罗和十八岁的桑尼·罗林斯的五重奏，以及1951年5月与柯利·拉塞尔、马克斯·罗奇的三重奏。1951年那次录下了自作曲《Un Poco Loco》，罗奇用牛铃打底。鲍威尔把帕克的萨克斯语汇搬上键盘，这些三重奏成了比波普钢琴的范本。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-008006",
+  "slug": "knuth-the-art-of-computer-programming",
+  "category": "computing",
+  "title": {
+    "orig": "The Art of Computer Programming",
+    "en": "The Art of Computer Programming",
+    "zh": "计算机程序设计艺术"
+  },
+  "author": {
+    "orig": "Donald E. Knuth",
+    "en": "Donald E. Knuth",
+    "zh": "高德纳",
+    "dates": "b. 1938",
+    "dates_zh": "1938 年生"
+  },
+  "year": 1968,
+  "year_display": {
+    "en": "1968– (vols. 1–3, 1968–73; vol. 4A, 2011; vol. 4B, 2022)",
+    "zh": "1968 年起（第 1–3 卷 1968–1973；第 4A 卷 2011；第 4B 卷 2022）"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q82438",
+  "score": {
+    "value": 9.4
+  },
+  "review": {
+    "en": "Knuth planned a single book on compilers in 1962 and is still writing what it became: a multi-volume survey of fundamental algorithms, numerical methods, sorting and searching, and combinatorial search. Each method is analysed with mathematical exactness, written out for an imaginary machine, MIX and later MMIX, and followed by graded exercises with answers. Its slowness is part of its authority. The typesetting of the second edition of volume 2 so displeased him that he wrote TeX.",
+    "zh": "高德纳 1962 年本打算写一本讲编译器的书，结果至今还在写：一部多卷本，讲基本算法、数值方法、排序与查找、组合搜索。每种方法都做精确的数学分析，用一台虚构的机器 MIX（后来是 MMIX）写出，再配上分级习题和答案。写得慢，正是它的分量所在。第二卷第二版的排版让他很不满意，他干脆写出了 TeX。"
+  },
+  "checked": "2026-12-12"
+}

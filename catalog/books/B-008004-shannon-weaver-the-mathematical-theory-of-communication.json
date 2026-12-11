@@ -1,0 +1,40 @@
+{
+  "id": "B-008004",
+  "slug": "shannon-weaver-the-mathematical-theory-of-communication",
+  "category": "computing",
+  "title": {
+    "orig": "The Mathematical Theory of Communication",
+    "en": "The Mathematical Theory of Communication",
+    "zh": "通信的数学理论"
+  },
+  "author": {
+    "orig": "Claude E. Shannon and Warren Weaver",
+    "en": "Claude E. Shannon and Warren Weaver",
+    "zh": "克劳德·香农、沃伦·韦弗",
+    "dates": "1916 – 2001; 1894 – 1978",
+    "dates_zh": "1916 – 2001；1894 – 1978"
+  },
+  "year": 1949,
+  "year_display": {
+    "en": "1949",
+    "zh": "1949 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q108441172",
+  "score": {
+    "value": 9.2
+  },
+  "review": {
+    "en": "The book reprints Shannon's 1948 paper from the Bell System Technical Journal, with its title's article changed from A to The, and adds Weaver's essay explaining it to general readers. Shannon defines information as a measurable quantity, gives it a unit, the bit, and proves how much can pass through a noisy channel with as little error as one likes. Few technical works have been so complete at birth. Weaver's gloss is helpful, though it stretches the theory towards meaning.",
+    "zh": "本书重印香农 1948 年发表在《贝尔系统技术期刊》上的论文，标题里的冠词从 A 改成了 The，另附韦弗写给一般读者的解说。香农把信息定义为可以度量的量，给它定了单位比特，并证明了有噪声的信道最多能以任意小的差错传多少。很少有技术著作一诞生就如此完整。韦弗的导读有帮助，只是把理论往「意义」那边推得有些远。"
+  },
+  "checked": "2026-12-12"
+}

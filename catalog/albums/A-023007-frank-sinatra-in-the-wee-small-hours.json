@@ -1,0 +1,45 @@
+{
+  "id": "A-023007",
+  "slug": "frank-sinatra-in-the-wee-small-hours",
+  "title": {
+    "orig": "In the Wee Small Hours",
+    "en": "In the Wee Small Hours",
+    "zh": "In the Wee Small Hours"
+  },
+  "artist": {
+    "orig": "Frank Sinatra",
+    "en": "Frank Sinatra",
+    "zh": "弗兰克·辛纳特拉",
+    "mbid": "197450cd-0124-4164-b723-3c22dd16494d"
+  },
+  "year": 1955,
+  "released": "1955-04-25",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "jazz",
+    "pop"
+  ],
+  "style": {
+    "en": "traditional pop ballads",
+    "zh": "传统流行抒情"
+  },
+  "label": "Capitol Records",
+  "tracks": 16,
+  "length": "49:58",
+  "mbid": "5a5d9938-38a9-3f32-b03b-8f14f62b880a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/5a5d9938-38a9-3f32-b03b-8f14f62b880a",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/In_the_Wee_Small_Hours",
+    "wikipedia_zh": null
+  },
+  "start_with": "In the Wee Small Hours of the Morning",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Sinatra and arranger Nelson Riddle built this Capitol LP around a single mood: late nights, solitude and love that has ended. The sixteen songs, mostly standards by writers such as Ellington, Rodgers and Hart, and Cole Porter, are taken slowly with a small group and strings. It is often named among the first concept albums, and it set the pattern for the ballad records he made through the rest of the 1950s.",
+    "zh": "辛纳特拉和编曲纳尔逊·里德尔把这张专辑围着一种情绪来做：深夜、独处、已经结束的感情。十六首歌多是艾灵顿、罗杰斯与哈特、科尔·波特等人的老歌，一律放慢，配小编制和弦乐。它常被列为最早的概念专辑之一，也为他整个五十年代的抒情唱片定了型。"
+  },
+  "checked": "2026-12-12"
+}

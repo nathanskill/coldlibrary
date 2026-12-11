@@ -1,0 +1,40 @@
+{
+  "id": "B-008008",
+  "slug": "brooks-the-mythical-man-month",
+  "category": "computing",
+  "title": {
+    "orig": "The Mythical Man-Month: Essays on Software Engineering",
+    "en": "The Mythical Man-Month",
+    "zh": "人月神话"
+  },
+  "author": {
+    "orig": "Frederick P. Brooks Jr.",
+    "en": "Frederick P. Brooks Jr.",
+    "zh": "弗雷德里克·布鲁克斯",
+    "dates": "1931 – 2022",
+    "dates_zh": "1931 – 2022"
+  },
+  "year": 1975,
+  "year_display": {
+    "en": "1975; anniversary edition 1995",
+    "zh": "1975 年；1995 年二十周年纪念版"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q1192316",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Brooks managed the development of IBM's System/360 operating system, and these essays distil what went wrong. The best known claim is that adding people to a late software project makes it later, because new hands must be trained and every extra person adds lines of communication. He also argues for conceptual integrity held by a small group. The 1995 edition adds his essay No Silver Bullet. The technology is dated; the human problems are not.",
+    "zh": "布鲁克斯曾主持 IBM System/360 操作系统的开发，这组文章总结的正是其中的教训。最有名的论断是：给延期的软件项目加人只会更晚，因为新人要培训，每多一个人就多出几条沟通线。他还主张设计的概念完整性要由一小群人守住。1995 年版收入了《没有银弹》。书里的技术早已过时，人的问题却没有变。"
+  },
+  "checked": "2026-12-12"
+}

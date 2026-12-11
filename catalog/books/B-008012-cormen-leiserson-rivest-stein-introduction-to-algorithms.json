@@ -1,0 +1,40 @@
+{
+  "id": "B-008012",
+  "slug": "cormen-leiserson-rivest-stein-introduction-to-algorithms",
+  "category": "computing",
+  "title": {
+    "orig": "Introduction to Algorithms",
+    "en": "Introduction to Algorithms",
+    "zh": "算法导论"
+  },
+  "author": {
+    "orig": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein",
+    "en": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein",
+    "zh": "托马斯·科尔曼、查尔斯·雷瑟尔森、罗纳德·李维斯特、克利福德·斯坦",
+    "dates": "b. 1956; b. 1953; b. 1947; b. 1965",
+    "dates_zh": "1956 年生；1953 年生；1947 年生；1965 年生"
+  },
+  "year": 1990,
+  "year_display": {
+    "en": "1990; 4th edition 2022 (Stein joined from the 2nd edition, 2001)",
+    "zh": "1990 年；2022 年第四版（斯坦自 2001 年第二版加入）"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q1141518",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "This is the standard university reference on algorithms, a thick book that covers sorting, data structures, graph algorithms, dynamic programming, NP-completeness and much else in uniform pseudocode with careful proofs of correctness and running time. It is less a book to read through than one to consult and to teach from, and its breadth has made it the common vocabulary of the field. It lacks the voice of Knuth or Wirth, but it is thorough and reliable.",
+    "zh": "这是大学算法课的标准参考书，厚厚一大本，用统一的伪代码讲排序、数据结构、图算法、动态规划、NP 完全性等，正确性和运行时间都有细致的证明。它不大适合从头读到尾，更适合查阅和教学；覆盖面广，成了这个领域的通用词汇。它没有高德纳或维尔特那样的个人笔调，但周全可靠。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-023012",
+  "slug": "billie-holiday-lady-in-satin",
+  "title": {
+    "orig": "Lady in Satin",
+    "en": "Lady in Satin",
+    "zh": "Lady in Satin"
+  },
+  "artist": {
+    "orig": "Billie Holiday",
+    "en": "Billie Holiday",
+    "zh": "比莉·霍利戴",
+    "mbid": "d59c4cda-11d9-48db-8bfe-b557ee602aed"
+  },
+  "year": 1958,
+  "released": "1958-06",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "vocal jazz with strings",
+    "zh": "弦乐伴奏爵士人声"
+  },
+  "label": "Columbia",
+  "tracks": 11,
+  "length": "39:10",
+  "mbid": "cf7bc239-a3ba-3d87-80e5-261f750cb560",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/cf7bc239-a3ba-3d87-80e5-261f750cb560",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Lady_in_Satin",
+    "wikipedia_zh": null
+  },
+  "start_with": "I'm a Fool to Want You",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Holiday asked to work with arranger Ray Ellis and a large string orchestra, and the sessions took place in New York in February 1958, about a year and a half before her death. Her voice had changed greatly since her recordings of the 1930s and 1940s, and the album has divided opinion ever since: some find it painful, others value phrasing that is slower and more deliberate than ever. The songs are almost all ballads of lost love.",
+    "zh": "霍利戴点名要和编曲雷·埃利斯及大型弦乐团合作，1958年2月在纽约录音，离她去世约一年半。她的嗓音和三四十年代的录音相比变化很大，这张专辑从那时起就有争议：有人觉得不忍卒闻，也有人看重她此时更慢、字字斟酌的乐句处理。曲目几乎全是失恋的慢歌。"
+  },
+  "checked": "2026-12-12"
+}

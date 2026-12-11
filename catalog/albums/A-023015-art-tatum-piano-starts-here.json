@@ -1,0 +1,44 @@
+{
+  "id": "A-023015",
+  "slug": "art-tatum-piano-starts-here",
+  "title": {
+    "orig": "Piano Starts Here",
+    "en": "Piano Starts Here",
+    "zh": "Piano Starts Here"
+  },
+  "artist": {
+    "orig": "Art Tatum",
+    "en": "Art Tatum",
+    "zh": "阿特·塔图姆",
+    "mbid": "e073f6af-d696-4340-b847-e81fabc4d55b"
+  },
+  "year": 1968,
+  "released": "1968",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "solo jazz piano",
+    "zh": "爵士钢琴独奏"
+  },
+  "label": "Columbia",
+  "tracks": 13,
+  "length": "36:16",
+  "mbid": "1e493068-b80b-30c5-85f2-38009dd6a6c0",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1e493068-b80b-30c5-85f2-38009dd6a6c0",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Tiger Rag",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Columbia assembled this LP in 1968 from two sources sixteen years apart: Tatum's first solo session, made in New York in March 1933, and a concert at the Shrine Auditorium in Los Angeles in April 1949. The 1933 Tiger Rag, at a tempo few pianists could approach, made his name among musicians. Built on stride piano, his reharmonisations and long runs anticipated much of the vocabulary that bebop players later adopted.",
+    "zh": "哥伦比亚1968年把两段相隔十六年的录音合成这张LP：塔图姆1933年3月在纽约的第一次独奏录音，和1949年4月洛杉矶神殿礼堂的音乐会。1933年那首《Tiger Rag》速度快到少有钢琴家能跟上，让他在乐手圈里一举成名。他从跨步钢琴出发，重配和声和长串快速跑句，预先用上了后来比波普乐手的许多语汇。"
+  },
+  "checked": "2026-12-12"
+}

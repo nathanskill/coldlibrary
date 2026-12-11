@@ -1,0 +1,40 @@
+{
+  "id": "B-008003",
+  "slug": "wiener-cybernetics",
+  "category": "computing",
+  "title": {
+    "orig": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+    "en": "Cybernetics",
+    "zh": "控制论：或关于在动物和机器中控制和通信的科学"
+  },
+  "author": {
+    "orig": "Norbert Wiener",
+    "en": "Norbert Wiener",
+    "zh": "诺伯特·维纳",
+    "dates": "1894 – 1964",
+    "dates_zh": "1894 – 1964"
+  },
+  "year": 1948,
+  "year_display": {
+    "en": "1948; 2nd edition 1961",
+    "zh": "1948 年；1961 年第二版"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q16953441",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Wiener gave a name, from the Greek word for a steersman, to a field he saw forming out of wartime work on gun control, feedback and statistical prediction. The book treats animals and machines alike as systems that take in information and correct themselves. Long stretches are dense mathematics, and the argument jumps between topics, yet the idea of feedback it carried into biology, engineering and the social sciences proved lasting.",
+    "zh": "维纳从希腊语「舵手」一词造出这个名字，用来称呼他从战时火炮控制、反馈与统计预测研究中看到的新领域。书里把动物和机器一样看作接收信息、自我纠正的系统。不少章节是艰深的数学，论述也常在话题间跳跃，但它带进生物学、工程和社会科学的反馈观念影响长久。"
+  },
+  "checked": "2026-12-12"
+}

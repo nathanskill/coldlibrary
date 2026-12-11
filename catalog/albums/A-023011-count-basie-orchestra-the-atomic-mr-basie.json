@@ -1,0 +1,44 @@
+{
+  "id": "A-023011",
+  "slug": "count-basie-orchestra-the-atomic-mr-basie",
+  "title": {
+    "orig": "The Atomic Mr. Basie",
+    "en": "The Atomic Mr. Basie",
+    "zh": "The Atomic Mr. Basie"
+  },
+  "artist": {
+    "orig": "Count Basie Orchestra",
+    "en": "Count Basie Orchestra",
+    "zh": "贝西伯爵乐团",
+    "mbid": "0dbd6300-efdc-420b-857e-895e18fad317"
+  },
+  "year": 1958,
+  "released": "1958-03",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "big band swing",
+    "zh": "大乐团摇摆"
+  },
+  "label": "Roulette",
+  "tracks": 11,
+  "length": "39:24",
+  "mbid": "1b464368-017c-3aba-8a2d-437bcf43b5d0",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1b464368-017c-3aba-8a2d-437bcf43b5d0",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Atomic_Mr._Basie",
+    "wikipedia_zh": null
+  },
+  "start_with": "Lil’ Darlin’",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Issued simply as Basie, with a mushroom cloud on the cover that gave it its later name, this was the band's first album for Roulette, recorded in October 1957. Every chart is by Neal Hefti, who wrote tight ensemble riffs for the full band rather than long features for soloists. Li'l Darlin', set at an unusually slow tempo, became a standard, and the album is often cited as a high point of Basie's postwar orchestra.",
+    "zh": "原名只叫《Basie》，后来因封面上的蘑菇云得了“原子”之名。这是乐团转到Roulette唱片后的第一张，1957年10月录音，编曲全部出自尼尔·赫夫蒂，写的是整齐的合奏短句，而不是给独奏者铺长段。慢得出奇的《Li'l Darlin'》成了标准曲，这张也常被看作贝西战后乐团的代表作。"
+  },
+  "checked": "2026-12-12"
+}

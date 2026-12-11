@@ -1,0 +1,44 @@
+{
+  "id": "A-023014",
+  "slug": "django-reinhardt-djangology",
+  "title": {
+    "orig": "Djangology",
+    "en": "Djangology",
+    "zh": "Djangology"
+  },
+  "artist": {
+    "orig": "Django Reinhardt",
+    "en": "Django Reinhardt",
+    "zh": "姜戈·莱恩哈特",
+    "mbid": "650bf385-6f6d-4992-a3b9-779d144920a4"
+  },
+  "year": 1961,
+  "released": "1961",
+  "region": "FR",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "gypsy jazz",
+    "zh": "吉普赛爵士"
+  },
+  "label": "RCA Victor",
+  "tracks": 12,
+  "length": "39:41",
+  "mbid": "8531ce16-7670-336d-9d26-0ac7b32b5806",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8531ce16-7670-336d-9d26-0ac7b32b5806",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Djangology",
+    "wikipedia_zh": null
+  },
+  "start_with": "Minor Swing",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Early in 1949 Reinhardt and violinist Stéphane Grappelli toured Italy and recorded about fifty pieces in Rome with a local rhythm section. RCA Victor chose twelve of them for this LP in 1961, eight years after Reinhardt's death. They were the last recordings of the partnership that had led the Quintette du Hot Club de France in the 1930s, revisiting Minor Swing and other tunes from that era as Reinhardt's playing absorbed newer ideas.",
+    "zh": "1949年初，莱恩哈特和小提琴手斯特凡·格拉佩利在意大利巡演，在罗马与当地节奏组录了约五十首。1961年，莱恩哈特去世八年后，RCA Victor从中选了十二首出成这张LP。两人三十年代领衔法国热俱乐部五重奏，这是他们最后一次合作录音，重奏了不少旧曲，莱恩哈特的弹法也已吸收了新的路数。"
+  },
+  "checked": "2026-12-12"
+}
