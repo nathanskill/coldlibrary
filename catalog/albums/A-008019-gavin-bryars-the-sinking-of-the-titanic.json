@@ -1,0 +1,45 @@
+{
+  "id": "A-008019",
+  "slug": "gavin-bryars-the-sinking-of-the-titanic",
+  "title": {
+    "orig": "The Sinking of the Titanic",
+    "en": "The Sinking of the Titanic",
+    "zh": "泰坦尼克号的沉没"
+  },
+  "artist": {
+    "orig": "Gavin Bryars",
+    "en": "Gavin Bryars",
+    "zh": "加文·布赖尔斯",
+    "mbid": "af88ef96-ba9c-441c-9291-ac4389cd1464"
+  },
+  "year": 1975,
+  "released": "1975",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "classical",
+    "experimental"
+  ],
+  "style": {
+    "en": "experimental minimalism",
+    "zh": "实验简约主义"
+  },
+  "label": "Obscure",
+  "tracks": 2,
+  "length": "50:37",
+  "mbid": "5b135abb-7496-33c5-83c2-72aa25d10574",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/5b135abb-7496-33c5-83c2-72aa25d10574",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Sinking_of_the_Titanic",
+    "wikipedia_zh": null
+  },
+  "start_with": "Jesus’ Blood Never Failed Me Yet",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "The first release on Brian Eno's Obscure label holds two pieces. The title work imagines the hymn the Titanic's band is said to have played as the ship went down, heard as if from under water. On the other side, a short tape of a homeless man in London singing a hymn loops while strings and other instruments slowly gather beneath him. Both treat found material with unusual tenderness.",
+    "zh": "这是布莱恩·伊诺的 Obscure 厂牌的第一张唱片，收了两部作品。同名曲设想泰坦尼克号沉没时乐队据说还在演奏的那首赞美诗，像是从水下传来。另一面是一段伦敦流浪汉唱赞美诗的短录音，不停循环，弦乐和其他乐器在他下面慢慢聚拢。两首都以少见的温柔处理找来的素材。"
+  },
+  "checked": "2026-12-11"
+}

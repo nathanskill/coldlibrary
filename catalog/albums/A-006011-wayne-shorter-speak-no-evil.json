@@ -1,0 +1,44 @@
+{
+  "id": "A-006011",
+  "slug": "wayne-shorter-speak-no-evil",
+  "title": {
+    "orig": "Speak No Evil",
+    "en": "Speak No Evil",
+    "zh": "Speak No Evil"
+  },
+  "artist": {
+    "orig": "Wayne Shorter",
+    "en": "Wayne Shorter",
+    "zh": "韦恩·肖特",
+    "mbid": "2379937f-6e0d-46a2-b8ff-633fafd72002"
+  },
+  "year": 1965,
+  "released": "1965",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "post-bop",
+    "zh": "后波普"
+  },
+  "label": "Blue Note",
+  "tracks": 6,
+  "length": "42:11",
+  "mbid": "eae0c18f-f2fd-3b97-8631-3f682a2f3957",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/eae0c18f-f2fd-3b97-8631-3f682a2f3957",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Speak_No_Evil_(Wayne_Shorter_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Infant Eyes",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Recorded on Christmas Eve 1964, while Shorter was playing in Miles Davis's quintet, the album pairs him with Freddie Hubbard, Herbie Hancock, Ron Carter and Elvin Jones. His tunes take their mood from folklore and witchcraft and move through unusual, unresolved harmonies. Infant Eyes became a standard. It is a central record of the composer-led post-bop that Blue Note documented in the mid-1960s.",
+    "zh": "1964年平安夜录音，当时肖特正在迈尔斯·戴维斯的五重奏里，这里与他合作的是弗雷迪·哈伯德、赫比·汉考克、罗恩·卡特和埃尔文·琼斯。曲子从民间传说和巫术里取氛围，和声走向特别，常不落回原处。《Infant Eyes》后来成了标准曲。Blue Note 六十年代中期那批以作曲见长的后波普，这张是核心之一。"
+  },
+  "checked": "2026-12-11"
+}

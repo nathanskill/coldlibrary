@@ -1,0 +1,44 @@
+{
+  "id": "A-006009",
+  "slug": "max-roach-we-insist-freedom-now-suite",
+  "title": {
+    "orig": "We Insist! Max Roach’s Freedom Now Suite",
+    "en": "We Insist! Max Roach's Freedom Now Suite",
+    "zh": "We Insist! Max Roach's Freedom Now Suite"
+  },
+  "artist": {
+    "orig": "Max Roach",
+    "en": "Max Roach",
+    "zh": "马克斯·罗奇",
+    "mbid": "0b6aea55-d855-4a33-ae08-b0280dd28684"
+  },
+  "year": 1961,
+  "released": "1961-01",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "protest suite",
+    "zh": "抗议组曲"
+  },
+  "label": "Candid",
+  "tracks": 5,
+  "length": "37:21",
+  "mbid": "74a22423-bc30-3f20-8339-bcee59483819",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/74a22423-bc30-3f20-8339-bcee59483819",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/We_Insist!",
+    "wikipedia_zh": null
+  },
+  "start_with": "Triptych: Prayer / Protest / Peace",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Roach and lyricist Oscar Brown Jr. planned the suite toward the 1963 centenary of emancipation, and the civil rights movement pushed it into the present. Abbey Lincoln sings, Coleman Hawkins and Olatunji guest, and the cover shows a lunch-counter sit-in. Tears for Johannesburg answers the Sharpeville killings of 1960. It is among the first jazz albums made as an open political statement.",
+    "zh": "罗奇和作词人小奥斯卡·布朗原本是为1963年解放黑奴一百周年准备这部组曲，民权运动把它推到了眼前。艾比·林肯演唱，科尔曼·霍金斯和奥拉通吉客串，封面是一张餐馆柜台静坐抗议的照片。《Tears for Johannesburg》回应的是1960年的沙佩维尔惨案。它是最早把政治立场摆在明处的爵士专辑之一。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-008010",
+  "slug": "le-mystere-des-voix-bulgares-volume-1",
+  "title": {
+    "orig": "Le Mystère des voix bulgares, Volume 1",
+    "en": "Le Mystère des voix bulgares, Volume 1",
+    "zh": "保加利亚之声的奥秘（第一辑）"
+  },
+  "artist": {
+    "orig": "Le Mystère des voix bulgares",
+    "en": "Le Mystère des voix bulgares",
+    "zh": "保加利亚之声的奥秘",
+    "mbid": "80fb9c75-af15-4a6b-9528-715f9ef4ebea"
+  },
+  "year": 1975,
+  "released": "1975",
+  "region": "BG",
+  "lang": "bg",
+  "genres": [
+    "traditional",
+    "folk"
+  ],
+  "style": {
+    "en": "Bulgarian choral folk",
+    "zh": "保加利亚民间合唱"
+  },
+  "label": "Disques Cellier",
+  "tracks": 13,
+  "length": "36:10",
+  "mbid": "ac5b8d06-08ed-3060-8c6b-0880f16dff5b",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/ac5b8d06-08ed-3060-8c6b-0880f16dff5b",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Le_Myst%C3%A8re_des_Voix_Bulgares",
+    "wikipedia_zh": null
+  },
+  "start_with": "Pilentze Pee",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "The Swiss producer Marcel Cellier compiled these recordings of the Bulgarian state radio and television women's choir and released them on his own label in 1975. The arrangements by Filip Kutev and others keep village singing styles, with close dissonant harmonies and a hard, open vocal tone. A 4AD reissue in 1986 carried it far beyond folk audiences.",
+    "zh": "瑞士制作人马塞尔·塞利耶把保加利亚国家广播电视台女子合唱团的录音编成这张，1975 年在自己的厂牌发行。菲利普·库特夫等人的编曲保留了乡村唱法：贴得很近的不协和和声，直白开阔的嗓音。1986 年 4AD 重新发行，让它走出了民间音乐的圈子。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-008008",
+  "slug": "camaron-de-la-isla-la-leyenda-del-tiempo",
+  "title": {
+    "orig": "La leyenda del tiempo",
+    "en": "La leyenda del tiempo",
+    "zh": "时间的传说"
+  },
+  "artist": {
+    "orig": "Camarón de la Isla",
+    "en": "Camarón de la Isla",
+    "zh": "卡马龙·德拉伊斯拉",
+    "mbid": "1f25c419-4084-40bc-9bac-c39f375384c5"
+  },
+  "year": 1979,
+  "released": "1979",
+  "region": "ES",
+  "lang": "es",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "nuevo flamenco",
+    "zh": "新弗拉门戈"
+  },
+  "label": "Philips",
+  "tracks": 10,
+  "length": "37:02",
+  "mbid": "568acacf-e205-3c28-9bb5-bf7374564f6f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/568acacf-e205-3c28-9bb5-bf7374564f6f",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/La_Leyenda_del_Tiempo",
+    "wikipedia_zh": null
+  },
+  "start_with": "Volando voy",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Producer Ricardo Pachón set Camarón's flamenco singing against electric bass, keyboards, rock drums and even sitar, with several lyrics taken from poems by Federico García Lorca. Purists rejected it and it sold poorly at first. Over time it came to be seen as the starting point of nuevo flamenco, and Kiko Veneno's Volando voy became one of the singer's best-known songs.",
+    "zh": "制作人里卡多·帕雄把卡马龙的弗拉门戈唱腔放在电贝斯、键盘、摇滚鼓甚至西塔琴之上，好几首歌词取自洛尔卡的诗。当时传统派不认，唱片也卖得差。后来它被看作新弗拉门戈的起点，基科·贝内诺写的《Volando voy》也成了卡马龙最有名的歌之一。"
+  },
+  "checked": "2026-12-11"
+}

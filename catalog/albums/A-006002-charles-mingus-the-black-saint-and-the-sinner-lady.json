@@ -1,0 +1,43 @@
+{
+  "id": "A-006002",
+  "slug": "charles-mingus-the-black-saint-and-the-sinner-lady",
+  "title": {
+    "orig": "The Black Saint and the Sinner Lady",
+    "en": "The Black Saint and the Sinner Lady",
+    "zh": "The Black Saint and the Sinner Lady"
+  },
+  "artist": {
+    "orig": "Charles Mingus",
+    "en": "Charles Mingus",
+    "zh": "查尔斯·明格斯",
+    "mbid": "f3b8e107-abe8-4743-b6a3-4a4ee995e71f"
+  },
+  "year": 1963,
+  "released": "1963-07",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "extended jazz composition",
+    "zh": "长篇爵士作曲"
+  },
+  "label": "Impulse!",
+  "length": "39:26",
+  "mbid": "48070ee2-1865-3b11-ba36-360b1453a37a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/48070ee2-1865-3b11-ba36-360b1453a37a",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Black_Saint_and_the_Sinner_Lady",
+    "wikipedia_zh": null
+  },
+  "start_with": "Track A: Solo Dancer",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Mingus wrote this as a ballet in continuous movements for an eleven-piece band, then shaped the result in the studio with overdubs and edits, unusual for jazz at the time. Flamenco guitar, growling brass and Charlie Mariano's alto pass through dense, shifting ensembles. The sleeve even carries notes by his psychotherapist. It stands as one of the most ambitious large-group works in jazz.",
+    "zh": "明格斯把它写成一部连续的芭蕾舞曲，用十一人的乐队录下，又在录音室里叠录和剪辑，这在当时的爵士唱片里很少见。弗拉门戈吉他、低吼的铜管和查理·马里亚诺的中音萨克斯，在不断变形的合奏里穿行。唱片内页还附了他心理医生写的文字。它是爵士大编制作品里野心最大的一张之一。"
+  },
+  "checked": "2026-12-11"
+}

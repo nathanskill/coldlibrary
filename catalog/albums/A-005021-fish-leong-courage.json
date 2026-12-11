@@ -1,0 +1,44 @@
+{
+  "id": "A-005021",
+  "slug": "fish-leong-courage",
+  "title": {
+    "orig": "勇氣",
+    "en": "Courage",
+    "zh": "勇气"
+  },
+  "artist": {
+    "orig": "梁靜茹",
+    "en": "Fish Leong",
+    "zh": "梁静茹",
+    "mbid": "9e52fbe2-dcc2-4720-9ddd-9ad8202a5287"
+  },
+  "year": 2000,
+  "released": "2000-08-02",
+  "region": "MY",
+  "lang": "zh",
+  "genres": [
+    "pop"
+  ],
+  "style": {
+    "en": "Mandopop ballads",
+    "zh": "国语抒情流行"
+  },
+  "label": "滾石唱片",
+  "tracks": 10,
+  "length": "39:16",
+  "mbid": "0cbf8a67-2632-307a-adfd-6e8b693bdf8c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/0cbf8a67-2632-307a-adfd-6e8b693bdf8c",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Courage_(Fish_Leong_album)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%8B%87%E6%B0%A3_(%E6%A2%81%E9%9D%9C%E8%8C%B9%E5%B0%88%E8%BC%AF)"
+  },
+  "start_with": "勇气",
+  "score": {
+    "value": 7.6
+  },
+  "review": {
+    "en": "The Malaysian singer's second album made her a major star in Taiwan and across Mandarin-speaking Asia. Its title ballad, about finding the nerve to love despite doubt, became one of the most-sung karaoke songs of its time. The rest is gentle, carefully produced love-song pop, a little uniform, but a clear example of the Malaysian talent that shaped Taipei's music industry around 2000.",
+    "zh": "这位马来西亚歌手的第二张专辑，让她在台湾和整个华语地区真正走红。同名抒情主打讲在犹豫中鼓起勇气去爱，成了那几年传唱最广的 KTV 歌曲之一。其余是温柔、制作细致的情歌流行，略显单一，却很能代表两千年前后那批马来西亚歌手在台北唱片业留下的印记。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-006024",
+  "slug": "kamasi-washington-the-epic",
+  "title": {
+    "orig": "The Epic",
+    "en": "The Epic",
+    "zh": "The Epic"
+  },
+  "artist": {
+    "orig": "Kamasi Washington",
+    "en": "Kamasi Washington",
+    "zh": "卡马西·华盛顿",
+    "mbid": "c7a3e868-c6d8-4512-a5ef-f6cbe42899b0"
+  },
+  "year": 2015,
+  "released": "2015-05-05",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "contemporary spiritual jazz",
+    "zh": "当代灵性爵士"
+  },
+  "label": "Brainfeeder",
+  "tracks": 17,
+  "length": "173:33",
+  "mbid": "fffaa737-94cb-42b9-b1f1-44698110ea8a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/fffaa737-94cb-42b9-b1f1-44698110ea8a",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Epic_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Change of the Guard",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Close to three hours long across three discs, the saxophonist's first label release was made with his Los Angeles circle, the West Coast Get Down, plus an orchestra and a choir. It draws on 1970s spiritual jazz, soul and film scoring, and its sheer size divided critics. Released on Flying Lotus's Brainfeeder in 2015, it brought a new, younger audience to large-scale jazz.",
+    "zh": "这张三碟、近三小时的唱片是卡马西·华盛顿首张厂牌作品，班底是他洛杉矶的伙伴群体 West Coast Get Down，外加管弦乐团与合唱团。它取材于七十年代灵性爵士、灵魂乐和电影配乐，篇幅之大让乐评分歧。2015年由 Flying Lotus 的 Brainfeeder 发行，把一批更年轻的听众带到了大编制爵士面前。"
+  },
+  "checked": "2026-12-11"
+}

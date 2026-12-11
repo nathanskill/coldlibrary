@@ -1,0 +1,46 @@
+{
+  "id": "A-007006",
+  "slug": "milton-nascimento-lo-borges-clube-da-esquina",
+  "title": {
+    "orig": "Clube da Esquina",
+    "en": "Clube da Esquina",
+    "zh": "街角俱乐部"
+  },
+  "artist": {
+    "orig": "Milton Nascimento & Lô Borges",
+    "en": "Milton Nascimento & Lô Borges",
+    "zh": "米尔顿·纳西门托与洛·博尔热斯",
+    "mbid": "1bfa27e3-0376-4206-a772-4586e25a64f5"
+  },
+  "year": 1972,
+  "released": "1972",
+  "region": "BR",
+  "lang": "pt",
+  "genres": [
+    "latin",
+    "pop",
+    "jazz"
+  ],
+  "style": {
+    "en": "MPB, Clube da Esquina",
+    "zh": "MPB、街角俱乐部"
+  },
+  "label": "Odeon",
+  "tracks": 21,
+  "length": "64:15",
+  "mbid": "b29e94e7-0b0b-3a66-ab06-e02f8fa5054f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/b29e94e7-0b0b-3a66-ab06-e02f8fa5054f",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Clube_da_Esquina_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Tudo que você podia ser",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Clube da Esquina is a double album shared by Milton Nascimento and the twenty-year-old Lô Borges, the work of a circle of musicians and lyricists from Belo Horizonte that included Beto Guedes, Toninho Horta, Wagner Tiso and Fernando Brant. Beatles-era pop, jazz harmony and the church and folk music of Minas Gerais blend across twenty-one songs, carried by Nascimento's falsetto. Its standing has only grown, and a 2022 poll of Brazilian critics and musicians for the Discoteca Básica podcast ranked it the greatest Brazilian album.",
+    "zh": "《街角俱乐部》是米尔顿·纳西门托和二十岁的洛·博尔热斯合署的双专辑，背后是贝洛奥里藏特一群乐手和词作者。披头士时代的流行、爵士和声，加上米纳斯吉拉斯的教堂音乐与民间音乐，在二十一首歌里化成一体，由纳西门托的假声托着。它的分量越来越重，2022 年 Discoteca Básica 播客请巴西乐评人和音乐人投票，它排在巴西专辑第一。"
+  },
+  "checked": "2026-12-11"
+}

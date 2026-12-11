@@ -1,0 +1,44 @@
+{
+  "id": "A-008012",
+  "slug": "arvo-part-tabula-rasa",
+  "title": {
+    "orig": "Tabula Rasa",
+    "en": "Tabula Rasa",
+    "zh": "白板"
+  },
+  "artist": {
+    "orig": "Arvo Pärt",
+    "en": "Arvo Pärt",
+    "zh": "阿沃·帕特",
+    "mbid": "ae0b2424-d4c5-4c54-82ac-fe3be5453270"
+  },
+  "year": 1984,
+  "released": "1984",
+  "region": "EE",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "tintinnabuli, sacred minimalism",
+    "zh": "钟鸣风格，神圣简约主义"
+  },
+  "label": "ECM New Series",
+  "tracks": 4,
+  "length": "55:02",
+  "mbid": "21525fce-629f-393a-a34c-2f41ef78508d",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/21525fce-629f-393a-a34c-2f41ef78508d",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Tabula_Rasa_(P%C3%A4rt)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Fratres",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "This was the first release of Manfred Eicher's ECM New Series and the record that introduced Pärt's tintinnabuli style outside Estonia. It gathers Fratres twice, for violin and piano with Gidon Kremer and Keith Jarrett and for twelve cellos, along with the Britten Cantus and the double concerto Tabula Rasa. Its slow bells and spare triads opened a wide audience for new sacred music.",
+    "zh": "这是曼弗雷德·艾歇尔的 ECM New Series 的第一张唱片，也是帕特的“钟鸣”风格第一次被爱沙尼亚以外的人大量听到。里面收了两版《兄弟》：一版是基顿·克雷默和基思·贾勒特的小提琴与钢琴，一版是十二把大提琴；另有纪念布里顿的《圣咏》和双小提琴协奏曲《白板》。缓慢的钟声和简洁的三和弦，为新的宗教音乐打开了很大的听众群。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-008013",
+  "slug": "henryk-gorecki-symphony-no-3",
+  "title": {
+    "orig": "Symphony no. 3",
+    "en": "Symphony No. 3 (Symphony of Sorrowful Songs)",
+    "zh": "第三交响曲（悲歌交响曲）"
+  },
+  "artist": {
+    "orig": "Henryk Górecki",
+    "en": "Henryk Górecki",
+    "zh": "亨里克·戈雷茨基",
+    "mbid": "7a837d63-a434-47e8-8b48-1d50e54ebb74"
+  },
+  "year": 1992,
+  "released": "1992-04-24",
+  "region": "PL",
+  "lang": "pl",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "holy minimalism",
+    "zh": "神圣简约主义"
+  },
+  "label": "Elektra Nonesuch",
+  "tracks": 3,
+  "length": "53:42",
+  "mbid": "f0f802cc-b910-3a1d-af12-e9b0a591cf81",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f0f802cc-b910-3a1d-af12-e9b0a591cf81",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Symphony_No._3_(G%C3%B3recki)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Symphony no. 3, op. 36: II. Lento e largo - Tranquillissimo",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Górecki wrote the symphony in 1976: three slow movements for soprano and orchestra on a fifteenth-century lament, a prayer scratched on a Gestapo cell wall, and a folk song of a mother's grief. This 1992 recording with Dawn Upshaw, David Zinman and the London Sinfonietta found an audience after British radio play, reached the UK pop album chart and sold over a million copies.",
+    "zh": "戈雷茨基 1976 年写成这部交响曲：三个慢乐章，女高音与乐队，歌词分别是十五世纪的哀歌、刻在盖世太保牢房墙上的祷告，和一首母亲哀悼孩子的民歌。1992 年道恩·厄普肖、大卫·津曼和伦敦小交响乐团的这版录音，在英国电台播出后走红，进了英国流行专辑榜，销量超过一百万张。"
+  },
+  "checked": "2026-12-11"
+}

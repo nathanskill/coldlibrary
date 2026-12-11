@@ -1,0 +1,44 @@
+{
+  "id": "A-006004",
+  "slug": "sonny-rollins-saxophone-colossus",
+  "title": {
+    "orig": "Saxophone Colossus",
+    "en": "Saxophone Colossus",
+    "zh": "Saxophone Colossus"
+  },
+  "artist": {
+    "orig": "Sonny Rollins",
+    "en": "Sonny Rollins",
+    "zh": "桑尼·罗林斯",
+    "mbid": "3b47247e-5b57-49b6-a0ed-bad80243802a"
+  },
+  "year": 1957,
+  "released": "1957-04-27",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "hard bop",
+    "zh": "硬波普"
+  },
+  "label": "Prestige",
+  "tracks": 5,
+  "length": "39:53",
+  "mbid": "cf29d6a2-a18a-3bb6-a861-495148baee1f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/cf29d6a2-a18a-3bb6-a861-495148baee1f",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Saxophone_Colossus",
+    "wikipedia_zh": null
+  },
+  "start_with": "St. Thomas",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "A single June 1956 session with Tommy Flanagan, Doug Watkins and Max Roach produced five tracks, among them the calypso St. Thomas, drawn from a Caribbean tune Rollins knew from childhood. On Blue 7 he builds his solo by developing the opening motif rather than running the chords, an approach Gunther Schuller analysed in a much-cited 1958 essay. It remains the clearest statement of Rollins at his early peak.",
+    "zh": "1956年6月的一次录音，罗林斯与汤米·弗拉纳根、道格·沃特金斯、马克斯·罗奇录下五首曲子，其中卡利普索风格的《St. Thomas》取自他童年熟悉的加勒比旋律。《Blue 7》里，他围绕开头的动机层层展开，而不是顺着和弦走，冈瑟·舒勒1958年专文分析过这种主题式即兴。这是罗林斯早期巅峰最清楚的记录。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-007011",
+  "slug": "violeta-parra-las-ultimas-composiciones",
+  "title": {
+    "orig": "Las últimas composiciones de Violeta Parra",
+    "en": "The Last Compositions of Violeta Parra",
+    "zh": "最后的作品"
+  },
+  "artist": {
+    "orig": "Violeta Parra",
+    "en": "Violeta Parra",
+    "zh": "维奥莱塔·帕拉",
+    "mbid": "bb92cd9f-0446-42bb-adc7-b6f7c5bea2e3"
+  },
+  "year": 1966,
+  "released": "1966-11",
+  "region": "CL",
+  "lang": "es",
+  "genres": [
+    "folk",
+    "latin",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "Nueva canción",
+    "zh": "新歌运动"
+  },
+  "label": "RCA Victor",
+  "tracks": 14,
+  "mbid": "705e96ab-3515-37d1-b3ce-629edc53ee16",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/705e96ab-3515-37d1-b3ce-629edc53ee16",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Las_%C3%BAltimas_composiciones",
+    "wikipedia_zh": null
+  },
+  "start_with": "Gracias a la vida",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Violeta Parra's last album, released shortly before her death in February 1967, gathers the songs that made her a founding figure of Nueva canción. Gracias a la vida and Volver a los 17 sit beside more bitter and more playful pieces, set for charango, cuatro and guitar with her children Isabel and Ángel and the Uruguayan musician Alberto Zapicán. Gracias a la vida was later taken up by Mercedes Sosa, Joan Baez and many others across the Americas.",
+    "zh": "这是维奥莱塔·帕拉的最后一张专辑，在她 1967 年 2 月去世前不久发行，收进了让她成为新歌运动奠基人的那些歌。《Gracias a la vida》《Volver a los 17》旁边，还有更苦涩和更俏皮的作品；伴奏是查朗戈、夸特罗和吉他，由她的子女伊莎贝尔、安赫尔和乌拉圭乐手阿尔贝托·萨皮坎一同演奏。《Gracias a la vida》后来被梅赛德斯·索萨、琼·贝兹等许多人唱遍美洲。"
+  },
+  "checked": "2026-12-11"
+}

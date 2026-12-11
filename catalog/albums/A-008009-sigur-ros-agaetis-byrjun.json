@@ -1,0 +1,45 @@
+{
+  "id": "A-008009",
+  "slug": "sigur-ros-agaetis-byrjun",
+  "title": {
+    "orig": "Ágætis byrjun",
+    "en": "Ágætis byrjun",
+    "zh": "好的开始"
+  },
+  "artist": {
+    "orig": "Sigur Rós",
+    "en": "Sigur Rós",
+    "zh": "胜利玫瑰",
+    "mbid": "f6f2326f-6b25-4170-b89d-e235b25508e8"
+  },
+  "year": 1999,
+  "released": "1999-06",
+  "region": "IS",
+  "lang": "is",
+  "genres": [
+    "rock",
+    "indie"
+  ],
+  "style": {
+    "en": "post-rock",
+    "zh": "后摇"
+  },
+  "label": "Smekkleysa",
+  "tracks": 10,
+  "length": "72:13",
+  "mbid": "62b427b8-1c52-34e7-b250-da2aa3e44860",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/62b427b8-1c52-34e7-b250-da2aa3e44860",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/%C3%81g%C3%A6tis_byrjun",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%A5%BD%E7%9A%84%E9%96%8B%E5%A7%8B"
+  },
+  "start_with": "Svefn-g-englar",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Sigur Rós's second album came out in Iceland in 1999 and reached the rest of the world a year later. Jónsi sings high in Icelandic, at times in invented syllables, over guitar played with a cello bow, strings and brass. The long, slow builds became a template for post-rock in the following decade, and its tracks were widely used in film and television.",
+    "zh": "这是胜利玫瑰的第二张专辑，1999 年先在冰岛发行，一年后才走向世界。约恩西用很高的声音唱冰岛语，有时唱的是自造的音节，底下是用大提琴弓拉的吉他、弦乐和铜管。漫长缓慢的推进，成了此后十年后摇的模板，曲子也常被电影和电视借用。"
+  },
+  "checked": "2026-12-11"
+}

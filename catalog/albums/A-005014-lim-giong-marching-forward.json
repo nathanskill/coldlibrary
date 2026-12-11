@@ -1,0 +1,45 @@
+{
+  "id": "A-005014",
+  "slug": "lim-giong-marching-forward",
+  "title": {
+    "orig": "向前走",
+    "en": "Marching Forward",
+    "zh": "向前走"
+  },
+  "artist": {
+    "orig": "林強",
+    "en": "Lim Giong",
+    "zh": "林强",
+    "mbid": "c8502d7b-d8d8-4ed7-b80b-7c0810f4354c"
+  },
+  "year": 1990,
+  "released": "1990-12",
+  "region": "TW",
+  "lang": "nan",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "style": {
+    "en": "New Taiwanese Song",
+    "zh": "新台语歌"
+  },
+  "label": "滾石唱片",
+  "tracks": 10,
+  "length": "48:17",
+  "mbid": "45cdc0d7-5d1f-431a-ba6d-7572a51c3570",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/45cdc0d7-5d1f-431a-ba6d-7572a51c3570",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Marching_Forward",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%90%91%E5%89%8D%E8%B5%B0"
+  },
+  "start_with": "向前走",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Lim Giong's debut sang in Taiwanese Hokkien over bright rock and pop arrangements, at a time when the language was mostly heard in old-fashioned ballads. Its title song, about a young man leaving the countryside for Taipei full of hope, became a hit with listeners who did not usually buy Hokkien records. It is a key album of the New Taiwanese Song movement, and Lim later became a leading film composer.",
+    "zh": "林强的首张专辑用台语唱，配的是明快的摇滚和流行编曲，而当时台语多半只出现在老派的悲情歌里。同名主打写一个年轻人满怀希望离开乡下去台北，连平时不买台语唱片的年轻人也跟着唱。它是「新台语歌」运动的关键唱片，林强后来又成为重要的电影配乐人。"
+  },
+  "checked": "2026-12-11"
+}

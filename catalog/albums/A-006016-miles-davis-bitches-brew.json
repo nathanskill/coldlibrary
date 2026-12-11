@@ -1,0 +1,45 @@
+{
+  "id": "A-006016",
+  "slug": "miles-davis-bitches-brew",
+  "title": {
+    "orig": "Bitches Brew",
+    "en": "Bitches Brew",
+    "zh": "即兴精酿"
+  },
+  "artist": {
+    "orig": "Miles Davis",
+    "en": "Miles Davis",
+    "zh": "迈尔斯·戴维斯",
+    "mbid": "561d854a-6a28-4aa7-8c99-323e6ce46c2a"
+  },
+  "year": 1970,
+  "released": "1970",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz",
+    "rock"
+  ],
+  "style": {
+    "en": "jazz fusion",
+    "zh": "爵士融合"
+  },
+  "label": "Columbia",
+  "tracks": 6,
+  "length": "93:53",
+  "mbid": "a9e30282-5b37-3f92-b897-b9659a1a312b",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/a9e30282-5b37-3f92-b897-b9659a1a312b",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Bitches_Brew",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%8D%B3%E8%88%88%E7%B2%BE%E9%87%80"
+  },
+  "start_with": "Spanish Key",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Davis gathered a large band with electric pianos, two bassists, several drummers and John McLaughlin's guitar for three days in August 1969, and producer Teo Macero then cut, looped and rearranged the tapes. The double album that resulted is long, dark and built on grooves rather than tunes. It reached listeners far beyond jazz and set off the fusion movement that many of its players went on to lead.",
+    "zh": "1969年8月，戴维斯召集了一支大乐队，有几台电钢琴、两位贝斯手、好几位鼓手和约翰·麦克劳克林的吉他，连录三天；制作人特奥·马塞罗随后把磁带剪开、循环、重新拼排。成品是一张双专辑，篇幅长、色调暗，靠律动而不是旋律撑起来。它的听众远远超出爵士圈，也引出了融合爵士的潮流，不少参与录音的乐手后来成了主角。"
+  },
+  "checked": "2026-12-11"
+}

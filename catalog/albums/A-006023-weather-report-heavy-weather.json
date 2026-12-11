@@ -1,0 +1,44 @@
+{
+  "id": "A-006023",
+  "slug": "weather-report-heavy-weather",
+  "title": {
+    "orig": "Heavy Weather",
+    "en": "Heavy Weather",
+    "zh": "Heavy Weather"
+  },
+  "artist": {
+    "orig": "Weather Report",
+    "en": "Weather Report",
+    "zh": "气象报告乐队",
+    "mbid": "0f9997bd-e079-429e-8ccd-9378c9b0c746"
+  },
+  "year": 1977,
+  "released": "1977",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "jazz fusion",
+    "zh": "爵士融合"
+  },
+  "label": "Columbia",
+  "tracks": 8,
+  "length": "37:52",
+  "mbid": "f1753c0a-50be-3591-8cbb-6848142e055f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f1753c0a-50be-3591-8cbb-6848142e055f",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Heavy_Weather_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Birdland",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Joe Zawinul's Birdland opens the album and became a hit, later recorded by many others, while Jaco Pastorius's fretless bass takes melodic lead on Teen Town and elsewhere. Zawinul and Wayne Shorter's writing is tighter and more tuneful here than on the band's earlier records. It became Weather Report's best-selling album and a high point of polished 1970s fusion.",
+    "zh": "开场的《Birdland》出自乔·扎维努尔之手，成了热门曲目，后来被许多人翻录；贾科·帕斯托瑞斯的无品贝斯在《Teen Town》等曲子里担起了旋律。扎维努尔和韦恩·肖特在这里的写作比乐队早期更紧凑、更好记。它是气象报告乐队卖得最好的专辑，也是七十年代精致融合爵士的一个高点。"
+  },
+  "checked": "2026-12-11"
+}

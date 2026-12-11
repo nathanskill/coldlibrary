@@ -1,0 +1,45 @@
+{
+  "id": "A-007010",
+  "slug": "pescado-rabioso-artaud",
+  "title": {
+    "orig": "Artaud",
+    "en": "Artaud",
+    "zh": "阿尔托"
+  },
+  "artist": {
+    "orig": "Pescado Rabioso",
+    "en": "Pescado Rabioso",
+    "zh": "Pescado Rabioso",
+    "mbid": "ff401398-6d43-4e91-8f87-33fe19aafd84"
+  },
+  "year": 1973,
+  "released": "1973-10",
+  "region": "AR",
+  "lang": "es",
+  "genres": [
+    "rock",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "rock nacional",
+    "zh": "阿根廷摇滚"
+  },
+  "label": "Talent",
+  "tracks": 9,
+  "length": "37:23",
+  "mbid": "8e50433a-c1d5-3019-a48d-0d6b97a5f32b",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8e50433a-c1d5-3019-a48d-0d6b97a5f32b",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Artaud_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Todas las hojas son del viento",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Artaud is credited to Pescado Rabioso but is in practice a Luis Alberto Spinetta solo record, written as a response to the French poet Antonin Artaud. Mostly acoustic songs with oblique, image-laden lyrics alternate with harder electric pieces, and the original sleeve was cut into an irregular shape that fit no record shelf. Rankings of Argentine rock, including one by Rolling Stone's Argentine edition, have repeatedly put it first.",
+    "zh": "《阿尔托》挂的是 Pescado Rabioso 的名字，实际上是路易斯·阿尔贝托·斯皮内塔的个人作品，写来回应法国诗人安托南·阿尔托。以木吉他为主的歌、意象跳跃的歌词，和几首更硬的电声曲目交替出现；初版封套剪成不规则的形状，放不进任何唱片架。包括《滚石》阿根廷版在内的多份阿根廷摇滚榜单，都把它排在第一。"
+  },
+  "checked": "2026-12-11"
+}

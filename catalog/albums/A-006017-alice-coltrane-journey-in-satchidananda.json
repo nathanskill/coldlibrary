@@ -1,0 +1,45 @@
+{
+  "id": "A-006017",
+  "slug": "alice-coltrane-journey-in-satchidananda",
+  "title": {
+    "orig": "Journey in Satchidananda",
+    "en": "Journey in Satchidananda",
+    "zh": "Journey in Satchidananda"
+  },
+  "artist": {
+    "orig": "Alice Coltrane",
+    "en": "Alice Coltrane",
+    "zh": "爱丽丝·柯川",
+    "mbid": "d24fc285-7b2f-47da-8ac5-4070b08570b1"
+  },
+  "year": 1971,
+  "released": "1971",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz",
+    "world"
+  ],
+  "style": {
+    "en": "spiritual jazz",
+    "zh": "灵性爵士"
+  },
+  "label": "Impulse!",
+  "tracks": 5,
+  "length": "37:26",
+  "mbid": "cf154081-2678-3778-95cf-cd31c4ea5dfe",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/cf154081-2678-3778-95cf-cd31c4ea5dfe",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Journey_in_Satchidananda",
+    "wikipedia_zh": null
+  },
+  "start_with": "Journey in Satchidananda",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Alice Coltrane plays harp and piano with Pharoah Sanders on soprano saxophone, drones from tamboura and, on one track, an oud. The title honours her teacher Swami Satchidananda, and the music rests on modal vamps and Indian sounds rather than chord changes. It established her as a leader with her own voice after John Coltrane's death and is a cornerstone of spiritual jazz, sampled and revisited widely.",
+    "zh": "爱丽丝·柯川弹竖琴和钢琴，法老王·桑德斯吹高音萨克斯，坦布拉琴持续低鸣，有一首还加了乌德琴。标题献给她的导师萨奇达南达，音乐建在调式循环和印度音色上，不依赖和弦进行。约翰·柯川去世之后，这张唱片让她以领队身份确立了自己的声音，也是灵性爵士的基石，被反复采样和重新演绎。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-008018",
+  "slug": "wendy-carlos-switched-on-bach",
+  "title": {
+    "orig": "Switched-On Bach",
+    "en": "Switched-On Bach",
+    "zh": "Switched-On Bach"
+  },
+  "artist": {
+    "orig": "Wendy Carlos",
+    "en": "Wendy Carlos",
+    "zh": "温迪·卡洛斯",
+    "mbid": "7e3b3173-2c1f-42c0-8544-0e6d19bb181f"
+  },
+  "year": 1968,
+  "released": "1968",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "electronic"
+  ],
+  "style": {
+    "en": "Moog synthesizer Bach",
+    "zh": "穆格合成器演奏巴赫"
+  },
+  "label": "Columbia Masterworks",
+  "tracks": 12,
+  "length": "40:12",
+  "mbid": "14689396-dd17-325d-a5cd-581c96bc67e7",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/14689396-dd17-325d-a5cd-581c96bc67e7",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Switched-On_Bach",
+    "wikipedia_zh": null
+  },
+  "start_with": "Air on the G String",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Carlos played Bach on a Moog modular synthesizer, building each piece one line at a time on multitrack tape, with Rachel Elkind producing. The instrument could only sound one note at a time, which made the work slow and exacting. The album won three Grammy Awards and sold far beyond classical audiences, putting the synthesizer in front of the general public for the first time.",
+    "zh": "卡洛斯用穆格模块合成器演奏巴赫，在多轨磁带上一条声部一条声部地叠出来，制作人是蕾切尔·埃尔金德。这台乐器一次只能发一个音，录制又慢又费工。专辑拿了三座格莱美，销量远远超出古典乐的圈子，也让合成器第一次真正来到大众面前。"
+  },
+  "checked": "2026-12-11"
+}

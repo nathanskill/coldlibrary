@@ -1,0 +1,45 @@
+{
+  "id": "A-006019",
+  "slug": "herbie-hancock-head-hunters",
+  "title": {
+    "orig": "Head Hunters",
+    "en": "Head Hunters",
+    "zh": "Head Hunters"
+  },
+  "artist": {
+    "orig": "Herbie Hancock",
+    "en": "Herbie Hancock",
+    "zh": "赫比·汉考克",
+    "mbid": "27613b78-1b9d-4ec3-9db5-fa0743465fdd"
+  },
+  "year": 1973,
+  "released": "1973-10-13",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz",
+    "funk"
+  ],
+  "style": {
+    "en": "jazz-funk",
+    "zh": "爵士放克"
+  },
+  "label": "Columbia",
+  "tracks": 4,
+  "length": "41:37",
+  "mbid": "322f18bb-5491-38e9-9044-c0a468651eec",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/322f18bb-5491-38e9-9044-c0a468651eec",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Head_Hunters",
+    "wikipedia_zh": null
+  },
+  "start_with": "Chameleon",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Hancock formed a new band and turned toward funk, with clavinet and ARP synthesizers over the bass and drums of Paul Jackson and Harvey Mason. Chameleon rides one long groove, and a reworked Watermelon Man opens with percussionist Bill Summers blowing into a beer bottle, after a Central African pipe technique. The album became one of the best-selling jazz records of its time and a deep source for later funk and hip hop.",
+    "zh": "汉考克组了新乐队转向放克，克拉维琴和 ARP 合成器压在保罗·杰克逊的贝斯和哈维·梅森的鼓上。《Chameleon》靠一条长长的律动走到底；重编的《Watermelon Man》开头是打击乐手比尔·萨默斯对着啤酒瓶吹气，取法中非吹管技法。这张唱片是当年最畅销的爵士专辑之一，也是后来放克和嘻哈的素材宝库。"
+  },
+  "checked": "2026-12-11"
+}

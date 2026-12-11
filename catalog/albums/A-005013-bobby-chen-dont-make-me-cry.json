@@ -1,0 +1,46 @@
+{
+  "id": "A-005013",
+  "slug": "bobby-chen-dont-make-me-cry",
+  "title": {
+    "orig": "別讓我哭",
+    "en": "Don't Make Me Cry",
+    "zh": "别让我哭"
+  },
+  "artist": {
+    "orig": "陳昇",
+    "en": "Bobby Chen",
+    "zh": "陈升",
+    "mbid": "ed79aaf4-2b64-4d29-b769-60aff85eb65f"
+  },
+  "year": 1992,
+  "released": "1992-11",
+  "region": "TW",
+  "lang": "zh",
+  "genres": [
+    "rock",
+    "singer-songwriter",
+    "folk"
+  ],
+  "style": {
+    "en": "travelogue rock",
+    "zh": "游历式摇滚"
+  },
+  "label": "滾石唱片",
+  "tracks": 10,
+  "length": "54:41",
+  "mbid": "186c5f7c-9a52-439e-bfc2-1cd48dd172be",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/186c5f7c-9a52-439e-bfc2-1cd48dd172be",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "別讓我哭",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Bobby Chen built this album from his travels, and it ranges widely in sound. Rock band tracks sit beside a duet with Peking-opera-style singing, a song named for a Tsou village in the Alishan mountains, and pieces about borders and the old sea crossing to Taiwan. Not every experiment lands, but its curiosity and the duet that became a standard across the Chinese-speaking world give it a lasting place in his catalogue.",
+    "zh": "陈升以自己的游历为底子做了这张专辑，声音的跨度很大。摇滚乐队编制的歌旁边，有一首融入京剧唱腔的男女对唱，一首以阿里山邹族部落命名的歌，还有写国界与渡海来台旧事的作品。并不是每一次尝试都成功，但它的好奇心，加上那首后来在整个华语地区传唱的对唱，让它在陈升的作品里站得住。"
+  },
+  "checked": "2026-12-11"
+}

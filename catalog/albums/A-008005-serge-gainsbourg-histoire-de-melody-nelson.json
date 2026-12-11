@@ -1,0 +1,45 @@
+{
+  "id": "A-008005",
+  "slug": "serge-gainsbourg-histoire-de-melody-nelson",
+  "title": {
+    "orig": "Histoire de Melody Nelson",
+    "en": "Histoire de Melody Nelson",
+    "zh": "梅洛迪·纳尔逊的故事"
+  },
+  "artist": {
+    "orig": "Serge Gainsbourg",
+    "en": "Serge Gainsbourg",
+    "zh": "赛日·甘斯布",
+    "mbid": "b21ef19b-c6aa-4775-90d3-3cc3e067ce6d"
+  },
+  "year": 1971,
+  "released": "1971-03-24",
+  "region": "FR",
+  "lang": "fr",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "style": {
+    "en": "orchestral concept album",
+    "zh": "管弦概念专辑"
+  },
+  "label": "Philips",
+  "tracks": 7,
+  "length": "28:02",
+  "mbid": "431ae137-315a-3faa-8005-c959fc0d57e9",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/431ae137-315a-3faa-8005-c959fc0d57e9",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Histoire_de_Melody_Nelson",
+    "wikipedia_zh": null
+  },
+  "start_with": "Ballade de Melody Nelson",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Seven tracks and under half an hour tell one story, mostly half-spoken over a tight bass and drums band. Jean-Claude Vannier's arrangements add strings and a large choir that rise toward the end, and Jane Birkin plays the title character. It sold poorly at first. Its mix of narration, groove and orchestra has since been borrowed by French and British musicians alike.",
+    "zh": "七首歌、不到半小时，讲完一个故事，大多是甘斯布在紧实的贝斯和鼓上半说半唱。让-克洛德·瓦尼耶的编曲加入弦乐和大合唱，越到结尾越宏大；简·柏金饰演同名的少女。专辑刚出时卖得不好，后来这种旁白、律动和管弦乐的结合，被法国和英国的音乐人反复借用。"
+  },
+  "checked": "2026-12-11"
+}

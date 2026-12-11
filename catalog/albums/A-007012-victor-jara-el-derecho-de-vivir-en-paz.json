@@ -1,0 +1,46 @@
+{
+  "id": "A-007012",
+  "slug": "victor-jara-el-derecho-de-vivir-en-paz",
+  "title": {
+    "orig": "El derecho de vivir en paz",
+    "en": "The Right to Live in Peace",
+    "zh": "和平生活的权利"
+  },
+  "artist": {
+    "orig": "Víctor Jara",
+    "en": "Víctor Jara",
+    "zh": "维克多·哈拉",
+    "mbid": "b7e6a7fb-1d38-4ad8-bd97-c125ad4421ab"
+  },
+  "year": 1971,
+  "released": "1971",
+  "region": "CL",
+  "lang": "es",
+  "genres": [
+    "folk",
+    "latin",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "Nueva canción",
+    "zh": "新歌运动"
+  },
+  "label": "DICAP",
+  "tracks": 12,
+  "length": "41:30",
+  "mbid": "d0e604c3-5aea-4e73-b10c-f3782cbd33c2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/d0e604c3-5aea-4e73-b10c-f3782cbd33c2",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/El_derecho_de_vivir_en_paz",
+    "wikipedia_zh": null
+  },
+  "start_with": "El derecho de vivir en paz",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Released during Salvador Allende's government, this is Víctor Jara's most openly political album. The title song is addressed to Ho Chi Minh and the people of Vietnam, while Las casitas del barrio alto turns Malvina Reynolds's Little Boxes into a satire of Santiago's wealthy suburbs. Andean instruments and a few rock touches surround Jara's plain, direct voice. He was killed after the 1973 coup, and the title song returned as an anthem of Chile's 2019 protests.",
+    "zh": "这张唱片发行于萨尔瓦多·阿连德执政期间，是维克多·哈拉政治立场最鲜明的一张。同名曲献给胡志明和越南人民；《Las casitas del barrio alto》则借马尔维娜·雷诺兹的《Little Boxes》，讽刺圣地亚哥的富人郊区。安第斯乐器和少许摇滚元素围着哈拉朴素直接的嗓音。1973 年政变后他遇害，同名曲在 2019 年智利抗议中又成了被齐声高唱的歌。"
+  },
+  "checked": "2026-12-11"
+}

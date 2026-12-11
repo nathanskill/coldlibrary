@@ -1,0 +1,43 @@
+{
+  "id": "A-005003",
+  "slug": "cui-jian-rock-n-roll-on-the-new-long-march",
+  "title": {
+    "orig": "新长征路上的摇滚",
+    "en": "Rock 'n' Roll on the New Long March",
+    "zh": "新长征路上的摇滚"
+  },
+  "artist": {
+    "orig": "崔健",
+    "en": "Cui Jian",
+    "zh": "崔健",
+    "mbid": "d457f05e-8802-4888-83a6-b07d3df3bbf3"
+  },
+  "year": 1989,
+  "released": "1989-02-01",
+  "region": "CN",
+  "lang": "zh",
+  "genres": [
+    "rock"
+  ],
+  "style": {
+    "en": "Chinese rock",
+    "zh": "中国摇滚"
+  },
+  "tracks": 9,
+  "length": "45:57",
+  "mbid": "58f8bf87-36c3-4b38-a46b-21b7f6da1416",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/58f8bf87-36c3-4b38-a46b-21b7f6da1416",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Rock_%27n%27_Roll_on_the_New_Long_March",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E6%96%B0%E9%95%BF%E5%BE%81%E8%B7%AF%E4%B8%8A%E7%9A%84%E6%91%87%E6%BB%9A"
+  },
+  "start_with": "一无所有",
+  "score": {
+    "value": 9.4
+  },
+  "review": {
+    "en": "Cui Jian's first full album is usually counted as the founding record of rock in mainland China. Its nine songs put distorted guitar and a rough, direct voice beside suona and northern folk melody, so the music sounds local rather than borrowed. Songs from it, including the earlier hit included here, became a shared vocabulary for every Chinese rock band that followed.",
+    "zh": "崔健的第一张完整专辑，通常被看作中国大陆摇滚乐的奠基之作。九首歌里，失真吉他和粗粝直接的嗓音旁边是唢呐和北方民间旋律，听上去是从本地长出来的，不是照搬。这里面的歌，包括早先已经流传开的那一首，后来成了每一支中国摇滚乐队共同的语汇。"
+  },
+  "checked": "2026-12-11"
+}

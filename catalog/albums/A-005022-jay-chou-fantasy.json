@@ -1,0 +1,46 @@
+{
+  "id": "A-005022",
+  "slug": "jay-chou-fantasy",
+  "title": {
+    "orig": "范特西",
+    "en": "Fantasy",
+    "zh": "范特西"
+  },
+  "artist": {
+    "orig": "周杰倫",
+    "en": "Jay Chou",
+    "zh": "周杰伦",
+    "mbid": "a223958d-5c56-4b2c-a30a-87e357bc121b"
+  },
+  "year": 2001,
+  "released": "2001-09-20",
+  "region": "TW",
+  "lang": "zh",
+  "genres": [
+    "pop",
+    "rnb",
+    "hip-hop"
+  ],
+  "style": {
+    "en": "Mandopop",
+    "zh": "国语流行"
+  },
+  "label": "Alfa Music",
+  "tracks": 10,
+  "length": "39:37",
+  "mbid": "732b78cb-9f7d-383d-86cc-5cf7e43c9658",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/732b78cb-9f7d-383d-86cc-5cf7e43c9658",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Fantasy_(Jay_Chou_album)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E8%8C%83%E7%89%B9%E8%A5%BF"
+  },
+  "start_with": "簡單愛",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Jay Chou's second album mixes R&B, hip-hop, rock, classical strings and Chinese instruments, often within a single song, with lyrics by Vincent Fang and others ranging from Mesopotamia to martial-arts films. The mumbled delivery and genre-hopping were new to Mandarin pop and widely imitated afterwards. It won Best Mandarin Album at Taiwan's Golden Melody Awards and remains the record most often cited as his peak.",
+    "zh": "周杰伦的第二张专辑，把节奏布鲁斯、嘻哈、摇滚、古典弦乐和民族乐器搅在一起，常常在同一首歌里切换，方文山等人的词从两河流域写到功夫片。含糊的咬字和不断跨类型的写法，在当时的国语流行里很新，之后被大量模仿。它拿下金曲奖最佳国语专辑，也是最常被说成他巅峰的一张。"
+  },
+  "checked": "2026-12-11"
+}

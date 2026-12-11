@@ -1,0 +1,43 @@
+{
+  "id": "A-007017",
+  "slug": "various-artists-the-harder-they-come",
+  "title": {
+    "orig": "The Harder They Come",
+    "en": "The Harder They Come",
+    "zh": "The Harder They Come"
+  },
+  "artist": {
+    "orig": "Various Artists",
+    "en": "Various Artists",
+    "zh": "群星",
+    "mbid": "89ad4ac3-39f7-470e-963a-56509c546377"
+  },
+  "year": 1972,
+  "released": "1972-07-07",
+  "region": "JM",
+  "lang": "en",
+  "genres": [
+    "reggae",
+    "soundtrack"
+  ],
+  "style": {
+    "en": "rocksteady, early reggae",
+    "zh": "摇滚稳定、早期雷鬼"
+  },
+  "tracks": 12,
+  "mbid": "71188e04-90b4-35ff-81c0-06316efdc749",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/71188e04-90b4-35ff-81c0-06316efdc749",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Harder_They_Come_(soundtrack)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Pressure Drop",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "The soundtrack to Perry Henzell's 1972 film, in which Jimmy Cliff plays a would-be singer turned outlaw, works as a compilation of Jamaican music from the ska-to-reggae years. Cliff's own songs, including Many Rivers to Cross and the title track, sit beside Toots and the Maytals, Desmond Dekker, the Melodians and the Slickers. For many listeners in Britain and America it was the first full picture of reggae, and it did more than almost any single record to carry the music abroad.",
+    "zh": "这是佩里·亨泽尔 1972 年同名电影的原声，吉米·克里夫在片中演一个想当歌手、最后成了亡命徒的年轻人；唱片也像一份从斯卡到雷鬼那几年的牙买加音乐合集。克里夫自己的《Many Rivers to Cross》和同名曲，旁边是 Toots and the Maytals、德斯蒙德·德克尔、The Melodians 和 The Slickers。许多英美听众第一次完整见识雷鬼，靠的就是它。"
+  },
+  "checked": "2026-12-11"
+}

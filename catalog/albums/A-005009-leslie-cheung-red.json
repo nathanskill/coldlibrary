@@ -1,0 +1,44 @@
+{
+  "id": "A-005009",
+  "slug": "leslie-cheung-red",
+  "title": {
+    "orig": "紅",
+    "en": "Red",
+    "zh": "红"
+  },
+  "artist": {
+    "orig": "張國榮",
+    "en": "Leslie Cheung",
+    "zh": "张国荣",
+    "mbid": "d780609b-eca5-4277-a0c2-801cc0404764"
+  },
+  "year": 1996,
+  "released": "1996-11-26",
+  "region": "HK",
+  "lang": "yue",
+  "genres": [
+    "pop"
+  ],
+  "style": {
+    "en": "Cantopop",
+    "zh": "粤语流行"
+  },
+  "label": "Rock Records",
+  "tracks": 12,
+  "length": "46:11",
+  "mbid": "28d2dacf-9c22-3d58-bb0f-34fd7e440b5b",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/28d2dacf-9c22-3d58-bb0f-34fd7e440b5b",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Red_(Leslie_Cheung_album)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E7%B4%85_(%E5%BC%B5%E5%9C%8B%E6%A6%AE%E5%B0%88%E8%BC%AF)"
+  },
+  "start_with": "紅",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Made for Rock Records after Leslie Cheung returned to music, Red is darker and more theatrical than his 1980s hits. The songs dwell on secret love, longing and the blur between desire and loss, framed by a short prologue and closing on the title track. Together with his stage work of the same years, it shows a performer using Cantopop to explore ambiguity with real confidence.",
+    "zh": "《红》是张国荣复出后为滚石录的专辑，比他八十年代的金曲更暗、更有戏剧感。歌里写的是不能明说的爱、思念，以及欲望和失去之间模糊的地带，以一段短序开场，以同名曲收尾。连同他那几年的舞台演出一起看，可以看到一位表演者用粤语流行曲从容地探索暧昧与复杂。"
+  },
+  "checked": "2026-12-11"
+}

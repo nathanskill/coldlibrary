@@ -1,0 +1,44 @@
+{
+  "id": "A-008001",
+  "slug": "kraftwerk-autobahn",
+  "title": {
+    "orig": "Autobahn",
+    "en": "Autobahn",
+    "zh": "高速公路"
+  },
+  "artist": {
+    "orig": "Kraftwerk",
+    "en": "Kraftwerk",
+    "zh": "发电站乐队",
+    "mbid": "5700dcd4-c139-4f31-aa3e-6382b9af9032"
+  },
+  "year": 1974,
+  "released": "1974-11",
+  "region": "DE",
+  "lang": "de",
+  "genres": [
+    "electronic"
+  ],
+  "style": {
+    "en": "early synthesizer pop",
+    "zh": "早期合成器流行"
+  },
+  "label": "Philips",
+  "tracks": 5,
+  "length": "43:14",
+  "mbid": "f73729e8-4501-3088-aa20-44945296036e",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f73729e8-4501-3088-aa20-44945296036e",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Autobahn_(album)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%85%AC%E8%B7%AF%E9%A3%86%E8%BB%8A_(%E5%B0%88%E8%BC%AF)"
+  },
+  "start_with": "Autobahn",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "The title track fills the whole first side, a drive down a German motorway built from synthesizers, drum machines and plainly sung lines. Produced with Conny Plank, it was the record on which Kraftwerk moved from studio jams toward electronic songs, and an edited single became a hit in Britain and America. Side two keeps the older, looser material.",
+    "zh": "同名曲占满整个第一面，用合成器、鼓机和平直的人声，把一趟德国高速公路的行程写成一首歌。这张和康尼·普朗克一起制作，是发电站从录音室即兴转向电子歌曲的一步；剪短的单曲版在英美都成了热门。第二面仍是早先那种松散的器乐段落。"
+  },
+  "checked": "2026-12-11"
+}

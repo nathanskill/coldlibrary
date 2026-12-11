@@ -1,0 +1,46 @@
+{
+  "id": "A-005012",
+  "slug": "lee-tsung-sheng-the-spirit-of-life",
+  "title": {
+    "orig": "生命中的精靈",
+    "en": "The Spirit of Life",
+    "zh": "生命中的精灵"
+  },
+  "artist": {
+    "orig": "李宗盛",
+    "en": "Lee Tsung-sheng",
+    "zh": "李宗盛",
+    "mbid": "c05dc5f9-8b35-43a8-9259-8755a23b1f16"
+  },
+  "year": 1986,
+  "released": "1986-01",
+  "region": "TW",
+  "lang": "zh",
+  "genres": [
+    "singer-songwriter",
+    "pop",
+    "folk"
+  ],
+  "style": {
+    "en": "Mandarin singer-songwriter",
+    "zh": "国语唱作"
+  },
+  "label": "滾石唱片",
+  "tracks": 13,
+  "length": "52:12",
+  "mbid": "40ccb7ca-f93a-3acb-af6e-021c9734b0ba",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/40ccb7ca-f93a-3acb-af6e-021c9734b0ba",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E7%94%9F%E5%91%BD%E4%B8%AD%E7%9A%84%E7%B2%BE%E9%9D%88"
+  },
+  "start_with": "生命中的精靈",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Lee Tsung-sheng was already a busy writer and producer for other singers when he made this first album of his own. It opens with a short spoken introduction and includes his song for Hou Hsiao-hsien's film The Boys from Fengkuei. His half-spoken singing and conversational lyrics about youth, doubt and love set the plain, reflective tone that later made him the most influential songwriter in Mandarin pop.",
+    "zh": "李宗盛做这张个人首作时，已经是替别人写歌、做制作的忙人。专辑以一段简短的独白开场，收了他为侯孝贤电影《风柜来的人》写的同名歌。半说半唱的嗓音和像聊天一样的歌词，写青春、迷惘和感情，奠定了他后来那种朴素、自省的路子，他也由此成为国语流行乐影响最大的词曲作者。"
+  },
+  "checked": "2026-12-11"
+}

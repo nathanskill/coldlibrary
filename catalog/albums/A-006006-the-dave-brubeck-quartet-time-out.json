@@ -1,0 +1,43 @@
+{
+  "id": "A-006006",
+  "slug": "the-dave-brubeck-quartet-time-out",
+  "title": {
+    "orig": "Time Out",
+    "en": "Time Out",
+    "zh": "Time Out"
+  },
+  "artist": {
+    "orig": "The Dave Brubeck Quartet",
+    "en": "The Dave Brubeck Quartet",
+    "zh": "戴夫·布鲁贝克四重奏",
+    "mbid": "7bf711e9-4e69-4e08-b6e8-c0cb5805f1e7"
+  },
+  "year": 1959,
+  "released": "1959",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "cool jazz",
+    "zh": "酷爵士"
+  },
+  "label": "Columbia",
+  "tracks": 7,
+  "mbid": "035a7881-3e2c-39d2-b110-fe26a4de94e5",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/035a7881-3e2c-39d2-b110-fe26a4de94e5",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Time_Out_(Dave_Brubeck_Quartet_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Take Five",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Brubeck set out to write in meters jazz rarely used: Blue Rondo à la Turk moves in nine, after rhythms he heard in Turkey, and Paul Desmond's Take Five is in five. Columbia doubted the idea, yet the album sold more than a million copies and Take Five became a hit single. It showed that rhythmic experiment and broad appeal could sit on the same record.",
+    "zh": "布鲁贝克有意用爵士乐很少用的拍子来写：《Blue Rondo à la Turk》是九拍，灵感来自他在土耳其听到的节奏；保罗·德斯蒙德写的《Take Five》是五拍。唱片公司起初并不看好，结果专辑卖出百万张以上，《Take Five》也成了热门单曲。它说明节奏上的实验和大众的喜爱可以放在同一张唱片里。"
+  },
+  "checked": "2026-12-11"
+}

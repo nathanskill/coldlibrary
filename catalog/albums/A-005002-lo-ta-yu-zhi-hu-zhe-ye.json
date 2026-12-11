@@ -1,0 +1,46 @@
+{
+  "id": "A-005002",
+  "slug": "lo-ta-yu-zhi-hu-zhe-ye",
+  "title": {
+    "orig": "之乎者也",
+    "en": "Zhi Hu Zhe Ye",
+    "zh": "之乎者也"
+  },
+  "artist": {
+    "orig": "羅大佑",
+    "en": "Lo Ta-yu",
+    "zh": "罗大佑",
+    "mbid": "4a5ca405-3fe1-48e4-a519-93db01f86b36"
+  },
+  "year": 1982,
+  "released": "1982-04-21",
+  "region": "TW",
+  "lang": "zh",
+  "genres": [
+    "rock",
+    "folk",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "Mandarin folk rock",
+    "zh": "国语民谣摇滚"
+  },
+  "label": "滾石唱片",
+  "tracks": 10,
+  "length": "41:25",
+  "mbid": "598cb702-851e-3923-b30e-1b614fd60120",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/598cb702-851e-3923-b30e-1b614fd60120",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Zhi_Hu_Zhe_Ye",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E4%B9%8B%E4%B9%8E%E8%80%85%E4%B9%9F"
+  },
+  "start_with": "鹿港小鎮",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Lo Ta-yu's debut brought electric guitars, rock rhythms and a sharp observer's eye into Mandarin popular song. Beside tender pieces about childhood and passing time, it sketches small towns, city life and the gap between them, and it sets poems by Yu Kwang-chung and Cheng Chou-yu to music. Taiwanese songwriters of the following decades treat it as the point where the singer-songwriter era properly began.",
+    "zh": "罗大佑的第一张专辑，把电吉他、摇滚节奏和冷静的观察带进了国语流行歌。写童年、写光阴的温柔篇章旁边，是对小镇与都市之间落差的描摹，还有余光中、郑愁予诗作的谱曲。后来几十年的台湾创作人，多把这张唱片看作唱作时代真正开始的地方。"
+  },
+  "checked": "2026-12-11"
+}

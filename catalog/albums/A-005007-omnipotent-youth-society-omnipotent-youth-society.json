@@ -1,0 +1,44 @@
+{
+  "id": "A-005007",
+  "slug": "omnipotent-youth-society-omnipotent-youth-society",
+  "title": {
+    "orig": "万能青年旅店",
+    "en": "Omnipotent Youth Society",
+    "zh": "万能青年旅店"
+  },
+  "artist": {
+    "orig": "万能青年旅店",
+    "en": "Omnipotent Youth Society",
+    "zh": "万能青年旅店",
+    "mbid": "4cd1ce8c-469e-4ff6-a987-59819b975a85"
+  },
+  "year": 2010,
+  "released": "2010-11-12",
+  "region": "CN",
+  "lang": "zh",
+  "genres": [
+    "indie",
+    "rock"
+  ],
+  "style": {
+    "en": "post-rock-tinged indie rock",
+    "zh": "带后摇色彩的独立摇滚"
+  },
+  "tracks": 9,
+  "length": "49:01",
+  "mbid": "860dc2de-b1d5-4fc2-b872-f7072316cac1",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/860dc2de-b1d5-4fc2-b872-f7072316cac1",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Omnipotent_Youth_Society_(album)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E4%B8%87%E8%83%BD%E9%9D%92%E5%B9%B4%E6%97%85%E5%BA%97_(%E4%B8%93%E8%BE%91)"
+  },
+  "start_with": "杀死那个石家庄人",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "The Shijiazhuang band spent years on this debut and released it themselves. Long, carefully built songs combine clean guitars, jazz-inflected bass and a prominent trumpet with dense, literary lyrics about industrial towns and the lives inside them. It spread mostly by word of mouth and is now one of the most respected Chinese rock albums of its century.",
+    "zh": "这支石家庄乐队为首张专辑磨了好几年，最后自己发行。歌曲篇幅长、结构讲究，干净的吉他、带爵士味的贝斯和醒目的小号，托着密度很高的文学性歌词，写工业城市和城里人的生活。它主要靠口耳相传走红，如今是本世纪最受敬重的中文摇滚专辑之一。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-007016",
+  "slug": "toto-la-momposina-la-candela-viva",
+  "title": {
+    "orig": "La candela viva",
+    "en": "La candela viva",
+    "zh": "活火"
+  },
+  "artist": {
+    "orig": "Totó la Momposina y sus Tambores",
+    "en": "Totó la Momposina and Her Drums",
+    "zh": "托托·拉莫姆波西纳与她的鼓队",
+    "mbid": "a36e78f7-7b46-4a8c-95f7-7a1c9a6aa82d"
+  },
+  "year": 1993,
+  "released": "1993",
+  "region": "CO",
+  "lang": "es",
+  "genres": [
+    "latin",
+    "traditional"
+  ],
+  "style": {
+    "en": "cumbia, bullerengue",
+    "zh": "昆比亚、布叶伦盖"
+  },
+  "label": "Real World",
+  "tracks": 11,
+  "length": "44:11",
+  "mbid": "a0cf52c5-99d2-3535-ac28-b727804dded1",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/a0cf52c5-99d2-3535-ac28-b727804dded1",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "El pescador",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Totó la Momposina had spent decades performing the music of Colombia's Caribbean coast before La candela viva, recorded at Peter Gabriel's Real World studios, gave her a wide international release. Drums, gaita flutes, maracas and call-and-response singing carry cumbia, bullerengue, porro and related forms in their traditional, largely acoustic shape. The album is a direct line to the roots that later Colombian electronic and cumbia artists would sample and rework.",
+    "zh": "在《活火》之前，托托·拉莫姆波西纳已经唱了几十年哥伦比亚加勒比海岸的音乐；这张在彼得·加布里埃尔的 Real World 录音室录成的唱片，让她的音乐在国际上广泛发行。鼓、盖塔笛、沙锤和一领众和的歌声，以传统、基本不插电的样貌呈现昆比亚、布叶伦盖、波罗等曲种。后来哥伦比亚的电子乐和新昆比亚音乐人采样、改编的源头，在这里可以直接听到。"
+  },
+  "checked": "2026-12-11"
+}

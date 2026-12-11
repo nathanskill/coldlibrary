@@ -1,0 +1,44 @@
+{
+  "id": "A-006021",
+  "slug": "keith-jarrett-the-koln-concert",
+  "title": {
+    "orig": "The Köln Concert",
+    "en": "The Köln Concert",
+    "zh": "科隆音乐会"
+  },
+  "artist": {
+    "orig": "Keith Jarrett",
+    "en": "Keith Jarrett",
+    "zh": "基斯·杰瑞特",
+    "mbid": "061c4920-3ea6-4835-98f6-02f3b82f5e3a"
+  },
+  "year": 1975,
+  "released": "1975-11-30",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "solo piano improvisation",
+    "zh": "钢琴独奏即兴"
+  },
+  "label": "ECM Records",
+  "tracks": 4,
+  "length": "67:33",
+  "mbid": "516d4629-7bf3-3ac3-907a-ed9a022db840",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/516d4629-7bf3-3ac3-907a-ed9a022db840",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_K%C3%B6ln_Concert",
+    "wikipedia_zh": null
+  },
+  "start_with": "Köln, January 24, 1975, Part I",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Jarrett improvised the whole late-night concert at the Cologne Opera House in January 1975 on a smaller, worn piano delivered by mistake, and kept to the middle of the keyboard to work around its weak registers. The result is long, patient and built on repeated figures and vamps. Released by ECM as a double album, it became the best-selling solo piano record in jazz.",
+    "zh": "1975年1月科隆歌剧院的一场深夜音乐会，杰瑞特全程即兴，用的是一台被送错的、又小又旧的钢琴，他尽量待在键盘中段，避开状态不好的音区。音乐很长、很有耐心，建在反复的音型和循环上。ECM 把它发成双专辑，后来成了爵士史上卖得最多的钢琴独奏唱片。"
+  },
+  "checked": "2026-12-11"
+}

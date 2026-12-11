@@ -1,0 +1,45 @@
+{
+  "id": "A-005004",
+  "slug": "dou-wei-black-dream",
+  "title": {
+    "orig": "黑夢",
+    "en": "Black Dream",
+    "zh": "黑梦"
+  },
+  "artist": {
+    "orig": "窦唯",
+    "en": "Dou Wei",
+    "zh": "窦唯",
+    "mbid": "57488107-e763-4955-abc2-f279548ffe9a"
+  },
+  "year": 1994,
+  "released": "1994",
+  "region": "CN",
+  "lang": "zh",
+  "genres": [
+    "rock",
+    "experimental"
+  ],
+  "style": {
+    "en": "dark new wave",
+    "zh": "暗黑新浪潮"
+  },
+  "label": "魔岩唱片",
+  "tracks": 10,
+  "length": "47:15",
+  "mbid": "8043919f-01c8-3a48-be8c-ded6b3411399",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8043919f-01c8-3a48-be8c-ded6b3411399",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Black_Dream",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E9%BB%91%E6%A2%A6_(%E4%B8%93%E8%BE%91)"
+  },
+  "start_with": "高级动物",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "After leaving the band Black Panther, Dou Wei made this solo debut for the Magic Stone label, part of the 1994 wave of Beijing rock records produced through Taiwan's Rock Records. It trades stadium rock for cold synthesizers, echoing guitars and a restless, half-spoken delivery. The mood is closer to British post-punk than to anything else in Chinese pop then, and it marked the start of his long move toward experimental music.",
+    "zh": "离开黑豹之后，窦唯在魔岩唱片做了这张个人首作，它属于1994年那批经台湾滚石体系制作的北京摇滚唱片。它放下了体育馆式的摇滚，换成冰冷的合成器、带回声的吉他和半念半唱的焦躁人声。气质更接近英国后朋克，在当时的华语唱片里找不到同类，也是他后来一路走向实验音乐的起点。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-006013",
+  "slug": "cecil-taylor-unit-structures",
+  "title": {
+    "orig": "Unit Structures",
+    "en": "Unit Structures",
+    "zh": "Unit Structures"
+  },
+  "artist": {
+    "orig": "Cecil Taylor",
+    "en": "Cecil Taylor",
+    "zh": "塞西尔·泰勒",
+    "mbid": "0d06bb57-c3b6-4188-9b73-826c41c3e29e"
+  },
+  "year": 1966,
+  "released": "1966",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz",
+    "experimental"
+  ],
+  "style": {
+    "en": "free jazz",
+    "zh": "自由爵士"
+  },
+  "label": "Blue Note",
+  "tracks": 4,
+  "length": "46:28",
+  "mbid": "370d6fb7-8a0b-3e3e-a5f4-d0fcdf2869a1",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/370d6fb7-8a0b-3e3e-a5f4-d0fcdf2869a1",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Unit_Structures",
+    "wikipedia_zh": null
+  },
+  "start_with": "Steps",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Taylor's septet here uses two bassists, Henry Grimes and Alan Silva, with Jimmy Lyons and Ken McIntyre on reeds, Eddie Gale on trumpet and Andrew Cyrille on drums. The pieces are composed in cells that the players combine and expand, so dense ensemble passages alternate with solo episodes, and Taylor's own sleeve essay sets out the method. It was his first Blue Note album and a key step toward the large, structured free playing he pursued for decades.",
+    "zh": "泰勒的七人乐队用了两位贝斯手亨利·格兰姆斯和艾伦·席尔瓦，簧管是吉米·莱昂斯和肯·麦金太尔，小号是埃迪·盖尔，鼓手是安德鲁·西里尔。曲子由一个个小单元写成，乐手把它们拼接、扩展，密集的合奏和独奏段落交替出现，泰勒自己在内页长文里讲了这套方法。这是他在 Blue Note 的第一张专辑，也是他此后几十年那种有结构的自由演奏的关键一步。"
+  },
+  "checked": "2026-12-11"
+}

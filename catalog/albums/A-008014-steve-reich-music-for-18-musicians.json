@@ -1,0 +1,44 @@
+{
+  "id": "A-008014",
+  "slug": "steve-reich-music-for-18-musicians",
+  "title": {
+    "orig": "Music for 18 Musicians",
+    "en": "Music for 18 Musicians",
+    "zh": "为十八位音乐家而作的音乐"
+  },
+  "artist": {
+    "orig": "Steve Reich",
+    "en": "Steve Reich",
+    "zh": "史蒂夫·赖希",
+    "mbid": "a3031680-c359-458f-a641-70ccbaec6a74"
+  },
+  "year": 1978,
+  "released": "1978-04-01",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "experimental"
+  ],
+  "style": {
+    "en": "minimalism",
+    "zh": "简约主义"
+  },
+  "label": "ECM Records",
+  "length": "58:55",
+  "mbid": "4885c9c3-5026-3bc6-a5bc-1d7ac896dab1",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/4885c9c3-5026-3bc6-a5bc-1d7ac896dab1",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Music_for_18_Musicians_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Pulse - Sections I - IV",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Reich built this hour-long piece, composed between 1974 and 1976, on a cycle of eleven chords, each stretched into its own section over a constant pulse of pianos, mallet instruments and wordless voices. Breath-length phrases from clarinets and singers mark the changes. This first recording by Reich and his ensemble sold well beyond the usual reach of new music and influenced electronic and rock musicians as much as composers.",
+    "zh": "赖希 1974 至 1976 年写成这部近一小时的作品，以十一个和弦组成的循环为骨架，每个和弦展开成一个段落，底下是钢琴、木槌类打击乐和无词人声持续不断的脉动。单簧管和歌手以一口气为长度的乐句标出段落的转换。赖希和他的乐团录的这第一版，销量远超一般新音乐唱片，对电子和摇滚音乐人的影响不亚于对作曲家。"
+  },
+  "checked": "2026-12-11"
+}

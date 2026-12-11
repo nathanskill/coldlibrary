@@ -1,0 +1,43 @@
+{
+  "id": "A-005005",
+  "slug": "zhang-chu-its-shameful-to-be-lonely",
+  "title": {
+    "orig": "孤独的人是可耻的",
+    "en": "It's Shameful to Be Lonely",
+    "zh": "孤独的人是可耻的"
+  },
+  "artist": {
+    "orig": "张楚",
+    "en": "Zhang Chu",
+    "zh": "张楚",
+    "mbid": "7b7a56fd-3bd0-4df3-b83f-b944fead64bd"
+  },
+  "year": 1994,
+  "released": "1994-10",
+  "region": "CN",
+  "lang": "zh",
+  "genres": [
+    "folk",
+    "rock",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "folk rock",
+    "zh": "民谣摇滚"
+  },
+  "mbid": "2f725990-0429-48f1-aa36-7399ee7a723f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/2f725990-0429-48f1-aa36-7399ee7a723f",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%AD%A4%E7%8B%AC%E7%9A%84%E4%BA%BA%E6%98%AF%E5%8F%AF%E8%80%BB%E7%9A%84"
+  },
+  "start_with": "孤独的人是可耻的",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Zhang Chu's first Magic Stone album, released the same year as Dou Wei's Black Dream, sets plain, observant lyrics about ordinary city people to folk melodies and a light rock band. His thin, earnest voice and odd, specific images of ants, flies and solitude made the songs feel personal rather than anthemic. It remains one of the best-loved singer-songwriter records of 1990s Beijing.",
+    "zh": "张楚在魔岩的第一张专辑，和窦唯《黑梦》同年发行。他用民谣旋律和轻摇滚编制，唱城市里普通人的日子，词句朴素又细。单薄认真的嗓音，加上蚂蚁、苍蝇和孤独这些具体而古怪的意象，让歌听起来是一个人的心事，而不是口号。它至今是九十年代北京最受喜爱的唱作专辑之一。"
+  },
+  "checked": "2026-12-11"
+}

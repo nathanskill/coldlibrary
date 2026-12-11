@@ -1,0 +1,44 @@
+{
+  "id": "A-006018",
+  "slug": "dave-holland-quartet-conference-of-the-birds",
+  "title": {
+    "orig": "Conference of the Birds",
+    "en": "Conference of the Birds",
+    "zh": "Conference of the Birds"
+  },
+  "artist": {
+    "orig": "David Holland Quartet",
+    "en": "Dave Holland Quartet",
+    "zh": "戴夫·霍兰四重奏",
+    "mbid": "e0734f97-1523-498d-8a04-8b99a1619105"
+  },
+  "year": 1973,
+  "released": "1973",
+  "region": "GB",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "ECM avant-garde jazz",
+    "zh": "ECM 先锋爵士"
+  },
+  "label": "ECM Records",
+  "tracks": 6,
+  "length": "39:36",
+  "mbid": "054238b1-19f7-48c5-ae41-75cf163a7a43",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/054238b1-19f7-48c5-ae41-75cf163a7a43",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Conference_of_the_Birds_(Dave_Holland_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Conference of the Birds",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "The English bassist's first album as leader, recorded for ECM in November 1972, brings together Anthony Braxton and Sam Rivers on reeds and Barry Altschul on percussion, with no piano. The pieces move between clear, almost folk-like themes and open free passages, held together by Holland's bass lines. It is one of the most admired records of ECM's early years and a model of freedom with shape.",
+    "zh": "这是英国贝斯手霍兰第一张以领队名义发行的唱片，1972年11月为 ECM 录制，安东尼·布拉克斯顿和萨姆·里弗斯吹簧管，巴里·阿尔特舒尔打击乐，没有钢琴。曲子在清楚、近乎民谣的主题和开放的自由段落之间来回，靠霍兰的贝斯线连在一起。它是 ECM 早期最受推崇的唱片之一，自由而不失形状。"
+  },
+  "checked": "2026-12-11"
+}

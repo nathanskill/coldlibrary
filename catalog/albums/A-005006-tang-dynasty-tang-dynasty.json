@@ -1,0 +1,45 @@
+{
+  "id": "A-005006",
+  "slug": "tang-dynasty-tang-dynasty",
+  "title": {
+    "orig": "唐朝",
+    "en": "Tang Dynasty",
+    "zh": "唐朝"
+  },
+  "artist": {
+    "orig": "唐朝",
+    "en": "Tang Dynasty",
+    "zh": "唐朝乐队",
+    "mbid": "ea1b05cd-3d66-4760-89ea-d339227f67fd"
+  },
+  "year": 1992,
+  "released": "1992",
+  "region": "CN",
+  "lang": "zh",
+  "genres": [
+    "metal",
+    "rock"
+  ],
+  "style": {
+    "en": "heavy metal",
+    "zh": "重金属"
+  },
+  "label": "魔岩唱片",
+  "tracks": 11,
+  "length": "60:20",
+  "mbid": "f4ca342b-20e1-3887-a5b5-53ccc64b907f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f4ca342b-20e1-3887-a5b5-53ccc64b907f",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Tang_Dynasty_(album)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%94%90%E6%9C%9D_(%E4%B8%93%E8%BE%91)"
+  },
+  "start_with": "梦回唐朝",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "The first album by the Beijing band Tang Dynasty joined long-form heavy metal, with twin-guitar solos and high operatic vocals, to imagery drawn from classical Chinese poetry and the Tang court. Released through Magic Stone, it sold widely across the Chinese-speaking world and proved that metal could be sung in Mandarin with its own character. Its title track remains the band's signature.",
+    "zh": "北京唐朝乐队的首张专辑，把长篇幅的重金属、双吉他独奏和高亢的歌剧式唱法，和古典诗词、盛唐气象的意象接在一起。它经魔岩发行，在整个华语地区卖得很广，证明了金属乐可以用中文唱出自己的样子。同名主打至今仍是乐队的代表作。"
+  },
+  "checked": "2026-12-11"
+}

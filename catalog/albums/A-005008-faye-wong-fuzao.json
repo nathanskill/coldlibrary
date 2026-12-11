@@ -1,0 +1,45 @@
+{
+  "id": "A-005008",
+  "slug": "faye-wong-fuzao",
+  "title": {
+    "orig": "浮躁",
+    "en": "Fuzao",
+    "zh": "浮躁"
+  },
+  "artist": {
+    "orig": "王菲",
+    "en": "Faye Wong",
+    "zh": "王菲",
+    "mbid": "692e367d-2846-442d-b13d-1177c3681c65"
+  },
+  "year": 1996,
+  "released": "1996-06-03",
+  "region": "HK",
+  "lang": "zh",
+  "genres": [
+    "pop",
+    "experimental"
+  ],
+  "style": {
+    "en": "alternative pop",
+    "zh": "另类流行"
+  },
+  "label": "Cinepoly Records",
+  "tracks": 10,
+  "length": "35:18",
+  "mbid": "91f42713-b8e0-3a7b-981c-fddd20823d74",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/91f42713-b8e0-3a7b-981c-fddd20823d74",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Fuzao",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E6%B5%AE%E8%BA%81"
+  },
+  "start_with": "分裂",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Fuzao was Faye Wong's last album for Cinepoly, and she wrote most of its melodies herself. Short at about thirty-five minutes, it leans on airy guitars, loose structures and wordless vocal lines that point to her interest in the Cocteau Twins. A star at her commercial height chose to make something private and unpolished, and it has become the record critics most often name as her best.",
+    "zh": "《浮躁》是王菲在新艺宝的最后一张专辑，大部分旋律由她自己写。全长只有三十五分钟左右，靠空灵的吉他、松散的结构和不填词的哼唱撑起来，看得出她受 Cocteau Twins 的影响。一位正当红的歌手选择做一张私人化、不打磨的唱片，它后来也成了乐评最常说的她的最佳作品。"
+  },
+  "checked": "2026-12-11"
+}

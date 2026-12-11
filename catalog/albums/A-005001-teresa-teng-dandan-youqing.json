@@ -1,0 +1,45 @@
+{
+  "id": "A-005001",
+  "slug": "teresa-teng-dandan-youqing",
+  "title": {
+    "orig": "淡淡幽情",
+    "en": "Dandan youqing",
+    "zh": "淡淡幽情"
+  },
+  "artist": {
+    "orig": "鄧麗君",
+    "en": "Teresa Teng",
+    "zh": "邓丽君",
+    "mbid": "5c5cb762-d95e-47af-a7bf-35171eeab8e6"
+  },
+  "year": 1983,
+  "released": "1983-01",
+  "region": "TW",
+  "lang": "zh",
+  "genres": [
+    "pop",
+    "traditional"
+  ],
+  "style": {
+    "en": "classical-poetry pop",
+    "zh": "古典诗词流行"
+  },
+  "label": "Polydor",
+  "tracks": 12,
+  "length": "38:41",
+  "mbid": "abce2aa4-32f2-3d63-873a-30b615ad1f16",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/abce2aa4-32f2-3d63-873a-30b615ad1f16",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Dandan_youqing",
+    "wikipedia_zh": null
+  },
+  "start_with": "但願人長久",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Every song on Dandan youqing sets a classical ci poem, by writers such as Li Yu, Su Shi and Xin Qiji, to a new pop melody. The arrangements mix orchestral strings with Chinese instruments, and Teng's soft, exact phrasing keeps the old words clear. It showed that a thousand-year-old literary form could live as popular song, and several of its settings are still the versions most listeners know.",
+    "zh": "《淡淡幽情》十二首歌全部取自古典词作，李煜、苏轼、辛弃疾等人的词配上新写的流行旋律。编曲把管弦乐和民族乐器放在一起，邓丽君咬字清楚、气息轻柔，让旧词句句听得明白。它证明了上千年的文学体裁可以成为大众歌曲，其中好几首至今仍是很多人心里那首词的唱法。"
+  },
+  "checked": "2026-12-11"
+}

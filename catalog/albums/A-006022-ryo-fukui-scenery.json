@@ -1,0 +1,43 @@
+{
+  "id": "A-006022",
+  "slug": "ryo-fukui-scenery",
+  "title": {
+    "orig": "SCENERY",
+    "en": "Scenery",
+    "zh": "Scenery"
+  },
+  "artist": {
+    "orig": "福居良",
+    "en": "Ryo Fukui",
+    "zh": "福居良",
+    "mbid": "52173902-3bd0-4ed2-9eeb-899127789ffc"
+  },
+  "year": 1976,
+  "released": "1976",
+  "region": "JP",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "piano trio",
+    "zh": "钢琴三重奏"
+  },
+  "label": "Trio",
+  "tracks": 6,
+  "mbid": "4f560eee-a321-4d39-8293-09431b00587e",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/4f560eee-a321-4d39-8293-09431b00587e",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Scenery_(Ryo_Fukui_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Early Summer",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "The Sapporo pianist's debut, made in 1976 with bass and drums for the Japanese Trio label, mixes standards such as Autumn Leaves with two of his own pieces. The playing is clear and swinging in the line of American hard-bop pianists. Long a local record, it found a large international audience through online sharing in the 2010s and was reissued, a late recognition of Japan's jazz scene of the period.",
+    "zh": "札幌钢琴手福居良的首张专辑，1976年在日本 Trio 厂牌以三重奏录制，既有《Autumn Leaves》这样的标准曲，也有两首他自己写的曲子。演奏清晰、摇摆，承接美国硬波普钢琴的路数。它长期只在本地流传，2010年代借网络分享被大量海外听众发现并重新发行，那一代日本爵士也因此迟来地被人看见。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-007001",
+  "slug": "joao-gilberto-chega-de-saudade",
+  "title": {
+    "orig": "Chega de Saudade",
+    "en": "Chega de Saudade",
+    "zh": "Chega de Saudade"
+  },
+  "artist": {
+    "orig": "João Gilberto",
+    "en": "João Gilberto",
+    "zh": "若昂·吉尔贝托",
+    "mbid": "286ec4c2-b5ca-4f85-b331-280a6d73dd14"
+  },
+  "year": 1959,
+  "released": "1959",
+  "region": "BR",
+  "lang": "pt",
+  "genres": [
+    "latin",
+    "jazz"
+  ],
+  "style": {
+    "en": "bossa nova",
+    "zh": "波萨诺瓦"
+  },
+  "label": "Odeon",
+  "tracks": 12,
+  "length": "22:37",
+  "mbid": "9e4072b4-11c3-3fe6-be4f-4a607bbb94f9",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9e4072b4-11c3-3fe6-be4f-4a607bbb94f9",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Chega_de_Saudade_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Chega de saudade",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Chega de Saudade runs barely twenty-three minutes and is often treated as the founding document of bossa nova. Antônio Carlos Jobim arranged it, and Gilberto's guitar folds the samba percussion section into one offbeat pattern under an almost whispered voice. New songs by Jobim and Carlos Lyra sit beside older sambas by Dorival Caymmi and Ary Barroso, all recast in the same hushed manner. Caetano Veloso, Gilberto Gil and much of their generation named it as their starting point.",
+    "zh": "《Chega de Saudade》全长不到二十三分钟，常被当作波萨诺瓦的奠基之作。编曲是安东尼奥·卡洛斯·若宾，吉尔贝托把桑巴整组打击乐的律动收进一把吉他的切分拨弦里，上面是近乎耳语的演唱。若宾、卡洛斯·莱拉的新歌，和多里瓦尔·卡伊米、阿里·巴罗佐的老桑巴排在一起，都换成同一种压低了的声音。卡耶塔诺·费洛佐、吉尔贝托·吉尔那一代人，后来都把它说成自己的起点。"
+  },
+  "checked": "2026-12-11"
+}

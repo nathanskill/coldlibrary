@@ -1,0 +1,46 @@
+{
+  "id": "A-005015",
+  "slug": "sheng-xiang-and-band-i-village",
+  "title": {
+    "orig": "我庄",
+    "en": "I-Village",
+    "zh": "我庄"
+  },
+  "artist": {
+    "orig": "生祥樂隊",
+    "en": "Sheng-Xiang & Band",
+    "zh": "生祥乐队",
+    "mbid": "4d668604-473d-4eb2-8317-503e1273bf18"
+  },
+  "year": 2013,
+  "released": "2013-05-31",
+  "region": "TW",
+  "lang": "hak",
+  "genres": [
+    "folk",
+    "rock",
+    "world"
+  ],
+  "style": {
+    "en": "Hakka folk rock",
+    "zh": "客家民谣摇滚"
+  },
+  "label": "Wind Music",
+  "tracks": 9,
+  "length": "47:20",
+  "mbid": "daeb870d-d2d3-4d95-ba15-91b570216356",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/daeb870d-d2d3-4d95-ba15-91b570216356",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E6%88%91%E5%BA%84"
+  },
+  "start_with": "我庄 I-Village",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "I-Village is a song cycle about one Hakka farming village in southern Taiwan, sung in Hakka with lyrics by Lin Sheng-xiang's long-time partner Chung Yung-feng. Moon lute, guitars, bass and Japanese musicians' loose, jazz-touched playing support portraits of schoolbooks, weeds, a local election and a convenience store. It turns the changes in rural life into sharp, humane storytelling.",
+    "zh": "《我庄》是一组写南台湾一个客家农村的组曲，用客语唱，词出自林生祥的长期搭档钟永丰。月琴、吉他、贝斯，加上日本乐手松弛、带点爵士味的演奏，托起课本、野草、乡长选举、便利店这些村里的画面。它把农村生活的变化写成了锋利又有温度的故事。"
+  },
+  "checked": "2026-12-11"
+}

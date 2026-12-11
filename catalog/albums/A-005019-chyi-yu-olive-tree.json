@@ -1,0 +1,45 @@
+{
+  "id": "A-005019",
+  "slug": "chyi-yu-olive-tree",
+  "title": {
+    "orig": "橄欖樹",
+    "en": "Olive Tree",
+    "zh": "橄榄树"
+  },
+  "artist": {
+    "orig": "齊豫",
+    "en": "Chyi Yu",
+    "zh": "齐豫",
+    "mbid": "8e6ad6fb-7519-4f78-92bb-ecde3475ad1d"
+  },
+  "year": 1979,
+  "released": "1979",
+  "region": "TW",
+  "lang": "zh",
+  "genres": [
+    "folk",
+    "pop"
+  ],
+  "style": {
+    "en": "campus folk",
+    "zh": "校园民歌"
+  },
+  "label": "新格唱片",
+  "tracks": 12,
+  "length": "37:48",
+  "mbid": "5f81da95-0a85-40d6-996f-edb778da8f78",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/5f81da95-0a85-40d6-996f-edb778da8f78",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E6%A9%84%E6%AC%96%E6%A8%B9_(%E5%B0%88%E8%BC%AF)"
+  },
+  "start_with": "橄欖樹",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Chyi Yu's debut is built largely on music by the composer Li Tai-hsiang, whose classical training shows in its orchestral writing and instrumental interludes. The title song, with words by the writer Sanmao, became an emblem of wandering and longing for a generation. Her clear, high voice lifted the campus folk movement toward art song, and the album is still one of its best-remembered records.",
+    "zh": "齐豫的首张专辑，大部分音乐出自作曲家李泰祥之手，他的古典训练体现在管弦乐写法和几段纯演奏里。同名歌由作家三毛作词，成了那一代人流浪与乡愁的象征。齐豫清亮高远的嗓音，把校园民歌往艺术歌曲的方向推了一步，这张专辑至今仍是那场运动里最常被记起的唱片之一。"
+  },
+  "checked": "2026-12-11"
+}

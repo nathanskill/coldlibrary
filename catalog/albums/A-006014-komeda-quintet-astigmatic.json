@@ -1,0 +1,44 @@
+{
+  "id": "A-006014",
+  "slug": "komeda-quintet-astigmatic",
+  "title": {
+    "orig": "Astigmatic",
+    "en": "Astigmatic",
+    "zh": "Astigmatic"
+  },
+  "artist": {
+    "orig": "Komeda Quintet",
+    "en": "Komeda Quintet",
+    "zh": "科梅达五重奏",
+    "mbid": "d1d4dbf1-c662-47e7-9abc-658bbd0c814c"
+  },
+  "year": 1966,
+  "released": "1966",
+  "region": "PL",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "European modern jazz",
+    "zh": "欧洲现代爵士"
+  },
+  "label": "Polskie Nagrania Muza",
+  "tracks": 3,
+  "length": "46:47",
+  "mbid": "f2c6717e-7754-3636-85d7-10894d331df4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f2c6717e-7754-3636-85d7-10894d331df4",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Astigmatic_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Astigmatic",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Recorded in Warsaw in December 1965 for the Polish Jazz series, the album has three long pieces by Krzysztof Komeda, better known abroad for his Polanski film scores. Tomasz Stańko and Zbigniew Namysłowski share the front line with the German bassist Günter Lenz and the Swedish drummer Rune Carlsson. The writing leans on slow-forming moods and Slavic melody more than on American swing, and it is often named as a founding record of a distinct European jazz.",
+    "zh": "1965年12月在华沙录给《波兰爵士》系列，收了克日什托夫·科梅达的三首长曲，他在国外更为人知的是给波兰斯基写的电影配乐。托马什·斯坦科和兹比格涅夫·纳米斯沃夫斯基站在前排，节奏组是德国贝斯手京特·伦茨和瑞典鼓手鲁内·卡尔松。曲子更多靠慢慢成形的氛围和斯拉夫式旋律，而不是美式摇摆，常被看作欧洲爵士自成一路的奠基之作。"
+  },
+  "checked": "2026-12-11"
+}

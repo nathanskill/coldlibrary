@@ -1,0 +1,45 @@
+{
+  "id": "A-008004",
+  "slug": "amalia-rodrigues-amalia-rodrigues",
+  "title": {
+    "orig": "Amália Rodrigues",
+    "en": "Amália Rodrigues (Busto)",
+    "zh": "阿玛利亚·罗德里格斯（半身像）"
+  },
+  "artist": {
+    "orig": "Amália Rodrigues",
+    "en": "Amália Rodrigues",
+    "zh": "阿玛利亚·罗德里格斯",
+    "mbid": "6b605219-90fa-465e-82ae-60d2347bd030"
+  },
+  "year": 1962,
+  "released": "1962-08",
+  "region": "PT",
+  "lang": "pt",
+  "genres": [
+    "traditional",
+    "folk"
+  ],
+  "style": {
+    "en": "fado",
+    "zh": "法朵"
+  },
+  "label": "Columbia",
+  "tracks": 9,
+  "length": "32:20",
+  "mbid": "aa45b66e-1d48-470a-8f89-3d01e65771fe",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/aa45b66e-1d48-470a-8f89-3d01e65771fe",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Am%C3%A1lia_Rodrigues_(1962_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Estranha forma de vida",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Known as Busto after the sculpted head on its cover, this was Amália's first album with the composer Alain Oulman. He set poems by Portuguese writers such as David Mourão-Ferreira and Pedro Homem de Mello to new music, bringing literary verse into fado. Alongside them sits Estranha forma de vida, her own words on a traditional melody. The pairing reshaped what fado could sing about.",
+    "zh": "这张因封面的雕塑头像而被叫作《半身像》，是阿玛利亚第一次和作曲家阿兰·乌尔曼合作。乌尔曼给达维德·莫朗-费雷拉、佩德罗·奥梅姆·德梅洛等葡萄牙诗人的诗谱了新曲，把文学诗歌带进了法朵。其中的《Estranha forma de vida》用的是她自己写的词、配传统曲调。这次合作改变了法朵能唱的东西。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-005025",
+  "slug": "sandy-lam-love-sandy",
+  "title": {
+    "orig": "Love, Sandy",
+    "en": "Love, Sandy",
+    "zh": "Love, Sandy"
+  },
+  "artist": {
+    "orig": "林憶蓮",
+    "en": "Sandy Lam",
+    "zh": "林忆莲",
+    "mbid": "280697d2-164d-4477-971d-06b91e57c6a5"
+  },
+  "year": 1995,
+  "released": "1995-01-25",
+  "region": "HK",
+  "lang": "zh",
+  "genres": [
+    "pop",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "Mandarin ballads",
+    "zh": "国语抒情"
+  },
+  "label": "滾石唱片",
+  "tracks": 10,
+  "length": "50:20",
+  "mbid": "fe2ad954-002d-359e-8157-5fae819101aa",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/fe2ad954-002d-359e-8157-5fae819101aa",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/Love,_Sandy"
+  },
+  "start_with": "傷痕",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Hong Kong singer Sandy Lam made this Mandarin album with Lee Tsung-sheng as producer and chief songwriter. The songs are spare and adult, about loving with open eyes and the cost of it, and her controlled, breathy singing gives them unusual weight. It sold strongly across Taiwan and Southeast Asia and is often cited as a high point of 1990s Mandarin ballad writing.",
+    "zh": "香港歌手林忆莲这张国语专辑，由李宗盛担任制作人和主要词曲作者。歌写的是成年人清醒地去爱、也清楚代价的感情，编曲克制，她收着气息的唱法让歌有了少见的分量。它在台湾和东南亚都卖得很好，常被看作九十年代国语抒情歌写作的一个高点。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-005011",
+  "slug": "beyond-deliberate",
+  "title": {
+    "orig": "猶豫",
+    "en": "Deliberate",
+    "zh": "犹豫"
+  },
+  "artist": {
+    "orig": "Beyond",
+    "en": "Beyond",
+    "zh": "Beyond",
+    "mbid": "d84d02ad-d74c-4227-8073-6f13a039cfac"
+  },
+  "year": 1991,
+  "released": "1991",
+  "region": "HK",
+  "lang": "yue",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "style": {
+    "en": "Cantonese pop rock",
+    "zh": "粤语流行摇滚"
+  },
+  "label": "Cinepoly Records",
+  "tracks": 10,
+  "length": "39:23",
+  "mbid": "aa6e12b8-9c21-364c-a938-c2634f561f77",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/aa6e12b8-9c21-364c-a938-c2634f561f77",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E7%8C%B6%E8%B1%AB"
+  },
+  "start_with": "不再猶豫",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Deliberate catches Beyond at the height of their Hong Kong success, a guitar band writing their own songs inside a ballad-led industry. It opens with Amani, a plea for peace in Africa named after the Swahili word for peace, and moves through anthems of persistence, a plain rock-and-roll statement and a few love songs. Its themes of hope and independence made it a touchstone for Cantonese band music.",
+    "zh": "《犹豫》录于 Beyond 在香港最红的时候，一支自己写歌的吉他乐队，身处以情歌为主的唱片业。专辑以《Amani》开场，歌名是斯瓦希里语的「和平」，为非洲的战乱而写，接着是讲坚持的励志曲、一首直白的摇滚宣言和几首情歌。希望与独立这些主题，让它成了粤语乐队音乐的标杆之一。"
+  },
+  "checked": "2026-12-11"
+}

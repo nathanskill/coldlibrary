@@ -1,0 +1,44 @@
+{
+  "id": "A-005024",
+  "slug": "samuel-hui-the-private-eyes",
+  "title": {
+    "orig": "半斤八兩",
+    "en": "The Private Eyes",
+    "zh": "半斤八两"
+  },
+  "artist": {
+    "orig": "許冠傑",
+    "en": "Samuel Hui",
+    "zh": "许冠杰",
+    "mbid": "36ef3857-5be4-4ee0-9e8b-3280a9913a67"
+  },
+  "year": 1976,
+  "released": "1976",
+  "region": "HK",
+  "lang": "yue",
+  "genres": [
+    "pop",
+    "soundtrack"
+  ],
+  "style": {
+    "en": "early Cantopop",
+    "zh": "早期粤语流行"
+  },
+  "label": "Polydor",
+  "tracks": 12,
+  "mbid": "55b343d1-3290-35fb-a139-e699c0a32419",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/55b343d1-3290-35fb-a139-e699c0a32419",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%8D%8A%E6%96%A4%E5%85%AB%E5%85%A9_(%E5%B0%88%E8%BC%AF)"
+  },
+  "start_with": "半斤八兩",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Released alongside the Hui brothers' comedy film of the same name, this album helps mark the moment Cantonese became the main language of Hong Kong pop. Samuel Hui wrote songs in everyday street Cantonese, joking and grumbling about wages, bosses and city life, set to tunes shaped by Western pop. Its title song is still the classic example of how local, witty and direct early Cantopop could be.",
+    "zh": "这张专辑和许氏兄弟的同名喜剧电影一起推出，标志着粤语成为香港流行乐主要语言的那个时刻。许冠杰用街头日常的广东话写歌，调侃工钱、老板和城市生活，旋律带着西方流行乐的底子。同名歌至今仍是早期粤语流行曲接地气、机智、直白的经典例子。"
+  },
+  "checked": "2026-12-11"
+}

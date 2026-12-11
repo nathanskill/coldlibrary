@@ -1,0 +1,45 @@
+{
+  "id": "A-006012",
+  "slug": "albert-ayler-trio-spiritual-unity",
+  "title": {
+    "orig": "Spiritual Unity",
+    "en": "Spiritual Unity",
+    "zh": "Spiritual Unity"
+  },
+  "artist": {
+    "orig": "Albert Ayler Trio",
+    "en": "Albert Ayler Trio",
+    "zh": "阿尔伯特·艾勒三重奏",
+    "mbid": "e11e7ec1-10a4-4e1c-806e-e8e19d088003"
+  },
+  "year": 1965,
+  "released": "1965",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz",
+    "experimental"
+  ],
+  "style": {
+    "en": "free jazz",
+    "zh": "自由爵士"
+  },
+  "label": "ESP-Disk'",
+  "tracks": 4,
+  "length": "29:35",
+  "mbid": "0299b455-5537-3b27-ba6e-396882bf3ef2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/0299b455-5537-3b27-ba6e-396882bf3ef2",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Spiritual_Unity",
+    "wikipedia_zh": null
+  },
+  "start_with": "Ghosts: First Variation",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Ayler's trio with Gary Peacock and Sunny Murray recorded this in July 1964, and it became the first jazz release on the small ESP-Disk' label. Simple, almost folk-like themes such as Ghosts open into a wide-vibrato tenor sound, while Murray plays pulse and colour rather than a steady beat. It runs under half an hour, yet it marked out much of the free jazz to come.",
+    "zh": "1964年7月，艾勒与加里·皮科克、桑尼·默里的三重奏录下这张唱片，它也是小厂牌 ESP-Disk' 发行的第一张爵士专辑。《Ghosts》这样近乎民谣的简单主题，被展开成颤音极宽的次中音萨克斯；默里打的是脉动和色彩，而不是稳定的节拍。全长不到半小时，却划出了后来自由爵士的大片地界。"
+  },
+  "checked": "2026-12-11"
+}

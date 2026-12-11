@@ -1,0 +1,44 @@
+{
+  "id": "A-005020",
+  "slug": "stefanie-sun-to-be-continued",
+  "title": {
+    "orig": "未完成",
+    "en": "To Be Continued...",
+    "zh": "未完成"
+  },
+  "artist": {
+    "orig": "孫燕姿",
+    "en": "Stefanie Sun",
+    "zh": "孙燕姿",
+    "mbid": "ff0ecbbe-34b0-49c7-a36d-81a47700ac13"
+  },
+  "year": 2003,
+  "released": "2003-01-10",
+  "region": "SG",
+  "lang": "zh",
+  "genres": [
+    "pop"
+  ],
+  "style": {
+    "en": "Mandopop",
+    "zh": "国语流行"
+  },
+  "label": "Warner Music Taiwan",
+  "tracks": 11,
+  "length": "50:10",
+  "mbid": "b551c92d-2aaf-3fd0-9f07-58d97d2c0e81",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/b551c92d-2aaf-3fd0-9f07-58d97d2c0e81",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/To_Be_Continued..._(Stefanie_Sun_album)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E6%9C%AA%E5%AE%8C%E6%88%90"
+  },
+  "start_with": "我不難過",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Released early in 2003, this album by the Singapore-born singer came at the peak of her early fame and shows a polished, slightly more grown-up Mandopop. Bright pop-rock numbers sit beside the restrained ballads that suit her light, clear tone best. It is less adventurous than her later work, but it captures why she became one of the defining Mandarin voices of the early 2000s.",
+    "zh": "这张2003年初的专辑出自新加坡出身的孙燕姿，正值她早期最红的时候，呈现的是一种打磨精致、略微长大了的国语流行。明亮的流行摇滚歌曲旁边，是最适合她轻盈清亮音色的克制情歌。它不如她后来的作品大胆，却说明了她为什么会成为两千年代初最具代表性的国语声音之一。"
+  },
+  "checked": "2026-12-11"
+}

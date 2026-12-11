@@ -1,0 +1,44 @@
+{
+  "id": "A-008015",
+  "slug": "philip-glass-einstein-on-the-beach",
+  "title": {
+    "orig": "Einstein on the Beach",
+    "en": "Einstein on the Beach",
+    "zh": "海滩上的爱因斯坦"
+  },
+  "artist": {
+    "orig": "Philip Glass",
+    "en": "Philip Glass",
+    "zh": "菲利普·格拉斯",
+    "mbid": "5ae54dee-4dba-49c0-802a-a3b3b3adfe9b"
+  },
+  "year": 1979,
+  "released": "1979",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "classical",
+    "experimental"
+  ],
+  "style": {
+    "en": "minimalist opera",
+    "zh": "简约主义歌剧"
+  },
+  "label": "Tomato",
+  "tracks": 14,
+  "mbid": "8c24ebf7-477c-4ccf-be1b-d6e426af209d",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8c24ebf7-477c-4ccf-be1b-d6e426af209d",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Einstein_on_the_Beach",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E6%BB%A9%E4%B8%8A%E7%9A%84%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6"
+  },
+  "start_with": "Knee Play 1",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Glass and the director Robert Wilson staged this plotless opera in 1976. The 1979 set on four LPs, abridged from the stage version, has the Philip Glass Ensemble playing amplified organs, winds and voice, while the chorus sings numbers and solfège syllables and actors speak texts by Christopher Knowles, Lucinda Childs and Samuel M. Johnson. It brought minimalism into the opera house.",
+    "zh": "格拉斯和导演罗伯特·威尔逊在 1976 年搬演了这部没有情节的歌剧。1979 年的四张唱片版本比舞台版有删节：菲利普·格拉斯乐团用扩音的电风琴、管乐和人声演奏，合唱唱的是数字和唱名，演员念克里斯托弗·诺尔斯、露辛达·蔡尔兹和塞缪尔·约翰逊写的文字。它把简约主义带进了歌剧院。"
+  },
+  "checked": "2026-12-11"
+}

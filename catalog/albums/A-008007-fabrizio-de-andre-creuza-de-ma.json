@@ -1,0 +1,46 @@
+{
+  "id": "A-008007",
+  "slug": "fabrizio-de-andre-creuza-de-ma",
+  "title": {
+    "orig": "Crêuza de mä",
+    "en": "Crêuza de mä",
+    "zh": "Crêuza de mä"
+  },
+  "artist": {
+    "orig": "Fabrizio De André",
+    "en": "Fabrizio De André",
+    "zh": "法布里奇奥·德安德烈",
+    "mbid": "204db5a8-78f1-4078-801f-ae8f456eeb60"
+  },
+  "year": 1984,
+  "released": "1984",
+  "region": "IT",
+  "lang": "lij",
+  "genres": [
+    "singer-songwriter",
+    "folk",
+    "world"
+  ],
+  "style": {
+    "en": "Mediterranean folk",
+    "zh": "地中海民谣"
+  },
+  "label": "Ricordi",
+  "tracks": 7,
+  "length": "33:37",
+  "mbid": "115205fa-3ad9-3097-9252-bf41447089f8",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/115205fa-3ad9-3097-9252-bf41447089f8",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Cr%C3%AAuza_de_m%C3%A4",
+    "wikipedia_zh": null
+  },
+  "start_with": "Crêuza de mä",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "De André wrote this album with Mauro Pagani entirely in Genoese, the dialect of his home port. Pagani brought in instruments from around the Mediterranean, such as bouzouki and oud, so the songs about sailors, fishermen and harbours carry the instruments of the sea routes they describe. An Italian songwriter choosing a regional language and non-Italian sounds was unusual, and the record is widely ranked among the best Italian albums.",
+    "zh": "德安德烈和毛罗·帕加尼合写了这张专辑，全部用热那亚方言唱，那是他家乡港口的话。帕加尼带来布祖基琴、乌德琴等地中海各地的乐器，让这些关于水手、渔民和港口的歌，用上了它们写到的那些航路上的乐器。一位意大利唱作人选择方言和非意大利的声音，在当时很少见；它常被列为最好的意大利专辑之一。"
+  },
+  "checked": "2026-12-11"
+}

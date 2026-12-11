@@ -1,0 +1,46 @@
+{
+  "id": "A-007003",
+  "slug": "various-artists-tropicalia-ou-panis-et-circencis",
+  "title": {
+    "orig": "Tropicália ou Panis et Circencis",
+    "en": "Tropicália ou Panis et Circencis",
+    "zh": "热带主义：或面包与马戏"
+  },
+  "artist": {
+    "orig": "Various Artists",
+    "en": "Various Artists",
+    "zh": "群星",
+    "mbid": "89ad4ac3-39f7-470e-963a-56509c546377"
+  },
+  "year": 1968,
+  "released": "1968-07",
+  "region": "BR",
+  "lang": "pt",
+  "genres": [
+    "latin",
+    "rock",
+    "experimental"
+  ],
+  "style": {
+    "en": "Tropicália",
+    "zh": "热带主义"
+  },
+  "label": "Philips",
+  "tracks": 12,
+  "length": "38:42",
+  "mbid": "f8630f31-cff7-3a7d-a67a-053bf5b869dd",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f8630f31-cff7-3a7d-a67a-053bf5b869dd",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Tropic%C3%A1lia_ou_Panis_et_Circencis",
+    "wikipedia_zh": null
+  },
+  "start_with": "Panis et circenses",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Issued in 1968 as a collective statement, this album gathers Caetano Veloso, Gilberto Gil, Gal Costa, Os Mutantes, Tom Zé and Nara Leão, with lyrics by the poets Torquato Neto and Capinan. Rogério Duprat's orchestrations collide with electric guitars, bolero, baião and found sound, a deliberate mixing of high and low drawn from Oswald de Andrade's idea of cultural cannibalism. Months later the military government tightened its rule and Veloso and Gil were arrested, leaving the record as the movement's manifesto.",
+    "zh": "1968 年作为一份集体声明推出，费洛佐、吉尔、加尔·科斯塔、Os Mutantes 等人都在其中，诗人托尔夸托·内托和卡皮南写词。罗热里奥·杜普拉的管弦编曲，和电吉他、波莱罗、巴依昂、现成音响撞在一处，雅俗混搭是有意为之，思路来自奥斯瓦尔德·德·安德拉德的「文化食人」。几个月后军政府收紧统治，费洛佐和吉尔被捕，这张唱片就留下来成了运动的宣言。"
+  },
+  "checked": "2026-12-11"
+}

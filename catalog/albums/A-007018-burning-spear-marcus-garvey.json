@@ -1,0 +1,43 @@
+{
+  "id": "A-007018",
+  "slug": "burning-spear-marcus-garvey",
+  "title": {
+    "orig": "Marcus Garvey",
+    "en": "Marcus Garvey",
+    "zh": "马库斯·加维"
+  },
+  "artist": {
+    "orig": "Burning Spear",
+    "en": "Burning Spear",
+    "zh": "Burning Spear",
+    "mbid": "16dad944-c492-43dd-88ed-e0b7ac520c40"
+  },
+  "year": 1975,
+  "released": "1975",
+  "region": "JM",
+  "lang": "en",
+  "genres": [
+    "reggae"
+  ],
+  "style": {
+    "en": "roots reggae",
+    "zh": "根源雷鬼"
+  },
+  "tracks": 9,
+  "length": "30:23",
+  "mbid": "2b649670-7d2d-3287-9b40-5b88fb4e1f35",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/2b649670-7d2d-3287-9b40-5b88fb4e1f35",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Marcus_Garvey_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Marcus Garvey",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Named after the Jamaican-born pan-Africanist leader, Marcus Garvey is Burning Spear's breakthrough: Winston Rodney's chanted, incantatory vocals over slow, heavy rhythms played by the Black Disciples band, produced by Jack Ruby. Its songs of slavery, memory and repatriation made it a model of Rastafarian roots reggae. Island issued it abroad with the tapes altered and sped up, which Rodney disliked, and a dub companion, Garvey's Ghost, followed.",
+    "zh": "专辑以牙买加出生的泛非主义领袖命名，是 Burning Spear 的成名作：温斯顿·罗德尼念咒似的唱腔，压在 Black Disciples 乐队缓慢沉重的节奏上，制作人是杰克·鲁比。唱的是奴隶制、记忆和回归非洲，成了拉斯塔法里根源雷鬼的范本。Island 在海外发行时改动了录音、还加快了速度，罗德尼并不满意；之后又出了一张配套的回响版《Garvey's Ghost》。"
+  },
+  "checked": "2026-12-11"
+}

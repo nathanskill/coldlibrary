@@ -1,0 +1,43 @@
+{
+  "id": "A-007020",
+  "slug": "bob-marley-and-the-wailers-exodus",
+  "title": {
+    "orig": "Exodus",
+    "en": "Exodus",
+    "zh": "出埃及记"
+  },
+  "artist": {
+    "orig": "Bob Marley & The Wailers",
+    "en": "Bob Marley & The Wailers",
+    "zh": "鲍勃·马利与哭泣者乐队",
+    "mbid": "c296e10c-110a-4103-9e77-47bfebb7fb2e"
+  },
+  "year": 1977,
+  "released": "1977-06-03",
+  "region": "JM",
+  "lang": "en",
+  "genres": [
+    "reggae"
+  ],
+  "style": {
+    "en": "roots reggae",
+    "zh": "根源雷鬼"
+  },
+  "label": "Island",
+  "tracks": 10,
+  "mbid": "c5650313-60f3-34d3-92e4-300545133792",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/c5650313-60f3-34d3-92e4-300545133792",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Exodus_(Bob_Marley_and_the_Wailers_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Natural Mystic",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Exodus was made in London after Marley left Jamaica following the December 1976 attempt on his life. The first side is spiritual and political, building to the long title track; the second turns to love songs and celebration, with Jamming, Waiting in Vain, Three Little Birds and One Love/People Get Ready. That balance of militancy and warmth made it his most widely heard studio album, and Time magazine named it the album of the twentieth century.",
+    "zh": "1976 年 12 月遇刺之后，马利离开牙买加，《出埃及记》就在伦敦录成。A 面讲信仰和政治，一路推到篇幅很长的同名曲；B 面转向情歌和欢聚，《Jamming》《Waiting in Vain》《Three Little Birds》《One Love/People Get Ready》都在这一面。激进与温暖的这种平衡，让它成为他传播最广的录音室专辑，《时代》杂志也把它选为二十世纪最佳专辑。"
+  },
+  "checked": "2026-12-11"
+}

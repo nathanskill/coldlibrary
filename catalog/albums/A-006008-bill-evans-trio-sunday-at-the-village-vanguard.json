@@ -1,0 +1,44 @@
+{
+  "id": "A-006008",
+  "slug": "bill-evans-trio-sunday-at-the-village-vanguard",
+  "title": {
+    "orig": "Sunday at the Village Vanguard",
+    "en": "Sunday at the Village Vanguard",
+    "zh": "Sunday at the Village Vanguard"
+  },
+  "artist": {
+    "orig": "Bill Evans Trio",
+    "en": "Bill Evans Trio",
+    "zh": "比尔·艾文斯三重奏",
+    "mbid": "d0630a08-3b40-4cb4-9f48-7d525262c1f6"
+  },
+  "year": 1961,
+  "released": "1961",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "piano trio",
+    "zh": "钢琴三重奏"
+  },
+  "label": "Riverside",
+  "tracks": 6,
+  "length": "42:48",
+  "mbid": "79a8fca9-2678-3c9c-a18f-b6f715d2375d",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/79a8fca9-2678-3c9c-a18f-b6f715d2375d",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Sunday_at_the_Village_Vanguard",
+    "wikipedia_zh": null
+  },
+  "start_with": "Gloria's Step",
+  "score": {
+    "value": 9.2
+  },
+  "review": {
+    "en": "Taken from the trio's sets at the Village Vanguard on 25 June 1961, the album was built around bassist Scott LaFaro, who died in a car crash eleven days later, and it opens and closes with his compositions Gloria's Step and Jade Visions. Evans, LaFaro and Paul Motian treat the trio as a conversation among equals rather than piano with accompaniment. That model has shaped piano trios ever since.",
+    "zh": "这些录音来自1961年6月25日三重奏在先锋村俱乐部的几场演出。贝斯手斯科特·拉法罗十一天后死于车祸，专辑因此以他为中心编排，开头的《Gloria's Step》和结尾的《Jade Visions》都是他写的。艾文斯、拉法罗和保罗·莫蒂安把三重奏当成平等的对话，而不是钢琴加伴奏，此后的钢琴三重奏大多沿着这条路走。"
+  },
+  "checked": "2026-12-11"
+}

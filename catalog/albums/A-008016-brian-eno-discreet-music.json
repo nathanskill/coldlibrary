@@ -1,0 +1,45 @@
+{
+  "id": "A-008016",
+  "slug": "brian-eno-discreet-music",
+  "title": {
+    "orig": "Discreet Music",
+    "en": "Discreet Music",
+    "zh": "Discreet Music"
+  },
+  "artist": {
+    "orig": "Brian Eno",
+    "en": "Brian Eno",
+    "zh": "布莱恩·伊诺",
+    "mbid": "ff95eb47-41c4-4f7f-a104-cdc30f02e872"
+  },
+  "year": 1975,
+  "released": "1975-11",
+  "region": "GB",
+  "lang": "zxx",
+  "genres": [
+    "ambient",
+    "experimental"
+  ],
+  "style": {
+    "en": "generative tape music",
+    "zh": "生成式磁带音乐"
+  },
+  "label": "Obscure",
+  "tracks": 4,
+  "length": "54:08",
+  "mbid": "8aa4a5d9-808e-3aa9-9088-890efa7214b4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8aa4a5d9-808e-3aa9-9088-890efa7214b4",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Discreet_Music",
+    "wikipedia_zh": null
+  },
+  "start_with": "Discreet Music",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "The half-hour title piece was produced by a system rather than played: two short synthesizer phrases fed through a pair of tape recorders that delayed and repeated them, with Eno adjusting only the tone. His sleeve notes explain the setup and the idea of music that can sit at the edge of attention. Side two has the Cockpit Ensemble, conducted by Gavin Bryars, slowly taking apart Pachelbel's Canon.",
+    "zh": "半小时的同名曲不是弹出来的，而是一个系统生成的：两段很短的合成器乐句送进两台磁带机，延迟、反复，伊诺只调音色。封套文字讲了这套装置，也讲了一种可以待在注意力边缘的音乐。第二面是加文·布赖尔斯指挥的科克皮特乐团，把帕赫贝尔的《卡农》一点点拆开。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "A-006001",
+  "slug": "john-coltrane-a-love-supreme",
+  "title": {
+    "orig": "A Love Supreme",
+    "en": "A Love Supreme",
+    "zh": "A Love Supreme"
+  },
+  "artist": {
+    "orig": "John Coltrane",
+    "en": "John Coltrane",
+    "zh": "约翰·柯川",
+    "mbid": "b625448e-bf4a-41c3-a421-72ad46cdb831"
+  },
+  "year": 1965,
+  "released": "1965-01",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "spiritual jazz suite",
+    "zh": "灵性爵士组曲"
+  },
+  "label": "Impulse!",
+  "mbid": "77cf47ba-58cd-3f3d-a5f9-79bf89860421",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/77cf47ba-58cd-3f3d-a5f9-79bf89860421",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/A_Love_Supreme",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/A_Love_Supreme"
+  },
+  "start_with": "A Love Supreme, Part 1: Acknowledgement",
+  "score": {
+    "value": 9.5
+  },
+  "review": {
+    "en": "Recorded in one December 1964 session with McCoy Tyner, Jimmy Garrison and Elvin Jones, the album is a four-part suite Coltrane framed as an offering of thanks, with a devotional poem printed in the sleeve. In the closing part his saxophone follows the syllables of that poem without words. It became his best-known record and a reference point for spiritual jazz, studied as both a religious statement and a feat of quartet interplay.",
+    "zh": "1964年12月，柯川与麦考伊·泰纳、吉米·加里森、埃尔文·琼斯在一次录音里完成了这部四段组曲，他把它当作一份感恩的献礼，并在唱片内页印了一首祷诗。最后一段里，萨克斯管按那首诗的音节逐字吹出。它是柯川流传最广的作品，后来的灵性爵士几乎都要回到这里，既当作信仰的表白，也当作四重奏默契的范本来研究。"
+  },
+  "checked": "2026-12-11"
+}

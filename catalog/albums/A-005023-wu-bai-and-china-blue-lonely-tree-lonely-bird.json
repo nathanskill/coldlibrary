@@ -1,0 +1,45 @@
+{
+  "id": "A-005023",
+  "slug": "wu-bai-and-china-blue-lonely-tree-lonely-bird",
+  "title": {
+    "orig": "樹枝孤鳥",
+    "en": "Lonely Tree, Lonely Bird",
+    "zh": "树枝孤鸟"
+  },
+  "artist": {
+    "orig": "伍佰 & China Blue",
+    "en": "Wu Bai & China Blue",
+    "zh": "伍佰 & China Blue",
+    "mbid": "1f240905-1a42-4150-8c81-141eb198885d"
+  },
+  "year": 1998,
+  "released": "1998-01-12",
+  "region": "TW",
+  "lang": "nan",
+  "genres": [
+    "rock",
+    "electronic"
+  ],
+  "style": {
+    "en": "Taiwanese-language rock",
+    "zh": "台语摇滚"
+  },
+  "label": "魔岩唱片",
+  "tracks": 12,
+  "length": "53:53",
+  "mbid": "c92b6146-4d83-354a-8eda-61f92b9e9335",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/c92b6146-4d83-354a-8eda-61f92b9e9335",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Lonely_Tree,_Lonely_Bird",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E6%A8%B9%E6%9E%9D%E5%AD%A4%E9%B3%A5"
+  },
+  "start_with": "樹枝孤鳥",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Wu Bai, best known for hard-touring bar-band rock, made this all-Taiwanese-language album with China Blue and added programmed beats, samples and electronic textures to the guitars. The songs carry the melodic feel of old Hokkien popular song into a modern, gritty setting. It is often named as one of the most important Taiwanese-language rock records of the 1990s.",
+    "zh": "以巡演和酒吧摇滚闻名的伍佰，和 China Blue 做了这张全台语专辑，在吉他之外加进了编程节拍、采样和电子质感。歌里保留着老台语流行歌的旋律味道，却放进了更现代、更粗粝的声音里。它常被列为九十年代最重要的台语摇滚唱片之一。"
+  },
+  "checked": "2026-12-11"
+}

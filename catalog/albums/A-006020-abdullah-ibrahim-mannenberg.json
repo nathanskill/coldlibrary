@@ -1,0 +1,44 @@
+{
+  "id": "A-006020",
+  "slug": "abdullah-ibrahim-mannenberg",
+  "title": {
+    "orig": "Mannenberg ‘Is Where It’s Happening’",
+    "en": "Mannenberg 'Is Where It's Happening'",
+    "zh": "Mannenberg 'Is Where It's Happening'"
+  },
+  "artist": {
+    "orig": "Dollar Brand",
+    "en": "Abdullah Ibrahim (Dollar Brand)",
+    "zh": "阿卜杜拉·易卜拉欣",
+    "mbid": "fd64e185-9973-44d5-ad09-5d5562804292"
+  },
+  "year": 1974,
+  "released": "1974",
+  "region": "ZA",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "Cape jazz",
+    "zh": "开普爵士"
+  },
+  "label": "The Sun",
+  "tracks": 2,
+  "length": "26:36",
+  "mbid": "00d1efb0-9349-472e-b210-26854b3d0bbe",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/00d1efb0-9349-472e-b210-26854b3d0bbe",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Mannenberg",
+    "wikipedia_zh": null
+  },
+  "start_with": "Mannenberg",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Recorded in Cape Town in 1974 with producer Rashid Vally, the title piece grew from a studio improvisation, with Basil Coetzee's tenor solo at its centre. It is named for a Cape Flats township where families were sent under apartheid removals, and its marabi-rooted melody spread into an anthem of the resistance. The record made Cape jazz known well beyond South Africa.",
+    "zh": "1974年在开普敦与制作人拉希德·瓦利合作录下，同名曲是从录音室里的一段即兴长出来的，核心是巴兹尔·库切的次中音萨克斯独奏。曲名取自开普平原上的一个镇区，种族隔离时期的强制迁居把许多家庭送到了那里。这段扎根于马拉比的旋律后来成了反隔离运动的颂歌，也让开普爵士走出了南非。"
+  },
+  "checked": "2026-12-11"
+}

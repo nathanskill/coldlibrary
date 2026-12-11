@@ -1,0 +1,44 @@
+{
+  "id": "A-006015",
+  "slug": "pharoah-sanders-karma",
+  "title": {
+    "orig": "Karma",
+    "en": "Karma",
+    "zh": "Karma"
+  },
+  "artist": {
+    "orig": "Pharoah Sanders",
+    "en": "Pharoah Sanders",
+    "zh": "法老王·桑德斯",
+    "mbid": "b3a0912a-a62a-4388-9368-7cb21ed5caf9"
+  },
+  "year": 1969,
+  "released": "1969",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "spiritual jazz",
+    "zh": "灵性爵士"
+  },
+  "label": "Impulse!",
+  "tracks": 3,
+  "length": "38:47",
+  "mbid": "22f978cb-26e6-3757-a13a-347970574eec",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/22f978cb-26e6-3757-a13a-347970574eec",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Karma_(Pharoah_Sanders_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "The Creator Has a Master Plan, Part I",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Almost the whole album is The Creator Has a Master Plan, a piece of more than half an hour that moves from a calm two-chord vamp into overblown tenor storms and back. Leon Thomas sings and yodels, and Lonnie Liston Smith plays piano. Released in 1969, two years after John Coltrane's death, it became Sanders's best-known work and a template for spiritual jazz.",
+    "zh": "整张唱片几乎都是《The Creator Has a Master Plan》，一首半小时以上的长曲，从平静的两和弦循环走进次中音萨克斯的狂风暴雨，再回到原处。莱昂·托马斯演唱，兼用约德尔唱法，钢琴是朗尼·利斯顿·史密斯。它在1969年发行，距约翰·柯川去世两年，成了桑德斯最有名的作品，也是灵性爵士的样板。"
+  },
+  "checked": "2026-12-11"
+}

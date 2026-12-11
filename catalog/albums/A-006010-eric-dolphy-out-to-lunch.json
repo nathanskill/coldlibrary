@@ -1,0 +1,45 @@
+{
+  "id": "A-006010",
+  "slug": "eric-dolphy-out-to-lunch",
+  "title": {
+    "orig": "Out to Lunch!",
+    "en": "Out to Lunch!",
+    "zh": "Out to Lunch!"
+  },
+  "artist": {
+    "orig": "Eric Dolphy",
+    "en": "Eric Dolphy",
+    "zh": "埃里克·多尔菲",
+    "mbid": "badda5cf-f2c5-4dc2-b3d3-07467bdf0f71"
+  },
+  "year": 1964,
+  "released": "1964-08",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz",
+    "experimental"
+  ],
+  "style": {
+    "en": "avant-garde jazz",
+    "zh": "先锋爵士"
+  },
+  "label": "Blue Note",
+  "tracks": 5,
+  "length": "42:13",
+  "mbid": "bc6c2573-bc7d-346a-8880-0e34b8fb7e50",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/bc6c2573-bc7d-346a-8880-0e34b8fb7e50",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Out_to_Lunch!",
+    "wikipedia_zh": null
+  },
+  "start_with": "Hat and Beard",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Dolphy recorded this in February 1964 with Freddie Hubbard, Bobby Hutcherson, Richard Davis and the eighteen-year-old Tony Williams, and died in Berlin that June, before it came out. Vibraphone in place of piano leaves the harmony open, and the rhythm section shifts time freely beneath his bass clarinet, flute and alto. It sits between hard bop and the free playing that followed, and belongs fully to neither.",
+    "zh": "1964年2月，多尔菲与弗雷迪·哈伯德、博比·哈切森、理查德·戴维斯和十八岁的托尼·威廉斯录下这张唱片，6月他在柏林去世，没等到它发行。用颤音琴代替钢琴，和声更加敞开，节奏组在他的低音单簧管、长笛和中音萨克斯下面自由变换。它站在硬波普和后来的自由演奏之间，又不完全属于哪一边。"
+  },
+  "checked": "2026-12-11"
+}

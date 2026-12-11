@@ -1,0 +1,45 @@
+{
+  "id": "A-008002",
+  "slug": "can-tago-mago",
+  "title": {
+    "orig": "Tago Mago",
+    "en": "Tago Mago",
+    "zh": "Tago Mago"
+  },
+  "artist": {
+    "orig": "Can",
+    "en": "Can",
+    "zh": "Can",
+    "mbid": "13501c7d-d181-45ba-af52-5f101d8516a0"
+  },
+  "year": 1971,
+  "released": "1971",
+  "region": "DE",
+  "lang": "en",
+  "genres": [
+    "rock",
+    "experimental"
+  ],
+  "style": {
+    "en": "krautrock",
+    "zh": "德国泡菜摇滚"
+  },
+  "label": "United Artists",
+  "tracks": 7,
+  "length": "73:14",
+  "mbid": "13d08c0e-14e2-30b2-9ad7-5f501761a8ea",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/13d08c0e-14e2-30b2-9ad7-5f501761a8ea",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Tago_Mago",
+    "wikipedia_zh": null
+  },
+  "start_with": "Halleluwah",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Can's first full album with Damo Suzuki was a double LP cut from long improvisations taped in a castle near Cologne. Holger Czukay edited the sessions into finished pieces, and Jaki Liebezeit's tight, repeating drumming holds even the eighteen-minute Halleluwah together. The second disc turns to tape collage and noise. Post-punk and later electronic musicians have treated it as a source book.",
+    "zh": "这是 Can 和达莫·铃木合作的第一张完整专辑，双张唱片，素材来自乐队在科隆附近一座城堡里录下的长段即兴。霍尔格·丘凯把录音剪成完整的作品，亚基·利贝蔡特紧凑反复的鼓点撑住了十八分钟的《Halleluwah》。第二张转向磁带拼贴和噪音。后朋克和后来的电子音乐人一直拿它当参考书。"
+  },
+  "checked": "2026-12-11"
+}

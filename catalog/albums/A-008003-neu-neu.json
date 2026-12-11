@@ -1,0 +1,46 @@
+{
+  "id": "A-008003",
+  "slug": "neu-neu",
+  "title": {
+    "orig": "Neu!",
+    "en": "Neu!",
+    "zh": "Neu!"
+  },
+  "artist": {
+    "orig": "Neu!",
+    "en": "Neu!",
+    "zh": "Neu!",
+    "mbid": "adec1fc3-83c1-48f7-9e49-8347ac6d40b0"
+  },
+  "year": 1972,
+  "released": "1972",
+  "region": "DE",
+  "lang": "zxx",
+  "genres": [
+    "rock",
+    "experimental",
+    "electronic"
+  ],
+  "style": {
+    "en": "krautrock, motorik",
+    "zh": "德国泡菜摇滚，马达节拍"
+  },
+  "label": "Brain",
+  "tracks": 6,
+  "length": "45:45",
+  "mbid": "00b3e683-47fa-3302-add0-4c0cecc5224e",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/00b3e683-47fa-3302-add0-4c0cecc5224e",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Neu!_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Hallogallo",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Klaus Dinger and Michael Rother had both passed through an early Kraftwerk line-up before making this debut with producer Conny Plank. Hallogallo sets out the steady four-beat drive later called motorik, with guitar layered over it for ten minutes. The rest of the record runs from ambient sketches to treated noise. Its pulse turns up in Bowie's Berlin records, Stereolab and much indie rock since.",
+    "zh": "克劳斯·丁格和米夏埃尔·罗特都在早期发电站待过，之后和制作人康尼·普朗克一起录了这张首作。《Hallogallo》立下了后来被叫作“马达节拍”的匀速四拍推进，吉他在上面一层层铺了十分钟。其余几首从氛围小品到处理过的噪音都有。这种律动后来出现在鲍伊的柏林时期、Stereolab 和许多独立摇滚里。"
+  },
+  "checked": "2026-12-11"
+}

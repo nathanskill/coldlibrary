@@ -691,6 +691,16 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "asciimoo/nogon",
+      "reason": "个人搜索引擎，「history」指浏览记录，与历史无关。",
+      "on": "2026-12-11"
+    },
+    {
+      "repo": "asigalov61/galaxymidi",
+      "reason": "数据集尚未发布，近两千万个 MIDI 来源和版权不明。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "asigalov61/tegridy-tools",
       "reason": "AI song generator / music generation",
       "on": "2026-11-01"
@@ -851,9 +861,19 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "basketikun/chatgpt2api",
+      "reason": "ChatGPT 接口逆向与号池代理，被关键词「文言文」误抓，与本馆无关。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "baxtree/subaligner",
       "reason": "speech recognition / transcription / meeting tool, generic AI",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "bayshier/voicestudio-zh",
+      "reason": "AI 语音克隆软件的中文翻译版，属 AI 工具且是转译仓库。",
+      "on": "2026-12-11"
     },
     {
       "repo": "Beblia/Holy-Bible-XML-Format",
@@ -891,9 +911,19 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "benzipperer/historicalminwage",
+      "reason": "Economic statistics outside the library's history scope.",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "bernsteining/scoryst",
       "reason": "niche or overlapping notation helper (main notation tools kept)",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "BI1BIF/IC-705-Firmware",
+      "reason": "业余电台非官方固件，与本馆无关。",
+      "on": "2026-12-11"
     },
     {
       "repo": "BibleAquifer/BDBAramaicLexicon",
@@ -1071,6 +1101,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "br-g/openf1",
+      "reason": "F1 赛车数据接口，与本馆六类无关。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "bramstein/fontfaceobserver",
       "reason": "CSS or font-loading/packaging wrapper rather than a typeface",
       "on": "2026-11-01"
@@ -1104,6 +1139,11 @@
       "repo": "brettbuddin/musictheory",
       "reason": "small or duplicate music-theory library (tonal, music21 kept)",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "Brhiza/mingyu",
+      "reason": "术数排盘与 AI 提示词工作台，以算命和 AI 套用为主。",
+      "on": "2026-12-11"
     },
     {
       "repo": "brianspiering/awesome-dl4nlp",
@@ -1331,9 +1371,19 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "ChatCut-Inc/agent-plugin",
+      "reason": "AI 视频剪辑插件，与本馆六类无关。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "cheap-glitch/fretboarder",
       "reason": "practice or toy app, low reference value",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "ChefZihengChen/text-to-collage",
+      "reason": "AI 代理技能，用馆藏图拼封面，属 AI 套用。",
+      "on": "2026-12-11"
     },
     {
       "repo": "chengda/popular-fonts",
@@ -1376,6 +1426,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "Chlumsky/artery-font-format",
+      "reason": "图形渲染用的字体图集格式库，不是字体。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "Chlumsky/msdfgen",
       "reason": "general programming or web-development software, not on subject",
       "on": "2026-11-01"
@@ -1396,6 +1451,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "chrissotraidis/dighouse",
+      "reason": "调用 AI 代理搜激光雷达的工作流，仓库本身不带考古数据。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "ChristosChristofidis/awesome-deep-learning",
       "reason": "generic awesome list",
       "on": "2026-11-01"
@@ -1414,6 +1474,11 @@
       "repo": "ChurchTao/Daoyou",
       "reason": "unrelated software matched only by a keyword (spam or off-topic)",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "chuxuan861119/zhichan-xiaozhan-work",
+      "reason": "专利撰写编辑器，与本馆六类无关。",
+      "on": "2026-12-11"
     },
     {
       "repo": "CikeSeven/jotsy",
@@ -1446,6 +1511,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "clipy-recorder/clipy",
+      "reason": "AI 录屏工具，与本馆六类无关。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "cloudberry-contrib/cbcopy",
       "reason": "off subject (general software, game, AI or business tool)",
       "on": "2026-11-01"
@@ -1459,6 +1529,11 @@
       "repo": "CLUEbenchmark/CLUE",
       "reason": "generic NLP benchmark",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "cnr-isti-vclab/meshlab2",
+      "reason": "通用三维网格处理软件的重写版，尚在开发，不专为文化遗产。",
+      "on": "2026-12-11"
     },
     {
       "repo": "codeforkjeff/conciliator",
@@ -1551,6 +1626,16 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "Cosmic-Chatter/Exhibitera",
+      "reason": "展馆设备控制软件，与馆藏资料本身无关。",
+      "on": "2026-12-11"
+    },
+    {
+      "repo": "coxine/njuse-gitbook",
+      "reason": "软件工程专业学习笔记，属个人作业。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "CPHDH/Curatescape",
       "reason": "plugin for a single CMS",
       "on": "2026-11-01"
@@ -1629,6 +1714,11 @@
       "repo": "CtxPilot/Late-Eastern-Han-Dynasty",
       "reason": "strategy game",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "cullenwebber/wprs",
+      "reason": "Rust 写的 CMS，与本馆六类无关。",
+      "on": "2026-12-11"
     },
     {
       "repo": "Curated-Awesome-Lists/awesome-ai-music-generation",
@@ -1716,6 +1806,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "danielbugl/redux-undo",
+      "reason": "Redux 撤销重做库，「history」指状态历史。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "DanielGibson/Snippets",
       "reason": "public-domain software or data, off subject",
       "on": "2026-11-01"
@@ -1729,6 +1824,11 @@
       "repo": "danyalimran93/Music-Emotion-Recognition",
       "reason": "research code for a single paper / ML model",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "daodaolee/china-color",
+      "reason": "照搬有版权的《中国传统色：故宫里的色彩美学》一书内容。",
+      "on": "2026-12-11"
     },
     {
       "repo": "Darlingfxx02/no-tipe-releases",
@@ -1769,6 +1869,21 @@
       "repo": "davanstrien/flyswot",
       "reason": "generic AI/NLP, machine-learning research code or AI app",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "davelab6/fontdiff",
+      "reason": "2019 年后未维护的字体比对工具。",
+      "on": "2026-12-11"
+    },
+    {
+      "repo": "davelab6/fontview",
+      "reason": "2019 年后未维护的字体渲染演示程序。",
+      "on": "2026-12-11"
+    },
+    {
+      "repo": "davelab6/pyfontaine",
+      "reason": "2022 年后未维护，功能已由 Hyperglot 覆盖。",
+      "on": "2026-12-11"
     },
     {
       "repo": "davidichalfyorov-wq/openxiv",
@@ -1976,6 +2091,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "dhjz/zitie",
+      "reason": "儿童字帖和口算练习纸生成器，属教辅。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "dhlab-epfl/dhSegment",
       "reason": "unmaintained since 2020",
       "on": "2026-11-01"
@@ -2031,6 +2151,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "dlepaux/realtime-bpm-analyzer",
+      "reason": "浏览器测速（BPM）开发库，通用音频分析，与乐谱乐理资料关系弱。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "dlp3d-ai/audio2face",
       "reason": "AI animation service",
       "on": "2026-11-01"
@@ -2039,6 +2164,11 @@
       "repo": "dmotz/emdash",
       "reason": "AI note-taking tool",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "DMS-Menula/WebMuseum",
+      "reason": "互联网历史展示网页，内容单薄，近似个人练习。",
+      "on": "2026-12-11"
     },
     {
       "repo": "dodiku/AudioOwl",
@@ -2191,6 +2321,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "dylfrancis/aurral-pocket",
+      "reason": "Lidarr 类音乐下载管理的手机客户端，属下载器周边。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "eastmountyxz/Sui-AIResearch",
       "reason": "AI research project, not a usable resource",
       "on": "2026-11-01"
@@ -2254,6 +2389,11 @@
       "repo": "elaforge/karya",
       "reason": "music programming / live-coding language, not reference",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "elm/browser",
+      "reason": "Elm 前端库，「history」指浏览器历史接口。",
+      "on": "2026-12-11"
     },
     {
       "repo": "ElmarJ/waterlooplein-timemachine",
@@ -2341,6 +2481,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "ericbrasiln/pyHDB",
+      "reason": "用 Selenium 抓取巴西国家图书馆报刊库的爬虫。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "EricLengyel/Slug",
       "reason": "general programming or web-development software, not on subject",
       "on": "2026-11-01"
@@ -2359,6 +2504,11 @@
       "repo": "esbudylin/modest",
       "reason": "small or duplicate music-theory library (tonal, music21 kept)",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "esyion/china-color-palette",
+      "reason": "AI 配色技能提示词，不是传统色数据本身。",
+      "on": "2026-12-11"
     },
     {
       "repo": "EthicalML/awesome-production-machine-learning",
@@ -2384,6 +2534,11 @@
       "repo": "Evercoder/culori",
       "reason": "generic colour programming library",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "everlosttime/glassdesk-open-source",
+      "reason": "桌面美化软件，与本馆无关。",
+      "on": "2026-12-11"
     },
     {
       "repo": "exPHAT/SwiftWhisper",
@@ -2681,6 +2836,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "FrigadeHQ/yogurt",
+      "reason": "AI 会议记录软件，与本馆六类无关。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "ftCLI/FoundryTools-CLI",
       "reason": "font engineering tool beyond the few kept (fonttools, FontForge, Fontra, AFDKO)",
       "on": "2026-11-01"
@@ -2714,6 +2874,11 @@
       "repo": "fxsjy/jieba",
       "reason": "general Chinese NLP tool or dataset",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "Fyuan0206/Ancient_Books",
+      "reason": "基于 InternLM 微调的古籍问答大模型，属 AI 套壳。",
+      "on": "2026-12-11"
     },
     {
       "repo": "Gaafar/dev-fonts",
@@ -2759,6 +2924,11 @@
       "repo": "garrettj403/SciencePlots",
       "reason": "general programming or web-development software, not on subject",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "gavndev/codetta",
+      "reason": "个人音乐库管理与播放服务器，不是开放音乐数据。",
+      "on": "2026-12-11"
     },
     {
       "repo": "gcerretani/antenati",
@@ -3191,6 +3361,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "GreatXiaoRY/LearnFromHistory-skill",
+      "reason": "以史为鉴的 AI 决策技能，不带史料。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "Green-Wood/BTTR",
       "reason": "generic or research-paper HTR/OCR model code, not a maintained tool for historical documents",
       "on": "2026-11-01"
@@ -3209,6 +3384,16 @@
       "repo": "greywolf1499/opds_plus.koplugin",
       "reason": "e-reader plugin",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "grimmerk/memsaga",
+      "reason": "AI 编程代理文件同步工具，与本馆无关。",
+      "on": "2026-12-11"
+    },
+    {
+      "repo": "grimoire-notes/grimoire-scribe",
+      "reason": "越狱 Kindle 手写笔记软件，与本馆六类无关。",
+      "on": "2026-12-11"
     },
     {
       "repo": "GsLogiMaker/my-bible-obsidian-plugin",
@@ -3249,6 +3434,11 @@
       "repo": "gwsice/buddhism",
       "reason": "personal compilation overlapping CBETA, mixed sources",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "HackerChi-Hub/hyphenbox-release",
+      "reason": "AI 接口路由客户端，属接口代理。",
+      "on": "2026-12-11"
     },
     {
       "repo": "hadro/directory-pipeline",
@@ -3366,6 +3556,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "hijoebon/excalidraw-cn",
+      "reason": "白板绘图工具，且两年多未更新。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "him4318/Transformer-ocr",
       "reason": "generic or research-paper HTR/OCR model code, not a maintained tool for historical documents",
       "on": "2026-11-01"
@@ -3461,6 +3656,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "hughjonesd/rcheology",
+      "reason": "R 语言函数版本史数据，属软件史，与本馆历史类无关。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "Hugo-Dz/on-device-transcription",
       "reason": "speech recognition / transcription / meeting tool, generic AI",
       "on": "2026-11-01"
@@ -3521,6 +3721,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "hyscaler/HyScribe",
+      "reason": "WordPress 替代 CMS，与本馆六类无关。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "i-dot-ai/lex",
       "reason": "legal AI API, off subject",
       "on": "2026-11-01"
@@ -3529,6 +3734,11 @@
       "repo": "i-tu/Hasklig",
       "reason": "Latin/programming typeface beyond the cap of about 25; kept better-known families",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "ibrahimrifats/learn-quran-with-ai",
+      "reason": "AI 古兰经学习平台，属 AI 套用。",
+      "on": "2026-12-11"
     },
     {
       "repo": "icerain-cmd/humanities-superpowers",
@@ -3661,6 +3871,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "InertExpert2911/Mutual-Fund-Data",
+      "reason": "印度基金净值金融数据，与本馆无关。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "infinet/lunar-calendar",
       "reason": "calendar subscription feed, general use",
       "on": "2026-11-01"
@@ -3744,6 +3959,11 @@
       "repo": "inventaire/inventaire",
       "reason": "book-sharing service app",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "invinciblemight-li/ai-music-composer",
+      "reason": "AI 作曲技能，属 AI 套用。",
+      "on": "2026-12-11"
     },
     {
       "repo": "INWLY/LWTformer",
@@ -4021,6 +4241,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "jmrplens/libgen-mcp",
+      "reason": "Library Genesis 下载接口，属盗版搬运。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "jocelyn-stericker/hacklily",
       "reason": "mirror of a repository hosted elsewhere",
       "on": "2026-11-01"
@@ -4136,6 +4361,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "juliy819/wuwa-gacha-tool",
+      "reason": "游戏抽卡记录工具，与本馆无关。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "junaidbhura/gumponents",
       "reason": "WordPress Gutenberg editor tooling, not Project Gutenberg",
       "on": "2026-11-01"
@@ -4184,6 +4414,21 @@
       "repo": "jxnblk/colorable",
       "reason": "small generic contrast tester, unmaintained",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "jz5/fonts-kurodenwadial",
+      "reason": "Novelty digits-only font; not substantial enough for the library.",
+      "on": "2026-12-11"
+    },
+    {
+      "repo": "jz5/FORM-UDPGothic",
+      "reason": "办公表格用字体变体，与 BIZ UDP 哥特体几乎相同，不算独立字体。",
+      "on": "2026-12-11"
+    },
+    {
+      "repo": "jz5/FORM-UDPMincho",
+      "reason": "办公表格用字体变体，与 BIZ UDP 明朝体几乎相同，不算独立字体。",
+      "on": "2026-12-11"
     },
     {
       "repo": "K-Render/best-chinese-prompt",
@@ -4271,6 +4516,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "kenqia/bilibili-drum-score-to-pdf",
+      "reason": "从 B 站视频抓取他人鼓谱转 PDF，属抓取搬运。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "kentang2017/ichingshifa",
       "reason": "divination engine",
       "on": "2026-11-01"
@@ -4326,6 +4576,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "Kinprove/genealogy-research-recipes",
+      "reason": "家谱研究的 AI 代理技能，不带资料本身。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "kirinonakar/Uviewer",
       "reason": "general file viewer, small",
       "on": "2026-11-01"
@@ -4349,6 +4604,11 @@
       "repo": "KjellKod/g3log",
       "reason": "public-domain software or data, off subject",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "Knuckles92/OpenWhisper",
+      "reason": "听写与会议记录软件，与本馆六类无关。",
+      "on": "2026-12-11"
     },
     {
       "repo": "KnugiHK/WhatsApp-Chat-Exporter",
@@ -4546,6 +4806,16 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "legendtired/cn-bitmap",
+      "reason": "Archive includes samples extracted from commercial typefaces; rights unclear.",
+      "on": "2026-12-11"
+    },
+    {
+      "repo": "leiverkus/research-superpowers",
+      "reason": "Claude Code 研究流程插件，属 AI 套用。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "LeoKvs/chinese-poetry-plus",
       "reason": "derivative of chinese-poetry data, low adoption (duplicate)",
       "on": "2026-11-01"
@@ -4616,6 +4886,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "libraz/bpm-detector",
+      "reason": "通用音频测速和调性检测脚本，与乐谱乐理资料关系弱。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "libvips/libvips",
       "reason": "general programming or web-development software, not on subject",
       "on": "2026-11-01"
@@ -4676,6 +4951,16 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "linyuchao123/digital-human-companion",
+      "reason": "AI 情感陪伴数字人，属 AI 套用。",
+      "on": "2026-12-11"
+    },
+    {
+      "repo": "linyuchao123/jizhongju-web",
+      "reason": "黑客松文旅解谜游戏作品，不是史料。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "liriansu-opus/chinese-calendar",
       "reason": "modern public-holiday lookup",
       "on": "2026-11-01"
@@ -4704,6 +4989,11 @@
       "repo": "liyupi/free-programming-resources",
       "reason": "programming resources list, off subject",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "liyupi/sql-father-frontend-public",
+      "reason": "SQL 模拟数据生成平台前端，与本馆无关。",
+      "on": "2026-12-11"
     },
     {
       "repo": "lizadaly/a-letter-groove",
@@ -4744,6 +5034,11 @@
       "repo": "lmullen/civil-procedure-codes",
       "reason": "analysis code for a single paper",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "lmullen/dh-r",
+      "reason": "作者已停写的未完成教材，CC BY-NC-ND。",
+      "on": "2026-12-11"
     },
     {
       "repo": "localfirstapp/1History",
@@ -4899,6 +5194,11 @@
       "repo": "mackron/vkbind",
       "reason": "public-domain software or data, off subject",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "made-in-common/fontaine",
+      "reason": "网页字体回退的前端性能库，不是字体也不服务美学资料。",
+      "on": "2026-12-11"
     },
     {
       "repo": "madisonrickert/ableton-sheet-music-extension",
@@ -5151,6 +5451,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "Metacreation-Lab/midigpt-REAPER",
+      "reason": "AI 生成 MIDI 的宿主插件，属 AI 生成工具。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "metasequoiaime/chinese-ime-lm",
       "reason": "input-method language model",
       "on": "2026-11-01"
@@ -5194,6 +5499,11 @@
       "repo": "mhumphries2323/Transcription_Pearl",
       "reason": "wrapper around commercial AI APIs",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "MiaoQichuan/new-litigation-visualization",
+      "reason": "法律诉讼可视化 AI 技能，与本馆六类无关。",
+      "on": "2026-12-11"
     },
     {
       "repo": "michaelrsweet/ttf",
@@ -5394,6 +5704,16 @@
       "repo": "mohaneddz/Wardi",
       "reason": "small app",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "Moirania/Anthropic-Serif-CJK-Extension",
+      "reason": "扩展的底本 Anthropic Serif 不是开放授权字体，授权不清。",
+      "on": "2026-12-11"
+    },
+    {
+      "repo": "moka992/zhifou-fortune",
+      "reason": "易经塔罗占卜应用，可接 AI，以占卜为主。",
+      "on": "2026-12-11"
     },
     {
       "repo": "moldach/vapoRwave",
@@ -5631,6 +5951,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "mzafram2001/f1-fantasy",
+      "reason": "F1 梦幻赛车统计，与本馆无关。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "nalgeon/iuliia",
       "reason": "general transliteration utility",
       "on": "2026-11-01"
@@ -5761,6 +6086,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "Nhat-Nguyet/nhatnguyet-lunar-ziwei-bazi-numerology",
+      "reason": "以紫微、八字、数字命理占算为主，历法只是附带。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "NHLOCAL/Shamor-Zachor",
       "reason": "small study-progress tracker",
       "on": "2026-11-01"
@@ -5779,6 +6109,11 @@
       "repo": "niderhoff/nlp-datasets",
       "reason": "generic NLP dataset list",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "NineS11942/ChaosZero-Toolkit",
+      "reason": "游戏辅助启动器，与本馆无关。",
+      "on": "2026-12-11"
     },
     {
       "repo": "NirantK/NLP_Quickbook",
@@ -5801,6 +6136,16 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "niyongsheng/AudioScript",
+      "reason": "实时语音转写翻译软件，与本馆六类无关。",
+      "on": "2026-12-11"
+    },
+    {
+      "repo": "niyongsheng/CopyCraft",
+      "reason": "儿童字帖与练习纸生成站，属教辅。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "nk-crew/ghostkit",
       "reason": "WordPress Gutenberg editor tooling, not Project Gutenberg",
       "on": "2026-11-01"
@@ -5819,6 +6164,11 @@
       "repo": "nk2028/opencc-data",
       "reason": "repackaged OpenCC word lists",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "nkjDSLcvanv/antigravity-codex-theme",
+      "reason": "AI 编辑器主题插件，与本馆无关。",
+      "on": "2026-12-11"
     },
     {
       "repo": "NLPchina/ansj_seg",
@@ -5966,6 +6316,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "Okami111/arr-stack",
+      "reason": "Radarr/Sonarr 影音服务器搭建教程，与盗版下载链路相关。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "olikraus/u8g2",
       "reason": "general programming or web-development software, not on subject",
       "on": "2026-11-01"
@@ -6016,6 +6371,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "onetwothr1/ink-orchid-painting",
+      "reason": "生成水墨兰花配诗的小玩具，没有实质资料。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "only-cliches/Nano-SQL",
       "reason": "database library",
       "on": "2026-11-01"
@@ -6024,6 +6384,11 @@
       "repo": "op7418/guizang-yingzao-skill",
       "reason": "AI agent skill",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "Open-Historia/open-historia",
+      "reason": "历史题材策略游戏，不是史料或研究工具。",
+      "on": "2026-12-11"
     },
     {
       "repo": "opendatakosovo/cyrillic-transliteration",
@@ -6431,6 +6796,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "pluja/anysub",
+      "reason": "通用音视频转字幕工具，与本馆六类无关。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "pluja/whishper",
       "reason": "speech recognition / transcription / meeting tool, generic AI",
       "on": "2026-11-01"
@@ -6519,6 +6889,11 @@
       "repo": "protectwise/troika",
       "reason": "general programming or web-development software, not on subject",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "pudongping/mp-vx-insight",
+      "reason": "公众号文章提取浏览器扩展，属抓取工具。",
+      "on": "2026-12-11"
     },
     {
       "repo": "purarue/browserexport",
@@ -6644,6 +7019,11 @@
       "repo": "r-lyeh/single_file_libs",
       "reason": "general programming library list",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "r-lyeh/stdarc.c",
+      "reason": "通用文件压缩归档库，与本馆六类无关。",
+      "on": "2026-12-11"
     },
     {
       "repo": "r-lyeh/v1",
@@ -7076,6 +7456,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "sAkirawTendo0/ableton-live-tanoron-music-studio",
+      "reason": "冒用 Ableton 名义的垃圾仓库，未声明许可，疑似破解诱饵。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "salu133445/lakh-pianoroll-dataset",
       "reason": "MIDI derived from scraped or YouTube-transcribed performances",
       "on": "2026-11-01"
@@ -7226,6 +7611,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "Seank23/MusicAnalyser",
+      "reason": "通用音高检测播放器，与乐谱乐理资料关系弱。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "SeanLee97/xmnlp",
       "reason": "general Chinese NLP toolkit",
       "on": "2026-11-01"
@@ -7249,6 +7639,11 @@
       "repo": "Sefaria/Sefaria-Mobile",
       "reason": "duplicate of the Sefaria project already accepted",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "sehalhussain/Hadith-Dua-assets",
+      "reason": "从 sunnah.com 抓取后再分发，译文授权不明。",
+      "on": "2026-12-11"
     },
     {
       "repo": "semantalytics/awesome-semantic-web",
@@ -7286,6 +7681,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "SerCeMan/fontogen",
+      "reason": "实验性 AI 生成字体模型，三年未维护。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "SergeyShk/Speech-to-Text-Russian",
       "reason": "speech recognition / transcription / meeting tool, generic AI",
       "on": "2026-11-01"
@@ -7299,6 +7699,11 @@
       "repo": "sergree/matchering",
       "reason": "generic audio editing / ripping / conversion tool",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "sergree/whatbpm",
+      "reason": "Beatport 舞曲速度趋势统计，属商业榜单数据。",
+      "on": "2026-12-11"
     },
     {
       "repo": "serkansulun/midi-emotion",
@@ -7324,6 +7729,11 @@
       "repo": "shabados/presenter",
       "reason": "projection app",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "shadcn-labs/goeist-font",
+      "reason": "Rounded variant of a UI coding font; little relevance to the library's categories.",
+      "on": "2026-12-11"
     },
     {
       "repo": "shanleiguang/vBooks",
@@ -7359,6 +7769,11 @@
       "repo": "shm11C3/HardwareVisualizer",
       "reason": "hardware monitor",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "shmuel310/awesome-bible-ai-dev",
+      "reason": "新建几天的 AI 开发向清单，与已收的 awesome-bible-data 重复。",
+      "on": "2026-12-11"
     },
     {
       "repo": "Shmulik-Kravitz/jewish-zmanim",
@@ -7501,6 +7916,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "skyzhao1223/free-for-creators",
+      "reason": "面向内容创作者的泛用免费素材清单，与本馆类别关系弱。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "small-bears/artifact",
       "reason": "off subject (general software, game, AI or business tool)",
       "on": "2026-11-01"
@@ -7544,6 +7964,11 @@
       "repo": "smoothnlp/SmoothNLP",
       "reason": "general NLP toolkit",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "snapotter-hq/SnapOtter",
+      "reason": "通用文件处理工具箱，与本馆六类无关。",
+      "on": "2026-12-11"
     },
     {
       "repo": "snejus/beetcamp",
@@ -7639,6 +8064,11 @@
       "repo": "SpaceTimee/Fusion-JetBrainsMapleMono",
       "reason": "font patcher or patched variant (nerd-font style), not an original typeface",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "spandan-kumar/PageDrop",
+      "reason": "内置浏览器可从任意网站截取下载电子书，属下载器。",
+      "on": "2026-12-11"
     },
     {
       "repo": "spatie/laravel-notification-log",
@@ -7836,6 +8266,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "submato/ashare-l2",
+      "reason": "A 股行情数据，与本馆无关。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "Sudo-Biao/Chinese-Metaphysics-Platform",
       "reason": "fortune-telling with LLM",
       "on": "2026-11-01"
@@ -7969,6 +8404,11 @@
       "repo": "Tamshen/Freecommercialfont",
       "reason": "duplicate of an accepted list or colour set",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "tanglele110-hash/heritage-blueprint-skill",
+      "reason": "AI 技能提示词，仓库不带古建资料本身。",
+      "on": "2026-12-11"
     },
     {
       "repo": "tarpit-collective/cane",
@@ -8116,6 +8556,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "tianxingleo/dlut-nihongo-quiz",
+      "reason": "高校复习题库，属个人作业，含政治课题。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "tigertall/chinese-calendar",
       "reason": "desktop calendar extension",
       "on": "2026-11-01"
@@ -8201,6 +8646,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "tORHANSxd/onmyoji-lineup-atlas",
+      "reason": "手游阵容工具，与本馆无关。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "ToxicFrog/Ligaturizer",
       "reason": "font patcher or patched variant (nerd-font style), not an original typeface",
       "on": "2026-11-01"
@@ -8244,6 +8694,21 @@
       "repo": "tschortsch/bootstrap-blocks-wordpress-plugin",
       "reason": "WordPress Gutenberg editor tooling, not Project Gutenberg",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "tshi-dev/UrTV",
+      "reason": "安卓电视桌面，礼拜时间只是附带功能，另含球赛等，不算信仰资料。",
+      "on": "2026-12-11"
+    },
+    {
+      "repo": "tsirysndr/rocksky",
+      "reason": "音乐收听记录社交平台，不是开放音乐资料。",
+      "on": "2026-12-11"
+    },
+    {
+      "repo": "ttm/music",
+      "reason": "声音合成实验代码，与乐谱、乐理资料关系弱。",
+      "on": "2026-12-11"
     },
     {
       "repo": "ttt30ga/awesome-product-design",
@@ -8369,6 +8834,11 @@
       "repo": "unitedstates/images",
       "reason": "off subject (congress photos)",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "UniversalViewer/examples",
+      "reason": "Universal Viewer 的示例页仓库，不是主项目。",
+      "on": "2026-12-11"
     },
     {
       "repo": "unjs/fontaine",
@@ -8509,6 +8979,11 @@
       "repo": "vorillaz/devicons",
       "reason": "icon, emoji or symbol font kit",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "VortexCourseSpin23/midi-scale-mastery",
+      "reason": "标题堆砌的可疑仓库，未声明许可，疑似垃圾。",
+      "on": "2026-12-11"
     },
     {
       "repo": "vpavlenko/rawl",
@@ -8746,6 +9221,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "Wiraddapa/ableton-live-vejalor-music-studio",
+      "reason": "冒用 Ableton 名义的垃圾仓库，未声明许可，疑似破解诱饵。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "WirelessAlien/BhagavadGitaApp",
       "reason": "small app",
       "on": "2026-11-01"
@@ -8844,6 +9324,11 @@
       "repo": "wy-luke/All-Chinese-Character-Set",
       "reason": "character-set list for software use, not a reference resource on Chinese characters",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "wyzowl/sfx-kit",
+      "reason": "视频用音效素材包，不属文学或音乐资料。",
+      "on": "2026-12-11"
     },
     {
       "repo": "xero/figlet-fonts",
@@ -8966,6 +9451,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "YanKaFei/art-aesthetic-vault-2.0",
+      "reason": "AI 绘画风格提示词库，属 AI 套用。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "yarl/pattypan",
       "reason": "Wikimedia upload utility, marginal to the subject",
       "on": "2026-11-01"
@@ -8991,6 +9481,11 @@
       "on": "2026-11-01"
     },
     {
+      "repo": "yazinsai/OpenOats",
+      "reason": "会议录音软件，与本馆六类无关。",
+      "on": "2026-12-11"
+    },
+    {
       "repo": "yazinsai/quran-validator",
       "reason": "LLM output checker",
       "on": "2026-11-01"
@@ -9009,6 +9504,11 @@
       "repo": "yhino/pipenv-poetry-migrate",
       "reason": "Python packaging tooling (python-poetry), not poetry",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "yibeigen/WeChat-Publisher",
+      "reason": "公众号文章批量爬取下载工具。",
+      "on": "2026-12-11"
     },
     {
       "repo": "Yidadaa/shuangpin",
@@ -9069,6 +9569,16 @@
       "repo": "youyuge34/Poems_generator_Keras",
       "reason": "poetry generation model",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "ysicing/XStats",
+      "reason": "macOS 系统监控工具，与本馆无关。",
+      "on": "2026-12-11"
+    },
+    {
+      "repo": "yu20000505/prompt-forge",
+      "reason": "NovelAI 出图提示词工具，属 AI 套用。",
+      "on": "2026-12-11"
     },
     {
       "repo": "yuhonas/free-exercise-db",
@@ -9224,6 +9734,11 @@
       "repo": "zhugecaomao/ALTRun",
       "reason": "general desktop launcher",
       "on": "2026-11-01"
+    },
+    {
+      "repo": "zhushen12580/tangshi-gpt",
+      "reason": "浏览器里训练小模型写唐诗的机器学习教学演示，不是诗词资料。",
+      "on": "2026-12-11"
     },
     {
       "repo": "zigcc/zig-course",

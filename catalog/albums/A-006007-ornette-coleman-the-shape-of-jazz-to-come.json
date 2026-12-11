@@ -1,0 +1,45 @@
+{
+  "id": "A-006007",
+  "slug": "ornette-coleman-the-shape-of-jazz-to-come",
+  "title": {
+    "orig": "The Shape of Jazz to Come",
+    "en": "The Shape of Jazz to Come",
+    "zh": "The Shape of Jazz to Come"
+  },
+  "artist": {
+    "orig": "Ornette Coleman",
+    "en": "Ornette Coleman",
+    "zh": "奥奈特·科尔曼",
+    "mbid": "169c0d1b-fcb8-4a43-9097-829aa7b39205"
+  },
+  "year": 1959,
+  "released": "1959-10",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz",
+    "experimental"
+  ],
+  "style": {
+    "en": "free jazz",
+    "zh": "自由爵士"
+  },
+  "label": "Atlantic",
+  "tracks": 6,
+  "length": "38:14",
+  "mbid": "5879cfca-e1d0-3ef4-8014-3b284832ed18",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/5879cfca-e1d0-3ef4-8014-3b284832ed18",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Shape_of_Jazz_to_Come",
+    "wikipedia_zh": null
+  },
+  "start_with": "Lonely Woman",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Coleman's quartet with Don Cherry, Charlie Haden and Billy Higgins dropped the piano and the fixed chord cycles that had guided jazz improvisation, letting melody and feeling set the direction. The tunes are short, bluesy and often songlike, with Lonely Woman the best known. Its arrival in 1959 divided listeners sharply, and it opened the path that free jazz would take in the decade after.",
+    "zh": "科尔曼和唐·切里、查理·黑登、比利·希金斯组成的四重奏不要钢琴，也不再按固定的和弦循环即兴，让旋律和情绪决定往哪里走。曲子短，带布鲁斯味，常常像歌，最有名的是《Lonely Woman》。它1959年问世时把听众分成了两派，也为之后十年的自由爵士开了路。"
+  },
+  "checked": "2026-12-11"
+}

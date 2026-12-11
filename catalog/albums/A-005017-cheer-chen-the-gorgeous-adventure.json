@@ -1,0 +1,45 @@
+{
+  "id": "A-005017",
+  "slug": "cheer-chen-the-gorgeous-adventure",
+  "title": {
+    "orig": "華麗的冒險",
+    "en": "The Gorgeous Adventure",
+    "zh": "华丽的冒险"
+  },
+  "artist": {
+    "orig": "陳綺貞",
+    "en": "Cheer Chen",
+    "zh": "陈绮贞",
+    "mbid": "3a71842d-b291-4991-a30d-9d8328a26d3e"
+  },
+  "year": 2005,
+  "released": "2005-09-24",
+  "region": "TW",
+  "lang": "zh",
+  "genres": [
+    "indie",
+    "singer-songwriter",
+    "pop"
+  ],
+  "style": {
+    "en": "indie pop",
+    "zh": "独立流行"
+  },
+  "tracks": 11,
+  "length": "47:25",
+  "mbid": "aeaecbec-556d-3b72-bfdf-dda0637db940",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/aeaecbec-556d-3b72-bfdf-dda0637db940",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E8%8F%AF%E9%BA%97%E7%9A%84%E5%86%92%E9%9A%AA"
+  },
+  "start_with": "旅行的意義",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Built on Cheer Chen's own songs, the album balances her finger-picked guitar songs with fuller band and electronic textures. Its opening song about travel and what it cannot explain became one of the defining Mandarin indie songs of the decade. The record confirmed her as the central figure of Taiwan's independent singer-songwriter scene and has stayed a reference point for those who came after.",
+    "zh": "《华丽的冒险》以陈绮贞自己写的歌为主，专辑在她拿手的指弹吉他小品和更饱满的乐队、电子质感之间取得平衡。开场那首讲旅行、也讲旅行解释不了什么的歌，成了那十年最具代表性的国语独立歌曲之一。这张唱片确立了她在台湾独立唱作圈的核心位置，也一直是后来者的参照。"
+  },
+  "checked": "2026-12-11"
+}

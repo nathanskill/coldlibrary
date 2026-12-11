@@ -1,0 +1,44 @@
+{
+  "id": "A-008017",
+  "slug": "carlos-kleiber-beethoven-symphony-no-5",
+  "title": {
+    "orig": "Symphonie Nr. 5",
+    "en": "Beethoven: Symphony No. 5",
+    "zh": "贝多芬：第五交响曲"
+  },
+  "artist": {
+    "orig": "Carlos Kleiber",
+    "en": "Carlos Kleiber",
+    "zh": "卡洛斯·克莱伯",
+    "mbid": "9f83001a-fd49-4efb-a835-05ee6922a10d"
+  },
+  "year": 1975,
+  "released": "1975",
+  "region": "DE",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "symphonic, Classical era",
+    "zh": "古典时期交响曲"
+  },
+  "label": "Deutsche Grammophon",
+  "tracks": 4,
+  "length": "32:59",
+  "mbid": "12e3c0e9-6317-49ae-85c9-d4bf5781bd2a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/12e3c0e9-6317-49ae-85c9-d4bf5781bd2a",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Symphonie Nr. 5 c-moll, op. 67: 1. Satz: Allegro con brio",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Carlos Kleiber made few studio recordings, and this one with the Vienna Philharmonic, issued by Deutsche Grammophon in 1975, is the best known. In a work recorded hundreds of times, his reading is noted for its drive, rhythmic tension and clarity of inner parts. Critics and conductors still name it among the reference versions of the symphony, and it has rarely been out of print.",
+    "zh": "卡洛斯·克莱伯一生录音室唱片很少，这张和维也纳爱乐合作、1975 年由德意志留声机发行的贝多芬第五，是其中最有名的。这部作品被录过几百遍，他的版本以推进力、节奏张力和内声部的清晰著称。乐评人和指挥家至今把它列为这首交响曲的参考版本之一，它也几乎从未绝版。"
+  },
+  "checked": "2026-12-11"
+}

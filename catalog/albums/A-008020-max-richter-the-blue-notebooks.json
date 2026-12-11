@@ -1,0 +1,45 @@
+{
+  "id": "A-008020",
+  "slug": "max-richter-the-blue-notebooks",
+  "title": {
+    "orig": "The Blue Notebooks",
+    "en": "The Blue Notebooks",
+    "zh": "蓝色笔记本"
+  },
+  "artist": {
+    "orig": "Max Richter",
+    "en": "Max Richter",
+    "zh": "马克斯·里希特",
+    "mbid": "509f20b2-5df3-4aec-9bbc-002131fb3f99"
+  },
+  "year": 2004,
+  "released": "2004-02-26",
+  "region": "GB",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "ambient"
+  ],
+  "style": {
+    "en": "post-minimalism",
+    "zh": "后简约主义"
+  },
+  "label": "130701",
+  "tracks": 11,
+  "length": "40:36",
+  "mbid": "85995b65-06fd-382d-9197-499c5b53f10d",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/85995b65-06fd-382d-9197-499c5b53f10d",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Blue_Notebooks",
+    "wikipedia_zh": null
+  },
+  "start_with": "On the Nature of Daylight",
+  "score": {
+    "value": 7.6
+  },
+  "review": {
+    "en": "Richter wrote the album as a response to the Iraq War, pairing short pieces for string quartet, piano and electronics with Tilda Swinton reading from Kafka's notebooks and Czesław Miłosz. It sold modestly at first on a small label. On the Nature of Daylight later appeared in many films and series, and the album was expanded and reissued by Deutsche Grammophon, helping shape the wider postclassical scene.",
+    "zh": "里希特把这张专辑当作对伊拉克战争的回应：弦乐四重奏、钢琴和电子声响写成的小品，配上蒂尔达·斯文顿朗读卡夫卡笔记和米沃什的文字。它最初在一个小厂牌发行，卖得不多。后来《On the Nature of Daylight》被许多电影和剧集使用，专辑也由德意志留声机扩充再版，带动了后古典这一路的兴起。"
+  },
+  "checked": "2026-12-11"
+}

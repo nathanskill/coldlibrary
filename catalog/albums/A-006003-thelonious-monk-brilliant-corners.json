@@ -1,0 +1,44 @@
+{
+  "id": "A-006003",
+  "slug": "thelonious-monk-brilliant-corners",
+  "title": {
+    "orig": "Brilliant Corners",
+    "en": "Brilliant Corners",
+    "zh": "Brilliant Corners"
+  },
+  "artist": {
+    "orig": "Thelonious Monk",
+    "en": "Thelonious Monk",
+    "zh": "塞隆尼斯·蒙克",
+    "mbid": "8e8c7417-c905-46b1-b42a-5260b4274ed4"
+  },
+  "year": 1957,
+  "released": "1957",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "hard bop",
+    "zh": "硬波普"
+  },
+  "label": "Riverside",
+  "tracks": 5,
+  "length": "42:49",
+  "mbid": "764d0d9e-68b1-39fe-b1d1-eda104926777",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/764d0d9e-68b1-39fe-b1d1-eda104926777",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Brilliant_Corners",
+    "wikipedia_zh": null
+  },
+  "start_with": "Brilliant Corners",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "The title piece, with its lurching tempo shifts, proved so hard that no complete clean take was made and the released version was assembled from several attempts. Sonny Rollins joins Monk's band, and Monk plays celeste alongside piano on the ballad Pannonica. It was his first album of mostly new compositions for Riverside, and it showed that his angular writing could carry a whole record.",
+    "zh": "同名曲速度忽快忽慢，难到乐手一遍也没完整录好，发行的版本是从几次尝试里拼接出来的。桑尼·罗林斯加入蒙克的乐队，蒙克在抒情曲《Pannonica》里同时弹钢琴和钢片琴。这是他在 Riverside 第一张以新作为主的唱片，证明他那些棱角分明的曲子撑得起一整张专辑。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-006005",
+  "slug": "art-blakey-and-the-jazz-messengers-moanin",
+  "title": {
+    "orig": "Moanin’",
+    "en": "Moanin'",
+    "zh": "Moanin'"
+  },
+  "artist": {
+    "orig": "Art Blakey and The Jazz Messengers",
+    "en": "Art Blakey & The Jazz Messengers",
+    "zh": "阿特·布莱基与爵士信使",
+    "mbid": "209ddf15-ee0a-41a1-a1f5-6f4c0409d2ee"
+  },
+  "year": 1958,
+  "released": "1958",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "hard bop",
+    "zh": "硬波普"
+  },
+  "label": "Blue Note",
+  "tracks": 6,
+  "length": "40:15",
+  "mbid": "e809b0f3-5683-3248-b39a-e7ee8e86d2d9",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/e809b0f3-5683-3248-b39a-e7ee8e86d2d9",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Moanin%27",
+    "wikipedia_zh": null
+  },
+  "start_with": "Moanin'",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Bobby Timmons wrote the title tune as a gospel-style call and response, and it became one of the signature themes of hard bop. Benny Golson, then the band's musical director, contributed Along Came Betty and Blues March, and the young Lee Morgan plays trumpet throughout. Blakey's drumming drives everything. It is the most direct way into the sound of the Messengers.",
+    "zh": "同名曲出自钢琴手鲍比·蒂蒙斯之手，用福音式的一呼一应写成，后来成了硬波普最有代表性的主题之一。当时任音乐总监的本尼·戈尔森写了《Along Came Betty》和《Blues March》，年轻的李·摩根全程吹小号，布莱基的鼓推着整支乐队走。想认识爵士信使的声音，从这张最直接。"
+  },
+  "checked": "2026-12-11"
+}

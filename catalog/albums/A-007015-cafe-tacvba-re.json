@@ -1,0 +1,45 @@
+{
+  "id": "A-007015",
+  "slug": "cafe-tacvba-re",
+  "title": {
+    "orig": "Re",
+    "en": "Re",
+    "zh": "Re"
+  },
+  "artist": {
+    "orig": "Café Tacvba",
+    "en": "Café Tacvba",
+    "zh": "Café Tacvba",
+    "mbid": "c2b37a39-c66a-44b2-b190-a69485ae5d95"
+  },
+  "year": 1994,
+  "released": "1994-07-22",
+  "region": "MX",
+  "lang": "es",
+  "genres": [
+    "rock",
+    "latin"
+  ],
+  "style": {
+    "en": "rock en español",
+    "zh": "西语摇滚"
+  },
+  "label": "Warner Music México",
+  "tracks": 20,
+  "length": "59:52",
+  "mbid": "05548ae5-6e3d-3e7b-baee-5e03a80fe5d2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/05548ae5-6e3d-3e7b-baee-5e03a80fe5d2",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Re_(Caf%C3%A9_Tacuba_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "La ingrata",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Café Tacvba's second album runs through twenty songs and almost as many styles: norteño, banda, son jarocho, bolero, punk, ska and electronic sketches, held together by an art-school sense of humour. Gustavo Santaolalla produced it. Re showed that rock en español could draw directly on Mexico's own popular music rather than imitate English-language rock, and it regularly appears near the top of lists of the genre's best albums.",
+    "zh": "Café Tacvba 的第二张专辑有二十首歌，曲风几乎一首一换：北方音乐、班达、哈罗乔颂、波莱罗、朋克、斯卡，还有几段电子小品，靠一股美院式的幽默串在一起。制作人是古斯塔沃·桑塔奥拉亚。《Re》证明了西语摇滚可以直接从墨西哥本土的流行音乐里取材，不必模仿英语摇滚；在这个类别的最佳专辑榜单上，它常排在前列。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-007014",
+  "slug": "willie-colon-ruben-blades-siembra",
+  "title": {
+    "orig": "Siembra",
+    "en": "Siembra",
+    "zh": "播种"
+  },
+  "artist": {
+    "orig": "Willie Colón & Rubén Blades",
+    "en": "Willie Colón & Rubén Blades",
+    "zh": "威利·科隆与鲁文·布拉德斯",
+    "mbid": "f1edfbed-9315-4550-859c-599cc3fdee57"
+  },
+  "year": 1978,
+  "released": "1978",
+  "region": "US",
+  "lang": "es",
+  "genres": [
+    "latin"
+  ],
+  "style": {
+    "en": "salsa",
+    "zh": "萨尔萨"
+  },
+  "label": "Fania",
+  "tracks": 7,
+  "length": "42:37",
+  "mbid": "0efd12a2-2d31-3fa8-a76c-5f8af6613fca",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/0efd12a2-2d31-3fa8-a76c-5f8af6613fca",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Siembra",
+    "wikipedia_zh": null
+  },
+  "start_with": "Plástico",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Siembra joined the New York bandleader and trombonist Willie Colón with the Panamanian singer and writer Rubén Blades. Blades's lyrics brought social observation into salsa: Plástico mocks consumerism and calls for Latin American unity, and Pedro Navaja retells the story of Mack the Knife on a New York street. Colón's arrangements keep the dance floor in view throughout. It became one of the best-selling albums in salsa's history and set the model for what was called salsa consciente.",
+    "zh": "《播种》是纽约乐队领班、长号手威利·科隆和巴拿马歌手兼词作者鲁文·布拉德斯的合作。布拉德斯把社会观察写进了萨尔萨：《Plástico》嘲讽消费主义、呼吁拉丁美洲团结，《Pedro Navaja》把「刀客麦克」的故事搬到纽约街头重讲一遍。科隆的编曲始终没离开舞池。它成了萨尔萨史上最畅销的专辑之一，也立下了所谓「有意识萨尔萨」的样板。"
+  },
+  "checked": "2026-12-11"
+}

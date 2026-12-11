@@ -1,0 +1,43 @@
+{
+  "id": "A-008011",
+  "slug": "glenn-gould-the-goldberg-variations",
+  "title": {
+    "orig": "The Goldberg Variations",
+    "en": "Bach: The Goldberg Variations (1955)",
+    "zh": "哥德堡变奏曲（1955）"
+  },
+  "artist": {
+    "orig": "Glenn Gould",
+    "en": "Glenn Gould",
+    "zh": "格伦·古尔德",
+    "mbid": "7002bf88-1269-4965-a772-4ba1e7a91eaa"
+  },
+  "year": 1956,
+  "released": "1956-03-01",
+  "region": "CA",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Baroque keyboard, piano",
+    "zh": "巴洛克键盘作品，钢琴"
+  },
+  "label": "Columbia Masterworks",
+  "length": "38:30",
+  "mbid": "dcff25f1-702d-3b5e-b0da-d48172e6e62a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/dcff25f1-702d-3b5e-b0da-d48172e6e62a",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Bach:_The_Goldberg_Variations_(Glenn_Gould_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Goldberg Variations, BWV 988: Variations Nos. 1 through 16",
+  "score": {
+    "value": 9.4
+  },
+  "review": {
+    "en": "Gould was twenty-two when he recorded Bach's set of thirty variations in New York in June 1955, a piece then rarely played on the piano. His tempos were fast, his lines clear and detached, and he took none of the repeats, so the whole work fits in under forty minutes. The debut became one of Columbia's best-selling classical records. He recorded the work again in 1981.",
+    "zh": "1955 年 6 月古尔德在纽约录下这部巴赫的三十段变奏，当时他二十二岁，这部作品也很少有人用钢琴弹。他速度快、线条清楚而颗粒分明，又把反复全部省掉，整部作品不到四十分钟。这张首作成了哥伦比亚唱片最畅销的古典唱片之一。1981 年他又重录了一遍。"
+  },
+  "checked": "2026-12-11"
+}

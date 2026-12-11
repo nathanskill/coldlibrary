@@ -1,0 +1,45 @@
+{
+  "id": "A-005010",
+  "slug": "anita-mui-bad-girl",
+  "title": {
+    "orig": "壞女孩",
+    "en": "Bad Girl",
+    "zh": "坏女孩"
+  },
+  "artist": {
+    "orig": "梅艷芳",
+    "en": "Anita Mui",
+    "zh": "梅艳芳",
+    "mbid": "34245089-97eb-4ebb-8170-978a74dc1cfc"
+  },
+  "year": 1985,
+  "released": "1985-12",
+  "region": "HK",
+  "lang": "yue",
+  "genres": [
+    "pop",
+    "dance"
+  ],
+  "style": {
+    "en": "Cantopop",
+    "zh": "粤语流行"
+  },
+  "label": "華星唱片",
+  "tracks": 11,
+  "length": "45:20",
+  "mbid": "0a54ad88-dcc4-4099-abc4-24c7bb529aba",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/0a54ad88-dcc4-4099-abc4-24c7bb529aba",
+    "wikipedia_en": null,
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%A3%9E%E5%A5%B3%E5%AD%A9"
+  },
+  "start_with": "壞女孩",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Bad Girl fixed Anita Mui's image as Cantopop's most daring shape-shifter. Its uptempo title track and glossy synth arrangements sit beside big ballads, showing the range of a voice that could move from playful to grave. It was one of the best-selling Hong Kong albums of the mid-1980s and helped set the template for the image-driven pop that followed.",
+    "zh": "《坏女孩》让梅艳芳「百变」而大胆的形象定了型。快节奏的同名主打和亮丽的合成器编曲旁边，是几首大气的抒情歌，显出她的嗓音能从俏皮走到深沉。它是八十年代中期香港最畅销的唱片之一，也为后来以形象带动的流行唱片立了样板。"
+  },
+  "checked": "2026-12-11"
+}
