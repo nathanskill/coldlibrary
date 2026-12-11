@@ -1,0 +1,45 @@
+{
+  "id": "A-020012",
+  "slug": "liu-dehai-and-others-music-of-the-song-dynasty",
+  "title": {
+    "orig": "Music of the Song Dynasty (960-1279 A.D.)",
+    "en": "Music of the Song Dynasty (960–1279 A.D.)",
+    "zh": "宋代音乐"
+  },
+  "artist": {
+    "orig": "刘德海、刘明源、朱润福、范上娥、李祥霆",
+    "en": "Liu Dehai, Liu Mingyuan, Zhu Runfu, Fan Shang'e & Li Xiangting",
+    "zh": "刘德海、刘明源、朱润福、范上娥、李祥霆",
+    "mbid": null
+  },
+  "year": 1988,
+  "released": "1988",
+  "region": "CN",
+  "lang": "zh",
+  "genres": [
+    "traditional",
+    "classical"
+  ],
+  "style": {
+    "en": "Song ci song",
+    "zh": "宋代词乐"
+  },
+  "label": "Hong Kong Records",
+  "tracks": 18,
+  "length": "51:23",
+  "mbid": "32334b73-3e86-4247-bb76-718970a13ccf",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/32334b73-3e86-4247-bb76-718970a13ccf",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Hidden Fragrance",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Every title here comes from Jiang Kui (c. 1155–1221), the Song poet whose collection Baishi Daoren Gequ survives with notation for seventeen ci songs and one qin song, Gu Yuan; the disc has eighteen tracks. Five musicians, among them the pipa player Liu Dehai and the qin player Li Xiangting, realise that notation for modern performance. Issued in Hong Kong in 1988, it is a scholarly project more than a showcase, and a rare complete set of that collection's notated songs.",
+    "zh": "这里的曲目全部出自南宋姜夔（约1155—1221）。他的《白石道人歌曲》留下十七首带旁谱的词曲和一首琴曲《古怨》，这张唱片正好十八首。刘德海、李祥霆等五位演奏家依据古谱重新演绎。1988年在香港出版，学术意味多于炫技，难得把这批带谱的宋代词乐成套呈现出来。"
+  },
+  "checked": "2026-12-12"
+}

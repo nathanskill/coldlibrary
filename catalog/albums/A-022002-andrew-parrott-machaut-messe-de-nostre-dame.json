@@ -1,0 +1,44 @@
+{
+  "id": "A-022002",
+  "slug": "andrew-parrott-machaut-messe-de-nostre-dame",
+  "title": {
+    "orig": "Messe de Nostre Dame",
+    "en": "Machaut: Messe de Nostre Dame",
+    "zh": "马肖：圣母弥撒"
+  },
+  "artist": {
+    "orig": "Andrew Parrott, Taverner Consort & Choir",
+    "en": "Andrew Parrott, Taverner Consort & Choir",
+    "zh": "安德鲁·帕罗特与塔弗纳古乐团",
+    "mbid": "22220b44-8346-4931-88ea-3360a540db2e"
+  },
+  "year": 1987,
+  "released": "1987",
+  "region": "GB",
+  "lang": "la",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "medieval polyphonic Mass",
+    "zh": "中世纪复调弥撒"
+  },
+  "label": "EMI",
+  "tracks": 18,
+  "length": "50:31",
+  "mbid": "0fc82b07-59d2-4827-8b72-b4e18b933d89",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/0fc82b07-59d2-4827-8b72-b4e18b933d89",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Kyrie",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Guillaume de Machaut's Messe de Nostre Dame, from the mid-fourteenth century, is the earliest complete polyphonic setting of the Mass Ordinary known to be by a single composer. Recorded in 1983 and first issued on LP in 1984 (listed here by its 1987 CD), Andrew Parrott's reading with his Taverner Consort and Choir places its five movements inside a reconstructed Marian service, with the plainchant Proper and prayers sung between them. The result shows the Mass as music for a liturgy rather than a concert piece.",
+    "zh": "马肖的《圣母弥撒》作于十四世纪中叶，是已知最早由一位作曲家完整写成的复调弥撒常规部分。帕罗特和塔弗纳古乐团 1983 年录音，1984 年先出黑胶，这里按 1987 年 CD 著录。他们没有把五个乐章连着唱，而是放回一场重构的圣母礼拜里，中间穿插素歌进台咏等专用部分和祷文。弥撒由此回到礼仪之中，不只是音乐会作品。"
+  },
+  "checked": "2026-12-12"
+}

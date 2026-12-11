@@ -1,0 +1,45 @@
+{
+  "id": "A-024001",
+  "slug": "georges-brassens-la-mauvaise-reputation",
+  "title": {
+    "orig": "Nº1 : Georges Brassens chante… les chansons poétiques (… et souvent gaillardes) de… Georges Brassens",
+    "en": "La Mauvaise Réputation (No. 1)",
+    "zh": "坏名声（第一辑）"
+  },
+  "artist": {
+    "orig": "Georges Brassens",
+    "en": "Georges Brassens",
+    "zh": "乔治·布拉森斯",
+    "mbid": "b58165ba-ac55-49a1-8855-caf16c68f5f2"
+  },
+  "year": 1952,
+  "released": "1952-11",
+  "region": "FR",
+  "lang": "fr",
+  "genres": [
+    "singer-songwriter",
+    "folk"
+  ],
+  "style": {
+    "en": "chanson",
+    "zh": "法国香颂"
+  },
+  "label": "Polydor",
+  "tracks": 8,
+  "length": "19:11",
+  "mbid": "9b32ec2d-fa6c-31e0-9a18-cd836548df71",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9b32ec2d-fa6c-31e0-9a18-cd836548df71",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "La Mauvaise Réputation",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Brassens's first ten-inch record holds eight songs set for little more than his guitar and a double bass. Behind the plain setting sit careful verse forms and a dry, irreverent humour aimed at judges, priests and respectable neighbours; Le Gorille was long kept off French radio. Almost every later French singer-songwriter learned something from this short disc.",
+    "zh": "布拉森斯的第一张十英寸唱片只有八首歌，伴奏几乎只有他自己的吉他和一把低音提琴。朴素的编制下，是讲究的诗律和冷面幽默，矛头指向法官、神父和体面的邻居，《Le Gorille》因此多年上不了法国电台。后来的法国创作歌手，几乎都从这张短短的唱片里学过东西。"
+  },
+  "checked": "2026-12-12"
+}

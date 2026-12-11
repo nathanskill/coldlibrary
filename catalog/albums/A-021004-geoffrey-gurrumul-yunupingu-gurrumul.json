@@ -1,0 +1,45 @@
+{
+  "id": "A-021004",
+  "slug": "geoffrey-gurrumul-yunupingu-gurrumul",
+  "title": {
+    "orig": "Gurrumul",
+    "en": "Gurrumul",
+    "zh": "Gurrumul"
+  },
+  "artist": {
+    "orig": "Geoffrey Gurrumul Yunupingu",
+    "en": "Geoffrey Gurrumul Yunupingu",
+    "zh": "杰弗里·古鲁穆·尤努平古",
+    "mbid": "91d4f35d-1bf4-474f-9c96-78201ff2eb40"
+  },
+  "year": 2008,
+  "released": "2008-02-09",
+  "region": "AU",
+  "lang": "gnn",
+  "genres": [
+    "folk",
+    "world"
+  ],
+  "style": {
+    "en": "Yolŋu acoustic song",
+    "zh": "雍古族原声歌谣"
+  },
+  "label": "Skinny Fish Music",
+  "tracks": 12,
+  "length": "61:40",
+  "mbid": "465735ff-71e2-3fa1-a97f-07695cafa996",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/465735ff-71e2-3fa1-a97f-07695cafa996",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Gurrumul_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Wiyathul",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Yunupingu, blind from birth and a former member of Yothu Yindi, sings here mostly in Yolŋu languages over spare acoustic guitar and light accompaniment. The songs draw on his family, clan and country in north-east Arnhem Land. The album reached number three in Australia, won ARIA awards for world music and independent release, and is often cited as the best-selling album by an Aboriginal or Torres Strait Islander artist. In 2018 it entered the national Sounds of Australia collection.",
+    "zh": "尤努平古天生失明，早年是 Yothu Yindi 的成员。这张个人首作配器简单，大多用雍古族语言演唱，写他在阿纳姆地东北部的家族、氏族和土地。专辑登上澳大利亚榜第三，拿下 ARIA 世界音乐和独立发行两项奖，常被称为原住民和托雷斯海峡岛民音乐人卖得最多的专辑，2018 年进入国家「澳大利亚之声」馆藏。"
+  },
+  "checked": "2026-12-12"
+}

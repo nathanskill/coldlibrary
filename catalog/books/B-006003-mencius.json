@@ -1,0 +1,51 @@
+{
+  "id": "B-006003",
+  "slug": "mencius",
+  "category": "thought",
+  "title": {
+    "orig": "孟子",
+    "en": "Mencius",
+    "zh": "孟子"
+  },
+  "author": {
+    "orig": "孟子",
+    "en": "Mencius (Meng Ke)",
+    "zh": "孟子（孟轲）",
+    "dates": "c. 372 – 289 BCE",
+    "dates_zh": "约前 372 – 前 289"
+  },
+  "year": -300,
+  "year_display": {
+    "en": "c. 4th century BCE",
+    "zh": "约公元前 4 世纪"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/孟子",
+      "note": {
+        "en": "Classical Chinese text, all seven books",
+        "zh": "文言原文，七篇俱全"
+      }
+    }
+  ],
+  "stacks": [
+    "S-005206"
+  ],
+  "wikidata": "Q1195444",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "A record of Mencius in conversation with kings, disciples and rival thinkers, arranged in seven books. Its central claims are that human nature tends toward goodness, as shown by the four sprouts of compassion, shame, deference and the sense of right and wrong, and that a ruler who governs humanely wins the people. The arguments by analogy with Gaozi are among the earliest sustained philosophical exchanges in Chinese, and after Zhu Xi grouped it among the Four Books, later the basis of the civil examinations, every candidate studied it.",
+    "zh": "七篇记孟子与诸侯、弟子和论敌的问答。核心主张有二：人性向善，恻隐、羞恶、辞让、是非四端就是证据；君主行仁政便能得民心。与告子几番以比喻相辩，是中文里最早成段展开的哲学论辩之一。朱熹把它列入四书，四书后来成为科举的依据，它也就成了士子的必读书。"
+  },
+  "checked": "2026-12-12"
+}

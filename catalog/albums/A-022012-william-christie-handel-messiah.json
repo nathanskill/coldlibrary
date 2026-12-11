@@ -1,0 +1,44 @@
+{
+  "id": "A-022012",
+  "slug": "william-christie-handel-messiah",
+  "title": {
+    "orig": "Messiah",
+    "en": "Handel: Messiah",
+    "zh": "亨德尔：弥赛亚"
+  },
+  "artist": {
+    "orig": "William Christie, Les Arts Florissants",
+    "en": "William Christie, Les Arts Florissants",
+    "zh": "威廉·克里斯蒂与繁花古乐团",
+    "mbid": "b254df07-01e9-45d0-ae9b-0cd717d2163d"
+  },
+  "year": 1994,
+  "released": "1994-07-01",
+  "region": "FR",
+  "lang": "en",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Baroque oratorio",
+    "zh": "巴洛克清唱剧"
+  },
+  "label": "harmonia mundi",
+  "tracks": 38,
+  "length": "142:47",
+  "mbid": "1b1ebbb5-6347-36af-898f-53c1db5937ac",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1b1ebbb5-6347-36af-898f-53c1db5937ac",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Messiah, HWV 56: Part I, II. Accompagnato (Tenor) \"Comfort ye, my people, saith your God\"",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "William Christie, an American-born harpsichordist who built his career in France, brought the French Baroque habits of Les Arts Florissants to Handel's Messiah in this 1994 set. The dances and dotted rhythms behind many numbers are given full weight, and the choir is kept light. Among the soloists are Sandrine Piau, Andreas Scholl and Mark Padmore, then early in their careers, and it is one of the most distinctive period recordings of the oratorio.",
+    "zh": "克里斯蒂生在美国，事业在法国，这套1994年的《弥赛亚》把繁花古乐团做法国巴洛克的习惯带进了亨德尔。许多段落底下的舞曲节奏和附点都做得很足，合唱则保持轻盈。独唱里有当时还在事业早期的皮奥、绍尔和帕德莫尔。在这部清唱剧众多的古乐录音中，它是个性最鲜明的几版之一。"
+  },
+  "checked": "2026-12-12"
+}

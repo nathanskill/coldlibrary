@@ -9,7 +9,7 @@ hold a selection. Metadata is checked against Wikidata (CC0). Read `catalog/SCOR
 
 `catalog/books/<ID>-<slug>.json`, one book per file. IDs are `B-` plus six digits; each batch owns a
 range (B-001xxx faith, B-002xxx history, B-003xxx aesthetics, B-004xxx world literature,
-B-005xxx Chinese literature). Slug: lowercase ASCII words joined by `-`, romanised (`dream-of-the-red-chamber`).
+B-005xxx Chinese literature, B-006xxx thought, B-007xxx science). Slug: lowercase ASCII words joined by `-`, romanised (`dream-of-the-red-chamber`).
 
 ```json
 {
@@ -42,7 +42,9 @@ B-005xxx Chinese literature). Slug: lowercase ASCII words joined by `-`, romanis
 - `lang`: BCP 47 code of the original language. `origin`: where it was written, in both languages.
 - `full_text`: `"library"` if the Open Stacks holds the whole work (then do not make a book entry at all:
   the work page is the entry), `"free"` if a public-domain text can be read free online (give `read`),
-  `"none"` if the book is in copyright (no `read` links; never link to pirated copies).
+  `"pd"` if the work is public domain but no clean free text on the sites below could be found and
+  checked (no `read` links; the page says so), `"none"` if the book is in copyright (no `read` links;
+  never link to pirated copies).
   For `"free"`, link only texts that are public domain in the United States and in life + 70 countries:
   Project Gutenberg (.org), Wikisource, Standard Ebooks, ctext.org, sacred-texts.com, the Internet Archive
   for pre-1931 scans.

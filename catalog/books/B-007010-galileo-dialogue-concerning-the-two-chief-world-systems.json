@@ -1,0 +1,49 @@
+{
+  "id": "B-007010",
+  "slug": "galileo-dialogue-concerning-the-two-chief-world-systems",
+  "category": "science",
+  "title": {
+    "orig": "Dialogo sopra i due massimi sistemi del mondo",
+    "en": "Dialogue Concerning the Two Chief World Systems",
+    "zh": "关于托勒密和哥白尼两大世界体系的对话"
+  },
+  "author": {
+    "orig": "Galileo Galilei",
+    "en": "Galileo Galilei",
+    "zh": "伽利略",
+    "dates": "1564 – 1642",
+    "dates_zh": "1564 – 1642"
+  },
+  "year": 1632,
+  "year_display": {
+    "en": "1632",
+    "zh": "1632 年"
+  },
+  "lang": "it",
+  "origin": {
+    "en": "Florence, Italy",
+    "zh": "意大利佛罗伦萨"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://it.wikisource.org/wiki/Dialogo_sopra_i_due_massimi_sistemi_del_mondo_tolemaico_e_copernicano",
+      "note": {
+        "en": "Italian text",
+        "zh": "意大利文原文"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q1768303",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Over four days three speakers, a Copernican, an open-minded Venetian and a defender of Aristotle, weigh the moving earth against the fixed one. Galileo wrote in Italian for a lay audience, and his arguments on relative motion and inertia outlasted his mistaken theory of the tides. The book led to his trial in Rome in 1633 and was banned; it stayed on the Index of Prohibited Books until the edition of 1835.",
+    "zh": "三个人连谈四天：一位哥白尼派，一位开明的威尼斯人，一位亚里士多德的辩护者，掂量地球动与不动。伽利略用意大利语写给一般读者，书中关于相对运动和惯性的论证，比他错误的潮汐理论站得久得多。此书引来 1633 年的罗马审判并遭查禁，直到 1835 年版的《禁书目录》才把它撤下。"
+  },
+  "checked": "2026-12-12"
+}

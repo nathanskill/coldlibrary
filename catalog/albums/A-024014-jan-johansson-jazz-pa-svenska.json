@@ -1,0 +1,45 @@
+{
+  "id": "A-024014",
+  "slug": "jan-johansson-jazz-pa-svenska",
+  "title": {
+    "orig": "Jazz på svenska",
+    "en": "Jazz på svenska",
+    "zh": "瑞典味的爵士"
+  },
+  "artist": {
+    "orig": "Jan Johansson",
+    "en": "Jan Johansson",
+    "zh": "扬·约翰松",
+    "mbid": "7d623f63-56d0-4c44-915f-7aefc30301f9"
+  },
+  "year": 1964,
+  "released": "1964",
+  "region": "SE",
+  "lang": "zxx",
+  "genres": [
+    "jazz",
+    "folk"
+  ],
+  "style": {
+    "en": "Swedish folk jazz",
+    "zh": "瑞典民谣爵士"
+  },
+  "label": "Megafon",
+  "tracks": 12,
+  "length": "33:23",
+  "mbid": "9bc8367f-4a67-38c2-974c-5344d917fc7a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9bc8367f-4a67-38c2-974c-5344d917fc7a",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Jazz_p%C3%A5_svenska",
+    "wikipedia_zh": null
+  },
+  "start_with": "Visa från Utanmyra",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Only piano and double bass, Jan Johansson with Georg Riedel, play twelve Swedish folk melodies, among them polskas and an emigrant song, first issued on three EPs between 1962 and 1964 and then gathered on one LP. The arrangements are spare and keep the melodies plain. It became the best-selling jazz record in Sweden and a model for Nordic musicians who wanted jazz rooted in their own folk material.",
+    "zh": "只有钢琴和低音提琴，约翰松和里德尔两人演奏十二首瑞典民间曲调，其中有波尔斯卡舞曲，也有一首移民之歌，1962 到 1964 年先分三张 EP 发行，后来合成一张 LP。编配很省，旋律原样保留。它成了瑞典销量最高的爵士唱片，也成了北欧乐手把爵士扎根在本土民间素材上的范本。"
+  },
+  "checked": "2026-12-12"
+}

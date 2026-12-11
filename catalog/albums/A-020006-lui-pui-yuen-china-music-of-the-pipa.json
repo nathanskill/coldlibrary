@@ -1,0 +1,45 @@
+{
+  "id": "A-020006",
+  "slug": "lui-pui-yuen-china-music-of-the-pipa",
+  "title": {
+    "orig": "China: Music of the Pipa",
+    "en": "China: Music of the Pipa",
+    "zh": "中国：琵琶音乐"
+  },
+  "artist": {
+    "orig": "Lui Pui-yuen",
+    "en": "Lui Pui-yuen",
+    "zh": "吕培原",
+    "mbid": "1dcb9ed1-3bf5-4c59-84f3-c8b8d2914674"
+  },
+  "year": 1980,
+  "released": "1980",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "pipa",
+    "zh": "琵琶"
+  },
+  "label": "Nonesuch",
+  "tracks": 7,
+  "length": "37:40",
+  "mbid": "adda6feb-3619-302c-be47-0b009db242b8",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/adda6feb-3619-302c-be47-0b009db242b8",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Yue er gao (The Moon on High)",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Lui Pui-yuen, born in 1933 in Wu County near Suzhou, studied pipa in Shanghai and qin in Hong Kong, where he founded an orchestra in 1961 and taught before moving to Los Angeles in 1973. This 1980 Nonesuch Explorer LP, first titled Floating Petals… Wild Geese… The Moon on High, includes Shimian Maifu and Yue Er Gao. Nonesuch reissued it on CD in 1991 under its present title.",
+    "zh": "吕培原1933年生于江苏吴县，在上海学琵琶，到香港后随梅庵派吴宗汉学古琴，1961年创办香港中国国乐团，1973年移居洛杉矶。这张1980年Nonesuch探索者系列的唱片，原名取自《飞花点翠》《平沙落雁》《月儿高》三首曲名，也收了《十面埋伏》。1991年再版CD时改用现在的标题。"
+  },
+  "checked": "2026-12-12"
+}

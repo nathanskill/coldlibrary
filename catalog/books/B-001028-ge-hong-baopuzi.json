@@ -1,0 +1,49 @@
+{
+  "id": "B-001028",
+  "slug": "ge-hong-baopuzi",
+  "category": "faith",
+  "title": {
+    "orig": "抱朴子",
+    "en": "Baopuzi (The Master Who Embraces Simplicity)",
+    "zh": "抱朴子"
+  },
+  "author": {
+    "orig": "葛洪",
+    "en": "Ge Hong",
+    "zh": "葛洪",
+    "dates": "283/284 – 343/364",
+    "dates_zh": "283/284 – 343/364"
+  },
+  "year": 317,
+  "year_display": {
+    "en": "c. 317",
+    "zh": "约 317 年"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/%E6%8A%B1%E6%9C%B4%E5%AD%90",
+      "note": {
+        "en": "Classical Chinese text, Inner and Outer Chapters",
+        "zh": "中文原文，内外篇"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q831242",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Ge Hong wrote the Inner Chapters as a sustained argument that immortality can be learned, cataloguing elixirs, breathing methods, herbs and talismans, and the Outer Chapters as Confucian essays on government and conduct. The alchemical recipes, with their cinnabar and gold, are a major source for the early history of Chinese chemistry and medicine. It is a compendium more than a unified work, and it remains the fullest early record of the practical side of the Daoist pursuit of transcendence.",
+    "zh": "葛洪的《内篇》二十卷力证神仙可学，罗列金丹、导引、草木药和符箓之术；《外篇》五十卷则站在儒家立场论政事人情。书中丹砂、黄金的炼制方子，是研究中国早期化学与医药史的重要材料。全书更像汇编而非一气呵成的著作，但它至今仍是早期道教求仙修炼方法最详尽的记录。"
+  },
+  "checked": "2026-12-12"
+}

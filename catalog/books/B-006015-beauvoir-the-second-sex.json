@@ -1,0 +1,40 @@
+{
+  "id": "B-006015",
+  "slug": "beauvoir-the-second-sex",
+  "category": "thought",
+  "title": {
+    "orig": "Le Deuxième Sexe",
+    "en": "The Second Sex",
+    "zh": "第二性"
+  },
+  "author": {
+    "orig": "Simone de Beauvoir",
+    "en": "Simone de Beauvoir",
+    "zh": "西蒙娜·德·波伏瓦",
+    "dates": "1908 – 1986",
+    "dates_zh": "1908 – 1986"
+  },
+  "year": 1949,
+  "year_display": {
+    "en": "1949",
+    "zh": "1949 年"
+  },
+  "lang": "fr",
+  "origin": {
+    "en": "France",
+    "zh": "法国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q470098",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Beauvoir asks what a woman is and answers that a woman is made rather than born: measured against a male norm, she has been constituted as the Other. The first volume examines biology, psychoanalysis, historical materialism, history and myth; the second follows women's lived experience from childhood to old age. Joining existentialist philosophy to a wide range of evidence, it became a founding text of second-wave feminism, and its 1953 English translation was later criticised for heavy cuts.",
+    "zh": "波伏瓦问女人是什么，答案是女人并非天生，而是被造就的：在以男性为准的世界里，女人被构造成他者。上卷检讨生物学、精神分析、历史唯物主义、历史和神话，下卷从童年到老年追踪女性的亲身经验。它以存在主义哲学统摄大量材料，成为第二波女性主义的奠基之作；1953 年的英译本删节较多，后来常受批评。"
+  },
+  "checked": "2026-12-12"
+}

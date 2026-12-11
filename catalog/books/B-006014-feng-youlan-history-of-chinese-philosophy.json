@@ -1,0 +1,40 @@
+{
+  "id": "B-006014",
+  "slug": "feng-youlan-history-of-chinese-philosophy",
+  "category": "thought",
+  "title": {
+    "orig": "中國哲學史",
+    "en": "A History of Chinese Philosophy",
+    "zh": "中国哲学史"
+  },
+  "author": {
+    "orig": "馮友蘭",
+    "en": "Feng Youlan",
+    "zh": "冯友兰",
+    "dates": "1895 – 1990",
+    "dates_zh": "1895 – 1990"
+  },
+  "year": 1931,
+  "year_display": {
+    "en": "vol. 1 1931; both volumes 1934",
+    "zh": "1931 年上卷；1934 年两卷本"
+  },
+  "lang": "zh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q42191027",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "The first complete history of Chinese philosophy written with the methods of modern Western scholarship, in two volumes running from the Zhou to the late Qing. Feng divides it into an age of the masters and an age of classical learning, weighs the dating and authenticity of the sources, and treats the thinkers as arguers with systems rather than as sages. Derk Bodde's English translation made it the standard account abroad for decades, and its framework is still debated.",
+    "zh": "第一部用现代西方学术方法写成的完整中国哲学通史，分上下两卷，从周代讲到清末。冯友兰把它分为子学时代和经学时代，考订史料的年代和真伪，把思想家当作讲论证、有体系的哲学家来写，而不是当作圣贤。卜德的英译本在海外长期是标准读本，书中的框架至今仍有争论。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-020009",
+  "slug": "tsai-hsiao-yueh-nan-kouan-volumes-2-and-3",
+  "title": {
+    "orig": "Chine : Nan-Kouan Volumes 2 & 3 - Chants Courtois De La Chine Du Sud",
+    "en": "Nanguan: Courtly Songs of Southern China, Vols. 2 & 3",
+    "zh": "南管散曲 第二、三辑"
+  },
+  "artist": {
+    "orig": "蔡小月",
+    "en": "Tsai Hsiao-yueh",
+    "zh": "蔡小月",
+    "mbid": "7bbfe018-ecb7-4fff-9a02-1dd4b8da862a"
+  },
+  "year": 1992,
+  "released": "1992-09",
+  "region": "TW",
+  "lang": "nan",
+  "genres": [
+    "traditional",
+    "classical"
+  ],
+  "style": {
+    "en": "nanguan",
+    "zh": "南管"
+  },
+  "label": "Ocora",
+  "tracks": 15,
+  "length": "140:53",
+  "mbid": "d9d69611-940d-49b0-9c31-efe47b0430d9",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/d9d69611-940d-49b0-9c31-efe47b0430d9",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Tô-Bî Kè (Le Treillis De Roses)",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "The second and third volumes of Tsai Hsiao-yueh's Ocora series came out together in 1992 on two discs, fifteen songs running more than two hours. Several pass the quarter-hour mark, leaving room for the slow, ornamented vocal line and for the exchange among pipa, dongxiao flute, erxian and sanxian that makes up the standard nanguan ensemble. With the first volume, it is one of the fullest records of a single nanguan singer and her society.",
+    "zh": "蔡小月Ocora系列的第二、三辑在1992年合成双CD出版，十五首曲子长达两小时以上。有几首超过一刻钟，给缓慢而多装饰的唱腔留足了时间，也让南管标准编制里琵琶、洞箫、二弦、三弦之间的应答充分展开。和第一辑放在一起，这是对一位南管唱者和她所在社团最完整的记录之一。"
+  },
+  "checked": "2026-12-12"
+}

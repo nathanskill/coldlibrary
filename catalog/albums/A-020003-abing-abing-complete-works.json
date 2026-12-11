@@ -1,0 +1,42 @@
+{
+  "id": "A-020003",
+  "slug": "abing-abing-complete-works",
+  "title": {
+    "orig": "阿炳全集",
+    "en": "Abing: Complete Works",
+    "zh": "阿炳全集"
+  },
+  "artist": {
+    "orig": "阿炳",
+    "en": "Abing",
+    "zh": "阿炳",
+    "mbid": "f96d6a53-2bcc-43af-b0b9-ed1718ea8afa"
+  },
+  "year": 2003,
+  "released": "2003",
+  "region": "CN",
+  "lang": "zxx",
+  "genres": [
+    "traditional",
+    "folk"
+  ],
+  "style": {
+    "en": "erhu and pipa",
+    "zh": "二胡与琵琶"
+  },
+  "mbid": "043c523c-ff92-446a-9656-5baf4a9d6f7c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/043c523c-ff92-446a-9656-5baf4a9d6f7c",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "二泉映月（遗音）",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "In September 1950 the musicologists Yang Yinliu and Cao Anhe recorded Hua Yanjun, the blind Wuxi street musician known as Abing, on borrowed instruments: three pieces for erhu and three for pipa. He died that December, and those six are all of his music that survives in his own playing. Erquan Yingyue, named only at the session, became one of the best-known erhu works in China. This 2003 set places the old recordings beside later ensemble arrangements.",
+    "zh": "1950年9月，杨荫浏、曹安和用借来的乐器，为无锡盲人艺人华彦钧（阿炳）录下三首二胡曲和三首琵琶曲。同年12月他去世，这六首就是他亲手演奏、留存至今的全部作品。《二泉映月》到录音时才定名，后来成了最广为人知的二胡曲之一。这套2003年的全集把原始录音和后人的合奏改编放在一起。"
+  },
+  "checked": "2026-12-12"
+}

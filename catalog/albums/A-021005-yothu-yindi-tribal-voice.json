@@ -1,0 +1,45 @@
+{
+  "id": "A-021005",
+  "slug": "yothu-yindi-tribal-voice",
+  "title": {
+    "orig": "Tribal Voice",
+    "en": "Tribal Voice",
+    "zh": "部落之声"
+  },
+  "artist": {
+    "orig": "Yothu Yindi",
+    "en": "Yothu Yindi",
+    "zh": "Yothu Yindi",
+    "mbid": "af5958c6-59b0-4335-a245-ddd46c4a4d9e"
+  },
+  "year": 1991,
+  "released": "1991",
+  "region": "AU",
+  "lang": "gnn",
+  "genres": [
+    "rock",
+    "world"
+  ],
+  "style": {
+    "en": "Aboriginal rock",
+    "zh": "原住民摇滚"
+  },
+  "label": "Mushroom Records",
+  "tracks": 13,
+  "length": "43:25",
+  "mbid": "67a42d7c-916a-3793-9e96-db2b88dac922",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/67a42d7c-916a-3793-9e96-db2b88dac922",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Tribal_Voice",
+    "wikipedia_zh": null
+  },
+  "start_with": "Treaty",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Yothu Yindi's second album sets Yolŋu songs and yidaki alongside rock guitars and drums, with lyrics in Gumatj and English. Its single Treaty, written after Prime Minister Bob Hawke's 1988 promise of a treaty with Aboriginal Australians, which was never concluded, became a national hit in a dance remix and won ARIA awards for song and single of the year. The album went double platinum, and frontman Mandawuy Yunupingu was named Australian of the Year for 1992.",
+    "zh": "Yothu Yindi 的第二张专辑把雍古族歌谣和迪吉里杜管放进摇滚吉他与鼓里，歌词用古马奇语和英语。单曲《Treaty》写于 1988 年总理霍克承诺与原住民缔约之后，条约始终未签；舞曲混音版在全国走红，拿下 ARIA 年度歌曲和年度单曲。专辑卖到双白金，主唱曼达乌伊·尤努平古当选 1992 年澳大利亚年度人物。"
+  },
+  "checked": "2026-12-12"
+}

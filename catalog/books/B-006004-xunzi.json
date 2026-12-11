@@ -1,0 +1,51 @@
+{
+  "id": "B-006004",
+  "slug": "xunzi",
+  "category": "thought",
+  "title": {
+    "orig": "荀子",
+    "en": "Xunzi",
+    "zh": "荀子"
+  },
+  "author": {
+    "orig": "荀子",
+    "en": "Xunzi (Xun Kuang)",
+    "zh": "荀子（荀况）",
+    "dates": "c. 313 – c. 230 BCE",
+    "dates_zh": "约前 313 – 约前 230"
+  },
+  "year": -250,
+  "year_display": {
+    "en": "c. 3rd century BCE",
+    "zh": "约公元前 3 世纪"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/荀子",
+      "note": {
+        "en": "Classical Chinese text with Yang Liang's Tang commentary",
+        "zh": "文言原文，附唐杨倞注"
+      }
+    }
+  ],
+  "stacks": [
+    "S-002006"
+  ],
+  "wikidata": "Q6722310",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Xunzi answers Mencius directly: human nature is bad, and goodness is the product of deliberate effort, shaped by ritual, music, teachers and law. The thirty-two chapters run from learning and self-cultivation to heaven as a natural order without moral will, the rectification of names and the freeing of a mind blinded by partial views. Its essays are longer and more systematic than earlier Chinese texts, and two of its students, Han Fei and Li Si, carried its realism into Legalist statecraft.",
+    "zh": "荀子正面回应孟子：人性本恶，善出于人为，要靠礼乐、师法来化导。三十二篇从劝学、修身讲到天行有常而没有意志，再到正名和解蔽。文章比此前的诸子更长、更成体系。弟子韩非和李斯，把他的现实取向带进了法家的治国之术。"
+  },
+  "checked": "2026-12-12"
+}

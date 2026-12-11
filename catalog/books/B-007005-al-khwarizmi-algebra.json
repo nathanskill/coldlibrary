@@ -1,0 +1,49 @@
+{
+  "id": "B-007005",
+  "slug": "al-khwarizmi-algebra",
+  "category": "science",
+  "title": {
+    "orig": "الكتاب المختصر في حساب الجبر والمقابلة",
+    "en": "The Compendious Book on Calculation by Completion and Balancing",
+    "zh": "代数学"
+  },
+  "author": {
+    "orig": "محمد بن موسى الخوارزمي",
+    "en": "Muhammad ibn Musa al-Khwarizmi",
+    "zh": "花剌子米",
+    "dates": "c. 780 – c. 850",
+    "dates_zh": "约 780 – 约 850"
+  },
+  "year": 820,
+  "year_display": {
+    "en": "c. 820",
+    "zh": "约 820 年"
+  },
+  "lang": "ar",
+  "origin": {
+    "en": "Baghdad, Iraq",
+    "zh": "伊拉克巴格达"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/algebraofmohamme00khuwuoft",
+      "note": {
+        "en": "Frederic Rosen's Arabic text and English translation (1831)",
+        "zh": "罗森阿拉伯文原文与英译本（1831）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q8369",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Written in Baghdad under the caliph al-Ma'mun, the book sorts linear and quadratic problems into six standard forms and solves each by rule, entirely in words, checking the rules with geometric figures of completed squares. Its second half applies the methods to inheritance, trade and measurement. The mathematics is elementary, but the idea of treating equations as a subject of their own began here, and al-jabr gave algebra its name.",
+    "zh": "此书写于哈里发马蒙治下的巴格达，把一次和二次问题归成六种标准形式，各配一条解法，通篇用文字表述，并以配方的几何图形验证。后半部分把这些方法用于遗产分配、买卖和丈量。数学本身并不深，但把方程当成一门独立学问来处理从这里开始，西文 algebra（代数）一词也来自书名里的 al-jabr。"
+  },
+  "checked": "2026-12-12"
+}

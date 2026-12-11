@@ -1,0 +1,45 @@
+{
+  "id": "A-020010",
+  "slug": "hua-wenyi-le-pavillon-aux-pivoines",
+  "title": {
+    "orig": "Le pavillon aux pivoines: Opéra classique chinois kunqu",
+    "en": "The Peony Pavilion: Classical Chinese Kunqu Opera",
+    "zh": "牡丹亭"
+  },
+  "artist": {
+    "orig": "Hua Wen-yi, Kao Hui-lan & Troupe Lan Ting",
+    "en": "Hua Wenyi, Kao Hui-lan & Troupe Lan Ting",
+    "zh": "华文漪等",
+    "mbid": null
+  },
+  "year": 1995,
+  "released": "1995",
+  "region": "US",
+  "lang": "zh",
+  "genres": [
+    "traditional",
+    "classical"
+  ],
+  "style": {
+    "en": "Kunqu opera",
+    "zh": "昆曲"
+  },
+  "label": "INEDIT",
+  "tracks": 6,
+  "length": "105:21",
+  "mbid": "68c5f31e-2325-42d1-af32-f6fa78fb5b15",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/68c5f31e-2325-42d1-af32-f6fa78fb5b15",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Acte 1 : Un songe dans le jardin",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Hua Wenyi (1941–2022), who had headed the Shanghai Kunqu Opera Company and was known for the role of Du Liniang, remained in the United States after the company's 1989 tour there and kept performing. This 1995 recording for the French Inédit label presents six scenes from Tang Xianzu's 1598 play across two discs, opening with a 45-minute garden scene. Kunqu was proclaimed a UNESCO masterpiece of oral and intangible heritage in 2001.",
+    "zh": "华文漪（1941—2022）曾任上海昆剧团团长，以演杜丽娘知名，1989年随团赴美演出后留在美国，继续登台。这套1995年法国Inédit出版的双CD，选了汤显祖1598年写成的《牡丹亭》中的六场，开篇一场长达四十五分钟。2001年，昆曲入选联合国教科文组织首批人类口述和非物质遗产代表作。"
+  },
+  "checked": "2026-12-12"
+}

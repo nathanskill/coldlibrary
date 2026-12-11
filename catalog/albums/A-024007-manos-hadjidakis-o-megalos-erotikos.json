@@ -1,0 +1,45 @@
+{
+  "id": "A-024007",
+  "slug": "manos-hadjidakis-o-megalos-erotikos",
+  "title": {
+    "orig": "Ο μεγάλος ερωτικός",
+    "en": "O Megalos Erotikos",
+    "zh": "伟大的情爱者"
+  },
+  "artist": {
+    "orig": "Μάνος Χατζιδάκις",
+    "en": "Manos Hadjidakis",
+    "zh": "马诺斯·哈吉达基斯",
+    "mbid": "e34c6bac-7b2b-4898-a488-81792da6aca3"
+  },
+  "year": 1972,
+  "released": "1972",
+  "region": "GR",
+  "lang": "el",
+  "genres": [
+    "classical",
+    "world"
+  ],
+  "style": {
+    "en": "art song cycle",
+    "zh": "艺术歌曲套曲"
+  },
+  "label": "Νότος",
+  "tracks": 11,
+  "length": "37:46",
+  "mbid": "387949e3-8660-40db-8b3a-679c4bed4c26",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/387949e3-8660-40db-8b3a-679c4bed4c26",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Μέρες του 1903",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Hadjidakis built this cycle from Greek love poetry spanning more than two and a half thousand years, from Sappho and the Song of Songs in Greek to Cavafy and Elytis. Flery Dandonaki and Dimitris Psarianos sing it with a small, restrained ensemble. It sits between art song and popular song, and it is often counted among the composer's finest work.",
+    "zh": "专辑名直译是“伟大的情爱者”。哈吉达基斯用跨越两千五百多年的希腊爱情诗编成这套歌，从萨福和希腊文《雅歌》一直到卡瓦菲斯、埃利蒂斯。演唱是丹多纳基和普萨里亚诺斯，伴奏编制小而克制。它介于艺术歌曲和流行歌曲之间，常被列为作曲家最好的作品之一。"
+  },
+  "checked": "2026-12-12"
+}

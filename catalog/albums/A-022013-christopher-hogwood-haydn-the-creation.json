@@ -1,0 +1,44 @@
+{
+  "id": "A-022013",
+  "slug": "christopher-hogwood-haydn-the-creation",
+  "title": {
+    "orig": "The Creation",
+    "en": "Haydn: The Creation",
+    "zh": "海顿：创世记"
+  },
+  "artist": {
+    "orig": "Christopher Hogwood, Academy of Ancient Music",
+    "en": "Christopher Hogwood, Academy of Ancient Music",
+    "zh": "克里斯托弗·霍格伍德与古乐学会乐团",
+    "mbid": "00db6f13-4ec4-4ff9-ab10-07340b511e97"
+  },
+  "year": 1990,
+  "released": "1990-11",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Classical oratorio",
+    "zh": "古典主义清唱剧"
+  },
+  "label": "L'Oiseau-Lyre",
+  "tracks": 32,
+  "length": "98:57",
+  "mbid": "3a43c143-35a3-4b1f-9b68-45c4c787b71f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/3a43c143-35a3-4b1f-9b68-45c4c787b71f",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "The Creation: Part I. Overture. The Representation of Chaos",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Haydn had The Creation printed in 1800 with both German and English words, intending it for audiences in Vienna and London alike. Christopher Hogwood and the Academy of Ancient Music recorded it in English on period instruments for L'Oiseau-Lyre. The orchestral opening, a picture of chaos that only settles at the words about light, shows how far Haydn pushed descriptive writing, and this set is a well-regarded choice for hearing the work in the language its first edition also offered.",
+    "zh": "海顿1800年出版《创世记》时印了德文和英文两种唱词，维也纳和伦敦的听众都在他的考虑之内。霍格伍德和古乐学会乐团用古乐器、以英文为 L'Oiseau-Lyre 录下全曲。开头那段描绘混沌的管弦乐，要一直到唱出光的那一句才豁然开朗，可见海顿在描写性写法上走了多远。想听英文版，这一套是口碑不错的选择。"
+  },
+  "checked": "2026-12-12"
+}

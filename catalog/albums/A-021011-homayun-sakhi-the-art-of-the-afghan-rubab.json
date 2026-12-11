@@ -1,0 +1,45 @@
+{
+  "id": "A-021011",
+  "slug": "homayun-sakhi-the-art-of-the-afghan-rubab",
+  "title": {
+    "orig": "Music of Central Asia, Volume 3: The Art of the Afghan Rubâb",
+    "en": "The Art of the Afghan Rubâb",
+    "zh": "中亚音乐第三辑：阿富汗鲁巴布艺术"
+  },
+  "artist": {
+    "orig": "همایون سخی",
+    "en": "Homayun Sakhi",
+    "zh": "霍马云·萨希",
+    "mbid": "e1840a3e-19ba-4128-9936-d66db296c267"
+  },
+  "year": 2006,
+  "released": "2006-03-14",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "Kabuli rubab art music",
+    "zh": "喀布尔鲁巴布艺术音乐"
+  },
+  "label": "Smithsonian Folkways",
+  "tracks": 3,
+  "length": "70:14",
+  "mbid": "8fd776b0-cbb6-3ded-8585-32ab70c53452",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8fd776b0-cbb6-3ded-8585-32ab70c53452",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Kataghani",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Sakhi, born in Kabul in 1976 to a family of musicians, learned the rubab from his father and settled in California in the early 2000s. This third volume of the Music of Central Asia series, made with the Aga Khan Music Initiative, gives him seventy minutes for three extended performances. Two are ragas, a reminder of how closely Kabul's art music is tied to the Hindustani tradition, and the third is in the northern Afghan Kataghani style.",
+    "zh": "萨希 1976 年生于喀布尔的音乐世家，跟父亲学鲁巴布，本世纪初定居加州。这是和阿迦汗音乐计划合作的「中亚音乐」系列第三辑，用七十分钟给他三段长篇演奏。其中两段是拉格，提醒人们喀布尔的艺术音乐和印度斯坦传统有多紧密；第三段是阿富汗北部的卡塔加尼风格。"
+  },
+  "checked": "2026-12-12"
+}

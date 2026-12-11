@@ -1,0 +1,51 @@
+{
+  "id": "B-007011",
+  "slug": "newton-principia",
+  "category": "science",
+  "title": {
+    "orig": "Philosophiæ Naturalis Principia Mathematica",
+    "en": "Mathematical Principles of Natural Philosophy",
+    "zh": "自然哲学的数学原理"
+  },
+  "author": {
+    "orig": "Isaac Newton",
+    "en": "Isaac Newton",
+    "zh": "牛顿",
+    "dates": "1643 – 1727",
+    "dates_zh": "1643 – 1727"
+  },
+  "year": 1687,
+  "year_display": {
+    "en": "1687",
+    "zh": "1687 年"
+  },
+  "lang": "la",
+  "origin": {
+    "en": "England",
+    "zh": "英格兰"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1846)",
+      "note": {
+        "en": "Andrew Motte's translation, revised by N. W. Chittenden (1846)",
+        "zh": "莫特英译、奇滕登修订本（1846）"
+      }
+    }
+  ],
+  "stacks": [
+    "S-006009"
+  ],
+  "wikidata": "Q205921",
+  "score": {
+    "value": 9.6
+  },
+  "review": {
+    "en": "Newton states three laws of motion and a single law of gravitation, then derives from them Kepler's laws of the planets, the motion of the moon, the tides, the paths of comets and the flattening of the earth. The proofs are geometrical and hard going even for trained readers. It joined the physics of the sky to the physics of the ground and became the model of what a mathematical science of nature could do.",
+    "zh": "牛顿先立三条运动定律和一条万有引力定律，再由此推出开普勒的行星定律、月球运动、潮汐、彗星轨道和地球的扁平。证明全用几何，受过训练的读者也读得吃力。天上的力学和地上的力学从此合成一套，它也成了一门以数学描述自然的科学该有的样子。"
+  },
+  "checked": "2026-12-12"
+}

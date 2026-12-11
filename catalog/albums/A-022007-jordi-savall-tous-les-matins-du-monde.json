@@ -1,0 +1,44 @@
+{
+  "id": "A-022007",
+  "slug": "jordi-savall-tous-les-matins-du-monde",
+  "title": {
+    "orig": "Tous les matins du monde",
+    "en": "Tous les matins du monde",
+    "zh": "日出时让悲伤终结"
+  },
+  "artist": {
+    "orig": "Jordi Savall",
+    "en": "Jordi Savall",
+    "zh": "若尔迪·萨瓦尔",
+    "mbid": "9a4bb654-35c5-4c88-8460-39d5bb01aa57"
+  },
+  "year": 1991,
+  "released": "1991",
+  "region": "ES",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "French Baroque viol music",
+    "zh": "法国巴洛克维奥尔琴音乐"
+  },
+  "label": "Auvidis Valois",
+  "tracks": 16,
+  "length": "75:43",
+  "mbid": "f0b8d840-994c-36e3-b7ac-0b244b61b2f2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f0b8d840-994c-36e3-b7ac-0b244b61b2f2",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Improvisation sur les folies d’Espagne : extraits",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Alain Corneau's 1991 film tells the story of the viol player Sainte-Colombe and his pupil Marin Marais, and Jordi Savall chose, arranged and played its music. The soundtrack gathers pieces by Marais, Sainte-Colombe, Couperin and Lully, with the bass viol at the centre. It won the César for best music, sold far beyond the usual early-music market, and introduced the viola da gamba to a very wide public.",
+    "zh": "阿兰·科尔诺1991年的电影讲维奥尔琴家圣科隆布和学生马兰·马雷的故事，配乐由萨瓦尔选曲、改编并亲自演奏。原声收了马雷、圣科隆布、库普兰和吕利的作品，低音维奥尔琴唱主角。它拿下当年凯撒奖最佳音乐，销量远远超出古乐的小市场，让很多人第一次知道有维奥尔琴这件乐器。"
+  },
+  "checked": "2026-12-12"
+}

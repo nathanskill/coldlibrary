@@ -1,0 +1,45 @@
+{
+  "id": "A-020001",
+  "slug": "guan-pinghu-guan-pinghu-guqin-collection",
+  "title": {
+    "orig": "管平湖古琴曲集",
+    "en": "Guan Pinghu: Collected Guqin Pieces",
+    "zh": "管平湖古琴曲集"
+  },
+  "artist": {
+    "orig": "管平湖",
+    "en": "Guan Pinghu",
+    "zh": "管平湖",
+    "mbid": "5627c722-0c2b-4ca2-8b44-85c494003b4e"
+  },
+  "year": 1995,
+  "released": "1995",
+  "region": "CN",
+  "lang": "zxx",
+  "genres": [
+    "traditional",
+    "classical"
+  ],
+  "style": {
+    "en": "guqin",
+    "zh": "古琴"
+  },
+  "label": "ROI",
+  "tracks": 17,
+  "length": "139:04",
+  "mbid": "ffe36eeb-e64e-4547-ab6c-4a32f26a7d25",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/ffe36eeb-e64e-4547-ab6c-4a32f26a7d25",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "流水",
+  "score": {
+    "value": 9.2
+  },
+  "review": {
+    "en": "Guan Pinghu (1897–1967) learned from players of several qin schools and from 1952 did full-time qin research at the Central Conservatory's institute for Chinese music. He was the leading figure in dapu, rebuilding playable music from old tablature, and his versions of Guangling San and Youlan are both included. This two-disc Hong Kong set gathers seventeen of his recordings; his Liushui was later chosen for the Voyager Golden Record.",
+    "zh": "管平湖（1897—1967）早年跟随几个琴派的名家学琴，1952年起在中央音乐学院民族音乐研究所专职研究古琴。他是打谱的代表人物，把只存于古谱的曲子重新弹了出来，《广陵散》和《碣石调幽兰》都收在这里。这套香港出版的双CD收录他十七首录音，其中《流水》后来被选进旅行者号金唱片。"
+  },
+  "checked": "2026-12-12"
+}

@@ -253,7 +253,9 @@ function bookPage(ctx, e) {
       const stacks = (b.stacks || []).map((id) => ctx.open.byId.get(id)).filter(Boolean);
       const read = b.full_text === 'free'
         ? `<h2 class="h-small">${T('Read it free', '免费读全文')}</h2><ul class="read-links">${b.read.map((r) => `<li><a href="${esc(r.url)}" rel="noopener">${esc(r.name)}</a> <span class="meta">${esc(L(lang, r.note))}</span></li>`).join('')}</ul>`
-        : `<p class="meta">${T('Still in copyright: the library keeps its information, score and review, not its text.', '仍在版权期内：本馆只收书目、评分和短评，不收正文。')}</p>`;
+        : b.full_text === 'pd'
+          ? `<p class="meta">${T('Public domain, but the library has not yet found a clean free text online to link.', '已进入公有领域，但本馆还没找到可靠的免费在线全文，暂不链接。')}</p>`
+          : `<p class="meta">${T('Still in copyright: the library keeps its information, score and review, not its text.', '仍在版权期内：本馆只收书目、评分和短评，不收正文。')}</p>`;
       const sel = stacks.length ? `<h2 class="h-small">${T('In the Open Stacks', '开架书库里有')}</h2><ul class="read-links">${stacks.map((w) => `<li><a href="${workHref(lang, w)}">${esc(w.title[lang] || w.title.en)}</a> <span class="meta">${T('read in full here, with notes', '可在本站读全文，带注释')}</span></li>`).join('')}</ul>` : '';
       const authorPage = b.author && ctx.open.authors.find((r) => r.slug === personSlug(b.author) && r.works.length >= 2);
       return `<article class="book" aria-labelledby="book-title">
@@ -276,7 +278,7 @@ function bookPage(ctx, e) {
     <aside class="c-aside"><dl class="facts-list">
       <div><dt>${T('Catalogue number', '馆藏号')}</dt><dd><span class="id">${esc(b.id)}</span></dd></div>
       ${b.tradition ? `<div><dt>${T('Tradition', '传统')}</dt><dd>${esc(L(lang, b.tradition))}</dd></div>` : ''}
-      <div><dt>${T('Full text', '全文')}</dt><dd>${b.full_text === 'free' ? T('Public domain, free online', '公有领域，可免费在线读') : T('In copyright', '仍在版权期')}</dd></div>
+      <div><dt>${T('Full text', '全文')}</dt><dd>${b.full_text === 'free' ? T('Public domain, free online', '公有领域，可免费在线读') : b.full_text === 'pd' ? T('Public domain, no free text linked yet', '公有领域，暂未链接全文') : T('In copyright', '仍在版权期')}</dd></div>
     </dl><p class="meta">${T('Checked against', '核对来源')} <a href="https://www.wikidata.org/wiki/${esc(b.wikidata)}" rel="noopener">Wikidata ${esc(b.wikidata)}</a></p></aside>
   </div></div>
 </article>`;

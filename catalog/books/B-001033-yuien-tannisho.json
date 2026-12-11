@@ -1,0 +1,49 @@
+{
+  "id": "B-001033",
+  "slug": "yuien-tannisho",
+  "category": "faith",
+  "title": {
+    "orig": "歎異抄",
+    "en": "Tannishō (Lamenting the Deviations)",
+    "zh": "叹异抄"
+  },
+  "author": {
+    "orig": "唯円",
+    "en": "Yuien",
+    "zh": "唯圆",
+    "dates": "1222 – 1289",
+    "dates_zh": "1222 – 1289"
+  },
+  "year": 1288,
+  "year_display": {
+    "en": "late 13th century",
+    "zh": "13 世纪末"
+  },
+  "lang": "ja",
+  "origin": {
+    "en": "Japan",
+    "zh": "日本"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://ja.wikisource.org/wiki/%E6%AD%8E%E7%95%B0%E6%8A%84_(%E6%84%8F%E8%A8%B3%E8%81%96%E5%85%B8)",
+      "note": {
+        "en": "Modern Japanese rendering from the Hongwanji's Iyaku Seiten (1923)",
+        "zh": "本愿寺《意译圣典》现代日语译本（1923）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q1043763",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "A short book compiled, most scholars agree, by Yuien, a disciple of Shinran, some decades after his teacher's death, to set down sayings he feared were being twisted. Its first half records Shinran's words, including the well-known saying that if even the good are born in the Pure Land, how much more the wicked; the second half corrects later misreadings. Rennyo advised keeping it from casual readers, and it reached a wide modern audience only after Meiji thinkers such as Kiyozawa Manshi championed it.",
+    "zh": "此书一般认为是亲鸾弟子唯圆在师父去世数十年后所编，用意是记下他担心被曲解的师说。前半记亲鸾的话，包括「善人尚且往生，何况恶人」这句名言；后半逐条纠正后来的误解。莲如曾嘱咐不可轻示于人，直到明治时期清泽满之等人大力推崇，它才拥有广大的现代读者。"
+  },
+  "checked": "2026-12-12"
+}

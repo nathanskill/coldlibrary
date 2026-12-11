@@ -1,0 +1,45 @@
+{
+  "id": "A-020011",
+  "slug": "xian-conservatory-ensemble-chine-musique-ancienne-de-changan",
+  "title": {
+    "orig": "Chine : Musique ancienne de Chang'an, capitale de la dynastie Tang",
+    "en": "China: Ancient Music of Chang'an, Capital of the Tang Dynasty",
+    "zh": "中国：唐都长安古乐"
+  },
+  "artist": {
+    "orig": "Ensemble du conservatoire supérieur de Xian (Chang'an)",
+    "en": "Xi'an Conservatory of Music Ensemble",
+    "zh": "西安音乐学院乐团",
+    "mbid": "1b3a8a46-c158-4b82-9785-b9c1974ac6ba"
+  },
+  "year": 1991,
+  "released": "1991",
+  "region": "CN",
+  "lang": "zh",
+  "genres": [
+    "traditional",
+    "classical"
+  ],
+  "style": {
+    "en": "Chinese ensemble music",
+    "zh": "中国合奏音乐"
+  },
+  "label": "INEDIT",
+  "tracks": 7,
+  "length": "48:47",
+  "mbid": "1740d96a-331b-4e8c-8907-a5d991a88270",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1740d96a-331b-4e8c-8907-a5d991a88270",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Polomen yin (Luths p'ip'a et ruan, cithare zheng)",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Recorded by an ensemble from the Xi'an Conservatory and issued in 1991 by the French Inédit label, this program ties its music to Tang Chang'an, the city that is now Xi'an. It includes sung chapters, a pipa solo, a piece for guan oboe and sheng mouth organ, and an eighteen-minute suite. The Tang connection is the album's framing, a claim of lineage rather than a dated record of Tang-era music.",
+    "zh": "这张1991年由法国Inédit出版的唱片，由西安音乐学院的乐团录制，把曲目和唐都长安，也就是今天的西安联系在一起。内容有歌章、琵琶独奏、管子与笙的合奏，还有一套十八分钟的套曲。所谓唐代渊源，是这张唱片的定位，属于传承上的说法，并不等于有年代可考的唐代音乐。"
+  },
+  "checked": "2026-12-12"
+}

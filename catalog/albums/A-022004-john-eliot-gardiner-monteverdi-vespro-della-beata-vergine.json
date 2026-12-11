@@ -1,0 +1,44 @@
+{
+  "id": "A-022004",
+  "slug": "john-eliot-gardiner-monteverdi-vespro-della-beata-vergine",
+  "title": {
+    "orig": "Vespro della Beata Vergine",
+    "en": "Monteverdi: Vespers of 1610",
+    "zh": "蒙特威尔第：圣母晚祷"
+  },
+  "artist": {
+    "orig": "John Eliot Gardiner",
+    "en": "John Eliot Gardiner",
+    "zh": "约翰·艾略特·加德纳",
+    "mbid": "eb4fb6c3-f8e5-4923-aea9-436fcf3cf2c0"
+  },
+  "year": 1990,
+  "released": "1990-09-03",
+  "region": "GB",
+  "lang": "la",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "early Baroque sacred music",
+    "zh": "早期巴洛克宗教音乐"
+  },
+  "label": "Archiv Produktion",
+  "tracks": 14,
+  "length": "105:42",
+  "mbid": "c25d19af-8c0e-44c0-a293-922067fa0041",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/c25d19af-8c0e-44c0-a293-922067fa0041",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Vespro della Beata Vergine: 1. Versiculus & Responsorium: Deus in adiutorium / Domine ad adiuvandum",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Gardiner recorded Monteverdi's 1610 Vespers live in St Mark's Basilica, Venice, in 1989, with the Monteverdi Choir, the English Baroque Soloists and His Majesties Sagbutts and Cornetts. It was his second recording of the work, after one for Decca in 1974, and this time used period instruments throughout. The setting is the church where Monteverdi later served as maestro di cappella, which gives the recording a historical place as well as historical instruments.",
+    "zh": "1989年，加德纳带着蒙特威尔第合唱团、英国巴洛克独奏家乐团和一支短号长号乐队，在威尼斯圣马可大教堂现场录下《圣母晚祷》。这是他第二次录这部作品，1974年那版是给迪卡录的，这一次全部改用古乐器。蒙特威尔第后来就在这座教堂当乐长，乐器和场地都回到了作曲家的时代。"
+  },
+  "checked": "2026-12-12"
+}

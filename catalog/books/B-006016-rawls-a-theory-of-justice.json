@@ -1,0 +1,40 @@
+{
+  "id": "B-006016",
+  "slug": "rawls-a-theory-of-justice",
+  "category": "thought",
+  "title": {
+    "orig": "A Theory of Justice",
+    "en": "A Theory of Justice",
+    "zh": "正义论"
+  },
+  "author": {
+    "orig": "John Rawls",
+    "en": "John Rawls",
+    "zh": "约翰·罗尔斯",
+    "dates": "1921 – 2002",
+    "dates_zh": "1921 – 2002"
+  },
+  "year": 1971,
+  "year_display": {
+    "en": "1971",
+    "zh": "1971 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q300588",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Rawls asks which principles free and equal people would choose if they did not know their own place in society, deciding in an original position behind a veil of ignorance. He argues they would put equal basic liberties first, then fair equality of opportunity and the difference principle, which permits inequalities only when they benefit the least advantaged. Offered as an alternative to utilitarianism, the book revived systematic political philosophy in English and drew sustained replies from libertarians, communitarians and others.",
+    "zh": "罗尔斯设想：自由平等的人在无知之幕后，不知道自己在社会中处于什么位置，会选择怎样的原则。他论证人们会把平等的基本自由放在首位，其次是公平的机会平等和差别原则，即不平等只有在有利于最不利者时才被允许。此书意在替代功利主义，复兴了英语世界的系统政治哲学，也引来自由至上主义、社群主义等多方回应。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-021009",
+  "slug": "kim-so-hee-pansori-koreas-epic-vocal-art-and-instrumental-music",
+  "title": {
+    "orig": "P’ansori: Korea’s Epic Vocal Art & Instrumental Music",
+    "en": "P’ansori: Korea’s Epic Vocal Art & Instrumental Music",
+    "zh": "盘索里：韩国史诗说唱与器乐"
+  },
+  "artist": {
+    "orig": "김소희",
+    "en": "Kim So-hee",
+    "zh": "金素姬",
+    "mbid": "940875c4-3547-4160-a573-2cfad340030a"
+  },
+  "year": 1988,
+  "released": "1988",
+  "region": "KR",
+  "lang": "ko",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "pansori and sanjo",
+    "zh": "盘索里与散调"
+  },
+  "label": "Elektra Nonesuch",
+  "tracks": 7,
+  "length": "39:45",
+  "mbid": "9f794b40-ae47-4498-9dc0-c2255cfee9d2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9f794b40-ae47-4498-9dc0-c2255cfee9d2",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Scene From Shim‐Ch’ung‐Ga (P’ansori)",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Kim So-hee (1917–1995) was among the most celebrated pansori singers of the twentieth century. Recorded during the musicians' 1972 American tour and first issued on LP that year (listed here by its 1988 CD), this Nonesuch Explorer disc frames two scenes she sings, from the Heungbo and Simcheong stories, with instrumental pieces between them: sanjo for gayageum and geomungo, a haegeum sinawi and a movement from the chamber suite Pyeongjo hoesang. In forty minutes it offers a compact survey of Korean vocal and instrumental traditions.",
+    "zh": "金素姬（1917–1995）是二十世纪盘索里名家。这张 Nonesuch 探索者系列唱片录于 1972 年访美巡演时，当年出黑胶，这里按 1988 年 CD 著录，首尾是她演唱的《兴甫歌》和《沈清歌》选段，中间穿插伽倻琴和玄琴散调、奚琴西那威和组曲《平调会相》的一个乐章。四十分钟里是韩国声乐和器乐传统的精简缩影。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "B-006005",
+  "slug": "nagarjuna-mulamadhyamakakarika",
+  "category": "thought",
+  "title": {
+    "orig": "मूलमध्यमककारिका",
+    "en": "Fundamental Verses on the Middle Way",
+    "zh": "中论"
+  },
+  "author": {
+    "orig": "नागार्जुन",
+    "en": "Nagarjuna",
+    "zh": "龙树",
+    "dates": "c. 150 – c. 250",
+    "dates_zh": "约 150 – 约 250"
+  },
+  "year": 200,
+  "year_display": {
+    "en": "c. 2nd–3rd century",
+    "zh": "约 2 至 3 世纪"
+  },
+  "lang": "sa",
+  "origin": {
+    "en": "India",
+    "zh": "印度"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/中論_(佛教)",
+      "note": {
+        "en": "Kumarajiva's Chinese translation (409) with Pingala's commentary",
+        "zh": "鸠摩罗什汉译本（409 年），附青目释"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q1210327",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "In some four hundred and fifty short verses Nagarjuna examines causation, motion, the self, time, bondage and nirvana, and shows each to collapse once it is taken to have a fixed nature of its own. What remains is emptiness, which he identifies with dependent arising, along with the claim that nirvana and samsara are not two. Its fourfold refutations founded the Madhyamaka school, and Kumarajiva's Chinese version of 409 became a root text of the Three Treatise school and of East Asian Buddhist thought.",
+    "zh": "龙树以四百余首短偈，逐一检讨因果、去来、自我、时间、系缚与涅槃，说明凡被当作有自性之物，一经推究便站不住。剩下的是空，空即缘起，涅槃与世间也并无分别。四句破斥的论法开创了中观学派；鸠摩罗什 409 年的汉译本是三论宗的根本典籍，也深刻影响了东亚佛学。"
+  },
+  "checked": "2026-12-12"
+}

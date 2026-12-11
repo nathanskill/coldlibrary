@@ -1,0 +1,45 @@
+{
+  "id": "A-024003",
+  "slug": "leo-ferre-la-solitude",
+  "title": {
+    "orig": "La Solitude",
+    "en": "La Solitude",
+    "zh": "孤独"
+  },
+  "artist": {
+    "orig": "Léo Ferré",
+    "en": "Léo Ferré",
+    "zh": "莱奥·费雷",
+    "mbid": "15b1cbac-060a-4136-9e07-4622c52c0f60"
+  },
+  "year": 1971,
+  "released": "1971",
+  "region": "FR",
+  "lang": "fr",
+  "genres": [
+    "singer-songwriter",
+    "rock"
+  ],
+  "style": {
+    "en": "chanson with progressive rock",
+    "zh": "香颂与前卫摇滚"
+  },
+  "label": "Barclay",
+  "tracks": 9,
+  "length": "39:35",
+  "mbid": "2539de88-9f8a-3839-9c5e-be566621fa31",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/2539de88-9f8a-3839-9c5e-be566621fa31",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "La Solitude",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Past fifty, Ferré recorded La Solitude with the young French progressive rock band Zoo, who play on seven of its nine tracks and bring organ, brass and electric guitar into his orchestral writing. Several pieces are prose texts spoken over the music rather than songs. It is uneven, but it shows a postwar chanson writer moving into the language of post-1968 rock.",
+    "zh": "五十多岁的费雷和法国年轻前卫摇滚乐队 Zoo 合作录了这张《La Solitude》，九首里有七首由 Zoo 参与，在他惯用的管弦乐之外加进了风琴、铜管和电吉他。好几首与其说是歌，不如说是配乐朗诵的散文。整张作品并不均衡，却记下了一位战后香颂作者走进六八年以后摇滚语言的过程。"
+  },
+  "checked": "2026-12-12"
+}

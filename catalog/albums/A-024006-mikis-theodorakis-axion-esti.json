@@ -1,0 +1,45 @@
+{
+  "id": "A-024006",
+  "slug": "mikis-theodorakis-axion-esti",
+  "title": {
+    "orig": "Άξιον Εστί",
+    "en": "Axion Esti",
+    "zh": "理所当然"
+  },
+  "artist": {
+    "orig": "Μίκης Θεοδωράκης",
+    "en": "Mikis Theodorakis",
+    "zh": "米基斯·提奥多拉基斯",
+    "mbid": "83970769-d8ea-434b-8734-88899213c922"
+  },
+  "year": 1964,
+  "released": "1964",
+  "region": "GR",
+  "lang": "el",
+  "genres": [
+    "world",
+    "classical",
+    "folk"
+  ],
+  "style": {
+    "en": "laïko oratorio",
+    "zh": "希腊民间清唱剧"
+  },
+  "label": "His Master's Voice",
+  "tracks": 15,
+  "mbid": "18211356-c3ad-4b2a-934e-c66ee3e7c625",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/18211356-c3ad-4b2a-934e-c66ee3e7c625",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Ένα το χελιδόνι",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Theodorakis set parts of Odysseas Elytis's long poem for the popular singer Grigoris Bithikotsis, a narrator, choir and an orchestra that keeps the bouzouki at its centre. Putting a modernist poem into the musical idiom of tavernas was the point, and many Greeks learned the poem through these songs. During the military dictatorship of 1967 to 1974 Theodorakis's music was banned in Greece.",
+    "zh": "提奥多拉基斯从埃利蒂斯的长诗里选了段落，交给流行歌手比西科齐斯演唱，配上朗诵、合唱和以布祖基琴为中心的乐队。把一首现代派长诗放进小酒馆的音乐语言里，正是这部作品的用意，很多希腊人就是通过这些歌认识这首诗的。1967 至 1974 年军政府执政期间，他的音乐在希腊被禁。"
+  },
+  "checked": "2026-12-12"
+}

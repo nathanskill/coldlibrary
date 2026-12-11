@@ -1,0 +1,51 @@
+{
+  "id": "B-007013",
+  "slug": "lavoisier-elements-of-chemistry",
+  "category": "science",
+  "title": {
+    "orig": "Traité élémentaire de chimie",
+    "en": "Elements of Chemistry",
+    "zh": "化学基础论"
+  },
+  "author": {
+    "orig": "Antoine Lavoisier",
+    "en": "Antoine Lavoisier",
+    "zh": "拉瓦锡",
+    "dates": "1743 – 1794",
+    "dates_zh": "1743 – 1794"
+  },
+  "year": 1789,
+  "year_display": {
+    "en": "1789",
+    "zh": "1789 年"
+  },
+  "lang": "fr",
+  "origin": {
+    "en": "France",
+    "zh": "法国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/30775",
+      "note": {
+        "en": "Robert Kerr's translation (1790)",
+        "zh": "克尔英译本（1790）"
+      }
+    }
+  ],
+  "stacks": [
+    "S-006206"
+  ],
+  "wikidata": "Q2163561",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Lavoisier wrote this textbook to teach chemistry in the new language he had helped devise, in which a compound's name says what it is made of. He replaced phlogiston with oxygen, gave a table of simple substances that still included light and caloric, and worked on the rule that matter is neither created nor destroyed in a reaction. The careful weighing on every page did as much as the theory to make chemistry a quantitative science.",
+    "zh": "拉瓦锡写这本教科书，是为了用他参与制定的新命名法教化学：化合物的名字就说明它由什么组成。他以氧取代燃素，列出一张简单物质表，其中还留着光和热质，并以反应中物质不生不灭为前提展开论述。书中处处的精确称量，和理论本身一样，把化学推成了一门定量的科学。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-024012",
+  "slug": "martin-carthy-martin-carthy",
+  "title": {
+    "orig": "Martin Carthy",
+    "en": "Martin Carthy",
+    "zh": "马丁·卡锡"
+  },
+  "artist": {
+    "orig": "Martin Carthy",
+    "en": "Martin Carthy",
+    "zh": "马丁·卡锡",
+    "mbid": "16bf7aa1-7b25-427c-8d5b-aeb5b5da4896"
+  },
+  "year": 1965,
+  "released": "1965",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "folk",
+    "traditional"
+  ],
+  "style": {
+    "en": "English folk revival",
+    "zh": "英格兰民谣复兴"
+  },
+  "label": "Fontana",
+  "tracks": 14,
+  "length": "40:30",
+  "mbid": "eb7bc171-5c7c-3f2d-b020-5210dac8b468",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/eb7bc171-5c7c-3f2d-b020-5210dac8b468",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Martin_Carthy_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Scarborough Fair",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Carthy's debut is a set of traditional English songs sung over his own guitar, with Dave Swarbrick on fiddle and mandolin on several tracks. His open tunings and clipped, rhythmic picking gave English ballads a guitar style of their own instead of borrowed American ones. Paul Simon learned his arrangement of Scarborough Fair from Carthy in London, which carried it far beyond the folk clubs.",
+    "zh": "卡锡的首张专辑是一组英格兰传统歌谣，用他自己的吉他伴奏，有几首加上了斯沃布里克的小提琴和曼陀林。他的开放调弦和短促有力的拨弦，让英格兰叙事歌有了自己的吉他弹法，不必再借美国的。保罗·西蒙在伦敦从卡锡那里学到了《Scarborough Fair》的编法，这首歌由此远远走出了民谣俱乐部。"
+  },
+  "checked": "2026-12-12"
+}

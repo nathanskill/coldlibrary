@@ -1,0 +1,49 @@
+{
+  "id": "B-006007",
+  "slug": "wang-yangming-chuanxilu",
+  "category": "thought",
+  "title": {
+    "orig": "傳習錄",
+    "en": "Instructions for Practical Living",
+    "zh": "传习录"
+  },
+  "author": {
+    "orig": "王守仁",
+    "en": "Wang Yangming",
+    "zh": "王阳明（王守仁）",
+    "dates": "1472 – 1529",
+    "dates_zh": "1472 – 1529"
+  },
+  "year": 1518,
+  "year_display": {
+    "en": "compiled 1518–1556 by his students",
+    "zh": "1518 至 1556 年由门人编成"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/傳習錄",
+      "note": {
+        "en": "Classical Chinese text in three parts",
+        "zh": "文言原文，上中下三卷"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q701457",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Conversations and letters of Wang Yangming, gathered by his students in three parts. Against Zhu Xi's search for principle in external things, Wang holds that principle is the mind itself, that knowing and acting are one, and that the whole work of learning is to extend one's innate knowing of the good. The exchanges show the teaching being worked out with particular students and cases. It became the central text of the Yangming school in Ming China and was widely read in Tokugawa and Meiji Japan.",
+    "zh": "王阳明的语录和书信，由门人分三卷编成。针对朱熹向外物求理，他主张心即理、知行合一，为学的功夫全在致良知。书中问答都针对具体的弟子和事例展开，可以看到学说如何在讨论中成形。它是明代阳明学的核心文本，在江户和明治时期的日本也流传很广。"
+  },
+  "checked": "2026-12-12"
+}

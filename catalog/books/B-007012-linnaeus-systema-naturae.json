@@ -1,0 +1,49 @@
+{
+  "id": "B-007012",
+  "slug": "linnaeus-systema-naturae",
+  "category": "science",
+  "title": {
+    "orig": "Systema Naturae",
+    "en": "Systema Naturae",
+    "zh": "自然系统"
+  },
+  "author": {
+    "orig": "Carl Linnaeus",
+    "en": "Carl Linnaeus",
+    "zh": "林奈",
+    "dates": "1707 – 1778",
+    "dates_zh": "1707 – 1778"
+  },
+  "year": 1735,
+  "year_display": {
+    "en": "1735; 10th edition 1758",
+    "zh": "1735 年；第十版 1758 年"
+  },
+  "lang": "la",
+  "origin": {
+    "en": "Leiden, Netherlands",
+    "zh": "荷兰莱顿"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/mobot31753002972252",
+      "note": {
+        "en": "Scan of the first edition (Leiden, 1735)",
+        "zh": "1735 年莱顿初版扫描本"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q29270",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "The first edition was a dozen or so large printed pages dividing nature into three kingdoms and sorting plants by the number of their stamens and pistils. Linnaeus kept enlarging it, and the tenth edition of 1758 named animals consistently with two words, genus and species, which zoologists still treat as their starting point. Its plant system was artificial and was later replaced by natural ones, so the book lasts as a working tool more than as something to read.",
+    "zh": "初版只有十几页大开本，把自然分为三界，按雄蕊和雌蕊的数目给植物分类。林奈不断增订，1758 年第十版对动物一律用属名加种名的双名命名，至今仍是动物命名的起点。书中的植物分类体系是人为的，后来被自然分类体系取代，所以它留下来的主要是一套好用的工具，而不是一本供人通读的书。"
+  },
+  "checked": "2026-12-12"
+}

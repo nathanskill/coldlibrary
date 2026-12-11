@@ -1,0 +1,49 @@
+{
+  "id": "B-007009",
+  "slug": "vesalius-on-the-fabric-of-the-human-body",
+  "category": "science",
+  "title": {
+    "orig": "De humani corporis fabrica",
+    "en": "On the Fabric of the Human Body",
+    "zh": "人体的构造"
+  },
+  "author": {
+    "orig": "Andreas Vesalius",
+    "en": "Andreas Vesalius",
+    "zh": "维萨里",
+    "dates": "1514 – 1564",
+    "dates_zh": "1514 – 1564"
+  },
+  "year": 1543,
+  "year_display": {
+    "en": "1543",
+    "zh": "1543 年"
+  },
+  "lang": "la",
+  "origin": {
+    "en": "Padua, Italy; printed in Basel",
+    "zh": "意大利帕多瓦；巴塞尔印行"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/BIUSante_00302_1543",
+      "note": {
+        "en": "Scan of the first edition (Basel, 1543)",
+        "zh": "1543 年巴塞尔初版扫描本"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q1233009",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Seven books on bones, muscles, vessels, nerves, organs and the brain, built on dissections Vesalius performed himself as a young professor at Padua. Where Galen had relied on animals, Vesalius showed points at which human bodies differ, and he made the case that anatomy must be learned at the table, not from the text. Its large woodcuts, printed in Basel, set the standard for scientific illustration for generations.",
+    "zh": "全书七卷，讲骨骼、肌肉、血管、神经、内脏和大脑，依据的是维萨里在帕多瓦任教时亲手做的解剖。盖伦多凭动物立论，维萨里则指出人体在若干地方与之不同，并主张解剖学要在解剖台上学，而不是照本宣读。书中在巴塞尔印行的大幅木刻插图，此后好几代都是科学图像的标杆。"
+  },
+  "checked": "2026-12-12"
+}

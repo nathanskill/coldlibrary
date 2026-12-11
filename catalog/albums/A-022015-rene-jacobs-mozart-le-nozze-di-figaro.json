@@ -1,0 +1,44 @@
+{
+  "id": "A-022015",
+  "slug": "rene-jacobs-mozart-le-nozze-di-figaro",
+  "title": {
+    "orig": "Le Nozze di Figaro",
+    "en": "Mozart: The Marriage of Figaro",
+    "zh": "莫扎特：费加罗的婚礼"
+  },
+  "artist": {
+    "orig": "René Jacobs",
+    "en": "René Jacobs",
+    "zh": "勒内·雅各布斯",
+    "mbid": "47ba9b5a-a059-4bf5-a7b8-803b17145b92"
+  },
+  "year": 2004,
+  "released": "2004-03-12",
+  "region": "BE",
+  "lang": "it",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Classical opera buffa",
+    "zh": "古典主义喜歌剧"
+  },
+  "label": "harmonia mundi",
+  "tracks": 62,
+  "length": "172:04",
+  "mbid": "9a819086-a592-3986-9a62-95fc615126f7",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9a819086-a592-3986-9a62-95fc615126f7",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Le nozze di Figaro, K. 492: Sinfonia",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "René Jacobs, a Belgian countertenor turned conductor, recorded The Marriage of Figaro with Concerto Köln and a cast led by Simon Keenlyside, Véronique Gens, Patrizia Ciofi, Lorenzo Regazzo and Angelika Kirchschlager. The recitatives move at the pace of speech, with an inventive fortepiano continuo, and the ensembles are tightly paced. The set won the Grammy for best opera recording and remains a leading period-instrument Figaro.",
+    "zh": "比利时人雅各布斯原本是假声男高音，后来转做指挥。这套《费加罗的婚礼》由科隆协奏乐团伴奏，基恩利赛德、让斯、乔菲、雷加佐、基希施拉格领衔。宣叙调按说话的节奏推进，古钢琴通奏低音即兴发挥很多，重唱段落节奏紧凑。这套录音获得格莱美最佳歌剧录音奖，至今仍是古乐版《费加罗》里的首选之一。"
+  },
+  "checked": "2026-12-12"
+}

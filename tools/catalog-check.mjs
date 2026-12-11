@@ -35,8 +35,8 @@ function checkReview(where, r) {
   if (!bi(r)) return err(where, 'review needs en and zh');
   if (/[!！]/.test(r.en + r.zh)) err(where, 'no exclamation marks in the review');
   const w = words(r.en), z = zhLen(r.zh);
-  if (w < 30 || w > 110) warn(where, `review.en is ${w} words (aim 40–90)`);
-  if (z < 45 || z > 190) warn(where, `review.zh is ${z} characters (aim 60–150)`);
+  if (w < 40 || w > 90) warn(where, `review.en is ${w} words (aim 40–90)`);
+  if (z < 60 || z > 150) warn(where, `review.zh is ${z} characters (aim 60–150)`);
   if (/\b(I|I've|I'd) (listened|heard|played|cried)\b|when I (first )?heard/i.test(r.en)) err(where, 'a review must not claim listening');
 }
 function stats(name, values) {
@@ -126,10 +126,11 @@ for (const f of bookFiles) {
   if (!bi(b.year_display)) err(where, 'year_display needs en and zh');
   if (!/^[a-z]{2,3}(-[A-Za-z0-9]+)*$/.test(b.lang || '')) err(where, 'lang must be a BCP 47 code');
   if (!bi(b.origin)) err(where, 'origin needs en and zh');
-  if (!['free', 'none', 'library'].includes(b.full_text)) err(where, 'full_text must be free, none or library');
+  if (!['free', 'pd', 'none', 'library'].includes(b.full_text)) err(where, 'full_text must be free, pd, none or library');
   if (b.full_text === 'library') err(where, 'the Open Stacks already holds this whole work: no book entry is needed');
   if (b.full_text === 'free' && (!Array.isArray(b.read) || !b.read.length)) err(where, 'full_text "free" needs read links');
   if (b.full_text === 'none' && b.read && b.read.length) err(where, 'an in-copyright book has no read links');
+  if (b.full_text === 'pd' && b.read && b.read.length) err(where, 'full_text "pd" means no free text is linked: use "free" with read links');
   for (const r of b.read || []) if (!r.name || !/^https:\/\//.test(r.url || '') || !bi(r.note)) err(where, 'each read link needs name, https url and note en/zh');
   for (const s of b.stacks || []) if (!stackIds.has(s)) err(where, `stacks: ${s} is not an Open Stacks work`);
   if (!/^Q\d+$/.test(b.wikidata || '')) err(where, 'wikidata must be a Q-id');

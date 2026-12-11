@@ -1,0 +1,40 @@
+{
+  "id": "B-001038",
+  "slug": "simone-weil-gravity-and-grace",
+  "category": "faith",
+  "title": {
+    "orig": "La Pesanteur et la Grâce",
+    "en": "Gravity and Grace",
+    "zh": "重负与神恩"
+  },
+  "author": {
+    "orig": "Simone Weil",
+    "en": "Simone Weil",
+    "zh": "西蒙娜·薇依",
+    "dates": "1909 – 1943",
+    "dates_zh": "1909 – 1943"
+  },
+  "year": 1947,
+  "year_display": {
+    "en": "1947 (posthumous)",
+    "zh": "1947 年（身后出版）"
+  },
+  "lang": "fr",
+  "origin": {
+    "en": "France",
+    "zh": "法国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q16569918",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Weil did not write this book as such. Before leaving France in 1942 she left her notebooks with the farmer-philosopher Gustave Thibon, who after her death arranged extracts under headings such as attention, the void and decreation, and published them in 1947. The result is a sequence of severe, exact fragments on how the soul is pulled down by necessity and lifted only by grace. Some readers find the editor's hand too heavy, yet it remains the most read way into her thought.",
+    "zh": "这本书并非薇依亲手编成。一九四二年离开法国前，她把笔记本托付给农民哲学家古斯塔夫·蒂邦；她去世后，蒂邦摘录其中段落，按「注意力」「虚空」「去创造」等题目编排，于一九四七年出版。书中是严峻而精确的断片，讲灵魂如何被必然性往下拖，又唯有恩典能使它上升。有人嫌编者剪裁过重，但这仍是读她最常见的入口。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-021007",
+  "slug": "the-gyuto-monks-tibetan-tantric-choir",
+  "title": {
+    "orig": "Tibetan Tantric Choir",
+    "en": "Tibetan Tantric Choir",
+    "zh": "西藏密宗合诵"
+  },
+  "artist": {
+    "orig": "The Gyuto Monks",
+    "en": "The Gyuto Monks",
+    "zh": "上密院僧众",
+    "mbid": "58cfe705-a9c3-4a90-942b-e66bab4dbf5b"
+  },
+  "year": 1987,
+  "released": "1987",
+  "region": "IN",
+  "lang": "bo",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "Tibetan Buddhist chant",
+    "zh": "藏传佛教诵经"
+  },
+  "label": "Windham Hill Records",
+  "tracks": 2,
+  "length": "48:42",
+  "mbid": "8585c19d-9677-3d1d-8a13-3bd0d2691adc",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8585c19d-9677-3d1d-8a13-3bd0d2691adc",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Melody for Mahakala",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Gyuto, founded in Lhasa in 1475 as one of the main tantric colleges of the Gelug school, was re-established in India after its monks went into exile in 1959. Its choir is known for chanting in which each voice holds a very low fundamental with a clearly separated overtone above it. This 1987 Windham Hill release presents two long ritual pieces, a recitation from the Guhyasamaja Tantra and a melody for Mahakala, and helped carry the style to Western audiences.",
+    "zh": "上密院 1475 年建于拉萨，是格鲁派主要的密宗学院之一，1959 年僧人流亡后在印度重建。它的诵经以一人同时发出极低的基音和一个清楚分开的泛音著称。1987 年 Windham Hill 发行的这张唱片收了两段很长的仪轨诵唱，一段念诵《密集金刚续》，一段是大黑天的曲调，让这种唱法在西方传开。"
+  },
+  "checked": "2026-12-12"
+}

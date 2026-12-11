@@ -1,0 +1,44 @@
+{
+  "id": "A-022010",
+  "slug": "john-eliot-gardiner-bach-mass-in-b-minor",
+  "title": {
+    "orig": "Mass in B minor",
+    "en": "Bach: Mass in B minor",
+    "zh": "巴赫：b小调弥撒"
+  },
+  "artist": {
+    "orig": "John Eliot Gardiner",
+    "en": "John Eliot Gardiner",
+    "zh": "约翰·艾略特·加德纳",
+    "mbid": "eb4fb6c3-f8e5-4923-aea9-436fcf3cf2c0"
+  },
+  "year": 1985,
+  "released": "1985",
+  "region": "GB",
+  "lang": "la",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Baroque sacred music",
+    "zh": "巴洛克宗教音乐"
+  },
+  "label": "Archiv Produktion",
+  "tracks": 27,
+  "length": "106:22",
+  "mbid": "9ff5f872-d22b-3dc7-a50e-dcba22248a51",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9ff5f872-d22b-3dc7-a50e-dcba22248a51",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Mass in B minor BWV 232: I. Kyrie: Kyrie eleison",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Gardiner's Mass in B minor with the Monteverdi Choir and the English Baroque Soloists appeared on Archiv in 1985, the tercentenary of Bach's birth. It uses period instruments and a chamber-sized choir of trained voices, a middle path between the large choral societies of earlier recordings and the one-voice-per-part approach then being argued for. The set became a reference for period performance of the work, and Gardiner recorded the Mass again in 2015.",
+    "zh": "加德纳和蒙特威尔第合唱团、英国巴洛克独奏家乐团录的《b小调弥撒》，1985年由 Archiv 发行，正赶上巴赫诞辰三百年。乐队用古乐器，合唱是室内规模的职业歌手，介于早年大型合唱协会和当时有人主张的每声部一人之间。这一版成了古乐演奏这部作品的参照，加德纳2015年又重录了这部弥撒。"
+  },
+  "checked": "2026-12-12"
+}

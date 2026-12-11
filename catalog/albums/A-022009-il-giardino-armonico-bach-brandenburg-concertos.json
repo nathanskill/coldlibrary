@@ -1,0 +1,44 @@
+{
+  "id": "A-022009",
+  "slug": "il-giardino-armonico-bach-brandenburg-concertos",
+  "title": {
+    "orig": "Brandenburg Concertos nos. 1 - 6",
+    "en": "Bach: Brandenburg Concertos",
+    "zh": "巴赫：勃兰登堡协奏曲"
+  },
+  "artist": {
+    "orig": "Il Giardino Armonico",
+    "en": "Il Giardino Armonico",
+    "zh": "和谐花园古乐团",
+    "mbid": "96bcdacc-59bc-41b5-ac66-18e5b55f1689"
+  },
+  "year": 1997,
+  "released": "1997-09-16",
+  "region": "IT",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Baroque concerto grosso",
+    "zh": "巴洛克大协奏曲"
+  },
+  "label": "Teldec",
+  "tracks": 19,
+  "length": "92:25",
+  "mbid": "71a343af-0d07-4a46-9351-f037b922bdac",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/71a343af-0d07-4a46-9351-f037b922bdac",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Brandenburg Concerto no. 1 in F major, BWV 1046: I. (Allegro)",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Il Giardino Armonico, the Milan period-instrument group led by Giovanni Antonini, recorded the six Brandenburg Concertos for Teldec after its much-discussed Vivaldi. Bach wrote each concerto for a different combination of soloists, and this set leans into those differences with quick tempos, hard accents and natural horns and recorders well forward. It divided critics on release, and it is a clear example of the Italian school applied to Bach.",
+    "zh": "和谐花园是米兰的一支古乐团，由安东尼尼带领，在维瓦尔第录音引起热议之后，又为 Teldec 录了巴赫六首《勃兰登堡协奏曲》。巴赫给每一首都配了不同的独奏组合，这一版顺着这些差别做足文章：速度快、重音硬，自然圆号和竖笛都放得很靠前。发行时评论界意见分歧，它是意大利古乐风格用在巴赫身上的一个鲜明例子。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-021006",
+  "slug": "the-gabby-pahinui-hawaiian-band-vol-1",
+  "title": {
+    "orig": "The Gabby Pahinui Hawaiian Band, Vol. 1",
+    "en": "The Gabby Pahinui Hawaiian Band, Vol. 1",
+    "zh": "加比·帕希努伊夏威夷乐队 第一辑"
+  },
+  "artist": {
+    "orig": "The Gabby Pahinui Hawaiian Band",
+    "en": "The Gabby Pahinui Hawaiian Band",
+    "zh": "加比·帕希努伊夏威夷乐队",
+    "mbid": "ee42d3e5-8658-4263-ab28-d4e6fca02efb"
+  },
+  "year": 1975,
+  "released": "1975",
+  "region": "US",
+  "lang": "haw",
+  "genres": [
+    "traditional",
+    "folk"
+  ],
+  "style": {
+    "en": "Hawaiian slack-key guitar",
+    "zh": "夏威夷松弦吉他"
+  },
+  "label": "Panini Records",
+  "tracks": 11,
+  "length": "41:29",
+  "mbid": "3d2a12bf-451d-3745-bd56-49ed55509623",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/3d2a12bf-451d-3745-bd56-49ed55509623",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Moani ke ʻala",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Gabby Pahinui, the leading slack-key guitarist of his generation, made this with a band built around his sons Cyril and Bla and fellow players, with Ry Cooder sitting in on mandolin and tiple. The repertoire is mostly Hawaiian-language songs, played on interlocking open-tuned guitars and bass. Issued by the small Panini label in 1975, it became a cornerstone of the Hawaiian Renaissance of the 1970s and introduced many listeners outside the islands to slack key.",
+    "zh": "加比·帕希努伊是那一代最重要的夏威夷松弦吉他手。这张唱片的乐队由他的两个儿子西里尔、布拉和老搭档组成，莱·库德也来客串。曲目大多是夏威夷语歌曲，由几把开放调弦的吉他和贝斯交织演奏。1975 年由小厂牌 Panini 发行，成了七十年代夏威夷文化复兴的基石，也让许多岛外的人第一次认识松弦吉他。"
+  },
+  "checked": "2026-12-12"
+}

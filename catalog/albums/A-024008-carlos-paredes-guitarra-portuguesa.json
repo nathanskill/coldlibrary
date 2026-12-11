@@ -1,0 +1,45 @@
+{
+  "id": "A-024008",
+  "slug": "carlos-paredes-guitarra-portuguesa",
+  "title": {
+    "orig": "Guitarra Portuguesa",
+    "en": "Guitarra Portuguesa",
+    "zh": "葡萄牙吉他"
+  },
+  "artist": {
+    "orig": "Carlos Paredes",
+    "en": "Carlos Paredes",
+    "zh": "卡洛斯·帕雷德斯",
+    "mbid": "278e5176-b4f2-4a77-8ab3-5da847765b9e"
+  },
+  "year": 1967,
+  "released": "1967",
+  "region": "PT",
+  "lang": "zxx",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "Portuguese guitar",
+    "zh": "葡萄牙吉他独奏"
+  },
+  "label": "Columbia",
+  "tracks": 11,
+  "length": "31:40",
+  "mbid": "8e6ff336-9e6b-3496-afa3-bbee0c10cd2e",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8e6ff336-9e6b-3496-afa3-bbee0c10cd2e",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Canção verdes anos",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "The twelve-string Portuguese guitar was mostly heard behind fado singers until Paredes, son of the Coimbra guitarist Artur Paredes, made it a solo voice. His first full album gathers his own compositions, accompanied by a classical guitar, including the theme he wrote for the film Os Verdes Anos. It remains the reference record for the instrument outside fado.",
+    "zh": "十二弦的葡萄牙吉他向来多是给法朵歌手伴奏，到了帕雷德斯手里才成了独奏乐器，他的父亲是科英布拉吉他手阿图尔·帕雷德斯。这第一张完整专辑收的都是他自己的作品，另有一把古典吉他相伴，其中包括他为电影《绿色年华》写的主题。在法朵之外，它至今是这件乐器的标准唱片。"
+  },
+  "checked": "2026-12-12"
+}

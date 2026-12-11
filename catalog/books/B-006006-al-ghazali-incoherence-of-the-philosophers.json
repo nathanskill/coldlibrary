@@ -1,0 +1,40 @@
+{
+  "id": "B-006006",
+  "slug": "al-ghazali-incoherence-of-the-philosophers",
+  "category": "thought",
+  "title": {
+    "orig": "تهافت الفلاسفة",
+    "en": "The Incoherence of the Philosophers",
+    "zh": "哲学家的矛盾"
+  },
+  "author": {
+    "orig": "أبو حامد الغزالي",
+    "en": "Al-Ghazali",
+    "zh": "安萨里",
+    "dates": "1058 – 1111",
+    "dates_zh": "1058 – 1111"
+  },
+  "year": 1095,
+  "year_display": {
+    "en": "1095",
+    "zh": "1095 年"
+  },
+  "lang": "ar",
+  "origin": {
+    "en": "Baghdad (Seljuk Empire)",
+    "zh": "巴格达（塞尔柱帝国）"
+  },
+  "tradition": null,
+  "full_text": "pd",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q2736005",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Al-Ghazali sets out to show, on the philosophers' own logical terms, that twenty of their doctrines, chiefly as found in Avicenna, are unproven. Three he judges contrary to faith: the eternity of the world, God's knowing only universals, and the denial of bodily resurrection. The seventeenth discussion argues that the tie between cause and effect is not necessary but a regularity God sustains. Averroes answered with The Incoherence of the Incoherence, and the exchange framed later Islamic debate on reason and revelation.",
+    "zh": "安萨里用哲学家自己的逻辑，论证以伊本·西那为代表的二十项哲学学说都未能证成，其中三项被判为背离信仰：世界永恒、神只知共相、否认肉身复活。第十七问指出因与果之间并无必然联系，只是神所维持的常规。伊本·鲁世德作《矛盾的矛盾》回应，这场交锋成了伊斯兰世界理性与启示之争的基本框架。"
+  },
+  "checked": "2026-12-12"
+}

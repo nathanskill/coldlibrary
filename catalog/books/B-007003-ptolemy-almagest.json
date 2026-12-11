@@ -1,0 +1,49 @@
+{
+  "id": "B-007003",
+  "slug": "ptolemy-almagest",
+  "category": "science",
+  "title": {
+    "orig": "Μαθηματικὴ Σύνταξις",
+    "en": "Almagest",
+    "zh": "天文学大成"
+  },
+  "author": {
+    "orig": "Κλαύδιος Πτολεμαῖος",
+    "en": "Ptolemy",
+    "zh": "托勒密",
+    "dates": "c. 100 – c. 170",
+    "dates_zh": "约 100 – 约 170"
+  },
+  "year": 150,
+  "year_display": {
+    "en": "c. 150 CE",
+    "zh": "约公元 150 年"
+  },
+  "lang": "grc",
+  "origin": {
+    "en": "Alexandria, Egypt",
+    "zh": "埃及亚历山大"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/india.history.resource.111794",
+      "note": {
+        "en": "Halma's Greek text with French translation, vol. 1 (1813)",
+        "zh": "阿尔马希腊文原文与法译本第一卷（1813）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q155952",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Ptolemy set out to account for the motions of the sun, moon and planets with geometry precise enough to predict them, using eccentric circles, epicycles and the equant, and added a catalogue of more than a thousand stars. The model was wrong about the centre of the world but worked as a calculating instrument. It reached Europe largely through Arabic translations, which gave it its common name, and held the field for some fourteen centuries.",
+    "zh": "托勒密想用几何把日、月和行星的运动算准，算到可以预报，为此用了偏心圆、本轮和对点，书中还附有一千多颗恒星的星表。地球居中的前提错了，但作为一套计算工具它确实好用。此书主要经阿拉伯文译本传回欧洲，通行的书名也来自阿拉伯语，此后统治天文学约一千四百年。"
+  },
+  "checked": "2026-12-12"
+}

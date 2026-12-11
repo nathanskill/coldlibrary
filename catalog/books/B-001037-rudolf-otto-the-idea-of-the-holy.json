@@ -1,0 +1,49 @@
+{
+  "id": "B-001037",
+  "slug": "rudolf-otto-the-idea-of-the-holy",
+  "category": "faith",
+  "title": {
+    "orig": "Das Heilige",
+    "en": "The Idea of the Holy",
+    "zh": "论神圣"
+  },
+  "author": {
+    "orig": "Rudolf Otto",
+    "en": "Rudolf Otto",
+    "zh": "鲁道夫·奥托",
+    "dates": "1869 – 1937",
+    "dates_zh": "1869 – 1937"
+  },
+  "year": 1917,
+  "year_display": {
+    "en": "1917",
+    "zh": "1917 年"
+  },
+  "lang": "de",
+  "origin": {
+    "en": "Germany",
+    "zh": "德国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/dasheiligeuberda00otto",
+      "note": {
+        "en": "1925 German edition (Perthes), scan",
+        "zh": "1925 年德文版（佩尔特斯）扫描"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q12046515",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Otto, a Lutheran theologian at Marburg, argued that religion begins not in ethics or doctrine but in the experience of something wholly other, for which he coined the word numinous. He analysed it as a mystery that makes one tremble and yet draws one in, and traced it through scripture, hymns and the art of several religions. The case leans on the reader recognising the feeling, and its Kantian scaffolding has aged, but its vocabulary entered the study of religion for good and shaped Eliade, Tillich and C. S. Lewis.",
+    "zh": "马堡的路德宗神学家奥托主张宗教的根源不在伦理或教义，而在对「全然相异者」的体验，他为此造了 numinous 一词。他称之为令人战栗又令人着迷的奥秘，在多种宗教的经文、诗歌与艺术里追索。论证有赖读者认得这种感受，康德式框架也已过时，但这套术语从此进入宗教研究，伊利亚德、蒂利希、C. S. 路易斯都受其影响。"
+  },
+  "checked": "2026-12-12"
+}

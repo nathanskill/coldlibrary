@@ -1,0 +1,49 @@
+{
+  "id": "B-001035",
+  "slug": "teresa-of-avila-interior-castle",
+  "category": "faith",
+  "title": {
+    "orig": "Las moradas del castillo interior",
+    "en": "The Interior Castle",
+    "zh": "七宝楼台"
+  },
+  "author": {
+    "orig": "Teresa de Jesús",
+    "en": "Teresa of Ávila",
+    "zh": "阿维拉的德兰",
+    "dates": "1515 – 1582",
+    "dates_zh": "1515 – 1582"
+  },
+  "year": 1577,
+  "year_display": {
+    "en": "written 1577; published 1588",
+    "zh": "1577 年写成，1588 年出版"
+  },
+  "lang": "es",
+  "origin": {
+    "en": "Spain",
+    "zh": "西班牙"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/interiorcastleor00tere",
+      "note": {
+        "en": "1921 scan of the Benedictines of Stanbrook translation",
+        "zh": "斯坦布鲁克本笃会修女英译本 1921 年扫描"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q2475623",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Teresa wrote it in 1577 at the request of her superiors, within a few months and in the middle of the conflicts over her Carmelite reform. She pictures the soul as a castle of crystal with seven sets of rooms, through which prayer leads inward to union with God. The style is conversational, digressive and frank about her own confusions, which makes a demanding subject approachable. Fray Luis de León published it in 1588, and in 1970 Teresa became one of the first two women named Doctors of the Church.",
+    "zh": "一五七七年，德兰奉上级之命，在加尔默罗会改革风波正紧时，用几个月写成此书。她把灵魂比作一座水晶城堡，内有七重住所，祈祷引人一层层走向与上帝的结合。文字像谈话，常离题，也坦白承认自己的困惑，难懂的题目因此变得亲近。一五八八年由路易斯·德·莱昂修士出版；一九七〇年德兰成为最早获封教会圣师的两位女性之一。"
+  },
+  "checked": "2026-12-12"
+}

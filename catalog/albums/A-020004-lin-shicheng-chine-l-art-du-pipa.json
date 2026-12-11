@@ -1,0 +1,45 @@
+{
+  "id": "A-020004",
+  "slug": "lin-shicheng-chine-l-art-du-pipa",
+  "title": {
+    "orig": "Chine: L'art du pipa",
+    "en": "China: The Art of the Pipa",
+    "zh": "中国：琵琶艺术"
+  },
+  "artist": {
+    "orig": "林石城",
+    "en": "Lin Shicheng",
+    "zh": "林石城",
+    "mbid": "90bd16e0-a188-4abb-9e78-ec3b3b5e48b8"
+  },
+  "year": 1993,
+  "released": "1993-08",
+  "region": "CN",
+  "lang": "zxx",
+  "genres": [
+    "traditional",
+    "classical"
+  ],
+  "style": {
+    "en": "Pudong-school pipa",
+    "zh": "浦东派琵琶"
+  },
+  "label": "Ocora",
+  "tracks": 9,
+  "length": "65:05",
+  "mbid": "a11e1b4d-db2a-4ff3-b6da-3334ecf333f4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/a11e1b4d-db2a-4ff3-b6da-3334ecf333f4",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Le roi se défait de son armure - Bawang xiejia",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Lin Shicheng carried the Pudong school of pipa and taught it at the Central Conservatory in Beijing; Liu Dehai and Wu Man were among his students. On this 1993 Ocora recital he sets short pieces such as Chu Shui Lian beside the large suites Chun Jiang Hua Yue Ye, Hangong Qiuyue and Bawang Xiejia. It keeps on record the playing of a teacher whose line runs through much of modern pipa.",
+    "zh": "林石城是浦东派琵琶的传人，在中央音乐学院任教，刘德海、吴蛮都跟他学过。1993年这张Ocora独奏专辑里，既有《出水莲》这样的小曲，也有《春江花月夜》《汉宫秋月》《霸王卸甲》这些大套。它记下的是一位老师本人的演奏，而今天许多琵琶演奏家都出自他这一脉。"
+  },
+  "checked": "2026-12-12"
+}

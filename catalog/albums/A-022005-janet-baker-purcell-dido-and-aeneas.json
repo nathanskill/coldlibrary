@@ -1,0 +1,41 @@
+{
+  "id": "A-022005",
+  "slug": "janet-baker-purcell-dido-and-aeneas",
+  "title": {
+    "orig": "Dido and Aeneas",
+    "en": "Purcell: Dido and Aeneas",
+    "zh": "珀塞尔：狄多与埃涅阿斯"
+  },
+  "artist": {
+    "orig": "Janet Baker, Anthony Lewis",
+    "en": "Janet Baker, Anthony Lewis",
+    "zh": "珍妮特·贝克、安东尼·刘易斯",
+    "mbid": "c02b5594-06d9-40e8-8689-abc6e1dbe4fd"
+  },
+  "year": 1961,
+  "released": "1961",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "English Baroque opera",
+    "zh": "英国巴洛克歌剧"
+  },
+  "mbid": "61abfcf9-fa74-36f5-8bd3-a4b4e44428c3",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/61abfcf9-fa74-36f5-8bd3-a4b4e44428c3",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Dido and Aeneas, Z. 626: Act III",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Janet Baker was in her late twenties when she recorded Dido under Anthony Lewis, with Patricia Clark as Belinda, Raimund Herincx as Aeneas, Monica Sinclair as the Sorceress and the English Chamber Orchestra. The opera is barely an hour long, and its weight falls on Dido's final lament over a repeating ground bass. The recording did much to establish Baker's name, and later Didos have often been measured against it.",
+    "zh": "珍妮特·贝克录这版狄多时还不到三十岁，指挥是安东尼·刘易斯，帕特丽夏·克拉克唱贝琳达，赫林克斯唱埃涅阿斯，莫妮卡·辛克莱唱女巫，英国室内乐团伴奏。全剧不到一小时，分量压在最后那段建立在固定低音上的狄多哀歌。这张录音为贝克打响了名声，后来的狄多也常被拿来和她比。"
+  },
+  "checked": "2026-12-12"
+}

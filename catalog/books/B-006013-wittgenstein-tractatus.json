@@ -1,0 +1,40 @@
+{
+  "id": "B-006013",
+  "slug": "wittgenstein-tractatus",
+  "category": "thought",
+  "title": {
+    "orig": "Logisch-philosophische Abhandlung",
+    "en": "Tractatus Logico-Philosophicus",
+    "zh": "逻辑哲学论"
+  },
+  "author": {
+    "orig": "Ludwig Wittgenstein",
+    "en": "Ludwig Wittgenstein",
+    "zh": "维特根斯坦",
+    "dates": "1889 – 1951",
+    "dates_zh": "1889 – 1951"
+  },
+  "year": 1921,
+  "year_display": {
+    "en": "1921; German–English edition 1922",
+    "zh": "1921 年；1922 年德英对照本"
+  },
+  "lang": "de",
+  "origin": {
+    "en": "Austria",
+    "zh": "奥地利"
+  },
+  "tradition": null,
+  "full_text": "pd",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q655717",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Seven numbered propositions, with decimal comments beneath them, set out how language pictures the world: a proposition has sense by sharing logical form with a possible state of affairs, and the truths of logic say nothing. What cannot be said, including ethics, aesthetics and the book's own propositions, can only be shown. It shaped the Vienna Circle and early analytic philosophy, and Wittgenstein's later work, published after his death, rejected much of its account of meaning.",
+    "zh": "七个编号命题，下面用小数编号层层加注，说明语言如何描画世界：命题与可能的事态共有逻辑形式，因而有意义；逻辑真理则什么也没说。不可说的东西，包括伦理、美学乃至书中这些命题本身，只能显示。它影响了维也纳学派和早期分析哲学；维特根斯坦身后出版的后期著作，又推翻了书中大部分的意义理论。"
+  },
+  "checked": "2026-12-12"
+}

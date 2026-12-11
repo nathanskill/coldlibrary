@@ -1,0 +1,40 @@
+{
+  "id": "B-007015",
+  "slug": "schrodinger-what-is-life",
+  "category": "science",
+  "title": {
+    "orig": "What Is Life?",
+    "en": "What Is Life? The Physical Aspect of the Living Cell",
+    "zh": "生命是什么"
+  },
+  "author": {
+    "orig": "Erwin Schrödinger",
+    "en": "Erwin Schrödinger",
+    "zh": "薛定谔",
+    "dates": "1887 – 1961",
+    "dates_zh": "1887 – 1961"
+  },
+  "year": 1944,
+  "year_display": {
+    "en": "1944",
+    "zh": "1944 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "Dublin, Ireland",
+    "zh": "爱尔兰都柏林"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q910963",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Lectures given in Dublin in 1943 by a physicist asking how heredity can be so stable when molecules are so small. Schrödinger guessed that genes are carried by an aperiodic crystal whose arrangement works as a code, and that living things keep their order by drawing it from their surroundings. Several of the details were wrong, but the short book drew physicists into biology, and Francis Crick was among those who credited it.",
+    "zh": "这是一位物理学家 1943 年在都柏林的讲演，问的是：分子那么小，遗传为什么能那么稳定。薛定谔猜测，基因由一种「非周期性晶体」承载，其排列就是一套密码；生物则靠从环境中汲取秩序来维持自身的秩序。不少细节后来证明不对，但这本小书把一批物理学家引向了生物学，克里克就提到过它对自己的影响。"
+  },
+  "checked": "2026-12-12"
+}

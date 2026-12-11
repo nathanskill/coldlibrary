@@ -1,0 +1,44 @@
+{
+  "id": "A-022003",
+  "slug": "jordi-savall-dowland-lachrimae",
+  "title": {
+    "orig": "Lachrimæ or Seaven Teares: 1604",
+    "en": "Dowland: Lachrimae, or Seaven Teares",
+    "zh": "道兰：泪之七滴"
+  },
+  "artist": {
+    "orig": "Jordi Savall, Hespèrion XX",
+    "en": "Jordi Savall, Hespèrion XX",
+    "zh": "若尔迪·萨瓦尔与 Hespèrion XX",
+    "mbid": "9a4bb654-35c5-4c88-8460-39d5bb01aa57"
+  },
+  "year": 1988,
+  "released": "1988",
+  "region": "ES",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Elizabethan consort music",
+    "zh": "伊丽莎白时代器乐合奏"
+  },
+  "label": "Auvidis",
+  "tracks": 21,
+  "length": "70:44",
+  "mbid": "350b636a-2c32-3dd1-901c-816ae71c9258",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/350b636a-2c32-3dd1-901c-816ae71c9258",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Lachrimæ Antiquæ",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "John Dowland published Lachrimae in 1604: seven pavans built on the same falling figure, followed by fourteen other dances, all for five viols and lute. Jordi Savall and Hespèrion XX recorded the whole collection in its printed order for Astrée. The seven slow variations on one theme make an unusual design for the period, and this account remains one of the standard ways into Dowland's instrumental music.",
+    "zh": "道兰1604年出版的《泪之七滴》，前面是七首建立在同一个下行音型上的帕凡舞曲，后面跟着十四首其他舞曲，编制都是五把维奥尔琴加鲁特琴。萨瓦尔和 Hespèrion XX 按原版顺序为 Astrée 录下全集。用七首慢舞曲反复写同一个主题，在当时是少见的构思；想认识道兰的器乐作品，这一版至今仍是常用的入口。"
+  },
+  "checked": "2026-12-12"
+}

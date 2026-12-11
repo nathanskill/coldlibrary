@@ -1,0 +1,40 @@
+{
+  "id": "B-001030",
+  "slug": "ibn-arabi-fusus-al-hikam",
+  "category": "faith",
+  "title": {
+    "orig": "فصوص الحكم",
+    "en": "The Ringstones of Wisdom (Fusus al-Hikam)",
+    "zh": "智慧的珍宝"
+  },
+  "author": {
+    "orig": "ابن عربي",
+    "en": "Ibn Arabi",
+    "zh": "伊本·阿拉比",
+    "dates": "1165 – 1240",
+    "dates_zh": "1165 – 1240"
+  },
+  "year": 1229,
+  "year_display": {
+    "en": "c. 1229",
+    "zh": "约 1229 年"
+  },
+  "lang": "ar",
+  "origin": {
+    "en": "Damascus",
+    "zh": "大马士革"
+  },
+  "tradition": null,
+  "full_text": "pd",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q5943189",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Ibn Arabi said the book was handed to him by the Prophet in a dream at Damascus in 1229. Its twenty-seven chapters each take a prophet, from Adam to Muhammad, as the setting for one facet of divine wisdom, in prose that is compressed, allusive and hard. Later readers built on it the doctrine they called the unity of being, and it drew more than a hundred commentaries along with sharp attacks, Ibn Taymiyya's among them.",
+    "zh": "伊本·阿拉比自述，此书是一二二九年他在大马士革梦中由先知亲手授予。全书二十七章，每章以一位先知为托，从阿丹到穆罕默德，各显神圣智慧的一个面向，文字凝练隐晦，极难读。后人据此发展出所谓「存在单一论」，注释多达百余种，批评者也不少，伊本·泰米叶抨击尤烈。"
+  },
+  "checked": "2026-12-12"
+}

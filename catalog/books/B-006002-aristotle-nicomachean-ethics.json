@@ -1,0 +1,49 @@
+{
+  "id": "B-006002",
+  "slug": "aristotle-nicomachean-ethics",
+  "category": "thought",
+  "title": {
+    "orig": "Ἠθικὰ Νικομάχεια",
+    "en": "Nicomachean Ethics",
+    "zh": "尼各马可伦理学"
+  },
+  "author": {
+    "orig": "Ἀριστοτέλης",
+    "en": "Aristotle",
+    "zh": "亚里士多德",
+    "dates": "384 – 322 BCE",
+    "dates_zh": "前 384 – 前 322"
+  },
+  "year": -340,
+  "year_display": {
+    "en": "c. 340 BCE",
+    "zh": "约公元前 340 年"
+  },
+  "lang": "grc",
+  "origin": {
+    "en": "Greece",
+    "zh": "希腊"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/8438",
+      "note": {
+        "en": "D. P. Chase's English translation, Everyman's Library edition introduced by J. A. Smith",
+        "zh": "蔡斯英译本，人人文库版，史密斯作导言"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q474537",
+  "score": {
+    "value": 9.2
+  },
+  "review": {
+    "en": "Aristotle starts from the claim that every action aims at some good and asks what the highest human good is. His answer, happiness as activity of the soul in accordance with virtue, is worked out through the doctrine of the mean, practical wisdom, voluntary action, justice, weakness of will and two books on friendship. Its method of starting from common opinion and testing it shaped medieval ethics, and it remains the main source of modern virtue ethics.",
+    "zh": "亚里士多德从「一切行为都指向某种善」出发，追问人的最高善是什么。答案是合乎德性的灵魂活动，也就是幸福，他借中道、明智、自愿行为、正义、意志软弱和两卷论友爱逐层展开。先摆出常人意见再加辨析的做法塑造了中世纪伦理学，此书至今也是当代德性伦理学的主要来源。"
+  },
+  "checked": "2026-12-12"
+}

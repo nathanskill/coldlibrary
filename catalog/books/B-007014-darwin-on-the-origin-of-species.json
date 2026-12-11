@@ -1,0 +1,51 @@
+{
+  "id": "B-007014",
+  "slug": "darwin-on-the-origin-of-species",
+  "category": "science",
+  "title": {
+    "orig": "On the Origin of Species",
+    "en": "On the Origin of Species",
+    "zh": "物种起源"
+  },
+  "author": {
+    "orig": "Charles Darwin",
+    "en": "Charles Darwin",
+    "zh": "达尔文",
+    "dates": "1809 – 1882",
+    "dates_zh": "1809 – 1882"
+  },
+  "year": 1859,
+  "year_display": {
+    "en": "1859",
+    "zh": "1859 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "England",
+    "zh": "英格兰"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/1228",
+      "note": {
+        "en": "First edition (1859)",
+        "zh": "1859 年初版"
+      }
+    }
+  ],
+  "stacks": [
+    "S-006012"
+  ],
+  "wikidata": "Q20124",
+  "score": {
+    "value": 9.2
+  },
+  "review": {
+    "en": "Darwin called it one long argument: species change over generations, and natural selection, acting on small inherited variations, explains how they come to fit their ways of life. He built the case slowly from pigeon breeding, geology, the spread of animals across islands and the shared structures of living things, and gave a whole chapter to objections. He knew nothing of genes, yet the framework has held and organises all of biology.",
+    "zh": "达尔文自称全书是「一个长篇论证」：物种代代在变，自然选择作用于细小的可遗传变异，说明了生物为何与它们的生活方式相适应。他从家鸽育种、地质、岛屿上的动物分布和生物共有的结构一点点铺陈论据，还专辟一章回应反对意见。他对基因一无所知，这套框架却站住了，至今统摄整个生物学。"
+  },
+  "checked": "2026-12-12"
+}

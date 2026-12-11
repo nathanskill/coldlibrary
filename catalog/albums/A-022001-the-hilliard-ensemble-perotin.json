@@ -1,0 +1,44 @@
+{
+  "id": "A-022001",
+  "slug": "the-hilliard-ensemble-perotin",
+  "title": {
+    "orig": "Perotin",
+    "en": "Perotin",
+    "zh": "佩罗坦"
+  },
+  "artist": {
+    "orig": "The Hilliard Ensemble",
+    "en": "The Hilliard Ensemble",
+    "zh": "希利亚德合唱团",
+    "mbid": "c8db3d2b-19d8-4dc7-b2cb-deea37aa274a"
+  },
+  "year": 1989,
+  "released": "1989-10-01",
+  "region": "GB",
+  "lang": "la",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Notre-Dame organum",
+    "zh": "圣母院奥尔加农"
+  },
+  "label": "ECM Records",
+  "tracks": 9,
+  "length": "67:38",
+  "mbid": "83082bfc-071c-3d46-8709-020f288ce4e4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/83082bfc-071c-3d46-8709-020f288ce4e4",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Viderunt omnes",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Pérotin worked at Notre-Dame in Paris around 1200, and his four-voice organa Viderunt omnes and Sederunt principes are among the earliest large-scale polyphony to survive. The Hilliard Ensemble, then directed by Paul Hillier, recorded them with conductus and other pieces of the period for ECM's New Series. The album carried this music well beyond specialist circles, and ECM followed it with many more early-music records.",
+    "zh": "佩罗坦约在1200年前后供职于巴黎圣母院，他的四声部奥尔加农《Viderunt omnes》和《Sederunt principes》是现存最早的大型复调作品之一。希利亚德合唱团当时由希利尔带领，为 ECM 录下这两首和几首同时代作品。唱片把这批音乐带出了专业圈子，ECM 此后也出了更多古乐唱片。"
+  },
+  "checked": "2026-12-12"
+}

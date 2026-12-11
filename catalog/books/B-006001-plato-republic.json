@@ -1,0 +1,49 @@
+{
+  "id": "B-006001",
+  "slug": "plato-republic",
+  "category": "thought",
+  "title": {
+    "orig": "Πολιτεία",
+    "en": "The Republic",
+    "zh": "理想国"
+  },
+  "author": {
+    "orig": "Πλάτων",
+    "en": "Plato",
+    "zh": "柏拉图",
+    "dates": "c. 428 – 348 BCE",
+    "dates_zh": "约前 428 – 前 348"
+  },
+  "year": -375,
+  "year_display": {
+    "en": "c. 375 BCE",
+    "zh": "约公元前 375 年"
+  },
+  "lang": "grc",
+  "origin": {
+    "en": "Greece",
+    "zh": "希腊"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/1497",
+      "note": {
+        "en": "Benjamin Jowett's English translation",
+        "zh": "乔伊特英译本"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q123397",
+  "score": {
+    "value": 9.5
+  },
+  "review": {
+    "en": "Asked what justice is and whether the just life is better than the unjust, Socrates builds a city in speech whose three classes mirror the three parts of the soul. Along the way come rule by philosopher-kings, the education of guardians, the sun, the line and the cave, the decline of constitutions and the banishing of the poets. Many of the questions that later political theory, ethics and metaphysics argued over are already posed here.",
+    "zh": "苏格拉底从「什么是正义、正义的人是否过得更好」问起，在言谈中建起一座城邦，让城邦的三个阶层对应灵魂的三个部分。哲人王、护卫者的教育、太阳线段洞穴三个比喻、政体的衰变、把诗人逐出城邦，都出自这里。后世政治理论、伦理学和形而上学争论的许多问题，在书中都已提出。"
+  },
+  "checked": "2026-12-12"
+}

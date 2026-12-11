@@ -1,0 +1,44 @@
+{
+  "id": "A-022006",
+  "slug": "william-christie-lully-atys",
+  "title": {
+    "orig": "Atys",
+    "en": "Lully: Atys",
+    "zh": "吕利：阿蒂斯"
+  },
+  "artist": {
+    "orig": "William Christie, Les Arts Florissants",
+    "en": "William Christie, Les Arts Florissants",
+    "zh": "威廉·克里斯蒂与繁花古乐团",
+    "mbid": "b254df07-01e9-45d0-ae9b-0cd717d2163d"
+  },
+  "year": 1987,
+  "released": "1987",
+  "region": "FR",
+  "lang": "fr",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "French Baroque tragédie en musique",
+    "zh": "法国巴洛克抒情悲剧"
+  },
+  "label": "harmonia mundi",
+  "tracks": 41,
+  "length": "170:40",
+  "mbid": "a0876d55-fe16-4f38-9b96-2fc7fd192156",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/a0876d55-fe16-4f38-9b96-2fc7fd192156",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Atys, Prologue : Ouverture",
+  "score": {
+    "value": 9.2
+  },
+  "review": {
+    "en": "Lully's Atys of 1676 was known as the king's opera, a favourite of Louis XIV, but it had long gone unstaged. William Christie and Les Arts Florissants revived it in 1987, three hundred years after Lully's death, in a production directed by Jean-Marie Villégier, and recorded it the same year with Guy de Mey in the title role. The staging and this set are widely credited with starting the modern revival of French Baroque opera.",
+    "zh": "吕利1676年的《阿蒂斯》是路易十四偏爱的作品，有「国王的歌剧」之称，此后却长期无人上演。1987年，正值吕利去世三百年，克里斯蒂和繁花古乐团与导演维莱吉耶合作把它重新搬上舞台，同年录音，居伊·德梅唱阿蒂斯。一般认为，法国巴洛克歌剧在当代的复兴，就是从这一版演出和录音开始的。"
+  },
+  "checked": "2026-12-12"
+}

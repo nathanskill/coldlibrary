@@ -1,0 +1,44 @@
+{
+  "id": "A-022008",
+  "slug": "fabio-biondi-vivaldi-le-quattro-stagioni",
+  "title": {
+    "orig": "Le quattro stagioni",
+    "en": "Vivaldi: The Four Seasons",
+    "zh": "维瓦尔第：四季"
+  },
+  "artist": {
+    "orig": "Fabio Biondi, Europa Galante",
+    "en": "Fabio Biondi, Europa Galante",
+    "zh": "法比奥·比翁迪与欧洲风雅乐团",
+    "mbid": "564ff36e-509d-4827-9c3f-6e5e3f2c0553"
+  },
+  "year": 1991,
+  "released": "1991",
+  "region": "IT",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Italian Baroque concerto",
+    "zh": "意大利巴洛克协奏曲"
+  },
+  "label": "Opus 111",
+  "tracks": 18,
+  "length": "54:13",
+  "mbid": "1c7b6a73-3c17-3f92-8108-5014f24416ed",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1c7b6a73-3c17-3f92-8108-5014f24416ed",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Concerto no. 1 in E major, op. 8, RV 269 \"La primavera\": I. Allegro",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "By 1991 The Four Seasons was one of the most recorded works in the catalogue, and Fabio Biondi's version with Europa Galante for Opus 111 still drew wide attention. Playing as violinist and director, he takes the pictorial details of Vivaldi's sonnets literally, with sharp contrasts of speed and dynamics and an active continuo. Along with a few other Italian period groups of the decade, it changed what listeners expected from this music.",
+    "zh": "到1991年，《四季》早已是录音最多的作品之一，比翁迪和欧洲风雅乐团为 Opus 111 录的这一版仍然引起很大反响。他一边拉独奏一边带团，把维瓦尔第在十四行诗里写到的鸟鸣、雷雨、犬吠都当真来处理，快慢强弱对比很大，通奏低音也很活跃。和九十年代几支意大利古乐团一起，它改变了人们对这部作品的预期。"
+  },
+  "checked": "2026-12-12"
+}

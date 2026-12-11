@@ -1,0 +1,45 @@
+{
+  "id": "A-021008",
+  "slug": "munadjat-yulchieva-uzbekistan-a-haunting-voice",
+  "title": {
+    "orig": "Uzbekistan: A Haunting Voice",
+    "en": "Uzbekistan: A Haunting Voice",
+    "zh": "乌兹别克斯坦：萦绕之声"
+  },
+  "artist": {
+    "orig": "Munojot Yoʻlchiyeva",
+    "en": "Munadjat Yulchieva",
+    "zh": "穆娜佳特·尤尔奇耶娃",
+    "mbid": "b4096d58-5cd3-4291-a903-c8538f8a8461"
+  },
+  "year": 1997,
+  "released": "1997",
+  "region": "UZ",
+  "lang": "uz",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "Uzbek classical song and shashmaqom",
+    "zh": "乌兹别克古典歌曲与沙什木卡姆"
+  },
+  "label": "Network Medien",
+  "tracks": 13,
+  "length": "73:09",
+  "mbid": "50379b61-d633-46d2-a960-66e87ee45e53",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/50379b61-d633-46d2-a960-66e87ee45e53",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Kelmady",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Yulchieva, named People's Artist of Uzbekistan in 1994, is one of the best-known singers of Uzbek classical song and the shashmaqom repertoire. On this German release she is accompanied by the ensemble of Shavkat Mirzaev, the rubab player who trained her and wrote much of her material. The thirteen pieces, more than seventy minutes in all, move between long classical settings of poetry and lighter songs in the Ferghana manner.",
+    "zh": "尤尔奇耶娃 1994 年获授乌兹别克斯坦人民艺术家称号，是乌兹别克古典歌曲和沙什木卡姆最有名的歌者之一。这张德国厂牌出的唱片由沙夫卡特·米尔扎耶夫的乐团伴奏，这位热瓦甫琴手是她的老师，也为她写了很多曲子。十三首曲子长达七十多分钟，在配诗的长篇古典段落和费尔干纳风格的轻快歌曲之间来回。"
+  },
+  "checked": "2026-12-12"
+}

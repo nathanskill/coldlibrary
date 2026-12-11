@@ -1,0 +1,45 @@
+{
+  "id": "A-020008",
+  "slug": "tsai-hsiao-yueh-nan-kouan-vol-1",
+  "title": {
+    "orig": "Nan-Kouan : Musique et chant courtois de la Chine du Sud, vol. 1",
+    "en": "Nanguan: Courtly Music and Song of Southern China, Vol. 1",
+    "zh": "南管散曲 第一辑"
+  },
+  "artist": {
+    "orig": "蔡小月",
+    "en": "Tsai Hsiao-yueh",
+    "zh": "蔡小月",
+    "mbid": "7bbfe018-ecb7-4fff-9a02-1dd4b8da862a"
+  },
+  "year": 1983,
+  "released": "1983",
+  "region": "TW",
+  "lang": "nan",
+  "genres": [
+    "traditional",
+    "classical"
+  ],
+  "style": {
+    "en": "nanguan",
+    "zh": "南管"
+  },
+  "label": "Ocora",
+  "tracks": 5,
+  "length": "50:00",
+  "mbid": "5b2eedc1-dbff-4fb2-bacd-951902687b62",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/5b2eedc1-dbff-4fb2-bacd-951902687b62",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Le vent dans les platanes (Fong lo wou‐t’ong)",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Tsai Hsiao-yueh began learning nanguan in her early teens with the Nansheng She society of Tainan. In 1982 the sinologist Kristofer Schipper arranged a European tour for her and the ensemble, and Radio France then invited them to record. This first volume of the Ocora series holds five long art songs in the Hokkien of the tradition, with the singer keeping time on wooden clappers. That European tour also brought renewed attention to nanguan in Taiwan.",
+    "zh": "蔡小月十三四岁开始学南管，加入台南南声社。1982年，汉学家施舟人安排她和南声社赴欧洲巡演，之后法国国家广播电台请他们去录音。这是Ocora系列的第一辑，收五首长篇散曲，用闽南语演唱，唱者手执拍板掌握节拍。那次欧洲巡演也让台湾重新重视南管。"
+  },
+  "checked": "2026-12-12"
+}

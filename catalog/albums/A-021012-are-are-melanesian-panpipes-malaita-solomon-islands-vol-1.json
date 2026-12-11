@@ -1,0 +1,44 @@
+{
+  "id": "A-021012",
+  "slug": "are-are-melanesian-panpipes-malaita-solomon-islands-vol-1",
+  "title": {
+    "orig": "Flûtes de pan mélanésiennes: Malaita, Solomon Islands, Vol. 1",
+    "en": "Melanesian Panpipes: Malaita, Solomon Islands, Vol. 1",
+    "zh": "美拉尼西亚排箫：所罗门群岛马莱塔 第一辑"
+  },
+  "artist": {
+    "orig": "ʻAreʻare",
+    "en": "'Are'are",
+    "zh": "阿雷阿雷人",
+    "mbid": "cfa58d7c-ae37-44f4-af41-7e98567112af"
+  },
+  "year": 1971,
+  "released": "1971",
+  "region": "SB",
+  "lang": "zxx",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "'Are'are panpipe ensembles",
+    "zh": "阿雷阿雷排箫合奏"
+  },
+  "label": "Disques Vogue",
+  "tracks": 22,
+  "mbid": "bbd54235-38a3-4fe6-9e3f-a8eda39be36e",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/bbd54235-38a3-4fe6-9e3f-a8eda39be36e",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Suru 'Au",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "The 'Are'are people of southern Malaita play bamboo panpipes in ensembles, each with its own instruments and repertoire. This 1971 French LP gives twenty-two short pieces by two of those ensemble types, 'au tahana and 'au paina, played by groups of musicians in interlocking parts. It is a field document rather than a concert album, and one of the few widely issued records of Solomon Islands panpipe music.",
+    "zh": "马莱塔岛南部的阿雷阿雷人用竹排箫合奏，每种合奏有自己的乐器和曲目。这张 1971 年在法国出版的唱片收了二十二首短曲，来自其中两种编制，叫作「奥塔哈纳」和「奥派纳」，由一组乐手分声部咬合着吹。它是田野记录，不是音乐会唱片，也是所罗门群岛排箫音乐少数流通较广的录音之一。"
+  },
+  "checked": "2026-12-12"
+}

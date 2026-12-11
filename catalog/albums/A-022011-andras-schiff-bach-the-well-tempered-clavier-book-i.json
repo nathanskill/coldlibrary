@@ -1,0 +1,44 @@
+{
+  "id": "A-022011",
+  "slug": "andras-schiff-bach-the-well-tempered-clavier-book-i",
+  "title": {
+    "orig": "Das wohltemperierte Klavier, Buch I",
+    "en": "Bach: The Well-Tempered Clavier, Book I",
+    "zh": "巴赫：平均律钢琴曲集 第一册"
+  },
+  "artist": {
+    "orig": "András Schiff",
+    "en": "András Schiff",
+    "zh": "安德拉斯·希夫",
+    "mbid": "cb535c4c-711b-4be1-98f3-b6b5f8955d41"
+  },
+  "year": 1986,
+  "released": "1986-04-14",
+  "region": "GB",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Baroque keyboard on piano",
+    "zh": "钢琴演奏的巴洛克键盘作品"
+  },
+  "label": "Decca Records",
+  "tracks": 24,
+  "length": "110:11",
+  "mbid": "6688502a-b92f-3e5e-9f2a-1e4f8f5c4ddf",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6688502a-b92f-3e5e-9f2a-1e4f8f5c4ddf",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "The Well-Tempered Clavier, Book I: I. Prelude and Fugue in C major, BWV 846",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "The first book of The Well-Tempered Clavier runs through a prelude and fugue in each of the twenty-four major and minor keys. András Schiff recorded it for Decca on a modern piano, with sparing use of the pedal and a legato, singing line. It became one of the most widely recommended piano versions, and he returned to the work for ECM more than twenty years later.",
+    "zh": "《平均律》第一册在二十四个大小调上各写了一首前奏曲和一首赋格。希夫为迪卡录这一册时用的是现代钢琴，很少踩踏板，触键讲究连贯和歌唱性。它成了最常被推荐的钢琴版本之一；二十多年后，希夫又在 ECM 重录了这部作品。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-021003",
+  "slug": "huun-huur-tu-60-horses-in-my-herd",
+  "title": {
+    "orig": "60 Horses in My Herd: Old Songs and Tunes of Tuva",
+    "en": "60 Horses in My Herd",
+    "zh": "我的马群有六十匹马"
+  },
+  "artist": {
+    "orig": "Хүн Хүртү",
+    "en": "Huun-Huur-Tu",
+    "zh": "恒哈图",
+    "mbid": "6e3d75a2-b371-4156-a1c1-7b56e1c965a3"
+  },
+  "year": 1993,
+  "released": "1993",
+  "region": "RU",
+  "lang": "tyv",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "Tuvan throat singing",
+    "zh": "图瓦呼麦"
+  },
+  "label": "Shanachie",
+  "tracks": 12,
+  "length": "47:35",
+  "mbid": "1502889d-448e-3c8f-90d2-d8317e215503",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1502889d-448e-3c8f-90d2-d8317e215503",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Kongurei",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "The debut album by the Tuvan group Huun-Huur-Tu sets herding songs and instrumental tunes for voices, igil fiddle and other local instruments. Several track titles name the throat-singing techniques themselves, from the whistling sygyt to the low kargyraa, so the record works almost as a guide to the styles. Released on Shanachie in 1993, it won Tuvan overtone singing a large audience in the West.",
+    "zh": "这是图瓦乐队恒哈图的首张专辑，用人声、伊吉尔琴和其他本地乐器演绎牧歌和器乐小曲。好几首的曲名就是呼麦的唱法，从口哨般的西奇到低沉的卡尔格拉都有，整张唱片几乎可以当作唱法的入门。1993 年由 Shanachie 发行后，图瓦泛音唱法在西方赢得了大批听众。"
+  },
+  "checked": "2026-12-12"
+}

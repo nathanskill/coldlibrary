@@ -1,0 +1,45 @@
+{
+  "id": "A-024009",
+  "slug": "paco-de-lucia-fuente-y-caudal",
+  "title": {
+    "orig": "Fuente y caudal",
+    "en": "Fuente y caudal",
+    "zh": "源与流"
+  },
+  "artist": {
+    "orig": "Paco de Lucía",
+    "en": "Paco de Lucía",
+    "zh": "帕科·德·卢西亚",
+    "mbid": "7bc8dd01-35ea-4b18-a64d-3a364dc76a52"
+  },
+  "year": 1973,
+  "released": "1973",
+  "region": "ES",
+  "lang": "zxx",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "flamenco guitar",
+    "zh": "弗拉门戈吉他"
+  },
+  "label": "Philips",
+  "tracks": 8,
+  "length": "35:38",
+  "mbid": "3e3eee7d-0fe9-37ce-98e9-0beb2af88bdf",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/3e3eee7d-0fe9-37ce-98e9-0beb2af88bdf",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Fuente_y_caudal",
+    "wikipedia_zh": null
+  },
+  "start_with": "Entre dos aguas",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Each of the eight tracks follows a traditional flamenco form, from alegrías to tarantas, and Paco de Lucía plays them with great speed and new harmonies. The rumba Entre dos aguas, recorded with bass and bongos, became a hit single in Spain and carried flamenco guitar to listeners who had never followed it. Later flamenco guitarists treat the record as a starting point.",
+    "zh": "八首曲子各按一种传统弗拉门戈曲式写成，从阿莱格里亚斯到塔兰塔斯，帕科用极快的手速和新的和声来弹。加了贝斯和邦戈鼓的伦巴《Entre dos aguas》在西班牙成了热门单曲，把弗拉门戈吉他带给了从未关注过它的人。后来的弗拉门戈吉他手，多把这张唱片当作起点。"
+  },
+  "checked": "2026-12-12"
+}

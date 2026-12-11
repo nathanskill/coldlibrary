@@ -1,0 +1,46 @@
+{
+  "id": "B-007002",
+  "slug": "nine-chapters-on-the-mathematical-art",
+  "category": "science",
+  "title": {
+    "orig": "九章算術",
+    "en": "The Nine Chapters on the Mathematical Art",
+    "zh": "九章算术"
+  },
+  "author": null,
+  "year": -100,
+  "year_display": {
+    "en": "c. 1st century BCE – 1st century CE",
+    "zh": "约公元前 1 世纪至公元 1 世纪"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/九章算術",
+      "note": {
+        "en": "Classical Chinese text",
+        "zh": "文言原文"
+      }
+    }
+  ],
+  "stacks": [
+    "S-002045",
+    "S-002046"
+  ],
+  "wikidata": "Q657057",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "A Han-dynasty handbook of 246 problems, each with an answer and a method, arranged under nine headings from field measurement and grain exchange to right triangles. It solves systems of linear equations on a counting board with what amounts to elimination, and states rules for negative numbers. Liu Hui's commentary of 263 supplied justifications and estimated pi by cutting a circle into ever finer polygons.",
+    "zh": "汉代的算书，分九章收二百四十六个问题，每题有答有术，从方田、粟米一直讲到勾股。「方程」一章用算筹列阵、逐行消元解线性方程组，并给出正负数的运算规则。刘徽在 263 年作注，补上道理，又以割圆术逐步逼近圆周率。这部书奠定了此后一千多年中国数学重算法、重应用的路子。"
+  },
+  "checked": "2026-12-12"
+}

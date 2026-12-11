@@ -1,0 +1,49 @@
+{
+  "id": "B-001029",
+  "slug": "maimonides-guide-for-the-perplexed",
+  "category": "faith",
+  "title": {
+    "orig": "دلالة الحائرين",
+    "en": "The Guide for the Perplexed",
+    "zh": "迷途指津"
+  },
+  "author": {
+    "orig": "משה בן מימון",
+    "en": "Moses Maimonides",
+    "zh": "迈蒙尼德",
+    "dates": "1135/1138 – 1204",
+    "dates_zh": "1135/1138 – 1204"
+  },
+  "year": 1190,
+  "year_display": {
+    "en": "c. 1190",
+    "zh": "约 1190 年"
+  },
+  "lang": "jrb",
+  "origin": {
+    "en": "Egypt",
+    "zh": "埃及"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/73584",
+      "note": {
+        "en": "M. Friedländer's English translation",
+        "zh": "弗里德兰德英译本"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q1140185",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Written in Judeo-Arabic as a long letter to a former student, the Guide asks how a reader trained in Aristotle can still read the Hebrew Bible faithfully. Maimonides works through scripture's bodily language about God, argues that only negative attributes can truly be said of the divine, and gives reasons for the commandments. Its deliberately scattered arrangement is part of its method. In Hebrew and Latin translation it shaped Jewish thought for centuries and was read closely by Aquinas.",
+    "zh": "此书用犹太－阿拉伯语写成，形式是写给一位学生的长信，问的是：受过亚里士多德训练的人，如何还能忠实地读希伯来圣经。迈蒙尼德逐一疏解经文里描述上帝形体的词语，主张对神只能说其所不是，并为诫命找出理由。全书有意写得零散，这本身就是方法。经希伯来文和拉丁文译本，它影响犹太思想数百年，阿奎那也细读过。"
+  },
+  "checked": "2026-12-12"
+}

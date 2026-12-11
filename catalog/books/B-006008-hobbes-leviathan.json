@@ -1,0 +1,51 @@
+{
+  "id": "B-006008",
+  "slug": "hobbes-leviathan",
+  "category": "thought",
+  "title": {
+    "orig": "Leviathan",
+    "en": "Leviathan",
+    "zh": "利维坦"
+  },
+  "author": {
+    "orig": "Thomas Hobbes",
+    "en": "Thomas Hobbes",
+    "zh": "托马斯·霍布斯",
+    "dates": "1588 – 1679",
+    "dates_zh": "1588 – 1679"
+  },
+  "year": 1651,
+  "year_display": {
+    "en": "1651",
+    "zh": "1651 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "England",
+    "zh": "英格兰"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/3207",
+      "note": {
+        "en": "The 1651 English text",
+        "zh": "1651 年英文原文"
+      }
+    }
+  ],
+  "stacks": [
+    "S-007206"
+  ],
+  "wikidata": "Q193034",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Hobbes builds his politics on a mechanical account of sensation, speech and passion. Without a common power, he argues, people live in a condition of war of every one against every one, so rational individuals covenant to authorise a sovereign whose power must be undivided. The later parts apply the theory to scripture and church authority. The book is a founding text of the modern social-contract tradition and the modern idea of the state as an artificial person, and Locke, Rousseau and Kant all wrote with it in view.",
+    "zh": "霍布斯从感觉、语言和激情的机械论说起，推出一套政治学。没有共同权力时，人人相互为战，所以理性的人订立契约，授权一个权力不可分割的主权者。后半部把这套理论用于解读经文和教会权威。此书是现代社会契约论的奠基文本，也开启了「国家是人造人格」的现代观念，洛克、卢梭、康德都在与它对话。"
+  },
+  "checked": "2026-12-12"
+}

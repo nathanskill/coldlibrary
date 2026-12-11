@@ -1,0 +1,45 @@
+{
+  "id": "A-024015",
+  "slug": "jose-afonso-cantigas-do-maio",
+  "title": {
+    "orig": "Cantigas do Maio",
+    "en": "Cantigas do Maio",
+    "zh": "五月之歌"
+  },
+  "artist": {
+    "orig": "José Afonso",
+    "en": "José Afonso (Zeca Afonso)",
+    "zh": "若泽·阿丰索",
+    "mbid": "d06e7e71-0178-4e66-8150-044ff6047d64"
+  },
+  "year": 1971,
+  "released": "1971",
+  "region": "PT",
+  "lang": "pt",
+  "genres": [
+    "singer-songwriter",
+    "folk"
+  ],
+  "style": {
+    "en": "Portuguese canção de intervenção",
+    "zh": "葡萄牙介入歌曲"
+  },
+  "label": "Orfeu",
+  "tracks": 9,
+  "length": "34:26",
+  "mbid": "49491d15-1deb-3fab-82a0-f00a740349f4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/49491d15-1deb-3fab-82a0-f00a740349f4",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Cantigas_do_Maio",
+    "wikipedia_zh": null
+  },
+  "start_with": "Grândola, vila morena",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Recorded in France in late 1971 with José Mário Branco as arranger and musical director, the album draws on Portuguese popular song and sets it with accordion, flute, trumpet and varied hand percussion. Grândola, Vila Morena was broadcast on Portuguese radio after midnight on 25 April 1974 as a signal for the military coup that ended the Estado Novo. In 1978 a critics' panel convened by the weekly Se7e named it the best album of Portuguese popular music.",
+    "zh": "1971 年秋在法国录制，布朗科编曲并任音乐总监，取材于葡萄牙民间歌曲，配上手风琴、长笛、小号和多种手鼓。1974 年 4 月 25 日凌晨，《Grândola, vila morena》在葡萄牙电台播出，作为结束新国家体制那场军事政变的行动信号。1978 年周刊《Se7e》的乐评团评它为葡萄牙民间音乐最佳专辑。"
+  },
+  "checked": "2026-12-12"
+}

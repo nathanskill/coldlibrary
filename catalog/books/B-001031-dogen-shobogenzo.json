@@ -1,0 +1,40 @@
+{
+  "id": "B-001031",
+  "slug": "dogen-shobogenzo",
+  "category": "faith",
+  "title": {
+    "orig": "正法眼蔵",
+    "en": "Shōbōgenzō (Treasury of the True Dharma Eye)",
+    "zh": "正法眼藏"
+  },
+  "author": {
+    "orig": "道元",
+    "en": "Dōgen",
+    "zh": "道元",
+    "dates": "1200 – 1253",
+    "dates_zh": "1200 – 1253"
+  },
+  "year": 1253,
+  "year_display": {
+    "en": "1231–1253",
+    "zh": "1231–1253 年"
+  },
+  "lang": "ja",
+  "origin": {
+    "en": "Japan",
+    "zh": "日本"
+  },
+  "tradition": null,
+  "full_text": "pd",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q1637816",
+  "score": {
+    "value": 9.2
+  },
+  "review": {
+    "en": "Dōgen wrote these essays and sermons over some twenty years, in Japanese at a time when serious Buddhist writing was done in Chinese, and he bent both languages to his purpose. Fascicles such as Genjōkōan and Uji treat practice and enlightenment as one, and time as inseparable from being. For centuries the work stayed mostly within the Sōtō school; in the twentieth century philosophers, beginning with Watsuji Tetsurō, read it as one of the most original bodies of thought written in Japanese.",
+    "zh": "道元用二十余年写下这些法语与开示。当时正经的佛教著述都用汉文，他却以日文书写，把日文和汉文都扭转来为己所用。《现成公案》《有时》等卷主张修证一如，时间与存在不可分。此书长期只在曹洞宗内部流传，二十世纪起，自和辻哲郎开始，哲学界才把它读作用日语写成的最具独创性的思想著作之一。"
+  },
+  "checked": "2026-12-12"
+}

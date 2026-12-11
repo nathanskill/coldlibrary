@@ -1,0 +1,49 @@
+{
+  "id": "B-001036",
+  "slug": "vivekananda-raja-yoga",
+  "category": "faith",
+  "title": {
+    "orig": "Raja Yoga",
+    "en": "Raja Yoga",
+    "zh": "胜王瑜伽"
+  },
+  "author": {
+    "orig": "স্বামী বিবেকানন্দ",
+    "en": "Swami Vivekananda",
+    "zh": "辨喜",
+    "dates": "1863 – 1902",
+    "dates_zh": "1863 – 1902"
+  },
+  "year": 1896,
+  "year_display": {
+    "en": "1896",
+    "zh": "1896 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga",
+      "note": {
+        "en": "In Volume 1 of the Complete Works",
+        "zh": "收在《全集》第一卷"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q7285564",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "Based on lectures Vivekananda gave in New York in 1895 and 1896, the book pairs talks on concentration and the control of the mind with his own translation of and commentary on Patanjali's Yoga Sutras. He presents yoga as a practical science that any sincere person can test, in the plain English of a public speaker. Later scholars treat it as a modern reinterpretation rather than a guide to older practice, but few books did more to bring yoga into Western reading.",
+    "zh": "此书出自辨喜一八九五至一八九六年在纽约的讲演，前半讲专注与调伏心念，后半是他翻译并注释的帕坦伽利《瑜伽经》。他用演讲者明白的英语，把瑜伽说成任何诚心的人都能验证的实践科学。后来的学者认为这是现代的重新诠释，未必合于古法，但要说把瑜伽带进西方阅读视野，很少有书比它作用更大。"
+  },
+  "checked": "2026-12-12"
+}

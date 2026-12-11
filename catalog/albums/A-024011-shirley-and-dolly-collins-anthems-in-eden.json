@@ -1,0 +1,45 @@
+{
+  "id": "A-024011",
+  "slug": "shirley-and-dolly-collins-anthems-in-eden",
+  "title": {
+    "orig": "Anthems in Eden",
+    "en": "Anthems in Eden",
+    "zh": "伊甸颂歌"
+  },
+  "artist": {
+    "orig": "Shirley & Dolly Collins",
+    "en": "Shirley and Dolly Collins",
+    "zh": "雪莉·柯林斯与多莉·柯林斯",
+    "mbid": "d7db2c9e-40f1-451a-b868-782b6dce7fbf"
+  },
+  "year": 1969,
+  "released": "1969",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "folk",
+    "traditional"
+  ],
+  "style": {
+    "en": "English folk with early music",
+    "zh": "英格兰民谣与早期音乐"
+  },
+  "label": "Harvest",
+  "tracks": 8,
+  "length": "50:28",
+  "mbid": "782b727a-627f-3690-8b16-5e21a8ef6916",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/782b727a-627f-3690-8b16-5e21a8ef6916",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Anthems_in_Eden",
+    "wikipedia_zh": null
+  },
+  "start_with": "A Song-Story",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Shirley Collins sang the traditional songs, her sister Dolly arranged them for her portative flute organ, and David Munrow's Early Music Consort of London added crumhorns, sackbuts, recorders and viols. Side one is a single 28-minute sequence of songs about rural England around the First World War. Joining folk song to Renaissance instruments was new in 1969, and the album has been regularly reissued and cited since.",
+    "zh": "雪莉·柯林斯唱传统民歌，姐姐多莉用便携式管风琴编配，大卫·芒罗的伦敦早期音乐合奏团加上克鲁姆管、萨克布特号、竖笛和维奥尔琴。第一面是长约二十八分钟的一整组歌，写一战前后的英格兰乡村。1969 年把民歌和文艺复兴乐器放在一起还是新做法，这张专辑此后不断再版、常被提起。"
+  },
+  "checked": "2026-12-12"
+}

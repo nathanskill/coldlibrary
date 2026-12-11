@@ -1,0 +1,53 @@
+{
+  "id": "B-007007",
+  "slug": "song-yingxing-tiangong-kaiwu",
+  "category": "science",
+  "title": {
+    "orig": "天工開物",
+    "en": "The Works of Heaven and the Inception of Things",
+    "zh": "天工开物"
+  },
+  "author": {
+    "orig": "宋應星",
+    "en": "Song Yingxing",
+    "zh": "宋应星",
+    "dates": "1587 – c. 1666",
+    "dates_zh": "1587 – 约 1666"
+  },
+  "year": 1637,
+  "year_display": {
+    "en": "1637",
+    "zh": "1637 年"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/天工開物",
+      "note": {
+        "en": "Classical Chinese text",
+        "zh": "文言原文"
+      }
+    }
+  ],
+  "stacks": [
+    "S-002043",
+    "S-006007",
+    "S-006211"
+  ],
+  "wikidata": "Q3275026",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "A late-Ming survey of how things were made, in eighteen sections running from rice and silk through salt, sugar, pottery, metal casting, paper and ink to weapons, with over a hundred woodcut illustrations. Song Yingxing, a provincial teacher who had failed the metropolitan examinations, wrote down processes that scholars usually ignored. The book was little read in Qing China but was reprinted in Japan in 1771 and later recovered at home.",
+    "zh": "晚明的一部百工全书，十八篇从五谷、蚕丝讲到制盐、制糖、陶瓷、冶铸、造纸、制墨和兵器，附木刻插图一百多幅。宋应星屡试不第，做过县学教谕，他记下的正是读书人向来不屑过问的工序。此书在清代少有人读，1771 年在日本重刻，后来才在国内重新受到重视。"
+  },
+  "checked": "2026-12-12"
+}

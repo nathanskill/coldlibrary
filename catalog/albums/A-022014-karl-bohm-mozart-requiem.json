@@ -1,0 +1,44 @@
+{
+  "id": "A-022014",
+  "slug": "karl-bohm-mozart-requiem",
+  "title": {
+    "orig": "Requiem",
+    "en": "Mozart: Requiem",
+    "zh": "莫扎特：安魂曲"
+  },
+  "artist": {
+    "orig": "Karl Böhm",
+    "en": "Karl Böhm",
+    "zh": "卡尔·伯姆",
+    "mbid": "cdb34f45-c9d3-4f14-a79a-bc1da62455cc"
+  },
+  "year": 1971,
+  "released": "1971",
+  "region": "AT",
+  "lang": "la",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Classical sacred music",
+    "zh": "古典主义宗教音乐"
+  },
+  "label": "Deutsche Grammophon",
+  "tracks": 12,
+  "length": "64:19",
+  "mbid": "45923cf1-60da-395a-a8d3-786ec0f2042b",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/45923cf1-60da-395a-a8d3-786ec0f2042b",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Requiem d‐Moll, KV 626: Requiem / Kyrie",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Karl Böhm recorded Mozart's Requiem for Deutsche Grammophon in 1971 with the Vienna Philharmonic, the Vienna State Opera chorus, and Edith Mathis, Julia Hamari, Wiesław Ochman and Karl Ridderbusch as soloists. He uses the familiar Süssmayr completion and takes very broad tempos, so the whole runs past an hour where many versions take well under that. It stands as a late example of the grand Viennese tradition in this work.",
+    "zh": "1971年，伯姆为德意志留声机录下莫扎特《安魂曲》，维也纳爱乐乐团和维也纳国立歌剧院合唱团演出，独唱是马蒂斯、哈玛丽、奥赫曼和里德布施。他用的是通行的苏斯迈尔续成版，速度放得很宽，全曲超过一小时，不少版本则只要五十多分钟。在这部作品上，它代表了维也纳大编制传统晚期的样子。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "B-007004",
+  "slug": "ibn-al-haytham-book-of-optics",
+  "category": "science",
+  "title": {
+    "orig": "كتاب المناظر",
+    "en": "Book of Optics",
+    "zh": "光学之书"
+  },
+  "author": {
+    "orig": "ابن الهيثم",
+    "en": "Ibn al-Haytham",
+    "zh": "海什木",
+    "dates": "c. 965 – c. 1040",
+    "dates_zh": "约 965 – 约 1040"
+  },
+  "year": 1021,
+  "year_display": {
+    "en": "c. 1021",
+    "zh": "约 1021 年"
+  },
+  "lang": "ar",
+  "origin": {
+    "en": "Cairo, Egypt",
+    "zh": "埃及开罗"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/McGillLibrary-osl_opticae-thesaurus_folioH153o1572-22043",
+      "note": {
+        "en": "Risner's Latin edition, Opticae thesaurus (1572)",
+        "zh": "里斯纳拉丁文本《光学宝库》（1572）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q264562",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Seven books in which Ibn al-Haytham argued that we see because light travels from objects into the eye, not because the eye sends out rays, and tested claims about reflection, refraction and the eye with controlled arrangements of apertures and darkened rooms. He joined geometry to anatomy and to the psychology of perception. Translated into Latin around 1200, it shaped optics in Europe up to Kepler.",
+    "zh": "全书七卷。伊本·海赛姆主张，人能看见是因为光从物体进入眼睛，而不是眼睛向外发射光线；关于反射、折射和眼睛的种种说法，他用小孔、暗室等受控的装置一一检验。他把几何、解剖和知觉心理放在一起讨论。约 1200 年译成拉丁文后，欧洲光学直到开普勒都在它的影响之下。"
+  },
+  "checked": "2026-12-12"
+}

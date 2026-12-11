@@ -1,0 +1,54 @@
+{
+  "id": "B-007006",
+  "slug": "shen-kuo-dream-pool-essays",
+  "category": "science",
+  "title": {
+    "orig": "夢溪筆談",
+    "en": "Brush Talks from Dream Brook",
+    "zh": "梦溪笔谈"
+  },
+  "author": {
+    "orig": "沈括",
+    "en": "Shen Kuo",
+    "zh": "沈括",
+    "dates": "1031 – 1095",
+    "dates_zh": "1031 – 1095"
+  },
+  "year": 1088,
+  "year_display": {
+    "en": "c. 1088",
+    "zh": "约 1088 年"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/夢溪筆談",
+      "note": {
+        "en": "Classical Chinese text",
+        "zh": "文言原文"
+      }
+    }
+  ],
+  "stacks": [
+    "S-002041",
+    "S-002042",
+    "S-006005",
+    "S-006212"
+  ],
+  "wikidata": "Q1069875",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Notes written in retirement by a Song official who had run the astronomical bureau, surveyed borders and negotiated with the Liao. Among entries on rites, music and anecdote are the earliest clear description of a magnetic needle that does not point due south, Bi Sheng's movable type, and an argument from shells in mountain strata that land once lay under the sea. It is uneven by design, and observant throughout.",
+    "zh": "这是一位北宋官员退居润州梦溪园后写下的笔记。沈括主持过司天监，勘察过边界，也出使过辽国。书中夹在典制、音乐和轶事之间的，有对磁针「常微偏东，不全南也」的最早明确记载，有毕昇的活字印刷，还有从山崖中的螺蚌壳推断此地曾是海滨。体例本就随手，处处可见眼光。"
+  },
+  "checked": "2026-12-12"
+}

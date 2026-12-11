@@ -1,0 +1,40 @@
+{
+  "id": "B-007016",
+  "slug": "rachel-carson-silent-spring",
+  "category": "science",
+  "title": {
+    "orig": "Silent Spring",
+    "en": "Silent Spring",
+    "zh": "寂静的春天"
+  },
+  "author": {
+    "orig": "Rachel Carson",
+    "en": "Rachel Carson",
+    "zh": "卡森",
+    "dates": "1907 – 1964",
+    "dates_zh": "1907 – 1964"
+  },
+  "year": 1962,
+  "year_display": {
+    "en": "1962",
+    "zh": "1962 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q591623",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "A marine biologist and popular writer gathered the research then available on DDT and other synthetic pesticides and traced how they moved through soil, water, birds, fish and people. Carson wrote for general readers and built each chapter on documented cases. The book was serialised in The New Yorker, was attacked by parts of the chemical industry, and helped prompt the federal review that ended most agricultural use of DDT in the United States in 1972.",
+    "zh": "作者是一位海洋生物学家，也是畅销的自然作家。她汇集当时关于滴滴涕等合成农药的研究，追踪这些化学物质怎样进入土壤、水体、鸟类、鱼类和人体。全书写给普通读者，每章都以有据可查的事例为底。此书先在《纽约客》连载，遭到部分化工企业的攻击，也促成了联邦层面的审查，美国在 1972 年禁止滴滴涕的大部分农业用途。"
+  },
+  "checked": "2026-12-12"
+}

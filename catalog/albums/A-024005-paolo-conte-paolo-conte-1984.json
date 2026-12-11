@@ -1,0 +1,45 @@
+{
+  "id": "A-024005",
+  "slug": "paolo-conte-paolo-conte-1984",
+  "title": {
+    "orig": "Paolo Conte",
+    "en": "Paolo Conte",
+    "zh": "保罗·孔特"
+  },
+  "artist": {
+    "orig": "Paolo Conte",
+    "en": "Paolo Conte",
+    "zh": "保罗·孔特",
+    "mbid": "777bfd31-0c54-49b9-b057-c1fa742cdcf1"
+  },
+  "year": 1984,
+  "released": "1984",
+  "region": "IT",
+  "lang": "it",
+  "genres": [
+    "singer-songwriter",
+    "jazz"
+  ],
+  "style": {
+    "en": "cantautore with jazz",
+    "zh": "爵士味的意大利创作歌曲"
+  },
+  "label": "CGD",
+  "tracks": 10,
+  "length": "36:36",
+  "mbid": "8e50ab78-e368-3a54-8f49-d84819272002",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8e50ab78-e368-3a54-8f49-d84819272002",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Sotto le stelle del jazz",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Conte practised law in Asti for years and wrote for other singers before he recorded under his own name. This third self-titled album, with Sotto le stelle del jazz and Gli impermeabili, mixes small-band swing, tango and provincial Italian scenes, sung in a gravelly half-spoken voice. It was also issued in France, where he went on to find a large and lasting audience.",
+    "zh": "孔特在阿斯蒂当过多年律师，先给别人写歌，后来才自己录唱片。这张第三次同名的专辑收了《Sotto le stelle del jazz》和《Gli impermeabili》，把小乐队摇摆、探戈和意大利外省的生活场景放在一起，用半说半唱的沙哑嗓音唱出来。唱片也在法国发行，他此后在那里有了大批长期听众。"
+  },
+  "checked": "2026-12-12"
+}

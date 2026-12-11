@@ -1,0 +1,49 @@
+{
+  "id": "B-006010",
+  "slug": "kant-critique-of-pure-reason",
+  "category": "thought",
+  "title": {
+    "orig": "Kritik der reinen Vernunft",
+    "en": "Critique of Pure Reason",
+    "zh": "纯粹理性批判"
+  },
+  "author": {
+    "orig": "Immanuel Kant",
+    "en": "Immanuel Kant",
+    "zh": "康德",
+    "dates": "1724 – 1804",
+    "dates_zh": "1724 – 1804"
+  },
+  "year": 1781,
+  "year_display": {
+    "en": "1781; second edition 1787",
+    "zh": "1781 年；1787 年第二版"
+  },
+  "lang": "de",
+  "origin": {
+    "en": "Prussia",
+    "zh": "普鲁士"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4280",
+      "note": {
+        "en": "J. M. D. Meiklejohn's English translation",
+        "zh": "米克尔约翰英译本"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q220002",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Kant asks how knowledge that is both necessary and about the world is possible, and answers that space, time and the categories are forms the mind brings to experience. Things as they appear can be known; things in themselves cannot. The Dialectic then shows reason falling into illusion when it tries to prove the soul, the world as a whole or God. The book moved philosophy's question from what exists to what can be known, and much later European philosophy starts from it.",
+    "zh": "康德追问：既必然又关于世界的知识如何可能。他的回答是，空间、时间和范畴是心灵带给经验的形式，显现之物可知，物自身不可知。辩证论部分接着说明，理性想证明灵魂、世界整体和上帝时会陷入幻相。此书把哲学的问题从「有什么」转向「能知道什么」，此后的欧洲哲学有许多由此出发。"
+  },
+  "checked": "2026-12-12"
+}

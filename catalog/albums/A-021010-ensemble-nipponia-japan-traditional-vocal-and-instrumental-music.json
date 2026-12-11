@@ -1,0 +1,45 @@
+{
+  "id": "A-021010",
+  "slug": "ensemble-nipponia-japan-traditional-vocal-and-instrumental-music",
+  "title": {
+    "orig": "Japan: Traditional Vocal & Instrumental Music",
+    "en": "Japan: Traditional Vocal & Instrumental Music",
+    "zh": "日本：传统声乐与器乐"
+  },
+  "artist": {
+    "orig": "日本音楽集団",
+    "en": "Ensemble Nipponia",
+    "zh": "日本音乐集团",
+    "mbid": "666b6d37-3dc9-4c78-880d-854eb669f90c"
+  },
+  "year": 1976,
+  "released": "1976",
+  "region": "JP",
+  "lang": "ja",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "hōgaku survey",
+    "zh": "日本邦乐选集"
+  },
+  "label": "Nonesuch",
+  "tracks": 8,
+  "length": "45:31",
+  "mbid": "736465cd-5bbf-306a-9453-de775d9c948e",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/736465cd-5bbf-306a-9453-de775d9c948e",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Ogi no Mato (\"The Folding Fan as a Target\")",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Ensemble Nipponia, the Tokyo group of traditional instrumentalists founded by composer Minoru Miki in 1964, recorded this sampler for Nonesuch's Explorer Series. Its eight pieces pass through shakuhachi, biwa narrative, koto and shamisen music and folk song, including Esashi Oiwake from Hokkaido and a narrative piece about the archer who shot down a fan held up on an enemy boat. It works best as a map of the field, broad rather than deep.",
+    "zh": "日本音乐集团是作曲家三木稔 1964 年在东京创办的传统乐器乐团，这张选集为 Nonesuch 探索者系列录制。八首曲子依次走过尺八、琵琶说唱、筝、三味线和民谣，其中有北海道的《江差追分》，也有讲武士射落敌船上扇靶的说唱曲。它更像一张门类地图，宽而不深。"
+  },
+  "checked": "2026-12-12"
+}

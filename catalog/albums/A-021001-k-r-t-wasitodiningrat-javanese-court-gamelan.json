@@ -1,0 +1,45 @@
+{
+  "id": "A-021001",
+  "slug": "k-r-t-wasitodiningrat-javanese-court-gamelan",
+  "title": {
+    "orig": "Javanese Court Gamelan from the Pura Paku Alaman, Jogyakarta",
+    "en": "Javanese Court Gamelan",
+    "zh": "爪哇宫廷甘美兰"
+  },
+  "artist": {
+    "orig": "K.R.T. Wasitodiningrat",
+    "en": "K.R.T. Wasitodiningrat",
+    "zh": "瓦西托迪宁拉特",
+    "mbid": "d1a772d1-dee6-4c7d-a089-ce66ab456bcd"
+  },
+  "year": 1971,
+  "released": "1971",
+  "region": "ID",
+  "lang": "jv",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "Central Javanese court gamelan",
+    "zh": "中爪哇宫廷甘美兰"
+  },
+  "label": "Nonesuch",
+  "tracks": 4,
+  "length": "47:34",
+  "mbid": "ba42a2f5-0b8c-36ee-bfbb-c78f7b232a79",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/ba42a2f5-0b8c-36ee-bfbb-c78f7b232a79",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Javanese_Court_Gamelan",
+    "wikipedia_zh": null
+  },
+  "start_with": "Ketawang: Puspawarna",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Robert E. Brown recorded this in January 1971 in the reception hall of the Pura Paku Alaman in Yogyakarta, with K.R.T. Wasitodiningrat directing the court's heirloom gamelan, built in 1755. The four pieces use both the sléndro and pélog halves of the set, and the sparrows nesting in the hall stayed on the tape. Its opening Ketawang Puspawarna was later chosen for the Voyager Golden Record.",
+    "zh": "1971 年 1 月，民族音乐学家罗伯特·布朗在日惹帕库阿拉曼宫的接待厅录下这张唱片，由瓦西托迪宁拉特指挥宫中 1755 年铸造的传世甘美兰。四首曲子分别用到这套乐器的斯伦德罗和佩罗格两半，厅里筑巢的麻雀声也一并留在了磁带上。开篇的《花之种种》后来被选进旅行者号金唱片。"
+  },
+  "checked": "2026-12-12"
+}

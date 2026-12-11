@@ -1,0 +1,49 @@
+{
+  "id": "B-006009",
+  "slug": "hume-treatise-of-human-nature",
+  "category": "thought",
+  "title": {
+    "orig": "A Treatise of Human Nature",
+    "en": "A Treatise of Human Nature",
+    "zh": "人性论"
+  },
+  "author": {
+    "orig": "David Hume",
+    "en": "David Hume",
+    "zh": "大卫·休谟",
+    "dates": "1711 – 1776",
+    "dates_zh": "1711 – 1776"
+  },
+  "year": 1739,
+  "year_display": {
+    "en": "1739–1740",
+    "zh": "1739 至 1740 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "Great Britain",
+    "zh": "英国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4705",
+      "note": {
+        "en": "The English text",
+        "zh": "英文原文"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q2451675",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Written in his twenties, the Treatise tries to found a science of human nature on experience alone. Hume traces all ideas to impressions, argues that causal necessity is a habit of the mind rather than something observed, finds no enduring self beyond a bundle of perceptions, and holds that reason alone cannot move the will. It sold poorly and he recast parts in the shorter Enquiries, yet its argument about causation, which reached Kant mainly through the Enquiry, roused him, and the book still sets the terms of empiricism.",
+    "zh": "休谟二十多岁写成此书，想单凭经验建立一门关于人性的科学。他把一切观念追溯到印象，认为因果必然性是心灵的习惯而非观察所得，自我不过是一束知觉，单靠理性推动不了意志。书出版时少有人理会，他后来改写成较短的两部《研究》。关于因果的论证主要经由《人类理智研究》惊醒了康德，至今仍规定着经验论的问题。"
+  },
+  "checked": "2026-12-12"
+}

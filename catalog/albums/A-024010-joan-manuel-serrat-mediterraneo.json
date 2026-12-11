@@ -1,0 +1,45 @@
+{
+  "id": "A-024010",
+  "slug": "joan-manuel-serrat-mediterraneo",
+  "title": {
+    "orig": "Mediterráneo",
+    "en": "Mediterráneo",
+    "zh": "地中海"
+  },
+  "artist": {
+    "orig": "Joan Manuel Serrat",
+    "en": "Joan Manuel Serrat",
+    "zh": "胡安·曼努埃尔·塞拉特",
+    "mbid": "64e96700-d880-452e-803d-e4d7628b0224"
+  },
+  "year": 1971,
+  "released": "1971",
+  "region": "ES",
+  "lang": "es",
+  "genres": [
+    "singer-songwriter",
+    "pop"
+  ],
+  "style": {
+    "en": "Spanish canción",
+    "zh": "西班牙创作歌曲"
+  },
+  "label": "Novola",
+  "tracks": 10,
+  "length": "33:52",
+  "mbid": "7c6dc4b6-c408-3225-95e6-9b902f9e4d79",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/7c6dc4b6-c408-3225-95e6-9b902f9e4d79",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Mediterr%C3%A1neo_(Joan_Manuel_Serrat_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Mediterráneo",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Serrat, a Barcelona singer who began in the Catalan nova cançó, sang these ten songs in Spanish with orchestral arrangements. The title song turns the sea of his childhood into a portrait of a whole coast, and Aquellas pequeñas cosas and Lucía became standards across the Spanish-speaking world. Rockdelux placed it third among the Spanish records of the twentieth century in 2004, and it entered the Latin Grammy Hall of Fame in 2007.",
+    "zh": "塞拉特是巴塞罗那歌手，从加泰罗尼亚新歌运动起步，这十首歌用西班牙语唱，配管弦乐。同名曲把童年的海写成整片海岸的画像，《Aquellas pequeñas cosas》和《Lucía》成了西语世界常唱的歌。2004 年《Rockdelux》评二十世纪西班牙百佳唱片，它排第三，2007 年入选拉丁格莱美名人堂。"
+  },
+  "checked": "2026-12-12"
+}

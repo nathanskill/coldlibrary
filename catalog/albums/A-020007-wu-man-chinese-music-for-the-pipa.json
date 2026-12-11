@@ -1,0 +1,45 @@
+{
+  "id": "A-020007",
+  "slug": "wu-man-chinese-music-for-the-pipa",
+  "title": {
+    "orig": "Chinese Music for the Pipa",
+    "en": "Chinese Music for the Pipa",
+    "zh": "中国琵琶音乐"
+  },
+  "artist": {
+    "orig": "Wu Man",
+    "en": "Wu Man",
+    "zh": "吴蛮",
+    "mbid": "58c2f02f-8093-426f-9515-b509b45ce8fd"
+  },
+  "year": 1993,
+  "released": "1993-08-30",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "pipa",
+    "zh": "琵琶"
+  },
+  "label": "Nimbus Records",
+  "tracks": 7,
+  "length": "71:12",
+  "mbid": "1dfdf89a-3bd9-4d42-be7f-f767a1765ca0",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1dfdf89a-3bd9-4d42-be7f-f767a1765ca0",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Wulin yiyun",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Wu Man, born in Hangzhou in 1963, entered the Central Conservatory in 1977 as its youngest student and studied Pudong-style pipa with Lin Shicheng and Liu Dehai, among others. She moved to the United States in 1990, and this 1993 album for the British label Nimbus sets long traditional pieces such as Bawang Xie Jia and Yue'er Gao beside newer ones. Her later work with the Kronos Quartet and the Silk Road Ensemble grew from this base.",
+    "zh": "吴蛮1963年生于杭州，1977年考入中央音乐学院，是当年最年轻的学生，随林石城、刘德海等学浦东派琵琶。1990年她移居美国，这张1993年英国Nimbus唱片把《霸王卸甲》《月儿高》等传统大套和较新的作品放在一起。她后来与克罗诺斯四重奏、丝绸之路乐团的长期合作，都从这样的根底出发。"
+  },
+  "checked": "2026-12-12"
+}

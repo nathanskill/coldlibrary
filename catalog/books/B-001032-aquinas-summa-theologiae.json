@@ -1,0 +1,73 @@
+{
+  "id": "B-001032",
+  "slug": "aquinas-summa-theologiae",
+  "category": "faith",
+  "title": {
+    "orig": "Summa Theologiae",
+    "en": "Summa Theologiae",
+    "zh": "神学大全"
+  },
+  "author": {
+    "orig": "Thomas de Aquino",
+    "en": "Thomas Aquinas",
+    "zh": "托马斯·阿奎那",
+    "dates": "c. 1225 – 1274",
+    "dates_zh": "约 1225 – 1274"
+  },
+  "year": 1274,
+  "year_display": {
+    "en": "1265–1274, unfinished",
+    "zh": "1265–1274 年，未完成"
+  },
+  "lang": "la",
+  "origin": {
+    "en": "Italy and France",
+    "zh": "意大利与法国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/17611",
+      "note": {
+        "en": "Part I, Fathers of the English Dominican Province translation",
+        "zh": "第一部，英国多明我会神父英译本"
+      }
+    },
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/17897",
+      "note": {
+        "en": "Part I-II, same translation",
+        "zh": "第二部上，同一译本"
+      }
+    },
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/18755",
+      "note": {
+        "en": "Part II-II, same translation",
+        "zh": "第二部下，同一译本"
+      }
+    },
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/19950",
+      "note": {
+        "en": "Part III, same translation",
+        "zh": "第三部，同一译本"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q653871",
+  "score": {
+    "value": 9.4
+  },
+  "review": {
+    "en": "Aquinas meant it as a handbook for beginners and broke off in the third part, in the treatise on penance. Each article states objections, an authority on the other side, his own answer, and a reply to every objection, a form that makes the reasoning unusually easy to follow and to contest. The five ways of arguing for God, the treatment of law and the account of the virtues all live here. It became the backbone of Catholic teaching and is still read by philosophers outside that tradition.",
+    "zh": "阿奎那原想为神学初学者写一部入门书，写到第三部论告解圣事时停笔，终未完成。每一节先列反方论据，再引一条相反的权威，然后给出自己的解答，并逐条回应反方，推理因此格外清楚，也便于后人反驳。论证上帝存在的「五路」、法律论与德性论都在这里。它成为天主教教义的骨架，至今也有许多教外哲学家在读。"
+  },
+  "checked": "2026-12-12"
+}

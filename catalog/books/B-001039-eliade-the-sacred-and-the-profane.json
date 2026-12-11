@@ -1,0 +1,40 @@
+{
+  "id": "B-001039",
+  "slug": "eliade-the-sacred-and-the-profane",
+  "category": "faith",
+  "title": {
+    "orig": "Le Sacré et le Profane",
+    "en": "The Sacred and the Profane",
+    "zh": "神圣与世俗"
+  },
+  "author": {
+    "orig": "Mircea Eliade",
+    "en": "Mircea Eliade",
+    "zh": "米尔恰·伊利亚德",
+    "dates": "1907 – 1986",
+    "dates_zh": "1907 – 1986"
+  },
+  "year": 1957,
+  "year_display": {
+    "en": "1957 (first published in German); English 1959",
+    "zh": "1957 年德文首版；1959 年英文版"
+  },
+  "lang": "fr",
+  "origin": {
+    "en": "First published in Germany",
+    "zh": "首版于德国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q66738102",
+  "score": {
+    "value": 8.1
+  },
+  "review": {
+    "en": "Written for a German paperback series and first published in 1957, this is Eliade's own short summary of his comparative method. He describes how traditional societies mark out sacred space around a centre, renew time through festivals that repeat the beginning, and find meaning in nature, and contrasts this with the modern person in a desacralised world. Specialists have faulted its sweeping generalisations and thin attention to history, but for decades it was the book through which students first met the comparative study of religion.",
+    "zh": "此书为德国一套平装丛书而写，一九五七年出版，是伊利亚德对自身方法的简明总结。他描述传统社会如何围绕一个中心划出神圣空间，如何借重演开端的节庆让时间更新，又如何从自然中读出意义，并以此对照活在「去神圣化」世界里的现代人。专家批评它概括过宽、少顾历史，但几十年来许多学生是从这本书开始接触比较宗教学的。"
+  },
+  "checked": "2026-12-12"
+}

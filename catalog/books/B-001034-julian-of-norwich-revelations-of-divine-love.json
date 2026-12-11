@@ -1,0 +1,49 @@
+{
+  "id": "B-001034",
+  "slug": "julian-of-norwich-revelations-of-divine-love",
+  "category": "faith",
+  "title": {
+    "orig": "Revelations of Divine Love",
+    "en": "Revelations of Divine Love",
+    "zh": "神圣之爱的启示"
+  },
+  "author": {
+    "orig": "Julian of Norwich",
+    "en": "Julian of Norwich",
+    "zh": "诺里奇的朱利安",
+    "dates": "c. 1343 – after 1416",
+    "dates_zh": "约 1343 – 1416 年后"
+  },
+  "year": 1395,
+  "year_display": {
+    "en": "c. 1395 (Long Text)",
+    "zh": "约 1395 年（长本）"
+  },
+  "lang": "enm",
+  "origin": {
+    "en": "England",
+    "zh": "英格兰"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/52958",
+      "note": {
+        "en": "Grace Warrack's modernised edition of the Long Text",
+        "zh": "沃拉克整理的长本现代英语版"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q7317855",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "In May 1373, gravely ill and aged thirty, Julian received sixteen visions centred on the Passion. She wrote a short account, then reflected on them for some twenty years before producing the long version. It is believed to be the earliest surviving book in English written by a woman. Her theology is calm and searching: sin is real yet does not have the last word, and she speaks of Christ as mother. That the long text survived only through a few later manuscripts makes its present standing more remarkable.",
+    "zh": "一三七三年五月，三十岁的朱利安病重，得见以受难为中心的十六次异象。她先写下短本，又沉思约二十年才写成长本。一般认为这是现存最早由女性用英语写成的书。她的神学平静而深入：罪确实存在，但终究不是结局；她还把基督称作母亲。长本只靠少数后世抄本传下来，今天的地位因此更显难得。"
+  },
+  "checked": "2026-12-12"
+}

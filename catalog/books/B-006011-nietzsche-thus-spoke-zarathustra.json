@@ -1,0 +1,49 @@
+{
+  "id": "B-006011",
+  "slug": "nietzsche-thus-spoke-zarathustra",
+  "category": "thought",
+  "title": {
+    "orig": "Also sprach Zarathustra",
+    "en": "Thus Spoke Zarathustra",
+    "zh": "查拉图斯特拉如是说"
+  },
+  "author": {
+    "orig": "Friedrich Nietzsche",
+    "en": "Friedrich Nietzsche",
+    "zh": "尼采",
+    "dates": "1844 – 1900",
+    "dates_zh": "1844 – 1900"
+  },
+  "year": 1883,
+  "year_display": {
+    "en": "1883–1885",
+    "zh": "1883 至 1885 年"
+  },
+  "lang": "de",
+  "origin": {
+    "en": "Germany",
+    "zh": "德国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/1998",
+      "note": {
+        "en": "Thomas Common's English translation",
+        "zh": "托马斯·科蒙英译本"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q199774",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Written in four parts between 1883 and 1885 in the cadence of scripture, the book follows Zarathustra as he comes down from the mountain to teach the overman, the will to power and the eternal recurrence of the same. Its parables, songs and speeches resist being reduced to doctrine, and the fourth part was first printed privately in a small run. It shaped existentialism, modernist writing and music, and its reception, including political appropriation, has become a subject of study in itself.",
+    "zh": "1883 至 1885 年分四部写成，用的是经书的腔调：查拉图斯特拉下山，宣讲超人、权力意志和同一者的永恒轮回。寓言、诗歌和演说交织，很难归结为教条；第四部最初只是少量私印。它影响了存在主义以及现代文学和音乐，它的接受史，包括被政治挪用的经过，本身也成了研究对象。"
+  },
+  "checked": "2026-12-12"
+}

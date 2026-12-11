@@ -1,0 +1,45 @@
+{
+  "id": "A-024013",
+  "slug": "planxty-planxty",
+  "title": {
+    "orig": "Planxty",
+    "en": "Planxty",
+    "zh": "Planxty"
+  },
+  "artist": {
+    "orig": "Planxty",
+    "en": "Planxty",
+    "zh": "Planxty",
+    "mbid": "3dc88d73-6125-48e6-9a6a-b3024d62ee51"
+  },
+  "year": 1973,
+  "released": "1973",
+  "region": "IE",
+  "lang": "en",
+  "genres": [
+    "folk",
+    "traditional"
+  ],
+  "style": {
+    "en": "Irish folk",
+    "zh": "爱尔兰民谣"
+  },
+  "label": "Polydor",
+  "tracks": 12,
+  "length": "43:18",
+  "mbid": "5a75cbed-a123-3f01-8882-218ee9fcb824",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/5a75cbed-a123-3f01-8882-218ee9fcb824",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Planxty_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Arthur McBride",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Christy Moore, Andy Irvine, Dónal Lunny and the uilleann piper Liam O'Flynn recorded this debut in London in 1972. Bouzouki, mandolin and guitar weave around the pipes, and songs alternate with dance tunes. The interlocking string arrangements gave Irish traditional music a new kind of band, and much of the Irish folk that followed borrowed from it.",
+    "zh": "克里斯蒂·摩尔、安迪·欧文、多纳尔·伦尼和伊利恩风笛手利亚姆·奥弗林，1972 年在伦敦录下这张首作。布祖基、曼陀林和吉他缠绕着风笛，歌曲和舞曲轮番出现。这种几件弦乐互相咬合的编法，给爱尔兰传统音乐带来新的乐队样式，后来的爱尔兰民谣很多都从这里借了办法。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "B-007001",
+  "slug": "euclid-elements",
+  "category": "science",
+  "title": {
+    "orig": "Στοιχεῖα",
+    "en": "Elements",
+    "zh": "几何原本"
+  },
+  "author": {
+    "orig": "Εὐκλείδης",
+    "en": "Euclid",
+    "zh": "欧几里得",
+    "dates": "fl. c. 300 BCE",
+    "dates_zh": "活跃于约前 300"
+  },
+  "year": -300,
+  "year_display": {
+    "en": "c. 300 BCE",
+    "zh": "约公元前 300 年"
+  },
+  "lang": "grc",
+  "origin": {
+    "en": "Greece (Alexandria, Egypt)",
+    "zh": "希腊（埃及亚历山大）"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/thirteenbookseu02heibgoog",
+      "note": {
+        "en": "T. L. Heath's translation, vol. 1 (1908)",
+        "zh": "希思英译本第一卷（1908）"
+      }
+    },
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/21076",
+      "note": {
+        "en": "John Casey's edition of Books I–VI (1885)",
+        "zh": "凯西编前六卷（1885）"
+      }
+    }
+  ],
+  "stacks": [
+    "S-006001"
+  ],
+  "wikidata": "Q172891",
+  "score": {
+    "value": 9.5
+  },
+  "review": {
+    "en": "Thirteen books that start from a handful of definitions, postulates and common notions and derive, step by step, plane geometry, ratio and proportion, the theory of numbers and the five regular solids. Much of the content was older; the order and the standard of proof were the achievement. It served as a textbook for over two thousand years, and its first six books reached Chinese in 1607 through Matteo Ricci and Xu Guangqi.",
+    "zh": "十三卷，从几条定义、公设和公理出发，一步步推出平面几何、比例论、数论，直到五种正多面体。许多结论前人已有，欧几里得的功劳在于编排的次序和证明的标准。它当了两千多年的教科书；1607 年，利玛窦与徐光启合译前六卷，这是它第一次进入中文。"
+  },
+  "checked": "2026-12-12"
+}

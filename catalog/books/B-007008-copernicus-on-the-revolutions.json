@@ -1,0 +1,49 @@
+{
+  "id": "B-007008",
+  "slug": "copernicus-on-the-revolutions",
+  "category": "science",
+  "title": {
+    "orig": "De revolutionibus orbium coelestium",
+    "en": "On the Revolutions of the Heavenly Spheres",
+    "zh": "天体运行论"
+  },
+  "author": {
+    "orig": "Nicolaus Copernicus",
+    "en": "Nicolaus Copernicus",
+    "zh": "哥白尼",
+    "dates": "1473 – 1543",
+    "dates_zh": "1473 – 1543"
+  },
+  "year": 1543,
+  "year_display": {
+    "en": "1543",
+    "zh": "1543 年"
+  },
+  "lang": "la",
+  "origin": {
+    "en": "Poland; printed in Nuremberg",
+    "zh": "波兰；纽伦堡印行"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/nicolaicopernici00cope_1",
+      "note": {
+        "en": "Scan of the first edition (Nuremberg, 1543)",
+        "zh": "1543 年纽伦堡初版扫描本"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q845981",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Six books that put the sun near the centre and set the earth turning daily on its axis and yearly around it, which explained at a stroke why the planets seem to stop and go backwards. Copernicus kept circular motion and still needed many small circles, so the arithmetic was no simpler than Ptolemy's. Printed in the year of his death with an unsigned preface calling it a hypothesis, it opened the question that Kepler and Galileo pursued.",
+    "zh": "全书六卷，把太阳放到中心附近，让地球每天自转、每年绕日公转，行星看上去停留和逆行的现象由此一下子说通。哥白尼仍坚持圆周运动，还得用不少小圆，计算并不比托勒密简单。书在他去世那年出版，卷首有一篇未署名的序，称其只是假说。它提出的问题，后来由开普勒和伽利略接着追下去。"
+  },
+  "checked": "2026-12-12"
+}

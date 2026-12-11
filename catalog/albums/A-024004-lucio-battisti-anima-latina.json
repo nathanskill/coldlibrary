@@ -1,0 +1,45 @@
+{
+  "id": "A-024004",
+  "slug": "lucio-battisti-anima-latina",
+  "title": {
+    "orig": "Anima latina",
+    "en": "Anima latina",
+    "zh": "拉丁灵魂"
+  },
+  "artist": {
+    "orig": "Lucio Battisti",
+    "en": "Lucio Battisti",
+    "zh": "卢乔·巴蒂斯蒂",
+    "mbid": "c0c0de23-d9c1-4776-97e0-0c2529402622"
+  },
+  "year": 1974,
+  "released": "1974-11",
+  "region": "IT",
+  "lang": "it",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "style": {
+    "en": "Italian art pop",
+    "zh": "意大利艺术流行"
+  },
+  "label": "Numero Uno",
+  "tracks": 11,
+  "length": "47:59",
+  "mbid": "987fe70b-943f-36fe-a057-f8d9b838d920",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/987fe70b-943f-36fe-a057-f8d9b838d920",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Anima_latina",
+    "wikipedia_zh": null
+  },
+  "start_with": "Anima latina",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Battisti and his lyricist Mogol made Anima latina after a trip through South America, and they arranged and produced it themselves. Long tracks run into one another, Latin American rhythms meet progressive rock, and the voice is often mixed low among the instruments. It puzzled some of his pop audience at first and is now usually named as his most ambitious record.",
+    "zh": "巴蒂斯蒂和作词搭档莫戈尔在南美走了一趟之后做了这张专辑，编曲和制作都由两人自己包办。长曲彼此衔接，拉美节奏和前卫摇滚交织，人声常常被压在乐器中间。当年一部分流行乐听众一时摸不着头脑，如今它通常被看作他最有野心的一张。"
+  },
+  "checked": "2026-12-12"
+}

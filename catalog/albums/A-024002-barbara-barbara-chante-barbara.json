@@ -1,0 +1,45 @@
+{
+  "id": "A-024002",
+  "slug": "barbara-barbara-chante-barbara",
+  "title": {
+    "orig": "Barbara chante Barbara",
+    "en": "Barbara chante Barbara",
+    "zh": "芭芭拉唱芭芭拉"
+  },
+  "artist": {
+    "orig": "Barbara",
+    "en": "Barbara",
+    "zh": "芭芭拉",
+    "mbid": "cf8ffbfe-02ba-4b91-a608-9783d91f709a"
+  },
+  "year": 1964,
+  "released": "1964-09-01",
+  "region": "FR",
+  "lang": "fr",
+  "genres": [
+    "singer-songwriter",
+    "pop"
+  ],
+  "style": {
+    "en": "chanson",
+    "zh": "法国香颂"
+  },
+  "label": "Philips",
+  "tracks": 12,
+  "length": "31:53",
+  "mbid": "ca88733a-8f84-3759-a082-d536141411b2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/ca88733a-8f84-3759-a082-d536141411b2",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Nantes",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "After years of singing Brel and Brassens in Left Bank cabarets, Barbara made her first album made up entirely of her own songs. They are built at the piano, short and exact, about waiting, ageing and lovers who leave. Nantes, written after her father's death, became one of her best-known songs and set the tone for the rest of her career.",
+    "zh": "在左岸小酒馆唱了多年布雷尔和布拉森斯之后，芭芭拉出了第一张全是自己作品的专辑。这些歌都在钢琴上写成，短而准确，写等待、老去和离开的恋人。为父亲离世而写的《Nantes》成了她最知名的歌之一，也定下了她此后几十年的基调。"
+  },
+  "checked": "2026-12-12"
+}
