@@ -1,0 +1,45 @@
+{
+  "id": "A-015017",
+  "slug": "kronos-quartet-black-angels",
+  "title": {
+    "orig": "Black Angels",
+    "en": "Black Angels",
+    "zh": "黑天使"
+  },
+  "artist": {
+    "orig": "Kronos Quartet",
+    "en": "Kronos Quartet",
+    "zh": "克罗诺斯四重奏",
+    "mbid": "f5586dfa-7031-4af0-8042-19b6a1170389"
+  },
+  "year": 1990,
+  "released": "1990-06-21",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "experimental"
+  ],
+  "style": {
+    "en": "contemporary string quartet",
+    "zh": "当代弦乐四重奏"
+  },
+  "label": "Nonesuch",
+  "tracks": 11,
+  "length": "61:39",
+  "mbid": "a13ba799-3bb2-380e-af17-7b9ec385fdd4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/a13ba799-3bb2-380e-af17-7b9ec385fdd4",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Black_Angels_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Black Angels: Thirteen Images From the Dark Land: I. Departure",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Kronos Quartet built this Nonesuch album around George Crumb's Black Angels, a 1970 piece for amplified string quartet written in response to the Vietnam War. Around it they placed Thomas Tallis's forty-part Spem in alium, recorded by the four players through overdubbing, works by István Márta and Charles Ives, and Shostakovich's Eighth Quartet. Music spanning four centuries is arranged as one sequence about war and mourning, a kind of programming that became the group's signature.",
+    "zh": "这张 Nonesuch 唱片以乔治·克拉姆1970年的《黑天使》为中心，这首为电声弦乐四重奏写的作品回应越南战争。围绕它，他们放进塔利斯四十声部的《除你之外》（四人多轨叠录），马尔塔、艾夫斯的作品和肖斯塔科维奇第八弦乐四重奏。跨越四个世纪的音乐排成一组关于战争与哀悼的曲目，这种编排后来成了他们的招牌。"
+  },
+  "checked": "2026-12-11"
+}

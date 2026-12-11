@@ -1,0 +1,45 @@
+{
+  "id": "A-013009",
+  "slug": "r-e-m-murmur",
+  "title": {
+    "orig": "Murmur",
+    "en": "Murmur",
+    "zh": "Murmur"
+  },
+  "artist": {
+    "orig": "R.E.M.",
+    "en": "R.E.M.",
+    "zh": "R.E.M.",
+    "mbid": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+  },
+  "year": 1983,
+  "released": "1983-04-11",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "rock",
+    "indie"
+  ],
+  "style": {
+    "en": "jangle pop",
+    "zh": "叮当流行"
+  },
+  "label": "I.R.S. Records",
+  "tracks": 12,
+  "length": "44:12",
+  "mbid": "de790d3d-a35c-364c-a8fb-adfb73084a45",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/de790d3d-a35c-364c-a8fb-adfb73084a45",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Murmur_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Radio Free Europe",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "R.E.M.'s first full album came out of Athens, Georgia, on the independent label I.R.S., produced by Mitch Easter and Don Dixon. Peter Buck's ringing arpeggios and Michael Stipe's half-buried, often indecipherable vocals stood well apart from early-1980s studio gloss. Rolling Stone named it album of the year ahead of Thriller, and it gave American college radio a model for what came to be called alternative rock.",
+    "zh": "R.E.M. 来自佐治亚州雅典城，首张完整专辑由独立厂牌 I.R.S. 发行。彼得·巴克分解和弦式的吉他，加上迈克尔·斯泰普半埋在混音里、常辨不清词的唱腔，跟八十年代初光滑的录音室风格拉开了距离。《滚石》把当年的年度专辑给了它而不是《Thriller》，美国大学电台由此有了另类摇滚的样板。"
+  },
+  "checked": "2026-12-11"
+}

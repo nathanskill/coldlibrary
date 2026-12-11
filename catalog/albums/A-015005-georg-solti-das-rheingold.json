@@ -1,0 +1,43 @@
+{
+  "id": "A-015005",
+  "slug": "georg-solti-das-rheingold",
+  "title": {
+    "orig": "Das Rheingold",
+    "en": "Wagner: Das Rheingold",
+    "zh": "瓦格纳：莱茵的黄金"
+  },
+  "artist": {
+    "orig": "Georg Solti",
+    "en": "Georg Solti",
+    "zh": "格奥尔格·索尔蒂",
+    "mbid": "41259fa5-5f9b-445c-8bba-ec28bbb7f2e5"
+  },
+  "year": 1959,
+  "released": "1959",
+  "region": "GB",
+  "lang": "de",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Romantic opera",
+    "zh": "浪漫派歌剧"
+  },
+  "label": "Decca Records",
+  "tracks": 22,
+  "mbid": "7f4dfc17-5b21-4a3b-8556-9a04aeb71091",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/7f4dfc17-5b21-4a3b-8556-9a04aeb71091",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Der_Ring_des_Nibelungen_(Georg_Solti_recording)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Das Rheingold: Bin ich nun frei? (Alberich's Curse)",
+  "score": {
+    "value": 9.2
+  },
+  "review": {
+    "en": "Decca recorded Das Rheingold in Vienna in the autumn of 1958 with Georg Solti and the Vienna Philharmonic, produced by John Culshaw. It opened the first complete studio recording of Wagner's Ring, finished in 1965. Kirsten Flagstad learned the role of Fricka for the sessions, and Culshaw used planned stage movement and effects such as the anvils of Nibelheim to give the drama a place in stereo. The set reached far beyond the usual opera audience.",
+    "zh": "1958年秋，迪卡在维也纳录下《莱茵的黄金》，索尔蒂指挥维也纳爱乐，制作人是约翰·卡尔肖。它是史上第一套录音室全本《指环》的开篇，全套到1965年才录完。弗拉格斯塔德专门为此学了弗丽卡一角；卡尔肖安排歌手走位，又用上尼伯海姆的铁砧声，让戏剧在立体声里有了空间。这套唱片的听众远远超出了一般歌剧迷。"
+  },
+  "checked": "2026-12-11"
+}

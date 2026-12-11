@@ -1,0 +1,44 @@
+{
+  "id": "A-014005",
+  "slug": "john-lee-hooker-burnin",
+  "title": {
+    "orig": "Burnin’",
+    "en": "Burnin'",
+    "zh": "燃烧"
+  },
+  "artist": {
+    "orig": "John Lee Hooker",
+    "en": "John Lee Hooker",
+    "zh": "约翰·李·胡克",
+    "mbid": "b0122194-c49a-46a1-ade7-84d1d76bd8e9"
+  },
+  "year": 1962,
+  "released": "1962",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "blues"
+  ],
+  "style": {
+    "en": "electric boogie blues",
+    "zh": "电声布吉蓝调"
+  },
+  "label": "Vee-Jay Records",
+  "tracks": 11,
+  "length": "31:38",
+  "mbid": "77a02f01-a52b-3f6e-88f5-5c6dd429317f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/77a02f01-a52b-3f6e-88f5-5c6dd429317f",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Burnin%27_(John_Lee_Hooker_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Boom Boom",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Hooker cut these eleven songs in a single Chicago session in October 1961, backed by Motown's session players, the Funk Brothers, with James Jamerson on bass and two saxophones up front. The tight band frames his one-chord boogie in short, danceable takes. Boom Boom became a national chart hit and has been covered steadily since, though the rest of the record is more uniform than his best solo work.",
+    "zh": "1961年10月，胡克在芝加哥用一次录音录完这十一首，伴奏是摩城的录音班底“放克兄弟”，贝斯是詹姆斯·贾默森，前面还有两支萨克斯。乐队把他一个和弦到底的布吉节奏收进短小、能跳舞的段落里。《Boom Boom》上了全国榜，之后一直有人翻唱；其余几首彼此相近，不如他最好的独奏录音有分量。"
+  },
+  "checked": "2026-12-11"
+}

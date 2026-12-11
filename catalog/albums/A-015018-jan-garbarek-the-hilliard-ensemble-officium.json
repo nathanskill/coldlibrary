@@ -1,0 +1,45 @@
+{
+  "id": "A-015018",
+  "slug": "jan-garbarek-the-hilliard-ensemble-officium",
+  "title": {
+    "orig": "Officium",
+    "en": "Officium",
+    "zh": "Officium"
+  },
+  "artist": {
+    "orig": "Jan Garbarek / The Hilliard Ensemble",
+    "en": "Jan Garbarek / The Hilliard Ensemble",
+    "zh": "扬·加巴雷克／希利亚德合唱团",
+    "mbid": "ea7aba28-8853-4e30-83b7-7deeb3da36cd"
+  },
+  "year": 1994,
+  "released": "1994-09-01",
+  "region": "NO",
+  "lang": "la",
+  "genres": [
+    "classical",
+    "jazz"
+  ],
+  "style": {
+    "en": "early music with improvised saxophone",
+    "zh": "早期音乐与萨克斯即兴"
+  },
+  "label": "ECM New Series",
+  "tracks": 15,
+  "length": "77:42",
+  "mbid": "da30d0aa-1dff-34dc-be23-16b789c6d637",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/da30d0aa-1dff-34dc-be23-16b789c6d637",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Officium_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Parce mihi domine",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Officium sets Jan Garbarek's saxophone beside the four singers of the Hilliard Ensemble in chant and polyphony by Pérotin, Dufay, Morales, Pierre de la Rue and anonymous medieval composers. Garbarek improvises around the written vocal lines rather than playing arrangements. Recorded for ECM in the Austrian monastery of St. Gerold, it became one of the best-selling albums in the label's history and was followed by two sequels.",
+    "zh": "《Officium》让扬·加巴雷克的萨克斯管和希利亚德合唱团的四位歌手同台，曲目是佩罗坦、迪费、莫拉莱斯、皮埃尔·德·拉吕等人的复调和无名氏圣咏。加巴雷克不照谱演奏，而是围着人声即兴。专辑在奥地利圣格罗尔德修道院为 ECM 录制，成了这家厂牌史上最畅销的唱片之一，后来又出了两张续作。"
+  },
+  "checked": "2026-12-11"
+}

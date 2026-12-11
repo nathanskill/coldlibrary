@@ -1,0 +1,46 @@
+{
+  "id": "A-014013",
+  "slug": "harry-smith-anthology-of-american-folk-music",
+  "title": {
+    "orig": "Anthology of American Folk Music",
+    "en": "Anthology of American Folk Music",
+    "zh": "美国民间音乐选集"
+  },
+  "artist": {
+    "orig": "Various Artists",
+    "en": "Various Artists (compiled by Harry Smith)",
+    "zh": "群星（哈里·史密斯编选）",
+    "mbid": "89ad4ac3-39f7-470e-963a-56509c546377"
+  },
+  "year": 1997,
+  "released": "1997-08-19",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "folk",
+    "blues",
+    "country"
+  ],
+  "style": {
+    "en": "compiled 78s, 1927–1932",
+    "zh": "78转录音选编，1927–1932"
+  },
+  "label": "Smithsonian Folkways",
+  "tracks": 84,
+  "length": "257:21",
+  "mbid": "af0fb63b-0f62-36af-8871-07342b13d2d8",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/af0fb63b-0f62-36af-8871-07342b13d2d8",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Anthology_of_American_Folk_Music",
+    "wikipedia_zh": null
+  },
+  "start_with": "The House Carpenter",
+  "score": {
+    "value": 9.4
+  },
+  "review": {
+    "en": "Harry Smith, a collector and filmmaker, drew 84 commercial 78 sides from 1927 to 1932 out of his own shelves and Folkways issued them in 1952 as three two-record sets: Ballads, Social Music and Songs. Blues, country, gospel and Cajun performers sit side by side, with no line drawn by race. The set shaped the folk revival that followed, and this 1997 Smithsonian reissue won two Grammys.",
+    "zh": "收藏家兼电影人哈里·史密斯从自己的藏品里挑出1927到1932年间的84面商业78转录音，1952年由Folkways分成《叙事歌》《社交音乐》《歌曲》三套双张出版。蓝调、乡村、福音和卡真乐手排在一起，不按肤色分开。后来的民谣复兴有很多歌从这里学来；这一版是1997年史密森尼重版，拿了两项格莱美。"
+  },
+  "checked": "2026-12-11"
+}

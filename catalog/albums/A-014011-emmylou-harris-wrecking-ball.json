@@ -1,0 +1,45 @@
+{
+  "id": "A-014011",
+  "slug": "emmylou-harris-wrecking-ball",
+  "title": {
+    "orig": "Wrecking Ball",
+    "en": "Wrecking Ball",
+    "zh": "破坏球"
+  },
+  "artist": {
+    "orig": "Emmylou Harris",
+    "en": "Emmylou Harris",
+    "zh": "艾美萝·哈里斯",
+    "mbid": "35ef61ca-43db-4772-ba27-0489e9ebcb69"
+  },
+  "year": 1995,
+  "released": "1995-09-26",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "country",
+    "folk"
+  ],
+  "style": {
+    "en": "atmospheric Americana",
+    "zh": "氛围美式根源"
+  },
+  "label": "Elektra",
+  "tracks": 12,
+  "length": "53:04",
+  "mbid": "50bf0710-3c1f-3e96-aca7-21c8fd3c4930",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/50bf0710-3c1f-3e96-aca7-21c8fd3c4930",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Wrecking_Ball_(Emmylou_Harris_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Wrecking Ball",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Working with producer Daniel Lanois, Harris set songs by Neil Young, Bob Dylan, Jimi Hendrix, Lucinda Williams, Steve Earle and Gillian Welch in layered, echoing arrangements far from the acoustic country of her earlier records. Larry Mullen Jr. of U2 plays drums. The change of direction divided some longtime listeners, but critics praised it widely and it won the Grammy for Best Contemporary Folk Album.",
+    "zh": "哈里斯和制作人丹尼尔·拉诺伊斯合作，把尼尔·杨、鲍勃·迪伦、吉米·亨德里克斯、露辛达·威廉姆斯、史蒂夫·厄尔和吉莉安·韦尔奇的歌放进层层叠叠、带回声的编曲里，和她早年的原声乡村很不一样。鼓手是U2的拉里·穆伦。转向让一些老听众不太适应，评论却普遍叫好，还拿了格莱美最佳当代民谣专辑。"
+  },
+  "checked": "2026-12-11"
+}

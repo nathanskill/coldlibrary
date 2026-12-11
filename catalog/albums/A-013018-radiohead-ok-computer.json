@@ -1,0 +1,44 @@
+{
+  "id": "A-013018",
+  "slug": "radiohead-ok-computer",
+  "title": {
+    "orig": "OK Computer",
+    "en": "OK Computer",
+    "zh": "OK Computer"
+  },
+  "artist": {
+    "orig": "Radiohead",
+    "en": "Radiohead",
+    "zh": "电台司令",
+    "mbid": "a74b1b7f-71a5-4011-9441-d0b5e4122711"
+  },
+  "year": 1997,
+  "released": "1997-05-21",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "rock",
+    "indie"
+  ],
+  "style": {
+    "en": "art rock",
+    "zh": "艺术摇滚"
+  },
+  "tracks": 12,
+  "length": "53:27",
+  "mbid": "b1392450-e666-3926-a536-22c65f834433",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/b1392450-e666-3926-a536-22c65f834433",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/OK_Computer",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/OK%E7%94%B5%E8%84%91"
+  },
+  "start_with": "Paranoid Android",
+  "score": {
+    "value": 9.4
+  },
+  "review": {
+    "en": "Radiohead made OK Computer with Nigel Godrich, recording much of it at St Catherine's Court, a country house near Bath, after the success of The Bends gave them time and freedom. The twelve songs run from the multi-part 'Paranoid Android' to the computer-voiced 'Fitter Happier', circling travel, consumer life and the sense of being processed by systems. It topped the British chart, won a Grammy, and set the terms for ambitious rock at the turn of the century.",
+    "zh": "《The Bends》的成功给了电台司令时间和自由，他们和奈杰尔·戈德里奇合作，大部分在巴斯附近一座乡间宅邸录成。十二首歌从多段式的《Paranoid Android》到电脑语音念出的一首，绕着旅途、消费生活和被系统处理的感觉打转。它登上英国榜首、拿了格莱美，也给世纪之交有野心的摇滚定了标准。"
+  },
+  "checked": "2026-12-11"
+}

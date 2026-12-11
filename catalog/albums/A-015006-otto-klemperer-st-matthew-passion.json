@@ -1,0 +1,44 @@
+{
+  "id": "A-015006",
+  "slug": "otto-klemperer-st-matthew-passion",
+  "title": {
+    "orig": "St. Matthew Passion",
+    "en": "Bach: St Matthew Passion",
+    "zh": "巴赫：马太受难曲"
+  },
+  "artist": {
+    "orig": "Otto Klemperer",
+    "en": "Otto Klemperer",
+    "zh": "奥托·克伦佩勒",
+    "mbid": "d47261e7-cb6d-4bb3-8e31-4a21824a31fa"
+  },
+  "year": 1962,
+  "released": "1962",
+  "region": "DE",
+  "lang": "de",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Baroque oratorio Passion",
+    "zh": "巴洛克受难曲"
+  },
+  "label": "Columbia Records",
+  "tracks": 78,
+  "length": "223:54",
+  "mbid": "be359f8c-1a2a-3a3d-be77-787acb6bdb5e",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/be359f8c-1a2a-3a3d-be77-787acb6bdb5e",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "St. Matthew Passion, BWV 244: Part I, I. Chor \"Kommt, ihr Töchter\"",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Otto Klemperer made this St Matthew Passion for EMI with the Philharmonia Orchestra and Chorus, Peter Pears as the Evangelist and Dietrich Fischer-Dieskau as Jesus, with Elisabeth Schwarzkopf, Christa Ludwig, Nicolai Gedda and Walter Berry. Its tempos are broad and its forces large, and the whole runs to nearly four hours. It is the fullest statement of the grand symphonic approach to Bach just before period-instrument groups changed the field.",
+    "zh": "克伦佩勒这套《马太受难曲》由百代录制，Philharmonia 管弦乐团和合唱团演出，皮尔斯唱福音传道者，菲舍尔-迪斯考唱耶稣，另有施瓦茨科普夫、路德维希、盖达和贝里。速度宽广，编制庞大，全曲将近四小时。古乐团改变巴赫演奏风气之前，那种交响化的大编制传统，在这套录音里表现得最完整。"
+  },
+  "checked": "2026-12-11"
+}

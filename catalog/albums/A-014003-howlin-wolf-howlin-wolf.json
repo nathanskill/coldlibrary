@@ -1,0 +1,44 @@
+{
+  "id": "A-014003",
+  "slug": "howlin-wolf-howlin-wolf",
+  "title": {
+    "orig": "Howlin’ Wolf",
+    "en": "Howlin' Wolf",
+    "zh": "嚎狼"
+  },
+  "artist": {
+    "orig": "Howlin’ Wolf",
+    "en": "Howlin' Wolf",
+    "zh": "嚎狼",
+    "mbid": "ca5b38c2-f39d-45a4-ad3d-daf4448846ef"
+  },
+  "year": 1962,
+  "released": "1962-01-11",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "blues"
+  ],
+  "style": {
+    "en": "Chicago blues",
+    "zh": "芝加哥蓝调"
+  },
+  "label": "Chess",
+  "tracks": 12,
+  "length": "30:33",
+  "mbid": "8619edca-cb46-355d-a3a0-d27ca32fab2d",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8619edca-cb46-355d-a3a0-d27ca32fab2d",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Howlin%27_Wolf_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Spoonful",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Known as the rocking chair album for its sleeve, this LP gathers twelve Chess singles from 1957 to 1961, many written by Willie Dixon and driven by Hubert Sumlin's guitar. Spoonful, Back Door Man, Wang Dang Doodle and The Red Rooster are all here. Within a few years Cream, the Doors and the Rolling Stones had recorded these songs, and the Stones took Little Red Rooster to number one in Britain.",
+    "zh": "因为封面画着一把摇椅，这张唱片常被叫作“摇椅专辑”。它收了1957到1961年间在Chess发的十二首单曲，多出自威利·迪克森之手，休伯特·萨姆林的吉他贯穿始终。几年之内，奶油、大门和滚石都翻唱了其中的歌，滚石的《Little Red Rooster》还拿了英国榜冠军。"
+  },
+  "checked": "2026-12-11"
+}

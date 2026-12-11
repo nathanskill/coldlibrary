@@ -1,0 +1,45 @@
+{
+  "id": "A-013005",
+  "slug": "david-bowie-the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars",
+  "title": {
+    "orig": "The Rise and Fall of Ziggy Stardust and the Spiders From Mars",
+    "en": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+    "zh": "齐格·星尘与火星蜘蛛的兴衰"
+  },
+  "artist": {
+    "orig": "David Bowie",
+    "en": "David Bowie",
+    "zh": "大卫·鲍伊",
+    "mbid": "5441c29d-3602-4898-b1a1-b77fa23b8e50"
+  },
+  "year": 1972,
+  "released": "1972-06-06",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "style": {
+    "en": "glam rock",
+    "zh": "华丽摇滚"
+  },
+  "label": "RCA Victor",
+  "tracks": 11,
+  "length": "38:30",
+  "mbid": "6c9ae3dd-32ad-472c-96be-69d0a3536261",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6c9ae3dd-32ad-472c-96be-69d0a3536261",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_Ziggy_Stardust_and_the_Spiders_from_Mars",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E4%BE%86%E8%87%AA%E7%81%AB%E6%98%9F%E7%9A%84%E5%88%A9%E5%A5%87%E8%88%87%E8%9C%98%E8%9B%9B%E4%BA%BA%E6%A8%82%E5%9C%98%E7%9A%84%E6%B5%AE%E6%B2%89%E9%8C%84"
+  },
+  "start_with": "Five Years",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Bowie built the album around Ziggy Stardust, a rock star from elsewhere who appears as the world is ending and is destroyed by his own fame. Mick Ronson's guitar and arrangements, with Trevor Bolder and Mick Woodmansey, gave the songs their glam-rock force. Bowie's performance of 'Starman' on Top of the Pops in July 1972 made the persona famous, and the idea of a pop star as a deliberate character spread from there.",
+    "zh": "鲍伊围绕「齐格·星尘」写了这张唱片：一个来自别处的摇滚明星，在世界将尽时出现，最后毁于自己的名气。米克·朗森的吉他和编曲撑起了华丽摇滚的劲头。1972 年 7 月鲍伊上电视唱《Starman》，这个角色随之出名；流行歌手可以是刻意扮演的人物，这个想法也从这里传开。"
+  },
+  "checked": "2026-12-11"
+}

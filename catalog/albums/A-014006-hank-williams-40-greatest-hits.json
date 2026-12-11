@@ -1,0 +1,43 @@
+{
+  "id": "A-014006",
+  "slug": "hank-williams-40-greatest-hits",
+  "title": {
+    "orig": "40 Greatest Hits",
+    "en": "40 Greatest Hits",
+    "zh": "四十首精选"
+  },
+  "artist": {
+    "orig": "Hank Williams",
+    "en": "Hank Williams",
+    "zh": "汉克·威廉斯",
+    "mbid": "906bddec-bc73-49f8-ac1e-eaee691c6cf9"
+  },
+  "year": 1978,
+  "released": "1978",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "country"
+  ],
+  "style": {
+    "en": "honky-tonk",
+    "zh": "酒馆乡村"
+  },
+  "tracks": 40,
+  "length": "106:44",
+  "mbid": "4a48eaed-2b09-3147-b310-187bfc692849",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/4a48eaed-2b09-3147-b310-187bfc692849",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/40_Greatest_Hits_(Hank_Williams_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "I'm So Lonesome I Could Cry",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Issued on the twenty-fifth anniversary of his death, this double album collects forty of the MGM recordings Williams made between 1947 and 1952, before he died at twenty-nine. Unlike many earlier compilations it uses the original mono masters, with no fake stereo or overdubs added later. Lovesick Blues, Lost Highway and Your Cheatin' Heart show how much of country songwriting he set down in five years.",
+    "zh": "这套双张在他逝世二十五周年时出版，收了他1947到1952年为米高梅录的四十首，他去世时才二十九岁。和之前许多精选不同，它用原始单声道母带，不加假立体声和叠录。《Lovesick Blues》《Lost Highway》《Your Cheatin’ Heart》都在，他五年里给乡村歌曲立的规矩，一套看得到。"
+  },
+  "checked": "2026-12-11"
+}

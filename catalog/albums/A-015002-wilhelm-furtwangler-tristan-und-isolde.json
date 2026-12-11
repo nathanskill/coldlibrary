@@ -1,0 +1,41 @@
+{
+  "id": "A-015002",
+  "slug": "wilhelm-furtwangler-tristan-und-isolde",
+  "title": {
+    "orig": "Tristan und Isolde",
+    "en": "Wagner: Tristan und Isolde",
+    "zh": "瓦格纳：特里斯坦与伊索尔德"
+  },
+  "artist": {
+    "orig": "Wilhelm Furtwängler",
+    "en": "Wilhelm Furtwängler",
+    "zh": "威廉·富特文格勒",
+    "mbid": "816b8a86-fe42-42c3-ac9e-958654436698"
+  },
+  "year": 1952,
+  "released": "1952",
+  "region": "DE",
+  "lang": "de",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Romantic opera",
+    "zh": "浪漫派歌剧"
+  },
+  "mbid": "99ec2bb9-a8c3-4e87-a223-f902037ae183",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/99ec2bb9-a8c3-4e87-a223-f902037ae183",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Tristan und Isolde: Act I. Prelude",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Furtwängler recorded Wagner's opera complete in London in June 1952 for EMI, with the Philharmonia Orchestra, Kirsten Flagstad as Isolde, Ludwig Suthaus as Tristan and the young Dietrich Fischer-Dieskau as Kurwenal. It is one of very few complete operas he made in the studio. Flagstad was fifty-six, and two top Cs in the second act were sung for her by Elisabeth Schwarzkopf. The set has stayed in print ever since.",
+    "zh": "1952年6月，富特文格勒在伦敦为百代录下全本《特里斯坦与伊索尔德》：Philharmonia 管弦乐团演奏，弗拉格斯塔德唱伊索尔德，苏特豪斯唱特里斯坦，菲舍尔-迪斯考唱库文纳尔。他在录音室录的全本歌剧屈指可数。弗拉格斯塔德当时五十六岁，第二幕的两个高音C由施瓦茨科普夫代唱。此后一直在版。"
+  },
+  "checked": "2026-12-11"
+}

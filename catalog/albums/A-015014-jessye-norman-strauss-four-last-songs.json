@@ -1,0 +1,44 @@
+{
+  "id": "A-015014",
+  "slug": "jessye-norman-strauss-four-last-songs",
+  "title": {
+    "orig": "Vier Letzte Lieder / 6 Orchesterlieder",
+    "en": "Strauss: Four Last Songs / Six Orchestral Songs",
+    "zh": "理查·施特劳斯：最后四首歌／六首管弦乐艺术歌曲"
+  },
+  "artist": {
+    "orig": "Jessye Norman",
+    "en": "Jessye Norman",
+    "zh": "杰西·诺曼",
+    "mbid": "bde64de3-01d4-4ed9-afe9-88b7d9db922d"
+  },
+  "year": 1982,
+  "released": "1982-08",
+  "region": "US",
+  "lang": "de",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "late-Romantic orchestral song",
+    "zh": "晚期浪漫派管弦乐艺术歌曲"
+  },
+  "label": "Philips",
+  "tracks": 10,
+  "length": "46:03",
+  "mbid": "b52151cc-ad91-3d8c-874b-282da04e0efc",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/b52151cc-ad91-3d8c-874b-282da04e0efc",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Vier Letzte Lieder, op. 150: Im Abendrot",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Jessye Norman recorded Strauss's Four Last Songs in Leipzig with Kurt Masur and the Gewandhaus Orchestra for Philips, adding six of his orchestral songs, among them Morgen and Zueignung. Her tempos are slow and her phrases long, carried by a large, dark-toned soprano. The album is a standard recommendation for these songs, usually named beside the earlier versions by Elisabeth Schwarzkopf and Lisa Della Casa.",
+    "zh": "杰西·诺曼在莱比锡和马苏尔指挥的布商大厦管弦乐团，为飞利浦录下理查·施特劳斯《最后四首歌》，另配六首管弦乐伴奏的艺术歌曲，其中有《明天》和《献词》。她的速度偏慢、乐句很长，靠的是宽厚深沉的嗓音。谈这组歌的推荐版本，它常和更早的施瓦茨科普夫、德拉·卡萨版本并列。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-014002",
+  "slug": "muddy-waters-at-newport-1960",
+  "title": {
+    "orig": "Muddy Waters at Newport 1960",
+    "en": "At Newport 1960",
+    "zh": "1960 纽波特现场"
+  },
+  "artist": {
+    "orig": "Muddy Waters",
+    "en": "Muddy Waters",
+    "zh": "马迪·沃特斯",
+    "mbid": "f86f1f07-d182-45ce-ae93-ef610880ca72"
+  },
+  "year": 1960,
+  "released": "1960",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "blues"
+  ],
+  "style": {
+    "en": "Chicago blues, live",
+    "zh": "芝加哥蓝调现场"
+  },
+  "label": "Chess",
+  "tracks": 9,
+  "length": "34:51",
+  "mbid": "2c1288fa-19c4-34d3-97a7-ff2fe9c96b57",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/2c1288fa-19c4-34d3-97a7-ff2fe9c96b57",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/At_Newport_1960",
+    "wikipedia_zh": null
+  },
+  "start_with": "I’ve Got My Mojo Working",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Recorded at the Newport Jazz Festival in July 1960, this set brought Waters' electric Chicago band, with Otis Spann on piano and James Cotton on harmonica, before a large audience that knew jazz better than blues. The band plays its club repertoire at full strength, and the closing run of Mojo Working, done twice, shows how a crowd was won over. It became one of the early live blues albums to reach listeners far beyond the South Side.",
+    "zh": "1960年7月在纽波特爵士音乐节录下，沃特斯带着他的芝加哥电声乐队上台，钢琴是奥蒂斯·斯潘，口琴是詹姆斯·科顿，台下多是听爵士的观众。乐队照着俱乐部里的曲目全力演奏，结尾把《Got My Mojo Working》连唱两遍，全场被带了起来。它是最早走出芝加哥南区、传到更多听众手里的蓝调现场专辑之一。"
+  },
+  "checked": "2026-12-11"
+}

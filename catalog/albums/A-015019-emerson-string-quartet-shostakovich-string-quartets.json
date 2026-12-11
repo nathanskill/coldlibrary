@@ -1,0 +1,44 @@
+{
+  "id": "A-015019",
+  "slug": "emerson-string-quartet-shostakovich-string-quartets",
+  "title": {
+    "orig": "String Quartets",
+    "en": "Shostakovich: The String Quartets",
+    "zh": "肖斯塔科维奇：弦乐四重奏全集"
+  },
+  "artist": {
+    "orig": "Emerson String Quartet",
+    "en": "Emerson String Quartet",
+    "zh": "爱默生弦乐四重奏",
+    "mbid": "fd20e8ed-0736-44db-8d97-530fbf00e813"
+  },
+  "year": 2000,
+  "released": "2000-03-01",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "20th-century string quartet",
+    "zh": "二十世纪弦乐四重奏"
+  },
+  "label": "Deutsche Grammophon",
+  "tracks": 62,
+  "length": "359:32",
+  "mbid": "05cb3697-cb29-31f0-8514-537a2077e1d6",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/05cb3697-cb29-31f0-8514-537a2077e1d6",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "String Quartet no. 1 in C major, op. 49: 1. Moderato",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Shostakovich's fifteen string quartets, written between 1938 and 1974, run alongside his symphonies and are often read as his more private voice. The Emerson String Quartet recorded the whole cycle in concert at the Aspen Music Festival for Deutsche Grammophon, with Eugene Drucker and Philip Setzer taking turns as first violin. The five-disc set won the Grammy Awards for Best Classical Album and Best Chamber Music Performance in 2001.",
+    "zh": "肖斯塔科维奇的十五首弦乐四重奏写于1938到1974年，和他的交响曲并行，常被看作他更私人的一面。爱默生弦乐四重奏在阿斯彭音乐节的音乐会上录下全集，交德意志留声机发行，两位小提琴手德鲁克和塞泽轮流担任第一小提琴。这套五张CD在2001年拿下格莱美最佳古典专辑和最佳室内乐演奏两个奖。"
+  },
+  "checked": "2026-12-11"
+}

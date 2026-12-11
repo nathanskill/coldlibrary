@@ -1,0 +1,44 @@
+{
+  "id": "A-015009",
+  "slug": "arturo-benedetti-michelangeli-debussy-images-childrens-corner",
+  "title": {
+    "orig": "Images I/II / Children’s Corner",
+    "en": "Debussy: Images I & II / Children's Corner",
+    "zh": "德彪西：意象第一、二集／儿童园地"
+  },
+  "artist": {
+    "orig": "Arturo Benedetti Michelangeli",
+    "en": "Arturo Benedetti Michelangeli",
+    "zh": "阿图罗·贝内代蒂·米凯兰杰利",
+    "mbid": "f0eca52a-cece-4844-9902-46c55f82aa5a"
+  },
+  "year": 1971,
+  "released": "1971",
+  "region": "IT",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Impressionist piano",
+    "zh": "印象派钢琴作品"
+  },
+  "label": "Deutsche Grammophon",
+  "tracks": 12,
+  "length": "43:50",
+  "mbid": "2a7d0dcb-5741-3b22-9215-4c94ac9ec878",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/2a7d0dcb-5741-3b22-9215-4c94ac9ec878",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Images I: 1. Reflets dans l’eau. Andantino molto",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Arturo Benedetti Michelangeli recorded little and cancelled often, so each of his studio releases drew attention. This Deutsche Grammophon album pairs both books of Debussy's Images with Children's Corner, the suite Debussy wrote for his young daughter. Michelangeli was known for exact control of touch and pedalling, and Debussy's layered piano writing gave that control a natural subject. Many pianists and critics still treat it as a reference recording of the Images.",
+    "zh": "米凯兰杰利录音极少，又常取消演出，所以他的每张录音室唱片都格外受关注。这张德意志留声机唱片收了德彪西两集《意象》，再加上作曲家写给幼女的《儿童园地》。米凯兰杰利以对触键和踏板的精确控制著称，德彪西层层叠叠的钢琴写法正好用得上这种功夫。许多钢琴家和乐评人至今把它当作《意象》的参考录音。"
+  },
+  "checked": "2026-12-11"
+}

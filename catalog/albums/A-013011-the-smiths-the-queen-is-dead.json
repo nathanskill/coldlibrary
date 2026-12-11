@@ -1,0 +1,45 @@
+{
+  "id": "A-013011",
+  "slug": "the-smiths-the-queen-is-dead",
+  "title": {
+    "orig": "The Queen Is Dead",
+    "en": "The Queen Is Dead",
+    "zh": "女王已死"
+  },
+  "artist": {
+    "orig": "The Smiths",
+    "en": "The Smiths",
+    "zh": "史密斯乐队",
+    "mbid": "40f5d9e4-2de7-4f2d-ad41-e31a9a9fea27"
+  },
+  "year": 1986,
+  "released": "1986-06-16",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "indie",
+    "rock"
+  ],
+  "style": {
+    "en": "jangle pop",
+    "zh": "叮当流行"
+  },
+  "label": "Rough Trade",
+  "tracks": 10,
+  "length": "37:07",
+  "mbid": "d8dde278-482c-3cc8-a530-fea70476f3a5",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/d8dde278-482c-3cc8-a530-fea70476f3a5",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Queen_Is_Dead",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%A5%B3%E7%8E%8B%E5%B7%B2%E6%AD%BB"
+  },
+  "start_with": "There Is a Light That Never Goes Out",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "The Smiths' third studio album pairs Johnny Marr's layered guitar arrangements with Morrissey's mix of grief, camp and comedy, from the mock-heroic title track to 'There Is a Light That Never Goes Out'. It was made in a hard year, with the band in a contract dispute with Rough Trade and bassist Andy Rourke struggling with heroin. It reached number two in Britain and is usually named as the band's high point.",
+    "zh": "史密斯乐队第三张录音室专辑，约翰尼·马尔层层叠起的吉他编配，配上莫里西又悲伤、又做作、又好笑的歌词。那一年不好过：乐队和 Rough Trade 闹合约纠纷，贝斯手安迪·鲁尔克深陷海洛因。专辑拿到英国第二，通常被看作乐队的巅峰，《There Is a Light That Never Goes Out》尤其常被提起。"
+  },
+  "checked": "2026-12-11"
+}

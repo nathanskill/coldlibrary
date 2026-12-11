@@ -1,0 +1,45 @@
+{
+  "id": "A-014009",
+  "slug": "dolly-parton-coat-of-many-colors",
+  "title": {
+    "orig": "Coat of Many Colors",
+    "en": "Coat of Many Colors",
+    "zh": "彩衣"
+  },
+  "artist": {
+    "orig": "Dolly Parton",
+    "en": "Dolly Parton",
+    "zh": "多莉·帕顿",
+    "mbid": "1d543e07-d0d2-4834-a8db-d65c50c2a856"
+  },
+  "year": 1971,
+  "released": "1971-10",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "country",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "country songwriting",
+    "zh": "乡村创作"
+  },
+  "label": "RCA Victor",
+  "tracks": 10,
+  "length": "26:56",
+  "mbid": "2c98f21a-e2af-3412-a253-de9a1e06d7f7",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/2c98f21a-e2af-3412-a253-de9a1e06d7f7",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Coat_of_Many_Colors",
+    "wikipedia_zh": null
+  },
+  "start_with": "Coat of Many Colors",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "The title song tells of a coat Parton's mother sewed from scraps for her as a child in the Smoky Mountains, and of being mocked for it at school. Parton wrote most of the album herself, with a few songs from her duet partner Porter Wagoner. It is short and modestly produced, and its title track has become one of the most often cited songs about rural poverty in American music.",
+    "zh": "同名歌写的是帕顿小时候在大烟山，母亲用碎布给她缝了一件外套，她穿去学校却被人取笑。专辑大部分歌是她自己写的，另有几首出自她的二重唱搭档波特·瓦格纳。整张不长，制作也朴素，同名歌后来成了美国音乐里讲乡村贫穷时最常被提起的一首。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-015008",
+  "slug": "martha-argerich-prokofiev-ravel-piano-concertos",
+  "title": {
+    "orig": "Prokofiev: Klavierkonzert Nr. 3 C-Dur / Ravel: Klavierkonzert G-Dur",
+    "en": "Prokofiev: Piano Concerto No. 3 / Ravel: Piano Concerto in G",
+    "zh": "普罗科菲耶夫：第三钢琴协奏曲／拉威尔：G大调钢琴协奏曲"
+  },
+  "artist": {
+    "orig": "Martha Argerich",
+    "en": "Martha Argerich",
+    "zh": "玛尔塔·阿格里奇",
+    "mbid": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d"
+  },
+  "year": 1967,
+  "released": "1967",
+  "region": "AR",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "20th-century piano concerto",
+    "zh": "二十世纪钢琴协奏曲"
+  },
+  "label": "Deutsche Grammophon",
+  "tracks": 6,
+  "length": "48:29",
+  "mbid": "6264be24-70ff-3685-975b-709205142ba4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6264be24-70ff-3685-975b-709205142ba4",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Konzert für Klavier und Orchester G-Dur: I. Allegramente",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Two years after winning the 1965 Chopin Competition, Martha Argerich recorded Prokofiev's Third Piano Concerto and Ravel's Concerto in G with the Berlin Philharmonic under Claudio Abbado for Deutsche Grammophon. Both works depend on speed, rhythmic bite and clean passagework, which suited her playing. The album began a recording partnership with Abbado that lasted decades, and it has stayed in the catalogue for more than half a century.",
+    "zh": "1965年拿下肖邦大赛冠军两年后，阿格里奇和阿巴多指挥的柏林爱乐，为德意志留声机录下普罗科菲耶夫第三钢琴协奏曲和拉威尔G大调协奏曲。两首曲子都要速度、要节奏的锐利、要干净的快速经过句，正合她的路数。这张唱片开启了她和阿巴多几十年的录音合作，半个多世纪以来一直在版。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-015011",
+  "slug": "tashi-messiaen-quartet-for-the-end-of-time",
+  "title": {
+    "orig": "Quartet for the End of Time",
+    "en": "Messiaen: Quartet for the End of Time",
+    "zh": "梅西安：时间终结四重奏"
+  },
+  "artist": {
+    "orig": "Tashi",
+    "en": "Tashi",
+    "zh": "Tashi 四重奏",
+    "mbid": "0fa01947-47b2-4f34-ba29-d888a9380e8d"
+  },
+  "year": 1976,
+  "released": "1976",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "20th-century chamber",
+    "zh": "二十世纪室内乐"
+  },
+  "label": "RCA Red Seal",
+  "tracks": 8,
+  "length": "47:22",
+  "mbid": "9c70345d-cc1d-3392-b914-690eef0784ee",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9c70345d-cc1d-3392-b914-690eef0784ee",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Quartet for the End of Time: V. Louange à l’Eternité de Jésus",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Messiaen wrote this quartet for violin, cello, clarinet and piano as a prisoner of war in Stalag VIII-A, and it was first played there in January 1941 to prisoners and guards. Tashi, the group of Peter Serkin, Ida Kavafian, Fred Sherry and Richard Stoltzman, was formed in 1973 to perform the piece. Their RCA recording helped carry the work to a wider American audience and kept the young ensemble's name attached to it.",
+    "zh": "梅西安在德国第八A战俘营里写下这首小提琴、大提琴、单簧管和钢琴四重奏，1941年1月在营中首演，听众是战俘和看守。Tashi 1973年成立，成员是彼得·塞尔金、艾达·卡瓦菲安、弗雷德·谢里和理查德·斯托尔兹曼，最初就是为了演这首曲子。这张 RCA 唱片让更多美国听众认识了这部作品。"
+  },
+  "checked": "2026-12-11"
+}

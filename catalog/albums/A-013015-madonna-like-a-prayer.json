@@ -1,0 +1,45 @@
+{
+  "id": "A-013015",
+  "slug": "madonna-like-a-prayer",
+  "title": {
+    "orig": "Like a Prayer",
+    "en": "Like a Prayer",
+    "zh": "宛如祈祷者"
+  },
+  "artist": {
+    "orig": "Madonna",
+    "en": "Madonna",
+    "zh": "麦当娜",
+    "mbid": "79239441-bfd5-4981-a70c-55c3f15c1287"
+  },
+  "year": 1989,
+  "released": "1989-03-20",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "pop",
+    "dance"
+  ],
+  "style": {
+    "en": "dance-pop",
+    "zh": "舞曲流行"
+  },
+  "label": "Sire Records",
+  "tracks": 11,
+  "length": "51:13",
+  "mbid": "1f75a8df-176c-3d23-8f1f-b0c8935682ec",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1f75a8df-176c-3d23-8f1f-b0c8935682ec",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Like_a_Prayer_(album)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%AE%9B%E5%A6%82%E7%A5%88%E7%A6%B1%E8%80%85_(%E5%B0%88%E8%BC%AF)"
+  },
+  "start_with": "Like a Prayer",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Like a Prayer is Madonna's most personal album of the 1980s, written mostly with Patrick Leonard and Stephen Bray and touching on her Catholic upbringing, her mother's early death and her failing marriage. The title track's gospel choir, and a video with burning crosses and a saint's statue come to life, led Pepsi to drop a commercial built around the song. Prince appears on 'Love Song'. The controversy sold records, but the songwriting is what made critics take her seriously.",
+    "zh": "这是麦当娜八十年代最私人的一张，主要和帕特里克·伦纳德、斯蒂芬·布雷合写，碰到了天主教成长背景、母亲早逝和正在瓦解的婚姻。同名曲用了福音合唱团，录像里有燃烧的十字架和活过来的圣徒像，百事可乐因此撤掉了相关广告。争议带来了销量，让乐评人认真看待她的却是这些歌本身。"
+  },
+  "checked": "2026-12-11"
+}

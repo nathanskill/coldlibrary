@@ -1,0 +1,46 @@
+{
+  "id": "A-013019",
+  "slug": "wilco-yankee-hotel-foxtrot",
+  "title": {
+    "orig": "Yankee Hotel Foxtrot",
+    "en": "Yankee Hotel Foxtrot",
+    "zh": "Yankee Hotel Foxtrot"
+  },
+  "artist": {
+    "orig": "Wilco",
+    "en": "Wilco",
+    "zh": "威尔科",
+    "mbid": "9e53f84d-ef44-4c16-9677-5fd4d78cbd7d"
+  },
+  "year": 2002,
+  "released": "2002-04-22",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "rock",
+    "indie",
+    "country"
+  ],
+  "style": {
+    "en": "alt-country",
+    "zh": "另类乡村"
+  },
+  "label": "Nonesuch",
+  "tracks": 11,
+  "length": "51:49",
+  "mbid": "95f2ba4b-2dd9-38d1-8158-a416a391489c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/95f2ba4b-2dd9-38d1-8158-a416a391489c",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Yankee_Hotel_Foxtrot",
+    "wikipedia_zh": null
+  },
+  "start_with": "Jesus, Etc.",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Reprise rejected Yankee Hotel Foxtrot in 2001 and let Wilco out of their contract; the band streamed the album on its own website that September, and Nonesuch, another Warner label, then bought it. Jim O'Rourke's mix lays static, shortwave fragments and found sounds over Jeff Tweedy's plain songwriting. The story, documented in the film I Am Trying to Break Your Heart, became a standard example of a band going around its label by way of the internet.",
+    "zh": "2001 年 Reprise 拒收这张唱片，放威尔科解约；乐队当年 9 月在自家网站放出全辑，随后同属华纳的 Nonesuch 又把它买下。吉姆·奥鲁克的混音把杂音、短波电台片段和采集来的声音铺在杰夫·特威迪朴素的歌上。这段经过被拍成纪录片，后来常被拿来当乐队借网络绕开唱片公司的例子。"
+  },
+  "checked": "2026-12-11"
+}

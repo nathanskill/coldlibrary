@@ -1,0 +1,44 @@
+{
+  "id": "A-015013",
+  "slug": "gothic-voices-a-feather-on-the-breath-of-god",
+  "title": {
+    "orig": "A Feather on the Breath of God",
+    "en": "A Feather on the Breath of God",
+    "zh": "神之气息上的一片羽毛"
+  },
+  "artist": {
+    "orig": "Gothic Voices",
+    "en": "Gothic Voices",
+    "zh": "哥特之声合唱团",
+    "mbid": "b51490c8-fd5c-47fb-873e-20110fc4a149"
+  },
+  "year": 1982,
+  "released": "1982",
+  "region": "GB",
+  "lang": "la",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "medieval chant",
+    "zh": "中世纪圣咏"
+  },
+  "label": "Hyperion",
+  "tracks": 8,
+  "length": "44:07",
+  "mbid": "247d3e59-801b-373f-8adc-0951f9baed7f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/247d3e59-801b-373f-8adc-0951f9baed7f",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/A_Feather_on_the_Breath_of_God",
+    "wikipedia_zh": null
+  },
+  "start_with": "Columba aspexit",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Hildegard of Bingen, a twelfth-century German abbess, left a large body of chant, but outside specialist circles her music was little known before this album. Christopher Page's Gothic Voices, with the soprano Emma Kirkby, recorded eight of her pieces for Hyperion. The record sold far beyond the usual early-music audience, and it did much to start the wider revival of interest in Hildegard that followed in the 1980s and 1990s.",
+    "zh": "十二世纪的德国女修道院院长希尔德加德留下了大量圣咏，但在这张唱片之前，除了专门研究的人，很少有人知道她的音乐。克里斯托弗·佩奇带领的哥特之声和女高音爱玛·柯克比为 Hyperion 录了她的八首作品。唱片销量远远超出早期音乐的小圈子，八九十年代人们重新关注希尔德加德，很大程度上从这里开始。"
+  },
+  "checked": "2026-12-11"
+}

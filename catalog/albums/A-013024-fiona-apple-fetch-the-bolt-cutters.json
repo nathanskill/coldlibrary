@@ -1,0 +1,46 @@
+{
+  "id": "A-013024",
+  "slug": "fiona-apple-fetch-the-bolt-cutters",
+  "title": {
+    "orig": "Fetch the Bolt Cutters",
+    "en": "Fetch the Bolt Cutters",
+    "zh": "去把铁钳拿来"
+  },
+  "artist": {
+    "orig": "Fiona Apple",
+    "en": "Fiona Apple",
+    "zh": "菲奥娜·艾普尔",
+    "mbid": "a9ee533f-8871-4f62-a6bb-91eb264abc90"
+  },
+  "year": 2020,
+  "released": "2020-04-17",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "singer-songwriter",
+    "pop",
+    "experimental"
+  ],
+  "style": {
+    "en": "art pop",
+    "zh": "艺术流行"
+  },
+  "label": "Epic",
+  "tracks": 13,
+  "length": "51:54",
+  "mbid": "882db6d8-e28b-46ba-8a30-277e86fbddf7",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/882db6d8-e28b-46ba-8a30-277e86fbddf7",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Fetch_the_Bolt_Cutters",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%8E%BB%E6%8A%8A%E9%90%B5%E9%89%97%E6%8B%BF%E4%BE%86"
+  },
+  "start_with": "Shameika",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Fiona Apple recorded most of her fifth album at her home in Venice, Los Angeles, over several years, using GarageBand alongside studio sessions and drumming on furniture and household objects; her dogs' barking was kept at the end of the title track. Released in April 2020, early in the pandemic, its songs about bullying, abuse and breaking free found a wide audience. It won the Grammy for Best Alternative Music Album.",
+    "zh": "菲奥娜·艾普尔的第五张专辑，大半是在她洛杉矶威尼斯区的家里断断续续录了好几年，除了录音室也用 GarageBand，打击乐常常是敲家具和家里的杂物，同名曲结尾还留着她家狗的叫声。2020 年 4 月疫情初起时发行，这些写霸凌、伤害和挣脱的歌传得很广。它获得格莱美最佳另类音乐专辑。"
+  },
+  "checked": "2026-12-11"
+}

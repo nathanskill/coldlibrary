@@ -1,0 +1,45 @@
+{
+  "id": "A-013004",
+  "slug": "the-rolling-stones-exile-on-main-st",
+  "title": {
+    "orig": "Exile on Main St.",
+    "en": "Exile on Main St.",
+    "zh": "Exile on Main St."
+  },
+  "artist": {
+    "orig": "The Rolling Stones",
+    "en": "The Rolling Stones",
+    "zh": "滚石乐队",
+    "mbid": "b071f9fa-14b0-4217-8e97-eb41da73f598"
+  },
+  "year": 1972,
+  "released": "1972-05-12",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "rock",
+    "blues"
+  ],
+  "style": {
+    "en": "roots rock",
+    "zh": "根源摇滚"
+  },
+  "label": "Rolling Stones Records",
+  "tracks": 18,
+  "length": "66:51",
+  "mbid": "4838a3c9-fd2b-30a5-83eb-e32545b5d7fc",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/4838a3c9-fd2b-30a5-83eb-e32545b5d7fc",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Exile_on_Main_St.",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/Exile_on_Main_St."
+  },
+  "start_with": "Tumbling Dice",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "The Rolling Stones left Britain in 1971 to escape its tax rates, and much of Exile was cut in the basement of Nellcôte, the villa Keith Richards rented on the French Riviera, before being finished in Los Angeles. The double album folds blues, country, gospel and rock and roll into a dense, murky mix across eighteen tracks. Early reviews were divided; it now usually stands among the band's best work.",
+    "zh": "1971 年滚石为躲英国的高税率离开本土，《Exile》大半是在基思·理查兹租下的法国南部别墅 Nellcôte 的地下室录的，后来到洛杉矶收尾。这张双唱片共十八首，布鲁斯、乡村、福音和摇滚乐挤在一起，混音浓重浑浊。刚出来时评价两极，如今通常被排进乐队最好的作品。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-013001",
+  "slug": "the-kinks-the-kinks-are-the-village-green-preservation-society",
+  "title": {
+    "orig": "The Kinks Are the Village Green Preservation Society",
+    "en": "The Kinks Are the Village Green Preservation Society",
+    "zh": "奇想乐队是乡村绿地保护协会"
+  },
+  "artist": {
+    "orig": "The Kinks",
+    "en": "The Kinks",
+    "zh": "奇想乐队",
+    "mbid": "17b53d9f-5c63-4a09-a593-dde4608e0db9"
+  },
+  "year": 1968,
+  "released": "1968-11-22",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "style": {
+    "en": "baroque pop",
+    "zh": "巴洛克流行"
+  },
+  "label": "Pye Records",
+  "tracks": 15,
+  "length": "39:55",
+  "mbid": "4516a30e-939c-3b2b-a8ea-f94ae418d3a6",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/4516a30e-939c-3b2b-a8ea-f94ae418d3a6",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Kinks_Are_the_Village_Green_Preservation_Society",
+    "wikipedia_zh": null
+  },
+  "start_with": "Picture Book",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Ray Davies wrote every song on Village Green as a set of small portraits: steam trains, old photographs, a friend who moved away, a cat. Released in late 1968, as much of rock was heading toward volume and psychedelia, it was barely promoted and sold poorly. Its standing grew over the following decades, and its mild, ironic Englishness is often traced forward to the Britpop bands of the 1990s.",
+    "zh": "《Village Green》全部歌曲出自雷·戴维斯之手，写蒸汽火车、旧相册、搬走的老朋友、一只猫这类小物小事。1968 年底发行时，摇滚正往大音量和迷幻走，这张唱片几乎没做宣传，卖得也差。它的声誉在之后几十年里慢慢长起来，那种温和又带讥讽的英国味，常被认为一路影响到九十年代的英伦摇滚。"
+  },
+  "checked": "2026-12-11"
+}

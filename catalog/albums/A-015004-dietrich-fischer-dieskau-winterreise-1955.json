@@ -1,0 +1,44 @@
+{
+  "id": "A-015004",
+  "slug": "dietrich-fischer-dieskau-winterreise-1955",
+  "title": {
+    "orig": "Winterreise",
+    "en": "Schubert: Winterreise (1955)",
+    "zh": "舒伯特：冬之旅（1955）"
+  },
+  "artist": {
+    "orig": "Dietrich Fischer-Dieskau",
+    "en": "Dietrich Fischer-Dieskau",
+    "zh": "迪特里希·菲舍尔-迪斯考",
+    "mbid": "1bdc5968-3ca3-497f-b0c1-6de471b26b00"
+  },
+  "year": 1955,
+  "released": "1955",
+  "region": "DE",
+  "lang": "de",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Lieder, song cycle",
+    "zh": "德奥艺术歌曲，声乐套曲"
+  },
+  "label": "Electrola",
+  "tracks": 24,
+  "length": "74:35",
+  "mbid": "f5b38364-57f7-3a2e-8875-e40f493c4a0c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f5b38364-57f7-3a2e-8875-e40f493c4a0c",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Winterreise, D 911: Gute Nacht",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Fischer-Dieskau recorded Schubert's cycle of twenty-four songs many times, and this 1955 set with Gerald Moore, made when the baritone was about thirty, is the earliest of their studio versions. He put the words first, shaping each poem line by line, and Moore's piano is an equal partner rather than an accompaniment. The two later recorded nearly all of Schubert's songs suited to a male voice, and their manner became the postwar model for Lieder singing.",
+    "zh": "菲舍尔-迪斯考一生录过许多次舒伯特的二十四首《冬之旅》，这套1955年和杰拉尔德·穆尔合作的录音，是两人录音室版本里最早的一套，他当时三十岁上下。他把歌词放在第一位，每首诗一句一句地琢磨，穆尔的钢琴也不只是伴奏。两人后来几乎录全了舒伯特适合男声的艺术歌曲，这种唱法成了战后艺术歌曲演唱的范式。"
+  },
+  "checked": "2026-12-11"
+}

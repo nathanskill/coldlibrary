@@ -1,0 +1,44 @@
+{
+  "id": "A-014016",
+  "slug": "joan-baez-joan-baez",
+  "title": {
+    "orig": "Joan Baez",
+    "en": "Joan Baez",
+    "zh": "琼·贝兹"
+  },
+  "artist": {
+    "orig": "Joan Baez",
+    "en": "Joan Baez",
+    "zh": "琼·贝兹",
+    "mbid": "92d37892-6186-4459-9cc1-f0dde57652d0"
+  },
+  "year": 1960,
+  "released": "1960-10",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "folk"
+  ],
+  "style": {
+    "en": "traditional ballads",
+    "zh": "传统叙事歌"
+  },
+  "label": "Vanguard",
+  "tracks": 13,
+  "length": "45:32",
+  "mbid": "637441f0-6ca3-3557-96f7-68f6701893fb",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/637441f0-6ca3-3557-96f7-68f6701893fb",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Joan_Baez_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Silver Dagger",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Baez was nineteen when she recorded this debut for the small Vanguard label in the summer of 1960, after turning down larger companies. It holds thirteen traditional songs, several of them old British ballads, sung over her own guitar with a second guitar from Fred Hellerman of the Weavers on a few. The plain setting puts her clear soprano first. The album went gold and was added to the National Recording Registry in 2015.",
+    "zh": "1960年夏天，十九岁的贝兹推掉几家大公司，在小厂牌先锋唱片录了这张首专。十三首全是传统歌，好几首是古老的英国叙事歌，伴奏只有她自己的吉他，个别几首加了织工乐队弗雷德·赫尔曼的第二把吉他。编制朴素，突出的是她清亮的女高音。专辑卖到金唱片，2015年被收入美国国家录音档案。"
+  },
+  "checked": "2026-12-11"
+}

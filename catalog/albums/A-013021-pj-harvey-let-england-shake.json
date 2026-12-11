@@ -1,0 +1,46 @@
+{
+  "id": "A-013021",
+  "slug": "pj-harvey-let-england-shake",
+  "title": {
+    "orig": "Let England Shake",
+    "en": "Let England Shake",
+    "zh": "Let England Shake"
+  },
+  "artist": {
+    "orig": "PJ Harvey",
+    "en": "PJ Harvey",
+    "zh": "PJ·哈维",
+    "mbid": "e795e03d-b5d5-4a5f-834d-162cfb308a2c"
+  },
+  "year": 2011,
+  "released": "2011-02-14",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "rock",
+    "folk",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "art rock",
+    "zh": "艺术摇滚"
+  },
+  "label": "Island",
+  "tracks": 12,
+  "length": "40:15",
+  "mbid": "9d504fde-1b02-4c14-b484-bcf94570153a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9d504fde-1b02-4c14-b484-bcf94570153a",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Let_England_Shake",
+    "wikipedia_zh": null
+  },
+  "start_with": "The Words That Maketh Murder",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "PJ Harvey wrote Let England Shake about war and about England, drawing on accounts of the Gallipoli campaign and other conflicts, and recorded it with John Parish, Mick Harvey and Flood in a nineteenth-century church in Dorset. Many of the songs are built on autoharp, and she sings in a higher, more distanced register than on her earlier records. It won the 2011 Mercury Prize, making her the first artist to win it twice.",
+    "zh": "PJ·哈维这张唱片写战争，也写英格兰，素材取自加里波利战役等战事的亲历记述；她和约翰·帕里什、米克·哈维、弗勒德一起，在多塞特郡一座十九世纪的教堂里录成。许多歌以自鸣筝为骨架，她的唱法也比早年更高、更抽离。它拿下 2011 年水星奖，哈维由此成为第一位两度获奖的音乐人。"
+  },
+  "checked": "2026-12-11"
+}

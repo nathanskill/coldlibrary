@@ -1,0 +1,46 @@
+{
+  "id": "A-013017",
+  "slug": "my-bloody-valentine-loveless",
+  "title": {
+    "orig": "Loveless",
+    "en": "Loveless",
+    "zh": "Loveless"
+  },
+  "artist": {
+    "orig": "my bloody valentine",
+    "en": "My Bloody Valentine",
+    "zh": "我的血腥情人节",
+    "mbid": "8ca01f46-53ac-4af2-8516-55a909c0905e"
+  },
+  "year": 1991,
+  "released": "1991-11-04",
+  "region": "IE",
+  "lang": "en",
+  "genres": [
+    "rock",
+    "indie",
+    "experimental"
+  ],
+  "style": {
+    "en": "shoegaze",
+    "zh": "自赏"
+  },
+  "label": "Creation Records",
+  "tracks": 11,
+  "length": "48:40",
+  "mbid": "cb76227e-3ac0-3002-9a10-615a5b73cc59",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/cb76227e-3ac0-3002-9a10-615a5b73cc59",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Loveless_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Only Shallow",
+  "score": {
+    "value": 9.2
+  },
+  "review": {
+    "en": "Loveless took Kevin Shields more than two years and a long list of studios to finish, and the cost strained the finances of Creation Records. Shields bent whole chords with the guitar's tremolo arm while strumming, and mixed his and Bilinda Butcher's vocals down into the guitars rather than above them. The band did not release another album for twenty-two years, and the record became the reference point for shoegaze and for much guitar music after it.",
+    "zh": "《Loveless》让凯文·希尔兹花了两年多、换了一长串录音室才做完，开销让 Creation 唱片的财务吃紧。希尔兹边扫弦边压吉他颤音杆，让整个和弦弯曲；他又把自己和比琳达·布彻的人声压进吉他里，而不是浮在上面。此后二十二年乐队再没出过专辑，这张唱片成了自赏派乃至后来大量吉他音乐的参照点。"
+  },
+  "checked": "2026-12-11"
+}

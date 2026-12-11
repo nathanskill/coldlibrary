@@ -1,0 +1,46 @@
+{
+  "id": "A-013008",
+  "slug": "michael-jackson-thriller",
+  "title": {
+    "orig": "Thriller",
+    "en": "Thriller",
+    "zh": "颤栗"
+  },
+  "artist": {
+    "orig": "Michael Jackson",
+    "en": "Michael Jackson",
+    "zh": "迈克尔·杰克逊",
+    "mbid": "f27ec8db-af05-4f36-916e-3d57f91ecf5e"
+  },
+  "year": 1982,
+  "released": "1982-11-30",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "pop",
+    "funk",
+    "rnb"
+  ],
+  "style": {
+    "en": "post-disco pop",
+    "zh": "后迪斯科流行"
+  },
+  "label": "Epic",
+  "tracks": 9,
+  "length": "42:24",
+  "mbid": "f32fab67-77dd-3937-addc-9062e28e4c37",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f32fab67-77dd-3937-addc-9062e28e4c37",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Thriller_(album)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E9%A1%AB%E6%85%84_(%E9%BA%A5%E5%8F%AF%C2%B7%E5%82%91%E5%85%8B%E6%A3%AE%E5%B0%88%E8%BC%AF)"
+  },
+  "start_with": "Billie Jean",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Thriller was Michael Jackson's second album with producer Quincy Jones, and its nine songs draw on funk, rock, soul balladry and post-disco pop. Seven of them became Top 10 singles in the US, Eddie Van Halen played the guitar solo on 'Beat It', and the videos helped open MTV to Black artists. It won eight Grammys and is generally cited as the best-selling album ever made.",
+    "zh": "《Thriller》是迈克尔·杰克逊和制作人昆西·琼斯的第二次合作，九首歌里有放克、摇滚、灵魂抒情和后迪斯科流行。其中七首进了美国单曲榜前十，《Beat It》的吉他独奏请来埃迪·范·海伦，几支音乐录像也帮黑人歌手打开了 MTV 的门。它拿了八座格莱美，通常被认为是有史以来卖得最多的专辑。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-014020",
+  "slug": "the-louvin-brothers-satan-is-real",
+  "title": {
+    "orig": "Satan Is Real",
+    "en": "Satan Is Real",
+    "zh": "撒旦是真的"
+  },
+  "artist": {
+    "orig": "The Louvin Brothers",
+    "en": "The Louvin Brothers",
+    "zh": "卢文兄弟",
+    "mbid": "8b604d4b-1170-4225-bc9e-d8276d94402e"
+  },
+  "year": 1959,
+  "released": "1959-11-16",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "country",
+    "gospel"
+  ],
+  "style": {
+    "en": "country gospel, close harmony",
+    "zh": "乡村福音，紧密和声"
+  },
+  "label": "Capitol Records",
+  "tracks": 12,
+  "length": "31:54",
+  "mbid": "364ce2c8-46eb-3214-91c8-9278597d3430",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/364ce2c8-46eb-3214-91c8-9278597d3430",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Satan_Is_Real",
+    "wikipedia_zh": null
+  },
+  "start_with": "The Christian Life",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Ira and Charlie Louvin recorded these gospel songs in a week of sessions in 1958, alongside a secular album, and Capitol released them the next year. Ira's high tenor locks tight with Charlie's lead in a mountain harmony style that influenced the Everly Brothers and, later, Gram Parsons and Emmylou Harris. The cover, with a plywood devil Ira built and burning tires behind the brothers, is famous in its own right, but the songs carry the record.",
+    "zh": "1958年，艾拉和查理·卢文在一周的录音里同时录了一张世俗专辑和这批福音歌，第二年由国会唱片出版。艾拉的高音紧贴查理的主旋律，这种山地式的紧密和声影响了埃弗利兄弟，后来又影响了格拉姆·帕森斯和艾美萝·哈里斯。封面上艾拉自己做的胶合板魔鬼和身后燃烧的轮胎很出名，但真正撑起这张唱片的是歌。"
+  },
+  "checked": "2026-12-11"
+}

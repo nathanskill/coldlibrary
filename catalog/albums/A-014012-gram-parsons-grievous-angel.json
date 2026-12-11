@@ -1,0 +1,45 @@
+{
+  "id": "A-014012",
+  "slug": "gram-parsons-grievous-angel",
+  "title": {
+    "orig": "Grievous Angel",
+    "en": "Grievous Angel",
+    "zh": "悲伤天使"
+  },
+  "artist": {
+    "orig": "Gram Parsons",
+    "en": "Gram Parsons",
+    "zh": "格拉姆·帕森斯",
+    "mbid": "cbc83fb1-2c23-4ad1-9187-594b30da3f21"
+  },
+  "year": 1974,
+  "released": "1974-01",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "country",
+    "rock"
+  ],
+  "style": {
+    "en": "country rock",
+    "zh": "乡村摇滚"
+  },
+  "label": "Reprise Records",
+  "tracks": 9,
+  "length": "36:14",
+  "mbid": "eeb6a226-8323-327e-9116-1dc51e2fcb23",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/eeb6a226-8323-327e-9116-1dc51e2fcb23",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Grievous_Angel",
+    "wikipedia_zh": null
+  },
+  "start_with": "Return of the Grievous Angel",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Parsons died in September 1973, a few weeks after finishing these sessions, and the album came out the following January. Emmylou Harris sings beside him on most of it, and their harmonies on Love Hurts and In My Hour of Darkness are its center. With members of Elvis Presley's touring band behind them, the record joins country tradition to a rock generation, a mix that later alt-country and Americana acts would build on.",
+    "zh": "帕森斯1973年9月去世，离录完这批歌只有几个星期，专辑在第二年1月出版。大部分歌里艾美萝·哈里斯都和他对唱，《Love Hurts》和《In My Hour of Darkness》的和声是全张的核心。伴奏里有猫王巡演乐队的成员，把乡村传统接到了摇滚一代手里，后来的另类乡村和美式根源音乐都从这里往下走。"
+  },
+  "checked": "2026-12-11"
+}

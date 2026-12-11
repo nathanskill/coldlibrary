@@ -1,0 +1,45 @@
+{
+  "id": "A-013025",
+  "slug": "taylor-swift-folklore",
+  "title": {
+    "orig": "folklore",
+    "en": "folklore",
+    "zh": "民间故事"
+  },
+  "artist": {
+    "orig": "Taylor Swift",
+    "en": "Taylor Swift",
+    "zh": "泰勒·斯威夫特",
+    "mbid": "20244d07-534f-4eff-b4d4-930878889970"
+  },
+  "year": 2020,
+  "released": "2020-07-24",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "pop",
+    "folk",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "indie folk",
+    "zh": "独立民谣"
+  },
+  "tracks": 16,
+  "length": "63:37",
+  "mbid": "f1d08326-c23b-4b43-be3b-20b33ab10bf6",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f1d08326-c23b-4b43-be3b-20b33ab10bf6",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Folklore_(Taylor_Swift_album)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E6%B0%91%E9%97%B4%E6%95%85%E4%BA%8B_(%E6%B3%B0%E5%8B%92%C2%B7%E6%96%AF%E5%A8%81%E5%A4%AB%E7%89%B9%E4%B8%93%E8%BE%91)"
+  },
+  "start_with": "cardigan",
+  "score": {
+    "value": 7.6
+  },
+  "review": {
+    "en": "Taylor Swift announced folklore only hours before its July 2020 release, having made it remotely during lockdown, mostly with Aaron Dessner of the National and partly with Jack Antonoff. The sixteen songs trade her earlier pop production for piano, guitar and muted electronics, and many are told through invented characters, including a teenage love triangle spread across three songs. It won the Grammy for Album of the Year.",
+    "zh": "2020 年 7 月，泰勒·斯威夫特在发行前几小时才宣布这张专辑。它是封城期间远程做成的，主要合作者是国民乐队的亚伦·德斯纳，杰克·安东诺夫也参与了一部分。十六首歌放下此前的流行制作，换成钢琴、吉他和低调的电子音色，不少歌借虚构人物来讲，一段少年三角恋分散在三首歌里。它获得格莱美年度专辑。"
+  },
+  "checked": "2026-12-11"
+}

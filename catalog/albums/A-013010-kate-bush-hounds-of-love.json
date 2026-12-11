@@ -1,0 +1,46 @@
+{
+  "id": "A-013010",
+  "slug": "kate-bush-hounds-of-love",
+  "title": {
+    "orig": "Hounds of Love",
+    "en": "Hounds of Love",
+    "zh": "Hounds of Love"
+  },
+  "artist": {
+    "orig": "Kate Bush",
+    "en": "Kate Bush",
+    "zh": "凯特·布什",
+    "mbid": "4b585938-f271-45e2-b19a-91c634b5e396"
+  },
+  "year": 1985,
+  "released": "1985",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "pop",
+    "rock",
+    "experimental"
+  ],
+  "style": {
+    "en": "art pop",
+    "zh": "艺术流行"
+  },
+  "label": "EMI",
+  "tracks": 12,
+  "length": "47:18",
+  "mbid": "017f2a37-a78f-3578-9611-fa40408e5d90",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/017f2a37-a78f-3578-9611-fa40408e5d90",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Hounds_of_Love",
+    "wikipedia_zh": null
+  },
+  "start_with": "Running Up That Hill (A Deal with God)",
+  "score": {
+    "value": 9.2
+  },
+  "review": {
+    "en": "Kate Bush produced Hounds of Love herself, much of it in a studio she had built near her family's home, with the Fairlight sampler at the centre of the arrangements. The first side is five songs, opening with 'Running Up That Hill'. The second is 'The Ninth Wave', a seven-part suite about a woman alone in the sea at night, caught between sleep and drowning. It reached number one in Britain and makes the clearest case for her as both songwriter and producer.",
+    "zh": "凯特·布什自己担任制作，大部分在她家附近自建的录音室完成，Fairlight 采样器是编曲的核心。A 面五首，以《Running Up That Hill》开场；B 面是七段组曲《The Ninth Wave》，写一个女人夜里独自漂在海上，在入睡和溺水之间挣扎。它登上英国榜首，也最能说明她既是词曲作者，又是制作人。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "A-013013",
+  "slug": "sonic-youth-daydream-nation",
+  "title": {
+    "orig": "Daydream Nation",
+    "en": "Daydream Nation",
+    "zh": "Daydream Nation"
+  },
+  "artist": {
+    "orig": "Sonic Youth",
+    "en": "Sonic Youth",
+    "zh": "音速青年",
+    "mbid": "5cbef01b-cc35-4f52-af7b-d0df0c4f61b9"
+  },
+  "year": 1988,
+  "released": "1988-10-18",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "rock",
+    "indie",
+    "experimental"
+  ],
+  "style": {
+    "en": "noise rock",
+    "zh": "噪音摇滚"
+  },
+  "label": "Enigma",
+  "tracks": 12,
+  "length": "70:22",
+  "mbid": "24769a99-8189-3d8c-947e-dbc8574dad5c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/24769a99-8189-3d8c-947e-dbc8574dad5c",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Daydream_Nation",
+    "wikipedia_zh": null
+  },
+  "start_with": "Teen Age Riot",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Sonic Youth's double album was their last for an independent label before they signed to Geffen. Thurston Moore, Lee Ranaldo and Kim Gordon wrote around unusual guitar tunings, stretching songs such as 'Teen Age Riot' into long passages of noise and drone that still return to rock structures. The cover uses a Gerhard Richter candle painting. In 2005 the album was added to the Library of Congress's National Recording Registry.",
+    "zh": "这张双唱片是音速青年签 Geffen 之前最后一张独立厂牌作品。瑟斯顿·摩尔、李·拉纳尔多和金·戈登围绕各种非常规吉他调弦写歌，《Teen Age Riot》等曲子拉长成大段噪音和持续音，最后仍回到摇滚的结构上。封面用的是格哈德·里希特的蜡烛画。2005 年它被收进美国国会图书馆的国家录音名录。"
+  },
+  "checked": "2026-12-11"
+}

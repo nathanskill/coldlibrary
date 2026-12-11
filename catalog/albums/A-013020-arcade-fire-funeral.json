@@ -1,0 +1,45 @@
+{
+  "id": "A-013020",
+  "slug": "arcade-fire-funeral",
+  "title": {
+    "orig": "Funeral",
+    "en": "Funeral",
+    "zh": "葬礼"
+  },
+  "artist": {
+    "orig": "Arcade Fire",
+    "en": "Arcade Fire",
+    "zh": "拱廊之火",
+    "mbid": "52074ba6-e495-4ef3-9bb4-0703888a9f68"
+  },
+  "year": 2004,
+  "released": "2004-09-14",
+  "region": "CA",
+  "lang": "en",
+  "genres": [
+    "indie",
+    "rock"
+  ],
+  "style": {
+    "en": "indie rock",
+    "zh": "独立摇滚"
+  },
+  "label": "Merge Records",
+  "tracks": 10,
+  "length": "48:00",
+  "mbid": "05affa96-5959-32da-8d75-1c9eb985ca59",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/05affa96-5959-32da-8d75-1c9eb985ca59",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Funeral_(Arcade_Fire_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Neighborhood #1 (Tunnels)",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Arcade Fire's debut album was released by Merge in 2004, and its title reflects the deaths of several band members' relatives while it was being made. Led by Win Butler and Régine Chassagne in Montreal, the band set strings, accordion and piano against rock drums, and four songs titled 'Neighborhood' give the record a loose frame. Strong early reviews and word of mouth carried it well beyond an independent label's usual reach.",
+    "zh": "拱廊之火的首张专辑 2004 年由 Merge 发行，片名来自录制期间几位成员接连失去亲人。乐队以蒙特利尔为基地，由温·巴特勒和雷吉娜·夏萨涅领头，把弦乐、手风琴、钢琴和摇滚鼓放在一起，四首《Neighborhood》给整张唱片搭了一个松散的框架。早期好评和口碑把它带到了一家独立厂牌平常够不着的地方。"
+  },
+  "checked": "2026-12-11"
+}

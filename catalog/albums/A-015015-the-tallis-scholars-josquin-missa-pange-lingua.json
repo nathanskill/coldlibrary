@@ -1,0 +1,44 @@
+{
+  "id": "A-015015",
+  "slug": "the-tallis-scholars-josquin-missa-pange-lingua",
+  "title": {
+    "orig": "Missa Pange lingua / Missa La sol fa re mi / Plainchant: Pange lingua",
+    "en": "Josquin: Missa Pange lingua / Missa La sol fa re mi",
+    "zh": "若斯坎：《口舌啊，请歌颂》弥撒／《拉索法雷米》弥撒"
+  },
+  "artist": {
+    "orig": "The Tallis Scholars",
+    "en": "The Tallis Scholars",
+    "zh": "塔利斯学者合唱团",
+    "mbid": "22437443-0e53-487b-aad0-87c851fbfeb0"
+  },
+  "year": 1986,
+  "released": "1986",
+  "region": "GB",
+  "lang": "la",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Renaissance polyphony",
+    "zh": "文艺复兴复调"
+  },
+  "label": "Gimell",
+  "tracks": 11,
+  "length": "61:41",
+  "mbid": "8bbef83c-43d9-3e44-8049-52852efe06b4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8bbef83c-43d9-3e44-8049-52852efe06b4",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Pange lingua",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Josquin des Prez was the most admired composer of the decades around 1500, and these two masses show two sides of his craft. The Missa Pange lingua paraphrases a plainchant hymn, sung here first, while the Missa La sol fa re mi is built on a five-note motif. The Tallis Scholars recorded them for Gimell, and in 1987 the disc became the first early-music recording named Gramophone's Record of the Year.",
+    "zh": "若斯坎是1500年前后最受推崇的作曲家，这两部弥撒正好代表他手艺的两面：《口舌啊，请歌颂》弥撒从一首素歌赞美诗化出，唱片开头先唱了这首原曲；《拉索法雷米》弥撒则从五个音的动机生长起来。塔利斯学者合唱团为 Gimell 录下它们，1987年它成为第一张获《留声机》年度唱片的早期音乐唱片。"
+  },
+  "checked": "2026-12-11"
+}

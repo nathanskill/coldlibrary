@@ -1,0 +1,45 @@
+{
+  "id": "A-014019",
+  "slug": "aretha-franklin-amazing-grace",
+  "title": {
+    "orig": "Amazing Grace",
+    "en": "Amazing Grace",
+    "zh": "奇异恩典"
+  },
+  "artist": {
+    "orig": "Aretha Franklin",
+    "en": "Aretha Franklin",
+    "zh": "艾瑞莎·富兰克林",
+    "mbid": "2f9ecbed-27be-40e6-abca-6de49d50299e"
+  },
+  "year": 1972,
+  "released": "1972",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "gospel",
+    "soul"
+  ],
+  "style": {
+    "en": "live gospel",
+    "zh": "福音现场"
+  },
+  "label": "Atlantic",
+  "tracks": 14,
+  "length": "85:43",
+  "mbid": "9e9b6cb5-2398-3aa7-b0c3-80c73e30b663",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9e9b6cb5-2398-3aa7-b0c3-80c73e30b663",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Amazing_Grace_(Aretha_Franklin_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Amazing Grace",
+  "score": {
+    "value": 9.2
+  },
+  "review": {
+    "en": "Over two nights in January 1972, at a Baptist church in Watts, Los Angeles, Franklin went back to the music she grew up singing in her father's church, with the Reverend James Cleveland and the Southern California Community Choir. Her father speaks to the congregation on the second night. The double album became the best-selling record of her career and one of the best-selling gospel albums ever made.",
+    "zh": "1972年1月的两个晚上，富兰克林在洛杉矶瓦茨区一座浸信会教堂里，回到她从小在父亲教会里唱的音乐，同台的是詹姆斯·克利夫兰牧师和南加州社区合唱团。第二晚她父亲也上台对会众讲话。这套双张成了她一生卖得最多的唱片，也是史上销量最高的福音专辑之一。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-014017",
+  "slug": "mahalia-jackson-newport-1958",
+  "title": {
+    "orig": "Newport 1958",
+    "en": "Newport 1958",
+    "zh": "1958 纽波特现场"
+  },
+  "artist": {
+    "orig": "Mahalia Jackson",
+    "en": "Mahalia Jackson",
+    "zh": "玛哈莉亚·杰克逊",
+    "mbid": "1bebb19e-9305-4da8-a3fd-5dd40a6e517e"
+  },
+  "year": 1958,
+  "released": "1958-11-17",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "gospel"
+  ],
+  "style": {
+    "en": "live gospel",
+    "zh": "福音现场"
+  },
+  "label": "Columbia",
+  "tracks": 12,
+  "length": "42:22",
+  "mbid": "e353a214-f763-3be5-b607-d51b45b8abea",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/e353a214-f763-3be5-b607-d51b45b8abea",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Didn't It Rain",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Jackson's set at the 1958 Newport Jazz Festival, captured by Columbia, put a gospel singer at the center of a jazz event. Accompanied mainly by her longtime pianist Mildred Falls, she moves from slow prayers to driving numbers like Didn't It Rain. Part of the same performance appears in the festival film Jazz on a Summer's Day, which carried her voice to audiences outside the church.",
+    "zh": "1958年纽波特爵士音乐节上，杰克逊的这场演出由哥伦比亚录下，一位福音歌手成了爵士音乐节的中心。伴奏主要是她多年的钢琴手米尔德丽德·福尔斯，曲目从缓慢的祷歌一路推到《Didn’t It Rain》这样的快歌。同一场演出有一段收进了音乐节纪录片《夏日爵士》，把她的声音带到了教堂之外。"
+  },
+  "checked": "2026-12-11"
+}

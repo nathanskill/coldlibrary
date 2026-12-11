@@ -1,0 +1,44 @@
+{
+  "id": "A-014001",
+  "slug": "robert-johnson-king-of-the-delta-blues-singers",
+  "title": {
+    "orig": "King of the Delta Blues Singers",
+    "en": "King of the Delta Blues Singers",
+    "zh": "三角洲蓝调歌王"
+  },
+  "artist": {
+    "orig": "Robert Johnson",
+    "en": "Robert Johnson",
+    "zh": "罗伯特·约翰逊",
+    "mbid": "8a8bbba6-72f7-4900-a306-c40b94f2631b"
+  },
+  "year": 1961,
+  "released": "1961",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "blues"
+  ],
+  "style": {
+    "en": "Delta blues",
+    "zh": "三角洲蓝调"
+  },
+  "label": "Columbia",
+  "tracks": 16,
+  "length": "43:41",
+  "mbid": "2609603b-cd7d-3ccf-aa58-94c38defac2c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/2609603b-cd7d-3ccf-aa58-94c38defac2c",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/King_of_the_Delta_Blues_Singers",
+    "wikipedia_zh": null
+  },
+  "start_with": "Crossroads Blues",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Columbia assembled these sixteen sides from Johnson's two recording sessions of 1936 and 1937, more than twenty years after his death. Only nine had come out before, as 78s that sold modestly in the South. Issued at the height of the folk revival, the LP put his guitar and songs in front of a young audience in America and Britain, and blues and rock players spent the next decade learning from it.",
+    "zh": "哥伦比亚唱片从约翰逊1936、1937年的两次录音里挑出十六首，在他去世二十多年后出版。其中只有九首当年发过78转唱片，在南方卖得不多。这张LP赶上民谣复兴，把他的吉他和歌带到了美国和英国的年轻人面前，此后十年的蓝调和摇滚乐手都在照着它学。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-014004",
+  "slug": "b-b-king-live-at-the-regal",
+  "title": {
+    "orig": "Live at the Regal",
+    "en": "Live at the Regal",
+    "zh": "丽晶剧院现场"
+  },
+  "artist": {
+    "orig": "B.B. King",
+    "en": "B.B. King",
+    "zh": "B.B.金",
+    "mbid": "dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3"
+  },
+  "year": 1965,
+  "released": "1965",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "blues"
+  ],
+  "style": {
+    "en": "electric blues, live",
+    "zh": "电声蓝调现场"
+  },
+  "label": "ABC-Paramount",
+  "tracks": 10,
+  "length": "35:03",
+  "mbid": "a4d2a86c-bbd6-352b-b9fa-f9da86df842c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/a4d2a86c-bbd6-352b-b9fa-f9da86df842c",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Live_at_the_Regal",
+    "wikipedia_zh": null
+  },
+  "start_with": "Every Day I Have the Blues",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Recorded at Chicago's Regal Theater in November 1964, before a largely Black Chicago audience that answers him line by line. King's guitar phrases leave room between them, and his band keeps the show moving from one number to the next with almost no pause. Guitarists from Eric Clapton to Mark Knopfler have named it as a model for playing blues in front of people, and the Library of Congress added it to the National Recording Registry in 2005.",
+    "zh": "1964年11月录于芝加哥的丽晶剧院，台下多是本地黑人观众，几乎一句一应。金的吉他乐句之间留着空，乐队把一首接一首串得很紧，几乎不停。从埃里克·克莱普顿到马克·诺弗勒，不少吉他手都说过演出前拿它来做参照。2005年它被美国国会图书馆收入国家录音档案。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-014018",
+  "slug": "sister-rosetta-tharpe-gospel-train",
+  "title": {
+    "orig": "Gospel Train",
+    "en": "Gospel Train",
+    "zh": "福音列车"
+  },
+  "artist": {
+    "orig": "Sister Rosetta Tharpe",
+    "en": "Sister Rosetta Tharpe",
+    "zh": "罗塞塔·撒普修女",
+    "mbid": "f5625c87-5a62-4b3b-a375-fe08a71acddc"
+  },
+  "year": 1956,
+  "released": "1956-12-15",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "gospel",
+    "blues"
+  ],
+  "style": {
+    "en": "guitar gospel",
+    "zh": "吉他福音"
+  },
+  "label": "Mercury Records",
+  "tracks": 12,
+  "length": "32:00",
+  "mbid": "7844500a-f161-3fcc-969a-20db5492bba4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/7844500a-f161-3fcc-969a-20db5492bba4",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Gospel_Train_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Up Above My Head There's Music in the Air",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Recorded in New York in July 1956, this Mercury album pairs Tharpe's singing and electric guitar with jazz session players and, on several songs, the gospel quartet the Harmonizing Four. The material is church music, but her picking and phrasing draw on blues and swing. It is a later, more settled record than her landmark Decca singles of the 1940s, yet it was cited when she entered the Rock and Roll Hall of Fame.",
+    "zh": "1956年7月在纽约录下，这张水星唱片里，撒普修女的歌声和电吉他由一群爵士录音乐手伴奏，好几首还请来福音四重唱“和声四人组”。唱的是教堂里的歌，弹法和分句却取自蓝调和摇摆乐。比起她四十年代在迪卡出的那些标志性单曲，这张晚一些，也稳一些，但她进摇滚名人堂时它仍被列为代表作。"
+  },
+  "checked": "2026-12-11"
+}

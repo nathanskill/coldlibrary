@@ -1,0 +1,44 @@
+{
+  "id": "A-015010",
+  "slug": "maurizio-pollini-chopin-etudes",
+  "title": {
+    "orig": "Études op. 10 & op. 25",
+    "en": "Chopin: Études, Opp. 10 & 25",
+    "zh": "肖邦：练习曲 作品10、作品25"
+  },
+  "artist": {
+    "orig": "Maurizio Pollini",
+    "en": "Maurizio Pollini",
+    "zh": "毛里齐奥·波利尼",
+    "mbid": "afdfd1f3-e3c2-47e7-b861-465678a3dbc2"
+  },
+  "year": 1973,
+  "released": "1973",
+  "region": "IT",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Romantic piano",
+    "zh": "浪漫派钢琴作品"
+  },
+  "label": "Deutsche Grammophon",
+  "tracks": 24,
+  "length": "55:20",
+  "mbid": "cfd63f30-82d1-3cc8-987b-6bb550aae062",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/cfd63f30-82d1-3cc8-987b-6bb550aae062",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "12 Études Op. 10, Nr. 1 C-dur: Allegro",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Maurizio Pollini won the Chopin Competition in Warsaw in 1960 at eighteen, then largely withdrew from the concert stage for several years of further study. This Deutsche Grammophon album of all twenty-four Études, Opp. 10 and 25, became one of the defining piano records of the 1970s. The playing is noted for technical security and an even, unsentimental line, and the set is still a common benchmark for these pieces.",
+    "zh": "1960年，十八岁的波利尼在华沙赢得肖邦大赛，随后几年基本离开舞台继续进修。这张德意志留声机唱片收了作品10和作品25共二十四首练习曲，成了七十年代最有代表性的钢琴唱片之一。他的演奏以技术稳当、线条均匀而不煽情著称，至今仍是这批作品最常被拿来对照的版本。"
+  },
+  "checked": "2026-12-11"
+}

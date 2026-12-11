@@ -1,0 +1,46 @@
+{
+  "id": "A-013012",
+  "slug": "prince-sign-o-the-times",
+  "title": {
+    "orig": "Sign o' the Times",
+    "en": "Sign o' the Times",
+    "zh": "Sign o' the Times"
+  },
+  "artist": {
+    "orig": "Prince",
+    "en": "Prince",
+    "zh": "普林斯",
+    "mbid": "070d193a-845c-479f-980e-bef15710653e"
+  },
+  "year": 1987,
+  "released": "1987-03-30",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "funk",
+    "pop",
+    "rnb"
+  ],
+  "style": {
+    "en": "Minneapolis sound",
+    "zh": "明尼阿波利斯之声"
+  },
+  "label": "Paisley Park",
+  "tracks": 16,
+  "length": "80:06",
+  "mbid": "90718403-7634-3786-84bf-2053a7bd4f4c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/90718403-7634-3786-84bf-2053a7bd4f4c",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Sign_o%27_the_Times",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/Sign_o%27_the_Times"
+  },
+  "start_with": "Housequake",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Prince had disbanded the Revolution and set aside three projects, Dream Factory, Camille and the triple album Crystal Ball, before Warner Bros. accepted this sixteen-track double album drawn from them. He played most of the instruments himself. The range runs from the spare drum-machine title track about AIDS, drugs and violence to funk, gospel and pop, with some vocals pitched up as the alter ego Camille. Critics placed it first in the Village Voice poll for 1987.",
+    "zh": "普林斯解散了 Revolution 乐队，又先后搁下三个计划，华纳最后接受的是从中选出的这张十六首双唱片。大部分乐器由他一人演奏。同名曲只用鼓机和简单编配，写艾滋、毒品和暴力；其余从放克、福音到流行都有，部分人声调高，化身「卡米尔」来唱。1987 年《村声》乐评人投票把它排在第一。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "A-013022",
+  "slug": "beyonce-lemonade",
+  "title": {
+    "orig": "Lemonade",
+    "en": "Lemonade",
+    "zh": "柠檬特调"
+  },
+  "artist": {
+    "orig": "Beyoncé",
+    "en": "Beyoncé",
+    "zh": "碧昂丝",
+    "mbid": "859d0860-d480-4efd-970c-c05d5f1776b8"
+  },
+  "year": 2016,
+  "released": "2016-04-23",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "rnb",
+    "pop",
+    "soul"
+  ],
+  "style": {
+    "en": "visual album",
+    "zh": "视觉专辑"
+  },
+  "label": "Parkwood Entertainment",
+  "tracks": 12,
+  "length": "45:49",
+  "mbid": "c1f22e07-7bdf-4a4f-8b50-7747c1091ef6",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/c1f22e07-7bdf-4a4f-8b50-7747c1091ef6",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Lemonade_(Beyonc%C3%A9_album)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E6%9F%A0%E6%AA%AC%E7%89%B9%E8%B0%83"
+  },
+  "start_with": "FORMATION",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Lemonade arrived in April 2016 as an hour-long film on HBO, with the album released the same night. Its twelve tracks follow a story of suspected infidelity through anger and grief toward reconciliation, and widen it into a portrait of Black women in the American South, with poetry by Warsan Shire in the film. Collaborators range from Jack White to Kendrick Lamar and James Blake, and the music moves through rock, country, blues and R&B.",
+    "zh": "2016 年 4 月，《Lemonade》先以一部约一小时的影片在 HBO 首播，专辑当晚同步发行。十二首歌沿着一段疑似出轨的故事，从愤怒、悲伤走向和解，又扩展成美国南方黑人女性的群像，影片里穿插了沃桑·夏尔的诗。合作者从杰克·怀特到肯德里克·拉马尔，曲风横跨摇滚、乡村、布鲁斯和节奏布鲁斯。"
+  },
+  "checked": "2026-12-11"
+}

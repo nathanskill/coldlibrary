@@ -1,0 +1,45 @@
+{
+  "id": "A-013007",
+  "slug": "ac-dc-back-in-black",
+  "title": {
+    "orig": "Back in Black",
+    "en": "Back in Black",
+    "zh": "回归黑暗"
+  },
+  "artist": {
+    "orig": "AC/DC",
+    "en": "AC/DC",
+    "zh": "AC/DC",
+    "mbid": "66c662b6-6e2f-4930-8610-912e24c63ed1"
+  },
+  "year": 1980,
+  "released": "1980-07-25",
+  "region": "AU",
+  "lang": "en",
+  "genres": [
+    "rock",
+    "metal"
+  ],
+  "style": {
+    "en": "hard rock",
+    "zh": "硬摇滚"
+  },
+  "label": "Atlantic",
+  "tracks": 10,
+  "length": "41:31",
+  "mbid": "d3bc1a64-7561-3787-b680-0003aa50f8f1",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/d3bc1a64-7561-3787-b680-0003aa50f8f1",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Back_in_Black",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%9B%9E%E6%AD%B8%E9%BB%91%E6%9A%97"
+  },
+  "start_with": "Hells Bells",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Bon Scott died in February 1980, and within months AC/DC had recruited Brian Johnson and gone to Compass Point Studios in the Bahamas with producer Robert John 'Mutt' Lange. The all-black sleeve was a mark of mourning. The ten songs keep the band's plain blues-rock riffs under a cleaner, heavier production, and the record went on to become one of the best-selling albums in history.",
+    "zh": "1980 年 2 月邦·斯科特去世，几个月后 AC/DC 就请来布赖恩·约翰逊，跟制作人马特·兰格去了巴哈马的 Compass Point 录音室。全黑的封套是为了致哀。十首歌保留乐队朴素的布鲁斯摇滚连复段，制作更干净也更厚重，这张唱片后来成了史上销量最高的专辑之一。"
+  },
+  "checked": "2026-12-11"
+}

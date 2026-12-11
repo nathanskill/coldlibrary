@@ -1,0 +1,45 @@
+{
+  "id": "A-013002",
+  "slug": "the-jimi-hendrix-experience-are-you-experienced",
+  "title": {
+    "orig": "Are You Experienced",
+    "en": "Are You Experienced",
+    "zh": "见识过吗"
+  },
+  "artist": {
+    "orig": "The Jimi Hendrix Experience",
+    "en": "The Jimi Hendrix Experience",
+    "zh": "吉米·亨德里克斯体验乐队",
+    "mbid": "33b3c323-77c2-417c-a5b4-af7e6a111cc9"
+  },
+  "year": 1967,
+  "released": "1967-05-12",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "rock",
+    "blues"
+  ],
+  "style": {
+    "en": "psychedelic rock",
+    "zh": "迷幻摇滚"
+  },
+  "label": "Track Record",
+  "tracks": 11,
+  "length": "40:00",
+  "mbid": "da40e720-2097-3730-8a7f-0c2ddbff4a96",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/da40e720-2097-3730-8a7f-0c2ddbff4a96",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Are_You_Experienced",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E8%A6%8B%E8%AD%98%E9%81%8E%E5%97%8E"
+  },
+  "start_with": "Foxy Lady",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Jimi Hendrix arrived in London in 1966 and formed the Experience with two English musicians, bassist Noel Redding and drummer Mitch Mitchell. Their debut, produced by Chas Chandler, sets feedback, fuzz and studio tricks such as reversed tape alongside blues forms like the slow 'Red House'. The British edition left off the hit singles and the American edition put them back. In either form, it changed what the electric guitar was expected to do.",
+    "zh": "亨德里克斯 1966 年到伦敦，和两位英国乐手、贝斯手诺埃尔·雷丁与鼓手米奇·米切尔组成体验乐队。这张首作由查斯·钱德勒制作，把回授、失真、倒放磁带这类录音室手法，同慢板布鲁斯《Red House》放在一起。英国版没收热门单曲，美国版又补了回去。不论哪一版，人们对电吉他的期待从这里起变了。"
+  },
+  "checked": "2026-12-11"
+}

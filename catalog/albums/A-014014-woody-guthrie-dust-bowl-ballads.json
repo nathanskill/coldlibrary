@@ -1,0 +1,42 @@
+{
+  "id": "A-014014",
+  "slug": "woody-guthrie-dust-bowl-ballads",
+  "title": {
+    "orig": "Dust Bowl Ballads",
+    "en": "Dust Bowl Ballads",
+    "zh": "沙尘暴歌谣"
+  },
+  "artist": {
+    "orig": "Woody Guthrie",
+    "en": "Woody Guthrie",
+    "zh": "伍迪·格思里",
+    "mbid": "cbd827e1-4e38-427e-a436-642683433732"
+  },
+  "year": 1940,
+  "released": "1940-07",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "folk"
+  ],
+  "style": {
+    "en": "topical folk",
+    "zh": "时事民谣"
+  },
+  "label": "Victor",
+  "mbid": "df936d57-468d-3ba7-b437-f7b557241635",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/df936d57-468d-3ba7-b437-f7b557241635",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Dust_Bowl_Ballads",
+    "wikipedia_zh": null
+  },
+  "start_with": "Talkin’ Dust Bowl Blues",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Recorded for Victor in Camden, New Jersey, in the spring of 1940, these songs came out as two sets of 78s and were Guthrie's first commercial records. Every song deals with the Dust Bowl and the families driven west by it, and Tom Joad retells The Grapes of Wrath across both sides of a disc. It is often counted among the first concept albums, and it gave the protest songwriters of the 1960s a model.",
+    "zh": "1940年春天在新泽西州卡姆登为胜利唱片录下，分成两套78转唱片出版，是格思里第一次正式录音。每首歌都写沙尘暴，写被它赶往西部的人家；《Tom Joad》占了一张唱片的两面，把《愤怒的葡萄》重讲了一遍。它常被算作最早的概念专辑之一，也给六十年代的抗议歌手立了样子。"
+  },
+  "checked": "2026-12-11"
+}

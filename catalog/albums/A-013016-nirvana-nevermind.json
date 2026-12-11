@@ -1,0 +1,45 @@
+{
+  "id": "A-013016",
+  "slug": "nirvana-nevermind",
+  "title": {
+    "orig": "Nevermind",
+    "en": "Nevermind",
+    "zh": "从不介意"
+  },
+  "artist": {
+    "orig": "Nirvana",
+    "en": "Nirvana",
+    "zh": "涅槃乐队",
+    "mbid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+  },
+  "year": 1991,
+  "released": "1991-09-24",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "rock",
+    "punk"
+  ],
+  "style": {
+    "en": "grunge",
+    "zh": "垃圾摇滚"
+  },
+  "label": "DGC Records",
+  "tracks": 12,
+  "length": "59:21",
+  "mbid": "1b022e01-4da6-387b-8658-8678046e4cef",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1b022e01-4da6-387b-8658-8678046e4cef",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Nevermind",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%BE%9E%E4%B8%8D%E4%BB%8B%E6%84%8F"
+  },
+  "start_with": "Smells Like Teen Spirit",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Nirvana's second album, and their first on a major label, was produced by Butch Vig and mixed by Andy Wallace to a polish that Kurt Cobain later said embarrassed him. 'Smells Like Teen Spirit' became an unexpected hit, and in January 1992 the album replaced Michael Jackson's Dangerous at the top of the Billboard 200. It carried Seattle's underground rock into the mainstream and changed what major labels went looking for.",
+    "zh": "这是涅槃签进大厂牌后的第一张专辑，布奇·维格制作、安迪·华莱士混音，打磨得很光，柯本后来说有点难为情。《Smells Like Teen Spirit》意外走红，1992 年 1 月专辑把迈克尔·杰克逊的《Dangerous》挤下美国榜首。西雅图的地下摇滚就此进了主流，大唱片公司找新人的眼光也跟着变了。"
+  },
+  "checked": "2026-12-11"
+}

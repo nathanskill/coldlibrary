@@ -1,0 +1,46 @@
+{
+  "id": "A-013023",
+  "slug": "frank-ocean-blonde",
+  "title": {
+    "orig": "Blonde",
+    "en": "Blonde",
+    "zh": "Blonde"
+  },
+  "artist": {
+    "orig": "Frank Ocean",
+    "en": "Frank Ocean",
+    "zh": "弗兰克·海洋",
+    "mbid": "e520459c-dff4-491d-a6e4-c97be35e0044"
+  },
+  "year": 2016,
+  "released": "2016-08-20",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "rnb",
+    "pop",
+    "experimental"
+  ],
+  "style": {
+    "en": "alternative R&B",
+    "zh": "另类节奏布鲁斯"
+  },
+  "label": "Boys Don’t Cry",
+  "tracks": 17,
+  "length": "60:08",
+  "mbid": "0da340a0-6ad7-4fc2-a272-6f94393a7831",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/0da340a0-6ad7-4fc2-a272-6f94393a7831",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Blonde_(Frank_Ocean_album)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/Blonde_(%E4%B8%93%E8%BE%91)"
+  },
+  "start_with": "Nights",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Frank Ocean released Blonde in August 2016 on his own imprint, a day after delivering the visual album Endless to Def Jam and ending his contract there; the cover reads 'blond' while the title is 'Blonde'. Its seventeen tracks are sparse, built on guitar, organ and altered vocals with drums often absent, and guests such as André 3000 and Beyoncé are kept in the background. It topped the Billboard 200 and became one of the most discussed records of its decade.",
+    "zh": "2016 年 8 月，弗兰克·海洋先把视觉专辑《Endless》交给 Def Jam 了结合约，隔天就用自己的厂牌发了这张；封面印的是「blond」。十七首歌编配稀疏，以吉他、风琴和变调人声为主，鼓常常缺席，安德烈 3000、碧昂丝等客串者都退在后面。它登上美国榜首，成了那十年被讨论最多的唱片之一。"
+  },
+  "checked": "2026-12-11"
+}

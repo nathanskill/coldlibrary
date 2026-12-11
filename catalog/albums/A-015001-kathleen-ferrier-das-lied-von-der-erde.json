@@ -1,0 +1,42 @@
+{
+  "id": "A-015001",
+  "slug": "kathleen-ferrier-das-lied-von-der-erde",
+  "title": {
+    "orig": "Das Lied von der Erde",
+    "en": "Mahler: Das Lied von der Erde",
+    "zh": "马勒：大地之歌"
+  },
+  "artist": {
+    "orig": "Kathleen Ferrier",
+    "en": "Kathleen Ferrier",
+    "zh": "凯瑟琳·费丽尔",
+    "mbid": "15bd63ca-c6d9-430a-9779-072c5dc7396f"
+  },
+  "year": 1952,
+  "released": "1952",
+  "region": "GB",
+  "lang": "de",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "late-Romantic song symphony",
+    "zh": "晚期浪漫派声乐交响曲"
+  },
+  "label": "Decca Records",
+  "mbid": "b86a4b1f-6738-4598-94ca-b933dfb01a98",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/b86a4b1f-6738-4598-94ca-b933dfb01a98",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Das Lied von der Erde: Der Abschied",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Bruno Walter conducted the premiere of Mahler's song-symphony in 1911, a few months after the composer's death. In May 1952 he recorded it for Decca with the Vienna Philharmonic, the tenor Julius Patzak and the contralto Kathleen Ferrier, who was already being treated for the cancer that killed her the following year. Her account of the long closing song, Der Abschied, is still the version of that movement most often cited.",
+    "zh": "马勒去世几个月后，布鲁诺·瓦尔特在1911年指挥了《大地之歌》的首演。1952年5月，他和维也纳爱乐、男高音帕察克、女低音费丽尔为迪卡录下这部作品，那时费丽尔已在接受癌症治疗，第二年便去世。终曲《告别》几乎占全曲一半，她唱的这一版至今仍是谈起这一乐章时最常被提到的。"
+  },
+  "checked": "2026-12-11"
+}

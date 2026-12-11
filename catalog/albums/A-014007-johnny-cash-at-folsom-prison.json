@@ -1,0 +1,44 @@
+{
+  "id": "A-014007",
+  "slug": "johnny-cash-at-folsom-prison",
+  "title": {
+    "orig": "At Folsom Prison",
+    "en": "At Folsom Prison",
+    "zh": "福尔松监狱现场"
+  },
+  "artist": {
+    "orig": "Johnny Cash",
+    "en": "Johnny Cash",
+    "zh": "约翰尼·卡什",
+    "mbid": "d43d12a1-2dc9-4257-a2fd-0a3bb1081b86"
+  },
+  "year": 1968,
+  "released": "1968",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "country"
+  ],
+  "style": {
+    "en": "live country",
+    "zh": "乡村现场"
+  },
+  "label": "Columbia",
+  "tracks": 16,
+  "length": "44:44",
+  "mbid": "6b4ea595-3378-3019-be5f-058412670791",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6b4ea595-3378-3019-be5f-058412670791",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/At_Folsom_Prison",
+    "wikipedia_zh": null
+  },
+  "start_with": "Folsom Prison Blues",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Cash played two shows inside California's Folsom State Prison in January 1968, with June Carter, Carl Perkins, the Statler Brothers and his Tennessee Three. The set leans on songs of crime, punishment and regret, chosen for the men in the room, and their responses were kept in the mix. The album revived a stalled career, and the live Folsom Prison Blues went to number one on the country chart.",
+    "zh": "1968年1月，卡什在加州福尔松州立监狱里连演两场，同台有琼·卡特、卡尔·珀金斯、斯塔特勒兄弟和他的田纳西三人组。曲目多是罪与罚、悔恨，是专门挑给台下这些犯人的，他们的反应也留在了录音里。这张唱片让他停滞的事业重新起来，现场版《Folsom Prison Blues》拿了乡村榜冠军。"
+  },
+  "checked": "2026-12-11"
+}

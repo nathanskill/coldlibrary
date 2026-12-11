@@ -1,0 +1,44 @@
+{
+  "id": "A-015016",
+  "slug": "vladimir-horowitz-horowitz-in-moscow",
+  "title": {
+    "orig": "Horowitz in Moscow",
+    "en": "Horowitz in Moscow",
+    "zh": "霍洛维茨在莫斯科"
+  },
+  "artist": {
+    "orig": "Vladimir Horowitz",
+    "en": "Vladimir Horowitz",
+    "zh": "弗拉基米尔·霍洛维茨",
+    "mbid": "81269a28-c616-4e87-8942-a6f8e59b68e4"
+  },
+  "year": 1986,
+  "released": "1986-08-11",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "live piano recital",
+    "zh": "现场钢琴独奏会"
+  },
+  "label": "Deutsche Grammophon",
+  "tracks": 15,
+  "length": "60:50",
+  "mbid": "33c274f0-b32e-3b1b-9ca7-cb3f50d04a76",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/33c274f0-b32e-3b1b-9ca7-cb3f50d04a76",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Träumerei",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Vladimir Horowitz left the Soviet Union in 1925 and did not go back for sixty-one years. On 20 April 1986, aged eighty-two, he gave a recital in the Great Hall of the Moscow Conservatory that was televised internationally, and Deutsche Grammophon issued it that summer. The programme runs from Scarlatti and Mozart through Rachmaninoff, Scriabin, Liszt and Chopin to Schumann's Träumerei. It matters more as an event than as a summary of his art.",
+    "zh": "霍洛维茨1925年离开苏联，六十一年没有回去。1986年4月20日，八十二岁的他在莫斯科音乐学院大音乐厅开独奏会，向全球电视转播，同年夏天德意志留声机就出了唱片。曲目从斯卡拉蒂、莫扎特，到拉赫玛尼诺夫、斯克里亚宾、李斯特、肖邦，再到舒曼的《梦幻曲》。它作为事件的分量，大过作为他艺术总结的分量。"
+  },
+  "checked": "2026-12-11"
+}

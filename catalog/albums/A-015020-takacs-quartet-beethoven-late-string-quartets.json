@@ -1,0 +1,44 @@
+{
+  "id": "A-015020",
+  "slug": "takacs-quartet-beethoven-late-string-quartets",
+  "title": {
+    "orig": "The Late String Quartets, opp. 95, 127, 130–133 & 135",
+    "en": "Beethoven: The Late String Quartets",
+    "zh": "贝多芬：晚期弦乐四重奏"
+  },
+  "artist": {
+    "orig": "Takács Quartet",
+    "en": "Takács Quartet",
+    "zh": "塔卡奇四重奏",
+    "mbid": "64dc0b9b-9417-4040-a72e-e70cecf24e72"
+  },
+  "year": 2004,
+  "released": "2004",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Classical-era string quartet",
+    "zh": "古典时期弦乐四重奏"
+  },
+  "label": "Decca Records",
+  "tracks": 31,
+  "length": "220:13",
+  "mbid": "a69647af-0df0-31a0-ac05-4978c5e5e74c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/a69647af-0df0-31a0-ac05-4978c5e5e74c",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Quartet in E‐flat major, op. 127: I. Maestoso – Allegro",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "The Takács Quartet, founded in Budapest in 1975 and long based at the University of Colorado in Boulder, recorded these works as part of its Beethoven cycle for Decca: Opp. 127, 130, 131, 132 and 135, the Grosse Fuge, and the earlier Serioso quartet, Op. 95. The readings are noted for clear textures and for an argument carried through each movement. It is among the modern sets most often recommended for this music.",
+    "zh": "塔卡奇四重奏1975年在布达佩斯成立，后来长期驻在美国科罗拉多大学博尔德分校。这套迪卡唱片是他们贝多芬全集的一部分，收了作品127、130、131、132、135和《大赋格》，以及更早的《严肃》四重奏作品95。他们的演奏以织体清楚、每个乐章前后贯通著称，是近几十年最常被推荐的版本之一。"
+  },
+  "checked": "2026-12-11"
+}

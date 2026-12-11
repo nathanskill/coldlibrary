@@ -1,0 +1,44 @@
+{
+  "id": "A-014015",
+  "slug": "pete-seeger-we-shall-overcome",
+  "title": {
+    "orig": "We Shall Overcome",
+    "en": "We Shall Overcome",
+    "zh": "我们终将胜利"
+  },
+  "artist": {
+    "orig": "Pete Seeger",
+    "en": "Pete Seeger",
+    "zh": "皮特·西格",
+    "mbid": "af18a9bc-e4ab-4068-9489-b64e8186fcf1"
+  },
+  "year": 1963,
+  "released": "1963",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "folk"
+  ],
+  "style": {
+    "en": "topical folk, live",
+    "zh": "时事民谣现场"
+  },
+  "label": "Columbia",
+  "tracks": 13,
+  "length": "35:55",
+  "mbid": "b2d8d8be-f66a-3888-8c35-b6ea9def0897",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/b2d8d8be-f66a-3888-8c35-b6ea9def0897",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/We_Shall_Overcome_(Pete_Seeger_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "We Shall Overcome",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "Recorded at Carnegie Hall in June 1963, at the height of the civil rights movement, this concert is built around freedom songs Seeger had learned from the movement, ending with the title song he helped spread. He mixes them with Malvina Reynolds's Little Boxes and an early cover of Bob Dylan's A Hard Rain's A-Gonna Fall. As a record it matters more as a document of the moment than as a set of performances.",
+    "zh": "1963年6月录于卡内基音乐厅，正值民权运动高潮。整场以西格从运动中学来的自由之歌为主，以他帮着传开的同名歌收尾，中间夹着马尔维娜·雷诺兹的《Little Boxes》和一首较早的迪伦《A Hard Rain’s A‐Gonna Fall》翻唱。作为唱片，它的分量更多在于记下了那个时刻，演唱本身倒在其次。"
+  },
+  "checked": "2026-12-11"
+}

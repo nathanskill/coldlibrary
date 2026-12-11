@@ -1,0 +1,44 @@
+{
+  "id": "A-013003",
+  "slug": "the-who-whos-next",
+  "title": {
+    "orig": "Who's Next",
+    "en": "Who's Next",
+    "zh": "Who's Next"
+  },
+  "artist": {
+    "orig": "The Who",
+    "en": "The Who",
+    "zh": "谁人乐队",
+    "mbid": "9fdaa16b-a6c4-4831-b87c-bc9ca8ce7eaa"
+  },
+  "year": 1971,
+  "released": "1971-08-14",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "rock"
+  ],
+  "style": {
+    "en": "hard rock",
+    "zh": "硬摇滚"
+  },
+  "label": "Decca Records",
+  "tracks": 9,
+  "length": "43:24",
+  "mbid": "9584e28b-66a7-3846-8d52-b3008a283539",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9584e28b-66a7-3846-8d52-b3008a283539",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Who%27s_Next",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E4%B8%8B%E4%B8%80%E5%80%8B%E6%98%AF%E8%AA%B0"
+  },
+  "start_with": "Baba O’Riley",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Who's Next was assembled from the remains of Lifehouse, a rock opera and film that Pete Townshend could not get made. Working with Glyn Johns, the band kept nine songs and built two of them, 'Baba O'Riley' and 'Won't Get Fooled Again', on looping organ and synthesizer patterns. It topped the British chart and showed that electronic sequences could sit inside hard rock rather than beside it.",
+    "zh": "《Who's Next》是从一个流产计划里拣出来的：汤申德原想做摇滚歌剧兼电影《Lifehouse》，没做成。乐队和格林·约翰斯留下九首，其中两首以循环的风琴、合成器音型打底。它拿下英国榜首，也说明电子音序可以长在硬摇滚里面，而不只是摆在旁边。"
+  },
+  "checked": "2026-12-11"
+}

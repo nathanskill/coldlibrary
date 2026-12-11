@@ -1,0 +1,42 @@
+{
+  "id": "A-015003",
+  "slug": "maria-callas-lyric-and-coloratura-arias",
+  "title": {
+    "orig": "Lyric and Coloratura Arias",
+    "en": "Lyric and Coloratura Arias",
+    "zh": "抒情与花腔咏叹调"
+  },
+  "artist": {
+    "orig": "Maria Callas",
+    "en": "Maria Callas",
+    "zh": "玛丽亚·卡拉斯",
+    "mbid": "9dee40b2-25ad-404c-9c9a-139feffd4b57"
+  },
+  "year": 1955,
+  "released": "1955",
+  "region": "IT",
+  "lang": "it",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Italian opera recital",
+    "zh": "意大利歌剧独唱专辑"
+  },
+  "tracks": 9,
+  "mbid": "16f5db24-d689-4d22-b1f8-29652d79705e",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/16f5db24-d689-4d22-b1f8-29652d79705e",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Andrea Chénier: Atto III. “La mamma morta”",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Callas made this recital in 1954 with the Philharmonia Orchestra under Tullio Serafin. It sets verismo arias from Adriana Lecouvreur, Andrea Chénier and La Wally beside coloratura showpieces from Lakmé, Dinorah and Il barbiere di Siviglia, the two halves named in the title. The pairing documents how wide her repertoire was at the height of her career, and the album has been reissued many times.",
+    "zh": "1954年，卡拉斯和塞拉芬指挥的 Philharmonia 管弦乐团录下这张独唱专辑。一边是《阿德里亚娜·勒库弗勒》《安德烈·谢尼埃》《瓦莉》里的真实主义咏叹调，一边是《拉克美》《迪诺拉》《塞维利亚理发师》里的花腔段落，对上唱片名里的「抒情」和「花腔」。它记下了她事业顶峰时的曲目跨度，后来多次再版。"
+  },
+  "checked": "2026-12-11"
+}

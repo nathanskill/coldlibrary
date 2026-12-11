@@ -1,0 +1,44 @@
+{
+  "id": "A-014010",
+  "slug": "willie-nelson-red-headed-stranger",
+  "title": {
+    "orig": "Red Headed Stranger",
+    "en": "Red Headed Stranger",
+    "zh": "红发陌生人"
+  },
+  "artist": {
+    "orig": "Willie Nelson",
+    "en": "Willie Nelson",
+    "zh": "威利·纳尔逊",
+    "mbid": "668fd73c-bf54-4310-a139-305517f05311"
+  },
+  "year": 1975,
+  "released": "1975-05",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "country"
+  ],
+  "style": {
+    "en": "outlaw country concept album",
+    "zh": "法外乡村概念专辑"
+  },
+  "label": "Columbia",
+  "tracks": 15,
+  "length": "33:54",
+  "mbid": "b51ba291-2490-3132-a85d-2094de795b63",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/b51ba291-2490-3132-a85d-2094de795b63",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Red_Headed_Stranger",
+    "wikipedia_zh": null
+  },
+  "start_with": "Blue Eyes Crying in the Rain",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "A concept album about a preacher who kills his wife and her lover and then rides on, told through short originals, old standards and recurring instrumental themes. Nelson cut it cheaply in Texas with little more than his guitar, his sister Bobbie's piano and a small band, and Columbia at first thought it sounded like a demo. It sold in the millions, and Blue Eyes Crying in the Rain gave him his first number one as a singer.",
+    "zh": "一张概念专辑：牧师杀了妻子和她的情人，随后骑马远走。故事由短小的原创、老歌和反复出现的器乐主题串起来。纳尔逊在得克萨斯花很少的钱录完，几乎只有他的吉他、姐姐博比的钢琴和一支小乐队，哥伦比亚起初嫌它像小样。结果卖了几百万张，《Blue Eyes Crying in the Rain》成了他作为歌手的第一首冠军。"
+  },
+  "checked": "2026-12-11"
+}

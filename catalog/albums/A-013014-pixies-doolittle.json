@@ -1,0 +1,45 @@
+{
+  "id": "A-013014",
+  "slug": "pixies-doolittle",
+  "title": {
+    "orig": "Doolittle",
+    "en": "Doolittle",
+    "zh": "Doolittle"
+  },
+  "artist": {
+    "orig": "Pixies",
+    "en": "Pixies",
+    "zh": "小妖精乐队",
+    "mbid": "b6b2bb8d-54a9-491f-9607-7b546023b433"
+  },
+  "year": 1989,
+  "released": "1989-04-17",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "rock",
+    "indie"
+  ],
+  "style": {
+    "en": "alternative rock",
+    "zh": "另类摇滚"
+  },
+  "label": "4AD",
+  "tracks": 15,
+  "length": "38:46",
+  "mbid": "1aa41b19-5a72-341b-bd91-4cf61d1dab6b",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1aa41b19-5a72-341b-bd91-4cf61d1dab6b",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Doolittle_(album)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/Doolittle"
+  },
+  "start_with": "Debaser",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Doolittle was the Pixies' second album and their first with producer Gil Norton, who tightened the Boston band's sound without removing its strangeness. Black Francis wrote about surrealist film, biblical violence and ocean pollution, often switching between murmur and scream inside one song, with Kim Deal's bass and backing vocals as the steady line. Kurt Cobain later said he was trying to copy the Pixies when he wrote 'Smells Like Teen Spirit'.",
+    "zh": "这是小妖精乐队第二张专辑，第一次和制作人吉尔·诺顿合作，这支波士顿乐队的声音收紧了，怪劲却没磨掉。布莱克·弗朗西斯写超现实电影、圣经里的暴力、海洋污染，一首歌里常在低语和嘶吼之间切换，金·迪尔的贝斯和和声稳住全局。科特·柯本后来说，自己写涅槃的成名曲时其实是在模仿小妖精。"
+  },
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-015007",
+  "slug": "benjamin-britten-war-requiem",
+  "title": {
+    "orig": "War Requiem",
+    "en": "Britten: War Requiem",
+    "zh": "布里顿：战争安魂曲"
+  },
+  "artist": {
+    "orig": "Benjamin Britten",
+    "en": "Benjamin Britten",
+    "zh": "本杰明·布里顿",
+    "mbid": "49ae5227-605a-47a8-9b8e-cd89bf01a97c"
+  },
+  "year": 1963,
+  "released": "1963",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "20th-century choral",
+    "zh": "二十世纪合唱作品"
+  },
+  "label": "Decca Records",
+  "tracks": 7,
+  "length": "81:10",
+  "mbid": "0bf2ca57-9ad3-3937-9dee-4565f7a723bc",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/0bf2ca57-9ad3-3937-9dee-4565f7a723bc",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/War_Requiem",
+    "wikipedia_zh": null
+  },
+  "start_with": "War Requiem, op. 66: I. Requiem Aeternam",
+  "score": {
+    "value": 9.4
+  },
+  "review": {
+    "en": "Britten wrote the War Requiem for the consecration of the rebuilt Coventry Cathedral in 1962, setting the Latin Mass for the Dead alongside poems by Wilfred Owen, who was killed a week before the 1918 Armistice. He meant the soloists to come from Russia, Britain and Germany. The Soviet authorities kept Galina Vishnevskaya from the premiere, but she sang on this Decca recording of January 1963, with Peter Pears and Dietrich Fischer-Dieskau, under the composer.",
+    "zh": "1962年考文垂大教堂重建落成，布里顿为此写了《战争安魂曲》，把拉丁文安魂弥撒和欧文的诗交织在一起；欧文在1918年停战前一周阵亡。布里顿想让三位独唱分别来自苏联、英国和德国。维什涅夫斯卡娅首演时被苏联当局拦下，但在1963年1月这次迪卡录音里，她和皮尔斯、菲舍尔-迪斯考一起，由作曲家亲自指挥。"
+  },
+  "checked": "2026-12-11"
+}

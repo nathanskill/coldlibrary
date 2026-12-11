@@ -1,0 +1,45 @@
+{
+  "id": "A-014008",
+  "slug": "patsy-cline-showcase",
+  "title": {
+    "orig": "Showcase",
+    "en": "Showcase",
+    "zh": "佩茜·克莱恩展示"
+  },
+  "artist": {
+    "orig": "Patsy Cline",
+    "en": "Patsy Cline",
+    "zh": "佩茜·克莱恩",
+    "mbid": "ad82dd72-0df3-4a09-8d7a-1af9c9e80522"
+  },
+  "year": 1961,
+  "released": "1961-11-27",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "country",
+    "pop"
+  ],
+  "style": {
+    "en": "Nashville sound",
+    "zh": "纳什维尔之声"
+  },
+  "label": "Decca Records",
+  "tracks": 12,
+  "length": "29:28",
+  "mbid": "b952a2b4-07df-31f1-911a-25af1a8631d9",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/b952a2b4-07df-31f1-911a-25af1a8631d9",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Showcase_(Patsy_Cline_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Crazy",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Cline's second album, made with the Jordanaires singing behind her, holds both of her 1961 crossover hits. I Fall to Pieces was her first country number one, and Crazy, written by a young Willie Nelson, was recorded after a near-fatal car crash that summer. The smooth Nashville backing gives her voice plenty of room, and the record helped set the template for country singers aiming at pop radio.",
+    "zh": "这是克莱恩的第二张专辑，和声由乔丹奈尔四重唱担任，她1961年的两首跨界热门都在里面。《I Fall to Pieces》是她第一首乡村榜冠军；《Crazy》出自当时还年轻的威利·纳尔逊，是她那年夏天险些死于车祸之后录的。纳什维尔式的平顺伴奏给她的嗓音留足了位置，也给后来想进流行电台的乡村歌手定了样子。"
+  },
+  "checked": "2026-12-11"
+}

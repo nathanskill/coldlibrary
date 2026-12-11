@@ -1,0 +1,43 @@
+{
+  "id": "A-015012",
+  "slug": "the-tallis-scholars-allegri-miserere",
+  "title": {
+    "orig": "Allegri: Miserere / Palestrina: Missa Papae Marcelli / Mundy: Vox Patris Caelestis",
+    "en": "Allegri: Miserere / Palestrina: Missa Papae Marcelli / Mundy: Vox Patris Caelestis",
+    "zh": "阿莱格里：求主垂怜／帕莱斯特里纳：马切鲁斯教皇弥撒／芒迪：天父之声"
+  },
+  "artist": {
+    "orig": "The Tallis Scholars",
+    "en": "The Tallis Scholars",
+    "zh": "塔利斯学者合唱团",
+    "mbid": "22437443-0e53-487b-aad0-87c851fbfeb0"
+  },
+  "year": 1980,
+  "released": "1980-10",
+  "region": "GB",
+  "lang": "la",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Renaissance polyphony",
+    "zh": "文艺复兴复调"
+  },
+  "label": "Classics for Pleasure",
+  "tracks": 3,
+  "mbid": "6eff5497-8f42-3f81-b1cd-c8cca32ce523",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6eff5497-8f42-3f81-b1cd-c8cca32ce523",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Miserere_(Allegri)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Miserere",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Peter Phillips's Tallis Scholars recorded Allegri's Miserere, Palestrina's Missa Papae Marcelli and William Mundy's Vox patris caelestis in 1980, with the soprano Alison Stamp taking the Miserere's high Cs. First issued on EMI's budget label Classics for Pleasure and later by Gimell, the label Phillips co-founded, it became one of the best-selling records of Renaissance polyphony. Its small, bright-toned choir set a model many English ensembles followed.",
+    "zh": "1980年，菲利普斯带塔利斯学者合唱团录下阿莱格里《求主垂怜》、帕莱斯特里纳《马切鲁斯教皇弥撒》和芒迪《天父之声》，高音C由女高音艾莉森·斯坦普担纲。唱片先由百代的平价厂牌发行，后转到菲利普斯参与创办的 Gimell，成了文艺复兴复调最畅销的唱片之一。人少、音色明亮的唱法，也被许多英国合唱团沿用。"
+  },
+  "checked": "2026-12-11"
+}
