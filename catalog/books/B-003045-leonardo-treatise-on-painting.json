@@ -1,0 +1,49 @@
+{
+  "id": "B-003045",
+  "slug": "leonardo-treatise-on-painting",
+  "category": "aesthetics",
+  "title": {
+    "orig": "Trattato della pittura",
+    "en": "A Treatise on Painting",
+    "zh": "绘画论"
+  },
+  "author": {
+    "orig": "Leonardo da Vinci",
+    "en": "Leonardo da Vinci",
+    "zh": "列奥纳多·达·芬奇",
+    "dates": "1452 – 1519",
+    "dates_zh": "1452 – 1519"
+  },
+  "year": 1540,
+  "year_display": {
+    "en": "compiled by Francesco Melzi before 1542; abridged edition printed 1651",
+    "zh": "弟子梅尔齐于 1542 年前据手稿编成，1651 年初刊节本"
+  },
+  "lang": "it",
+  "origin": {
+    "en": "Italy",
+    "zh": "意大利"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/46915",
+      "note": {
+        "en": "John Francis Rigaud's translation (first published 1802)",
+        "zh": "里戈英译本（初版 1802）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q1258536",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Leonardo never finished a book on painting; after his death his pupil Francesco Melzi gathered passages from the notebooks into this compilation, which circulated in manuscript until an abridged version was printed in Paris in 1651. It opens by ranking painting above poetry, music and sculpture, then moves through perspective, the fading of colour with distance, light and shadow, the movements of the body, drapery and the growth of trees. The notes are scattered but the eye behind them is exact.",
+    "zh": "达·芬奇生前没有写成一本绘画书，他去世后，弟子梅尔齐从手稿中摘出相关段落编成此书，先以抄本流传，1651 年在巴黎刊出节本。开篇论绘画高于诗歌、音乐和雕塑，随后讲透视、颜色随距离减弱、光与影、人体动态、衣褶以及树木的生长。条目零散，背后的观察却极准确。"
+  },
+  "checked": "2026-12-12"
+}

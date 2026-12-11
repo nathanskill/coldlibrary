@@ -1,0 +1,49 @@
+{
+  "id": "B-002052",
+  "slug": "josephus-jewish-war",
+  "category": "history",
+  "title": {
+    "orig": "Ἱστορία Ἰουδαϊκοῦ πολέμου πρὸς Ῥωμαίους",
+    "en": "The Jewish War",
+    "zh": "犹太战争"
+  },
+  "author": {
+    "orig": "Ἰώσηπος",
+    "en": "Flavius Josephus",
+    "zh": "弗拉维奥·约瑟夫斯",
+    "dates": "37 – c. 100",
+    "dates_zh": "37 – 约 100"
+  },
+  "year": 75,
+  "year_display": {
+    "en": "c. 75 CE",
+    "zh": "约公元 75 年"
+  },
+  "lang": "grc",
+  "origin": {
+    "en": "Rome",
+    "zh": "罗马"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2850",
+      "note": {
+        "en": "William Whiston's translation (1737)",
+        "zh": "惠斯顿英译本（1737）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q44276",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Josephus commanded Jewish forces in Galilee in 66 CE, surrendered to Vespasian, and watched the siege of Jerusalem from the Roman camp. His seven books trace the revolt from its roots under the Seleucids to the fall of Masada, first drafted in Aramaic and then rewritten in Greek. His position makes him partial and his speeches are composed, yet for the war and the Second Temple it is the main witness.",
+    "zh": "约瑟夫斯在公元 66 年统领加利利的犹太军队，后向韦斯巴芗投降，在罗马营中目睹了耶路撒冷之围。全书七卷，从塞琉古时代的起因一直写到马萨达陷落，先以阿拉米语起稿，再用希腊文重写。他的身份使他难免偏袒，书中演说也是自己拟的，但关于这场战争和第二圣殿，它是最主要的见证。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "B-003046",
+  "slug": "wen-zhenheng-zhangwu-zhi",
+  "category": "aesthetics",
+  "title": {
+    "orig": "長物志",
+    "en": "Treatise on Superfluous Things",
+    "zh": "长物志"
+  },
+  "author": {
+    "orig": "文震亨",
+    "en": "Wen Zhenheng",
+    "zh": "文震亨",
+    "dates": "1585 – 1645",
+    "dates_zh": "1585 – 1645"
+  },
+  "year": 1625,
+  "year_display": {
+    "en": "late Ming, c. 1620s",
+    "zh": "明末，约 17 世纪 20 年代"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "Suzhou, China",
+    "zh": "中国苏州"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/%E9%95%B7%E7%89%A9%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)",
+      "note": {
+        "en": "Classical Chinese text, Siku quanshu edition, 12 juan",
+        "zh": "文言原文，四库全书本，十二卷"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q10564505",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "A Suzhou gentleman's handbook on how a cultivated person should live among things, written by the great-grandson of the painter Wen Zhengming. In twelve sections it covers rooms, plants, water and rocks, birds and fish, paintings, furniture, utensils, the placing of objects, dress, boats, food and incense, always marking what is refined and what is vulgar. Snobbish by design, it is also the clearest record of late Ming taste and of the culture of collecting.",
+    "zh": "苏州文人讲如何与器物相处的手册，作者是画家文徵明的曾孙。全书十二卷，分室庐、花木、水石、禽鱼、书画、几榻、器具、位置、衣饰、舟车、蔬果、香茗，处处分辨雅与俗。书名取自王恭“身无长物”的典故。口气有意清高，却是晚明趣味和收藏风气最清楚的记录。"
+  },
+  "checked": "2026-12-12"
+}

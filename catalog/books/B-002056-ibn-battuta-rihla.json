@@ -1,0 +1,49 @@
+{
+  "id": "B-002056",
+  "slug": "ibn-battuta-rihla",
+  "category": "history",
+  "title": {
+    "orig": "تحفة النظار في غرائب الأمصار وعجائب الأسفار",
+    "en": "The Travels (Rihla)",
+    "zh": "伊本·白图泰游记"
+  },
+  "author": {
+    "orig": "ابن بطوطة",
+    "en": "Ibn Battuta (edited by Ibn Juzayy)",
+    "zh": "伊本·白图泰口述，伊本·朱扎伊整理",
+    "dates": "1304 – c. 1369",
+    "dates_zh": "1304 – 约 1369"
+  },
+  "year": 1355,
+  "year_display": {
+    "en": "1355",
+    "zh": "1355 年"
+  },
+  "lang": "ar",
+  "origin": {
+    "en": "Morocco",
+    "zh": "摩洛哥"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://ar.wikisource.org/wiki/تحفة_النظار_في_غرائب_الأمصار_وعجائب_الأسفار",
+      "note": {
+        "en": "the Arabic text",
+        "zh": "阿拉伯文原文"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q60797163",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "A legal scholar from Tangier set out for Mecca in 1325 and kept travelling for nearly thirty years: East Africa, Anatolia, the steppe of the Golden Horde, Delhi, where he served as a judge, the Maldives, by his account China, and finally Mali. Back in Fez he dictated it all to Ibn Juzayy at the sultan's order. Some passages are borrowed or doubtful, but few books cover so much of the fourteenth-century Islamic world.",
+    "zh": "这位丹吉尔的法学家 1325 年动身去麦加朝觐，此后游历近三十年：东非、安纳托利亚、金帐汗国的草原，在德里当过法官，又到马尔代夫，据他自己说还到过中国，最后去了马里。回到非斯后，他奉苏丹之命口述，由伊本·朱扎伊整理成书。有些段落是抄来的或可疑，但记述十四世纪伊斯兰世界，很少有书覆盖得这样广。"
+  },
+  "checked": "2026-12-12"
+}

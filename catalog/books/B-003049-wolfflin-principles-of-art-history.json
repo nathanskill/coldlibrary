@@ -1,0 +1,49 @@
+{
+  "id": "B-003049",
+  "slug": "wolfflin-principles-of-art-history",
+  "category": "aesthetics",
+  "title": {
+    "orig": "Kunstgeschichtliche Grundbegriffe",
+    "en": "Principles of Art History",
+    "zh": "艺术风格学（美术史的基本概念）"
+  },
+  "author": {
+    "orig": "Heinrich Wölfflin",
+    "en": "Heinrich Wölfflin",
+    "zh": "海因里希·沃尔夫林",
+    "dates": "1864 – 1945",
+    "dates_zh": "1864 – 1945"
+  },
+  "year": 1915,
+  "year_display": {
+    "en": "1915",
+    "zh": "1915 年"
+  },
+  "lang": "de",
+  "origin": {
+    "en": "Germany",
+    "zh": "德国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/kunstgeschichtli00wluoft",
+      "note": {
+        "en": "German original, 1917 edition (Munich: Bruckmann), scan",
+        "zh": "德文原版，1917 年慕尼黑布鲁克曼版扫描"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q107421844",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "A Swiss art historian's attempt to describe how ways of seeing change, using five paired concepts: linear and painterly, plane and recession, closed and open form, multiplicity and unity, absolute and relative clarity. Comparing sixteenth- and seventeenth-century paintings, buildings and sculpture side by side, Wölfflin made formal analysis a teachable method. His scheme has been criticised as too tidy, yet the habit of comparing two images closely still runs through art history teaching.",
+    "zh": "瑞士艺术史家沃尔夫林想说明“观看方式”如何演变，用了五组对立概念：线描与涂绘、平面与纵深、封闭与开放、多样与统一、绝对清晰与相对清晰。他把十六与十七世纪的绘画、建筑、雕塑成对比较，让形式分析成为可以传授的方法。这套框架常被批评过于整齐，但并排细看两张图的习惯，至今贯穿艺术史教学。"
+  },
+  "checked": "2026-12-12"
+}

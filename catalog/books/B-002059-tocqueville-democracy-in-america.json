@@ -1,0 +1,57 @@
+{
+  "id": "B-002059",
+  "slug": "tocqueville-democracy-in-america",
+  "category": "history",
+  "title": {
+    "orig": "De la démocratie en Amérique",
+    "en": "Democracy in America",
+    "zh": "论美国的民主"
+  },
+  "author": {
+    "orig": "Alexis de Tocqueville",
+    "en": "Alexis de Tocqueville",
+    "zh": "托克维尔",
+    "dates": "1805 – 1859",
+    "dates_zh": "1805 – 1859"
+  },
+  "year": 1835,
+  "year_display": {
+    "en": "1835 (vol. 1), 1840 (vol. 2)",
+    "zh": "1835 年上卷，1840 年下卷"
+  },
+  "lang": "fr",
+  "origin": {
+    "en": "France",
+    "zh": "法国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/815",
+      "note": {
+        "en": "Henry Reeve's translation, volume 1",
+        "zh": "里夫英译本，上卷"
+      }
+    },
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/816",
+      "note": {
+        "en": "Henry Reeve's translation, volume 2",
+        "zh": "里夫英译本，下卷"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q784882",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Sent to study American prisons in 1831, the young magistrate came back with a larger subject: what happens to a society once equality of conditions takes hold. The first volume examines American institutions, from townships and juries to federalism; the second traces how equality shapes habits, beliefs and associations. He weighs gains against dangers such as the tyranny of the majority, and his method of reading mores through institutions still repays study.",
+    "zh": "1831 年，年轻的法官托克维尔受命赴美考察监狱，带回的却是一个更大的题目：身份平等一旦扎根，社会会变成什么样。上卷剖析美国的制度，从乡镇、陪审团到联邦制；下卷追踪平等如何塑造人们的习惯、信念和结社。他既看到平等的好处，也警惕多数的暴政等危险；从制度里读出民情的方法，至今值得学。"
+  },
+  "checked": "2026-12-12"
+}

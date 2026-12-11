@@ -1,0 +1,49 @@
+{
+  "id": "B-003043",
+  "slug": "anandavardhana-dhvanyaloka",
+  "category": "aesthetics",
+  "title": {
+    "orig": "ध्वन्यालोक",
+    "en": "Dhvanyāloka (Light on Suggestion)",
+    "zh": "韵光"
+  },
+  "author": {
+    "orig": "आनन्दवर्धन",
+    "en": "Ānandavardhana",
+    "zh": "欢增",
+    "dates": "c. 820 – c. 890",
+    "dates_zh": "约 820 – 约 890"
+  },
+  "year": 870,
+  "year_display": {
+    "en": "9th century",
+    "zh": "9 世纪"
+  },
+  "lang": "sa",
+  "origin": {
+    "en": "Kashmir, India",
+    "zh": "印度克什米尔"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/SUNd_dhvanyaloka-by-ananda-vardhana-kavyamala-24-comm.-abhinava-gupta-mumbai-1891-nirnay-sagar-press",
+      "note": {
+        "en": "Sanskrit text with Abhinavagupta's Locana, Kāvyamālā series (Bombay, 1891), scan",
+        "zh": "梵文原文附新护《注释》，孟买“诗环”丛书本（1891）扫描"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q105459525",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "A Kashmiri poet-critic's argument that the life of poetry lies in what it suggests rather than what it states. In verses with his own prose commentary, Ānandavardhana separates literal meaning, metaphor and a third power he calls dhvani, and holds that its highest form is the evocation of rasa, the aesthetic mood. Abhinavagupta's commentary on it made the theory central to Sanskrit criticism, and readers of any literature can still use it.",
+    "zh": "克什米尔的诗人兼批评家欢增在书中提出：诗的生命在于暗示，而不在明说。他用偈颂加自注的体例，把字面义、转义和一种称为“韵”的暗示力量区分开，认为韵的最高形态是唤起“味”，也就是审美情感。新护为此书作注之后，韵论成为梵语诗学的中心，读任何语言的文学也都用得上。"
+  },
+  "checked": "2026-12-12"
+}

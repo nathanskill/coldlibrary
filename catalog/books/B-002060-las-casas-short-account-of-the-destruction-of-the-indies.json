@@ -1,0 +1,49 @@
+{
+  "id": "B-002060",
+  "slug": "las-casas-short-account-of-the-destruction-of-the-indies",
+  "category": "history",
+  "title": {
+    "orig": "Brevísima relación de la destrucción de las Indias",
+    "en": "A Short Account of the Destruction of the Indies",
+    "zh": "西印度毁灭述略"
+  },
+  "author": {
+    "orig": "Bartolomé de las Casas",
+    "en": "Bartolomé de las Casas",
+    "zh": "巴托洛梅·德拉斯·卡萨斯",
+    "dates": "1484 – 1566",
+    "dates_zh": "1484 – 1566"
+  },
+  "year": 1552,
+  "year_display": {
+    "en": "written 1542, printed 1552",
+    "zh": "1542 年写成，1552 年刊印"
+  },
+  "lang": "es",
+  "origin": {
+    "en": "Spain",
+    "zh": "西班牙"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/20321",
+      "note": {
+        "en": "an anonymous English translation (1689)",
+        "zh": "佚名英译本（1689）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q2924760",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Las Casas, a former settler turned Dominican friar, wrote this report in 1542 for the Spanish crown, going region by region through the massacres and enslavement of the conquest. It belonged to the campaign behind that year's New Laws, and he printed it in Seville in 1552. His figures are often inflated and he writes as an advocate. Widely translated in Protestant Europe, it became one source of what was later called the Black Legend about Spain.",
+    "zh": "拉斯·卡萨斯早年是殖民者，后来成为多明我会修士。1542 年他为西班牙王室写下这份报告，按地区逐一记述征服中的屠杀和奴役。同年颁布的《新法》与他的奔走有关，1552 年他在塞维利亚将其刊印。书中数字常有夸大，口吻是辩护人的。此书在新教国家广为翻译，后来被视为所谓「黑色传说」的来源之一。"
+  },
+  "checked": "2026-12-12"
+}

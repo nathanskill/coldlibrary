@@ -1,0 +1,40 @@
+{
+  "id": "B-002062",
+  "slug": "mcneill-plagues-and-peoples",
+  "category": "history",
+  "title": {
+    "orig": "Plagues and Peoples",
+    "en": "Plagues and Peoples",
+    "zh": "瘟疫与人"
+  },
+  "author": {
+    "orig": "William H. McNeill",
+    "en": "William H. McNeill",
+    "zh": "威廉·麦克尼尔",
+    "dates": "1917 – 2016",
+    "dates_zh": "1917 – 2016"
+  },
+  "year": 1976,
+  "year_display": {
+    "en": "1976",
+    "zh": "1976 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q7200575",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "McNeill sets infectious disease at the centre of world history, pairing the microparasitism of germs with the macroparasitism of rulers who live off peasants. He follows civilisations as they build up disease pools, then traces what happens when those pools meet, from the plagues of Rome and the Black Death to smallpox in the Americas. Many inferences run ahead of the evidence, but the book helped open environmental and medical history.",
+    "zh": "麦克尼尔把传染病放到世界史的中心，把病菌的「微寄生」和靠农民供养的统治者的「巨寄生」放在一起讨论。他追踪各文明如何积累自己的疾病库，再看这些疾病库相遇时的后果，从罗马的瘟疫、黑死病到美洲的天花。不少推断走在证据前面，但这本书为环境史和医疗史开了路。"
+  },
+  "checked": "2026-12-12"
+}

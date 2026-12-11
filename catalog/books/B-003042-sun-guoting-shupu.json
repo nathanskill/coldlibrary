@@ -1,0 +1,49 @@
+{
+  "id": "B-003042",
+  "slug": "sun-guoting-shupu",
+  "category": "aesthetics",
+  "title": {
+    "orig": "書譜",
+    "en": "Treatise on Calligraphy",
+    "zh": "书谱"
+  },
+  "author": {
+    "orig": "孫過庭",
+    "en": "Sun Guoting",
+    "zh": "孙过庭",
+    "dates": "c. 646 – c. 691",
+    "dates_zh": "约 646 – 约 691"
+  },
+  "year": 687,
+  "year_display": {
+    "en": "687",
+    "zh": "687 年（垂拱三年）"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/%E6%9B%B8%E8%AD%9C",
+      "note": {
+        "en": "Classical Chinese text, from the Quan Tang wen",
+        "zh": "文言原文，据《全唐文》"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q18870089",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "A Tang essay on the art of writing with the brush, dated by its author to 687 and itself written out in a cursive hand that calligraphers still copy. Sun Guoting weighs the old masters against Wang Xizhi and his son, sets out the conditions under which the hand works well or badly, and describes a life of practice that moves from careful balance through daring back to plainness. Theory and specimen arrive in the same scroll, which is rare in any art.",
+    "zh": "唐人论书法的名篇，篇末自署垂拱三年，通篇以草书写成，至今是习草者临摹的范本。孙过庭把钟繇、张芝与二王相比较，列出下笔顺利与否的“五乖五合”，又讲学书由平正到险绝、再归于平正的过程。一卷之中既有理论又有示范，这在任何艺术里都少见。"
+  },
+  "checked": "2026-12-12"
+}

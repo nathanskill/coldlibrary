@@ -1,0 +1,57 @@
+{
+  "id": "B-003044",
+  "slug": "alberti-on-painting",
+  "category": "aesthetics",
+  "title": {
+    "orig": "De pictura",
+    "en": "On Painting",
+    "zh": "论绘画"
+  },
+  "author": {
+    "orig": "Leon Battista Alberti",
+    "en": "Leon Battista Alberti",
+    "zh": "莱昂·巴蒂斯塔·阿尔伯蒂",
+    "dates": "1404 – 1472",
+    "dates_zh": "1404 – 1472"
+  },
+  "year": 1435,
+  "year_display": {
+    "en": "1435 (Latin); Italian version 1436",
+    "zh": "1435 年（拉丁文），1436 年作者自译意大利文本"
+  },
+  "lang": "la",
+  "origin": {
+    "en": "Florence, Italy",
+    "zh": "意大利佛罗伦萨"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://la.wikisource.org/wiki/De_pictura",
+      "note": {
+        "en": "Latin text, from Cecil Grayson's edition (1973)",
+        "zh": "拉丁原文，据格雷森校订本（1973）"
+      }
+    },
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/57505",
+      "note": {
+        "en": "Spanish translation by Diego Antonio Rejón de Silva (1784), printed with Leonardo's treatise",
+        "zh": "雷洪·德席尔瓦西班牙文译本（1784），与达·芬奇《绘画论》合刊"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q3020472",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "The first written account of how to construct a picture in linear perspective, by a humanist who knew the Florentine painters and dedicated his Italian version to Brunelleschi. Book one gives the geometry of the vanishing point and the picture as a window; book two treats outline, composition and light; book three describes what a painter should know and be. It turned workshop practice into a learned art and set terms for European painting for centuries.",
+    "zh": "第一部用文字讲清线性透视作图法的书，作者是熟识佛罗伦萨画家的人文学者，意大利文本题献给布鲁内莱斯基。第一卷讲灭点几何和“画面是一扇窗”，第二卷讲轮廓、构图与光线，第三卷讲画家应有的学识与品格。它把作坊里的手艺提升为一门学问，此后几百年欧洲绘画都用它的术语。"
+  },
+  "checked": "2026-12-12"
+}

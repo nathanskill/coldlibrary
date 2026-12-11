@@ -1,0 +1,40 @@
+{
+  "id": "B-003050",
+  "slug": "kuki-structure-of-iki",
+  "category": "aesthetics",
+  "title": {
+    "orig": "「いき」の構造",
+    "en": "The Structure of Iki",
+    "zh": "“粹”的构造"
+  },
+  "author": {
+    "orig": "九鬼周造",
+    "en": "Kuki Shūzō",
+    "zh": "九鬼周造",
+    "dates": "1888 – 1941",
+    "dates_zh": "1888 – 1941"
+  },
+  "year": 1930,
+  "year_display": {
+    "en": "1930",
+    "zh": "1930 年"
+  },
+  "lang": "ja",
+  "origin": {
+    "en": "Japan",
+    "zh": "日本"
+  },
+  "tradition": null,
+  "full_text": "pd",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q1101449",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "A philosopher back from years of study in Europe applies the methods he learned there to iki, the urbane, understated chic of Edo townspeople and the pleasure quarters. Kuki analyses it into coquetry, pride and resignation, maps it against neighbouring terms of taste on a geometric diagram, and follows it into stripes, colours, gesture and music. Short and precise, it argues that some aesthetic ideas live only inside one language and way of life.",
+    "zh": "哲学家九鬼周造留欧多年，回国后用在那里学到的方法分析“粹”（いき），也就是江户町人和花街那种洒脱含蓄的风致。他把粹拆成媚态、意气、谛观三个环节，用一个几何图形标出它与雅俗、华丽朴素等相邻趣味的关系，再落到条纹、颜色、姿态和音乐上。篇幅不长而论证细密，意在说明有些审美观念只活在一种语言和生活方式里。"
+  },
+  "checked": "2026-12-12"
+}

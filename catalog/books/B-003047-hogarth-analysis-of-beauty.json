@@ -1,0 +1,49 @@
+{
+  "id": "B-003047",
+  "slug": "hogarth-analysis-of-beauty",
+  "category": "aesthetics",
+  "title": {
+    "orig": "The Analysis of Beauty",
+    "en": "The Analysis of Beauty",
+    "zh": "美的分析"
+  },
+  "author": {
+    "orig": "William Hogarth",
+    "en": "William Hogarth",
+    "zh": "威廉·贺加斯",
+    "dates": "1697 – 1764",
+    "dates_zh": "1697 – 1764"
+  },
+  "year": 1753,
+  "year_display": {
+    "en": "1753",
+    "zh": "1753 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "England",
+    "zh": "英国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/51459",
+      "note": {
+        "en": "The text with its plates",
+        "zh": "原文，含两幅插图"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q3818552",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "A painter and engraver tries to fix the principles of beauty in plain English, against the connoisseurs who claimed taste needed a classical education. Hogarth names fitness, variety, uniformity, simplicity, intricacy and quantity, and argues that the waving serpentine line is the line of beauty. The two large engraved plates do much of the arguing. It is uneven as theory, but an artist's direct account of looking.",
+    "zh": "一位画家兼版画家想用平实的英语确定美的原理，矛头指向那些认为非受古典教育不能谈趣味的鉴赏家。贺加斯列出适宜、变化、一致、单纯、复杂、量六条，并主张蜿蜒的蛇形线就是“美的线条”。两大幅版画插图承担了许多论证。作为理论参差不齐，却是艺术家亲口讲观看的难得记录。"
+  },
+  "checked": "2026-12-12"
+}

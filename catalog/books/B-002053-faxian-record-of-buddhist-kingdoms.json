@@ -1,0 +1,57 @@
+{
+  "id": "B-002053",
+  "slug": "faxian-record-of-buddhist-kingdoms",
+  "category": "history",
+  "title": {
+    "orig": "佛國記",
+    "en": "A Record of Buddhist Kingdoms",
+    "zh": "佛国记"
+  },
+  "author": {
+    "orig": "法顯",
+    "en": "Faxian",
+    "zh": "法显",
+    "dates": "c. 337 – c. 422",
+    "dates_zh": "约 337 – 约 422"
+  },
+  "year": 414,
+  "year_display": {
+    "en": "c. 414",
+    "zh": "约 414 年"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China (Eastern Jin)",
+    "zh": "中国（东晋）"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/佛國記",
+      "note": {
+        "en": "the original text in classical Chinese",
+        "zh": "文言原文"
+      }
+    },
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2124",
+      "note": {
+        "en": "James Legge's translation (1886)",
+        "zh": "理雅各英译本（1886）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q11143573",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Faxian left Chang'an in 399, already past sixty, to find complete texts of the monastic rules. He crossed the desert and the Pamirs, spent years in India and Sri Lanka, and came home by sea after a storm-tossed voyage, landing in Shandong in 412. His account is short and plain, but it is the earliest surviving Chinese eyewitness record of India and of the sea route back.",
+    "zh": "法显在 399 年从长安出发，年已六十开外，为的是求取完整的戒律。他穿越沙漠、翻过葱岭，在天竺和师子国住了多年，最后走海路回国，途中屡遭风暴，412 年在山东登岸。书只一卷，文字朴素，却是现存最早由中国人亲历印度、并从海上归来的记录。"
+  },
+  "checked": "2026-12-12"
+}

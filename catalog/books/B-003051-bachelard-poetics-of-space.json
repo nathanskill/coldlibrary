@@ -1,0 +1,40 @@
+{
+  "id": "B-003051",
+  "slug": "bachelard-poetics-of-space",
+  "category": "aesthetics",
+  "title": {
+    "orig": "La Poétique de l'espace",
+    "en": "The Poetics of Space",
+    "zh": "空间的诗学"
+  },
+  "author": {
+    "orig": "Gaston Bachelard",
+    "en": "Gaston Bachelard",
+    "zh": "加斯东·巴什拉",
+    "dates": "1884 – 1962",
+    "dates_zh": "1884 – 1962"
+  },
+  "year": 1958,
+  "year_display": {
+    "en": "1958",
+    "zh": "1958 年"
+  },
+  "lang": "fr",
+  "origin": {
+    "en": "France",
+    "zh": "法国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q3562114",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "A philosopher of science turns to the images of intimate space in poetry: the house from cellar to attic, drawers, chests and wardrobes, nests and shells, corners, miniatures and the vastness felt within. Bachelard reads each image for the daydream it opens rather than for what it symbolises. The book became a quiet favourite of architects and writers, who find in it a way to talk about rooms as remembered and lived.",
+    "zh": "一位科学哲学家转而研究诗中亲密空间的意象：从地窖到阁楼的房子，抽屉、箱子和衣橱，鸟巢与贝壳，角落、微缩之物，以及内心感到的广阔。巴什拉读每个意象，看它引出怎样的遐想，而不追问它象征什么。这本书后来很受建筑师和作家喜爱，他们借它谈论被记住、被住过的房间。"
+  },
+  "checked": "2026-12-12"
+}

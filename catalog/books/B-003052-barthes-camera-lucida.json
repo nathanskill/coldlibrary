@@ -1,0 +1,40 @@
+{
+  "id": "B-003052",
+  "slug": "barthes-camera-lucida",
+  "category": "aesthetics",
+  "title": {
+    "orig": "La Chambre claire : Note sur la photographie",
+    "en": "Camera Lucida: Reflections on Photography",
+    "zh": "明室：摄影纵横谈"
+  },
+  "author": {
+    "orig": "Roland Barthes",
+    "en": "Roland Barthes",
+    "zh": "罗兰·巴特",
+    "dates": "1915 – 1980",
+    "dates_zh": "1915 – 1980"
+  },
+  "year": 1980,
+  "year_display": {
+    "en": "1980",
+    "zh": "1980 年"
+  },
+  "lang": "fr",
+  "origin": {
+    "en": "France",
+    "zh": "法国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q1218654",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Barthes's last book, published shortly before his death, begins as an inquiry into what photography essentially is and turns into a meditation on his mother, who had died two years earlier. He distinguishes the studium, the general cultural interest of a picture, from the punctum, the detail that pierces a particular viewer, and locates the medium's force in its testimony that something was there. The photograph at its centre is described but deliberately not reproduced.",
+    "zh": "巴特生前出版的最后一本书，问世后不久他就去世了。书从追问摄影的本质开始，后半转为对两年前去世的母亲的追思。他区分“知面”（照片引起的一般文化兴趣）与“刺点”（刺中某个观者的细节），认为摄影的力量在于证明“此曾在”。全书核心的那张照片只有描述，作者有意没有印出来。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-003048",
+  "slug": "liu-xizai-yigai",
+  "category": "aesthetics",
+  "title": {
+    "orig": "藝概",
+    "en": "Outline of the Arts",
+    "zh": "艺概"
+  },
+  "author": {
+    "orig": "劉熙載",
+    "en": "Liu Xizai",
+    "zh": "刘熙载",
+    "dates": "1813 – 1881",
+    "dates_zh": "1813 – 1881"
+  },
+  "year": 1873,
+  "year_display": {
+    "en": "1873",
+    "zh": "1873 年（同治十二年）刊"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "pd",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q15931745",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "A late Qing scholar's compressed survey of six literary and visual arts: prose, poetry, rhapsody, lyric and song, calligraphy and the examination essay. Liu Xizai writes in short numbered remarks, judging writers from the Classics to his own century and tracing each art's methods back to a few principles. The aphoristic form makes it easy to dip into and hard to summarise; it remains a standard reference for classical Chinese criticism.",
+    "zh": "晚清学者刘熙载的一部综论，分文概、诗概、赋概、词曲概、书概、经义概六部分。全书由一条条短论组成，从经典一路评到清代作家，把每门艺术的做法归结到少数几条原理上。体例像格言，便于随手翻读，却不易概括。至今仍是研究古典文论常用的书。"
+  },
+  "checked": "2026-12-12"
+}

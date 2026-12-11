@@ -1,0 +1,59 @@
+{
+  "id": "B-003041",
+  "slug": "vitruvius-de-architectura",
+  "category": "aesthetics",
+  "title": {
+    "orig": "De architectura",
+    "en": "The Ten Books on Architecture",
+    "zh": "建筑十书"
+  },
+  "author": {
+    "orig": "Marcus Vitruvius Pollio",
+    "en": "Vitruvius",
+    "zh": "维特鲁威",
+    "dates": "c. 80 – c. 15 BCE",
+    "dates_zh": "约前 80 – 约前 15"
+  },
+  "year": -25,
+  "year_display": {
+    "en": "c. 30–15 BCE",
+    "zh": "约公元前 30—前 15 年"
+  },
+  "lang": "la",
+  "origin": {
+    "en": "Rome",
+    "zh": "罗马"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/20239",
+      "note": {
+        "en": "Morris Hicky Morgan's translation (1914)",
+        "zh": "摩根英译本（1914）"
+      }
+    },
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/51812",
+      "note": {
+        "en": "Latin text, edited by Valentin Rose",
+        "zh": "拉丁原文，罗泽校订本"
+      }
+    }
+  ],
+  "stacks": [
+    "S-008206"
+  ],
+  "wikidata": "Q1232238",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "The only treatise on architecture to survive whole from the ancient world, written by a military engineer and dedicated to Augustus. Its ten books range from the training of an architect and the choice of a healthy site to building materials, temples and the orders, theatres, baths, water supply, sundials and siege machines. The demand that a building be sound, useful and beautiful, and the passage relating temple proportions to the human body, shaped Renaissance design and are still taught.",
+    "zh": "古代世界唯一完整传下来的建筑专著，作者是一位军事工程师，书献给奥古斯都。十书从建筑师的修养、选址与卫生讲到建材、神庙与柱式、剧场、浴场、引水、日晷和攻城器械。建筑须坚固、实用、美观的主张，以及把神庙比例与人体比例相联系的那一段，塑造了文艺复兴的设计观，今天的建筑课上仍在讲。"
+  },
+  "checked": "2026-12-12"
+}

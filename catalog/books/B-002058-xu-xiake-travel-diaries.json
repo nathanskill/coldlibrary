@@ -1,0 +1,49 @@
+{
+  "id": "B-002058",
+  "slug": "xu-xiake-travel-diaries",
+  "category": "history",
+  "title": {
+    "orig": "徐霞客遊記",
+    "en": "The Travel Diaries of Xu Xiake",
+    "zh": "徐霞客游记"
+  },
+  "author": {
+    "orig": "徐弘祖",
+    "en": "Xu Xiake (Xu Hongzu)",
+    "zh": "徐霞客（徐弘祖）",
+    "dates": "1587 – 1641",
+    "dates_zh": "1587 – 1641"
+  },
+  "year": 1641,
+  "year_display": {
+    "en": "diaries 1613–1639, compiled after 1641",
+    "zh": "日记写于 1613–1639 年，1641 年后整理成书"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China (Ming)",
+    "zh": "中国（明）"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/徐霞客遊記",
+      "note": {
+        "en": "the original text in classical Chinese",
+        "zh": "文言原文"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q8045132",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Xu Xiake gave up the examination path and spent three decades walking China, keeping a daily record of distances, rocks, caves and rivers. The diaries of his last great journey through Guangxi, Guizhou and Yunnan describe karst country with a precision unusual for the time, and he argued that the Jinsha, not the Min, was the true upper Yangtze. Compiled by friends after his death, the book is both field notebook and fine prose.",
+    "zh": "徐霞客不走科举路，三十年间徒步走遍大半个中国，每天记下路程、岩石、洞穴和水道。最后一次远游经广西、贵州到云南，他对岩溶地貌的描写之精确，在当时少见，还论证长江正源是金沙江而不是岷江。书由友人在他死后整理，既是野外考察笔记，也是好文章。"
+  },
+  "checked": "2026-12-12"
+}

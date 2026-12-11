@@ -1,0 +1,49 @@
+{
+  "id": "B-002054",
+  "slug": "xuanzang-great-tang-records-on-the-western-regions",
+  "category": "history",
+  "title": {
+    "orig": "大唐西域記",
+    "en": "The Great Tang Records on the Western Regions",
+    "zh": "大唐西域记"
+  },
+  "author": {
+    "orig": "玄奘",
+    "en": "Xuanzang (with Bianji)",
+    "zh": "玄奘述，辩机撰",
+    "dates": "602 – 664",
+    "dates_zh": "602 – 664"
+  },
+  "year": 646,
+  "year_display": {
+    "en": "646",
+    "zh": "646 年"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China (Tang)",
+    "zh": "中国（唐）"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/大唐西域記",
+      "note": {
+        "en": "the original text in classical Chinese",
+        "zh": "文言原文"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q1146069",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Xuanzang returned in 645 from sixteen years on the road to India, and at the emperor's request dictated this survey to the monk Bianji. Its twelve books go country by country through Central Asia and India, giving distances, climate, customs, rulers, monasteries and legends. Where Indian sources keep few dates or places, it fills the gap, and archaeologists in the nineteenth century used it to locate sites such as Nalanda.",
+    "zh": "玄奘西行十六年，645 年回到长安，奉太宗之命口述见闻，由辩机笔录成书。十二卷按国别依次记述中亚和印度各地的里程、气候、风俗、君主、寺院和传说。印度本土文献少记年代地理，此书正好补上，十九世纪的考古学家便靠它找到了那烂陀等遗址。"
+  },
+  "checked": "2026-12-12"
+}

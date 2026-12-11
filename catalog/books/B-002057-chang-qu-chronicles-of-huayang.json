@@ -1,0 +1,49 @@
+{
+  "id": "B-002057",
+  "slug": "chang-qu-chronicles-of-huayang",
+  "category": "history",
+  "title": {
+    "orig": "華陽國志",
+    "en": "Chronicles of Huayang",
+    "zh": "华阳国志"
+  },
+  "author": {
+    "orig": "常璩",
+    "en": "Chang Qu",
+    "zh": "常璩",
+    "dates": "c. 291 – c. 361",
+    "dates_zh": "约 291 – 约 361"
+  },
+  "year": 350,
+  "year_display": {
+    "en": "c. 350 (Eastern Jin)",
+    "zh": "约 350 年（东晋）"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China (Eastern Jin)",
+    "zh": "中国（东晋）"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/華陽國志",
+      "note": {
+        "en": "the original text in classical Chinese",
+        "zh": "文言原文"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q867936",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Chang Qu served the Cheng-Han state in Sichuan and, after its fall to Jin in 347, wrote this history of the southwest. Its twelve books combine geography, local products and peoples of Ba, Shu, Hanzhong and Nanzhong with a chronicle of the regimes that ruled there and lives of notable men and women. It is among the oldest surviving regional histories in China, and for the early southwest often the only source.",
+    "zh": "常璩曾仕于成汉，347 年成汉为东晋所灭后，他写下这部西南地方史。全书十二卷，前面记巴、蜀、汉中、南中各地的山川物产和民族，后面是在此割据的历代政权的编年，再附当地士女的传记。它是中国现存最早的地方志之一，研究早期西南，很多事只有它记了下来。"
+  },
+  "checked": "2026-12-12"
+}

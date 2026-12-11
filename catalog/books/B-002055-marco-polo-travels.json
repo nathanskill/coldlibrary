@@ -1,0 +1,57 @@
+{
+  "id": "B-002055",
+  "slug": "marco-polo-travels",
+  "category": "history",
+  "title": {
+    "orig": "Le Devisement du monde",
+    "en": "The Travels of Marco Polo",
+    "zh": "马可·波罗行纪"
+  },
+  "author": {
+    "orig": "Marco Polo",
+    "en": "Marco Polo, as told to Rustichello da Pisa",
+    "zh": "马可·波罗口述，鲁斯蒂谦笔录",
+    "dates": "1254 – 1324",
+    "dates_zh": "1254 – 1324"
+  },
+  "year": 1298,
+  "year_display": {
+    "en": "1298",
+    "zh": "1298 年"
+  },
+  "lang": "fro",
+  "origin": {
+    "en": "Genoa, Italy",
+    "zh": "意大利热那亚"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10636",
+      "note": {
+        "en": "Henry Yule's translation, revised by Henri Cordier (1903), volume 1",
+        "zh": "玉尔英译、考狄修订本（1903），第一卷"
+      }
+    },
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/12410",
+      "note": {
+        "en": "the same translation, volume 2",
+        "zh": "同一译本，第二卷"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q654562",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "In a Genoese prison in 1298 the Venetian merchant told his years in the service of Kublai Khan to a writer of romances, who set them down in Franco-Italian. The book describes Mongol China, its cities, paper money and post roads, along with lands from Persia to Java. Manuscripts differ widely, and some scholars have doubted that he reached China at all, while others point to details only a resident would know. For two centuries it shaped how Europe pictured Asia.",
+    "zh": "1298 年，这位威尼斯商人在热那亚的牢里，把在忽必烈手下多年的经历讲给一位传奇作家，由后者用法意混合语写下。书中描绘元代中国的城市、纸币和驿道，也记述从波斯到爪哇的见闻。各抄本出入很大。有学者怀疑他是否到过中国，也有学者举出只有久居者才知道的细节反驳。此后两百年，欧洲人心中的亚洲大多来自这本书。"
+  },
+  "checked": "2026-12-12"
+}
