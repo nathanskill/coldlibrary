@@ -1,0 +1,46 @@
+{
+  "id": "A-018007",
+  "slug": "shankar-whos-to-know",
+  "title": {
+    "orig": "Who’s to Know",
+    "en": "Who’s to Know",
+    "zh": "Who’s to Know"
+  },
+  "artist": {
+    "orig": "Shankar",
+    "en": "L. Shankar",
+    "zh": "L. 香卡",
+    "mbid": "64c98753-d570-47ec-b5f6-0c0ac0f23811"
+  },
+  "year": 1981,
+  "released": "1981",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "world",
+    "traditional"
+  ],
+  "style": {
+    "en": "Carnatic violin",
+    "zh": "卡纳提克小提琴"
+  },
+  "label": "ECM Records",
+  "tracks": 2,
+  "length": "46:04",
+  "mbid": "e62e2d08-15af-3248-8bab-c133d82c0d33",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/e62e2d08-15af-3248-8bab-c133d82c0d33",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Who%27s_to_Know",
+    "wikipedia_zh": null
+  },
+  "start_with": "Ragam - Tanam - Pallavi: Raga - Hemavathi",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "After Shakti, the violinist L. Shankar recorded this ECM session in November 1980, returning to the Carnatic forms he grew up with. Two long pieces, each over twenty minutes, set his double violin against Umayalpuram K. Sivaraman on mridangam and Zakir Hussain on tabla, with V. Lakshminarayana keeping the tala. The first is a full ragam-tanam-pallavi in Hemavati. Few records on a Western jazz label have given South Indian classical structure this much room.",
+    "zh": "Shakti之后，小提琴家L. 香卡1980年11月为ECM录下这张专辑，回到从小学习的卡纳提克形式。两首长曲各超过二十分钟，他的双琴颈小提琴对着西瓦拉曼的木丹加鼓和扎基尔·侯赛因的塔布拉鼓。第一首是完整的拉格姆-塔南-帕拉维。西方爵士厂牌上，很少有唱片给南印度古典结构留这么大的空间。"
+  },
+  "checked": "2026-12-12"
+}

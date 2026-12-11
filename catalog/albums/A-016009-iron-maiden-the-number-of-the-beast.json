@@ -1,0 +1,44 @@
+{
+  "id": "A-016009",
+  "slug": "iron-maiden-the-number-of-the-beast",
+  "title": {
+    "orig": "The Number of the Beast",
+    "en": "The Number of the Beast",
+    "zh": "野兽之数"
+  },
+  "artist": {
+    "orig": "Iron Maiden",
+    "en": "Iron Maiden",
+    "zh": "铁娘子",
+    "mbid": "ca891d65-d9b0-4258-89f7-e6ba29d83767"
+  },
+  "year": 1982,
+  "released": "1982-03-29",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "metal"
+  ],
+  "style": {
+    "en": "new wave of British heavy metal",
+    "zh": "英国重金属新浪潮"
+  },
+  "label": "EMI",
+  "tracks": 8,
+  "length": "40:19",
+  "mbid": "4ebfe175-e7ed-34cd-8e91-67c7e4a53579",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/4ebfe175-e7ed-34cd-8e91-67c7e4a53579",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Number_of_the_Beast_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Hallowed Be Thy Name",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Bruce Dickinson's first album as singer gave Iron Maiden a voice with operatic range to match Steve Harris's galloping bass and the twin guitars. Martin Birch produced, and the album gave the band its first British number one. Its title and cover drew protests and record burnings from religious groups in the US. The closing track, a condemned man's last hours, became one of the band's most performed songs.",
+    "zh": "布鲁斯·迪金森第一次担任主唱，带来接近歌剧的音域，配得上史蒂夫·哈里斯的奔马式贝斯和双吉他。马丁·伯奇制作，专辑让乐队第一次拿到英国榜首。片名和封面在美国引来宗教团体抗议，还有人当众烧唱片。压轴那首写死囚最后的时辰，后来成了乐队演得最多的歌之一。"
+  },
+  "checked": "2026-12-12"
+}

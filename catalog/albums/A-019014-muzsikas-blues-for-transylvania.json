@@ -1,0 +1,45 @@
+{
+  "id": "A-019014",
+  "slug": "muzsikas-blues-for-transylvania",
+  "title": {
+    "orig": "Blues for Transylvania",
+    "en": "Blues for Transylvania",
+    "zh": "特兰西瓦尼亚蓝调"
+  },
+  "artist": {
+    "orig": "Muzsikás",
+    "en": "Muzsikás",
+    "zh": "Muzsikás",
+    "mbid": "7b85a62b-1d39-4580-bfcc-8668a70fcfcd"
+  },
+  "year": 1990,
+  "released": "1990",
+  "region": "HU",
+  "lang": "hu",
+  "genres": [
+    "traditional",
+    "folk"
+  ],
+  "style": {
+    "en": "Hungarian táncház music",
+    "zh": "匈牙利舞蹈屋音乐"
+  },
+  "label": "Hannibal",
+  "tracks": 11,
+  "length": "50:53",
+  "mbid": "43020202-f025-3c26-a1d5-dd7a045a3ce8",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/43020202-f025-3c26-a1d5-dd7a045a3ce8",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Szapora",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Muzsikás, formed in 1973, came out of the Budapest táncház movement, which learned dance music directly from village players, above all in the Hungarian communities of Transylvania. Blues for Transylvania, issued by Hannibal in 1990, gathers eleven pieces from Kalotaszeg, Somogy and the country around Kolozsvár: dance tunes, an outlaw song, a dawn song and old wedding music. It condenses repertoire the group had spent nearly two decades learning at the source.",
+    "zh": "Muzsikás成立于1973年，出自布达佩斯的“舞蹈屋”运动：直接向乡村乐手学舞曲，尤其是特兰西瓦尼亚的匈牙利人村落。1990年由Hannibal发行的《特兰西瓦尼亚蓝调》收十一首，来自卡洛塔塞格、绍莫吉和科洛日堡一带，有舞曲、绿林歌、黎明歌和老婚礼曲。乐队近二十年在乡间学来的曲目在这里集中呈现。"
+  },
+  "checked": "2026-12-12"
+}

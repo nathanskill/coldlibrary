@@ -11,12 +11,13 @@
     "orig": "張愛玲",
     "en": "Eileen Chang",
     "zh": "张爱玲",
-    "dates": "1920–1995"
+    "dates": "1920–1995",
+    "dates_zh": "1920 – 1995"
   },
   "year": 1944,
   "year_display": {
-    "en": "1944; enlarged edition 1947",
-    "zh": "1944 年；1947 年增订本"
+    "en": "1944; enlarged edition 1946",
+    "zh": "1944 年；1946 年增订本"
   },
   "lang": "zh",
   "origin": {

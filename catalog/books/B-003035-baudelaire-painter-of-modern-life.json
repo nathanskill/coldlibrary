@@ -1,0 +1,49 @@
+{
+  "id": "B-003035",
+  "slug": "baudelaire-painter-of-modern-life",
+  "category": "aesthetics",
+  "title": {
+    "orig": "Le Peintre de la vie moderne",
+    "en": "The Painter of Modern Life",
+    "zh": "现代生活的画家"
+  },
+  "author": {
+    "orig": "Charles Baudelaire",
+    "en": "Charles Baudelaire",
+    "zh": "夏尔·波德莱尔",
+    "dates": "1821 – 1867",
+    "dates_zh": "1821 – 1867"
+  },
+  "year": 1863,
+  "year_display": {
+    "en": "1863",
+    "zh": "1863 年"
+  },
+  "lang": "fr",
+  "origin": {
+    "en": "France",
+    "zh": "法国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Le_Peintre_de_la_vie_moderne",
+      "note": {
+        "en": "French text, by section",
+        "zh": "法文原文，分节"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q3225375",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Written around 1859 and serialised in Le Figaro in 1863, this essay praises a sketcher of Paris life whom Baudelaire names only by an initial, the illustrator Constantin Guys. Through him Baudelaire defines modernity as the fleeting, contingent half of art, joined to an eternal half, and writes lasting pages on the flâneur, the dandy, fashion and make-up. Guys is now a minor name; the idea of the modern artist as a watcher of the crowd has outlived him.",
+    "zh": "约写于 1859 年，1863 年在《费加罗报》连载，赞美描绘巴黎街头的速写画家居伊，文中只以首字母称他。借他，波德莱尔把现代性界定为艺术中短暂、偶然的那一半，与永恒的另一半相合，又写下关于漫游者、纨绔子、时装与化妆的名段。居伊如今名气不大，艺术家作为人群观察者的形象却流传了下来。"
+  },
+  "checked": "2026-12-12"
+}

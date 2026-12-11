@@ -1,0 +1,45 @@
+{
+  "id": "A-019005",
+  "slug": "the-plastic-people-of-the-universe-egon-bondys-happy-hearts-club-banned",
+  "title": {
+    "orig": "Egon Bondy's Happy Hearts Club Banned",
+    "en": "Egon Bondy's Happy Hearts Club Banned",
+    "zh": "Egon Bondy's Happy Hearts Club Banned"
+  },
+  "artist": {
+    "orig": "The Plastic People of the Universe",
+    "en": "The Plastic People of the Universe",
+    "zh": "宇宙塑料人乐队",
+    "mbid": "5dd115f6-566e-48f8-a678-17942b30d050"
+  },
+  "year": 1978,
+  "released": "1978",
+  "region": "CZ",
+  "lang": "cs",
+  "genres": [
+    "rock",
+    "experimental"
+  ],
+  "style": {
+    "en": "underground rock",
+    "zh": "地下摇滚"
+  },
+  "label": "S.C.O.P.A. Invisible",
+  "tracks": 10,
+  "length": "36:37",
+  "mbid": "27d1bc10-a62d-309c-920d-fb74936fe824",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/27d1bc10-a62d-309c-920d-fb74936fe824",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Egon_Bondy%27s_Happy_Hearts_Club_Banned",
+    "wikipedia_zh": null
+  },
+  "start_with": "Magické noci",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "The Plastic People of the Universe, a band named after a Frank Zappa song, recorded this album in 1974 and 1975, mostly at Houska Castle, and most of its songs set poems by Egon Bondy. It could not be released in Czechoslovakia and passed between fans on copied tapes. After band members were arrested and tried in 1976, the recordings were issued in France and England in 1978; the trial was one of the events that led to Charter 77.",
+    "zh": "1974到1975年间，宇宙塑料人乐队主要在胡斯卡城堡录下这些歌，多数是给诗人埃贡·邦迪的诗谱的曲，乐队名取自弗兰克·扎帕的一首歌。专辑在捷克斯洛伐克不能正式发行，只靠歌迷翻录磁带流传。1976年成员被捕受审，录音于1978年在法国和英国出版；这场审判是促成《七七宪章》的事件之一。"
+  },
+  "checked": "2026-12-12"
+}

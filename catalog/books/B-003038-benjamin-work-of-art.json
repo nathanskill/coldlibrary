@@ -1,0 +1,40 @@
+{
+  "id": "B-003038",
+  "slug": "benjamin-work-of-art",
+  "category": "aesthetics",
+  "title": {
+    "orig": "Das Kunstwerk im Zeitalter seiner technischen Reproduzierbarkeit",
+    "en": "The Work of Art in the Age of Mechanical Reproduction",
+    "zh": "机械复制时代的艺术作品"
+  },
+  "author": {
+    "orig": "Walter Benjamin",
+    "en": "Walter Benjamin",
+    "zh": "瓦尔特·本雅明",
+    "dates": "1892 – 1940",
+    "dates_zh": "1892 – 1940"
+  },
+  "year": 1936,
+  "year_display": {
+    "en": "1936 (drafted 1935)",
+    "zh": "1936 年（1935 年起草）"
+  },
+  "lang": "de",
+  "origin": {
+    "en": "France (written in exile in Paris)",
+    "zh": "法国（流亡巴黎时所写）"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q1169425",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "A short essay, drafted in Paris exile in 1935, revised several times and first printed in French in 1936. Benjamin argues that photography and film strip the artwork of its aura, its unique presence in one time and place, and shift art from ritual and cult value toward exhibition and mass reception. It closes by contrasting fascism's aestheticising of politics with communism's politicising of art. Compressed and provisional, it is among the most cited texts in media and art theory.",
+    "zh": "1935 年流亡巴黎时起草，几经修改，1936 年先以法文刊出。本雅明认为，摄影和电影使艺术品失去了“光韵”，即它在此时此地独一无二的存在，艺术由此从膜拜价值转向展示价值。文末把法西斯主义的“政治审美化”与共产主义的“艺术政治化”相对照。全文简短而带试探性，却是媒介与艺术理论中引用最多的文本之一。"
+  },
+  "checked": "2026-12-12"
+}

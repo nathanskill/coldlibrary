@@ -1,0 +1,49 @@
+{
+  "id": "B-003025",
+  "slug": "xie-he-guhua-pinlu",
+  "category": "aesthetics",
+  "title": {
+    "orig": "古畫品錄",
+    "en": "Classified Record of Ancient Painters",
+    "zh": "古画品录"
+  },
+  "author": {
+    "orig": "謝赫",
+    "en": "Xie He",
+    "zh": "谢赫",
+    "dates": "5th – 6th century",
+    "dates_zh": "5 – 6 世纪"
+  },
+  "year": 550,
+  "year_display": {
+    "en": "c. 550",
+    "zh": "约 550 年"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/古畫品錄",
+      "note": {
+        "en": "Classical Chinese text",
+        "zh": "文言原文"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q2560529",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "A short preface and a ranking of twenty-seven painters in six grades, written in the sixth century. Its fame rests on the preface, which names six laws of painting, led by qiyun shengdong, the spirit resonance that brings a picture to life. The grading itself is terse and the text has come down damaged, yet Chinese critics have argued over these six phrases for nearly fifteen centuries, and few lines of art theory anywhere have been read so closely.",
+    "zh": "全书只是一篇短序和二十七位画家的六品排序。它出名在序里提出的“六法”：气韵生动居首，其下是骨法用笔、应物象形、随类赋彩、经营位置、传移模写。品评本身言简，文字也有残缺，但此后近一千五百年的中国画论，几乎都在这六句话上反复阐发。"
+  },
+  "checked": "2026-12-12"
+}

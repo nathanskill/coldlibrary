@@ -1,0 +1,44 @@
+{
+  "id": "A-019008",
+  "slug": "omega-10000-lepes",
+  "title": {
+    "orig": "10000 lépés",
+    "en": "10000 lépés",
+    "zh": "一万步"
+  },
+  "artist": {
+    "orig": "Omega",
+    "en": "Omega",
+    "zh": "欧米茄乐队",
+    "mbid": "819e4775-b9a6-4a24-b4af-0acfa9669a00"
+  },
+  "year": 1969,
+  "released": "1969",
+  "region": "HU",
+  "lang": "hu",
+  "genres": [
+    "rock"
+  ],
+  "style": {
+    "en": "psychedelic rock",
+    "zh": "迷幻摇滚"
+  },
+  "label": "Qualiton",
+  "tracks": 10,
+  "length": "44:51",
+  "mbid": "40bb33d4-0def-3faf-ba17-c94cbee5b246",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/40bb33d4-0def-3faf-ba17-c94cbee5b246",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/10000_l%C3%A9p%C3%A9s",
+    "wikipedia_zh": null
+  },
+  "start_with": "Gyöngyhajú lány",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "10000 lépés is Omega's second studio album, issued by the state label Qualiton in 1969. Keyboardist Gábor Presser wrote much of the music and sings two songs alongside lead vocalist János Kóbor. Its ballad Gyöngyhajú lány had an unusually long afterlife: the Scorpions recorded it as White Dove in 1994, and Kanye West sampled it in 2013, which carried the melody to listeners far from Hungary.",
+    "zh": "《一万步》是Omega的第二张录音室专辑，1969年由国营唱片公司Qualiton发行。大部分曲子出自键盘手普雷塞尔，主唱是科博尔，普雷塞尔自己也唱了两首。其中的抒情曲《珍珠发的女孩》流传得格外久：蝎子乐队1994年把它录成《White Dove》，坎耶·维斯特2013年又拿来采样，旋律由此远播海外。"
+  },
+  "checked": "2026-12-12"
+}

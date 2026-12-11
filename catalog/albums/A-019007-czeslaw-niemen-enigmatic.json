@@ -1,0 +1,44 @@
+{
+  "id": "A-019007",
+  "slug": "czeslaw-niemen-enigmatic",
+  "title": {
+    "orig": "Enigmatic",
+    "en": "Enigmatic",
+    "zh": "Enigmatic"
+  },
+  "artist": {
+    "orig": "Czesław Niemen",
+    "en": "Czesław Niemen",
+    "zh": "切斯瓦夫·涅门",
+    "mbid": "021810b3-8775-4939-bc99-e97efdfadd6c"
+  },
+  "year": 1970,
+  "released": "1970-01-19",
+  "region": "PL",
+  "lang": "pl",
+  "genres": [
+    "rock"
+  ],
+  "style": {
+    "en": "progressive rock",
+    "zh": "前卫摇滚"
+  },
+  "label": "Polskie Nagrania \"Muza\"",
+  "tracks": 4,
+  "length": "36:27",
+  "mbid": "488726ba-042e-35bb-8432-52c7444bc702",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/488726ba-042e-35bb-8432-52c7444bc702",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Enigmatic_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Bema pamięci żałobny - rapsod",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Enigmatic sets Polish poetry by Cyprian Norwid, Adam Asnyk and others to long arrangements led by Niemen's Hammond organ; the opening Bema pamięci żałobny rapsod runs past sixteen minutes. Niemen recorded it in 1969 after Wojciech Młynarski encouraged the turn to poetry, with saxophonist Michał Urbaniak among the players. It went gold in Poland in 1971 and has been called the best Polish rock album.",
+    "zh": "《Enigmatic》把诺尔维德、阿斯尼克等波兰诗人的诗谱成长篇，以涅门的哈蒙德风琴为主导，开篇《悼贝姆的哀歌》长逾十六分钟。1969年，涅门受姆维纳尔斯基启发转向诗歌，录下这张专辑，萨克斯手乌尔巴尼亚克也在乐手之列。它1971年在波兰拿到金唱片，也有人称它是最好的波兰摇滚专辑。"
+  },
+  "checked": "2026-12-12"
+}

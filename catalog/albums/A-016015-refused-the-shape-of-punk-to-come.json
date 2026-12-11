@@ -1,0 +1,45 @@
+{
+  "id": "A-016015",
+  "slug": "refused-the-shape-of-punk-to-come",
+  "title": {
+    "orig": "The Shape of Punk to Come: A Chimerical Bombination in 12 Bursts",
+    "en": "The Shape of Punk to Come",
+    "zh": "The Shape of Punk to Come"
+  },
+  "artist": {
+    "orig": "Refused",
+    "en": "Refused",
+    "zh": "Refused",
+    "mbid": "42884e27-dfb8-453d-990f-2ffd90bc2d1a"
+  },
+  "year": 1998,
+  "released": "1998-10-27",
+  "region": "SE",
+  "lang": "en",
+  "genres": [
+    "punk",
+    "experimental"
+  ],
+  "style": {
+    "en": "post-hardcore",
+    "zh": "后硬核"
+  },
+  "label": "Burning Heart Records",
+  "tracks": 12,
+  "length": "55:32",
+  "mbid": "8a3b8b22-7eef-3d3a-9cec-90b2ae712bcb",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8a3b8b22-7eef-3d3a-9cec-90b2ae712bcb",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Shape_of_Punk_to_Come",
+    "wikipedia_zh": null
+  },
+  "start_with": "New Noise",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "The Umeå band cut hardcore with electronic loops, jazz passages, ambient interludes and string parts, and wrapped it in manifesto-style liner notes. The title nods to Ornette Coleman. Refused split up later that year, so the album built its reputation without them, through word of mouth and the bands it shaped. Its ideas are bigger than some of its execution, but its reach across later heavy music is plain.",
+    "zh": "这支来自于默奥的乐队把硬核和电子循环、爵士段落、氛围间奏、弦乐拼在一起，外面再套上宣言式的内页文字，片名借自奥内特·科尔曼。专辑发行当年 Refused 就解散了，名声是靠口碑和受它影响的乐队慢慢攒起来的。有些想法比实际完成得更大，但它对后来重型音乐的影响清清楚楚。"
+  },
+  "checked": "2026-12-12"
+}

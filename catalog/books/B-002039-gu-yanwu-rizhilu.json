@@ -1,0 +1,51 @@
+{
+  "id": "B-002039",
+  "slug": "gu-yanwu-rizhilu",
+  "category": "history",
+  "title": {
+    "orig": "日知錄",
+    "en": "Record of Daily Knowledge",
+    "zh": "日知录"
+  },
+  "author": {
+    "orig": "顧炎武",
+    "en": "Gu Yanwu",
+    "zh": "顾炎武",
+    "dates": "1613 – 1682",
+    "dates_zh": "1613 – 1682"
+  },
+  "year": 1695,
+  "year_display": {
+    "en": "8-chapter edition 1670; full 32 chapters printed 1695",
+    "zh": "1670 年刻八卷本，1695 年刊三十二卷全本"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China (Qing)",
+    "zh": "中国（清）"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/日知錄",
+      "note": {
+        "en": "Chinese text (Chinese Wikisource)",
+        "zh": "原文（中文维基文库）"
+      }
+    }
+  ],
+  "stacks": [
+    "S-008219"
+  ],
+  "wikidata": "Q5371994",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Gu Yanwu kept these reading notes for more than forty years, from the last years of the Ming to his death, revising and cutting whatever he found an earlier writer had already said. The entries range over the classics, government, customs, examinations, history writing and geography, and each one builds its case from cited evidence. The book set the standard for Qing evidential scholarship, and its argument that the survival of a civilisation is everyone's concern has been quoted ever since.",
+    "zh": "顾炎武从明末起把读书所得一条条记下，历经明亡，四十多年间反复修改，发现前人说过的就删掉。内容遍及经义、政事、风俗、科举、史法和地理，每条都引证据说话。清代考据学的规矩由此立下，书中区分「亡国」与「亡天下」、认为天下兴亡人人有责的那段议论，后来流传极广。"
+  },
+  "checked": "2026-12-12"
+}

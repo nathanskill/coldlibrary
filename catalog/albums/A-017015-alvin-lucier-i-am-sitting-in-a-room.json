@@ -1,0 +1,44 @@
+{
+  "id": "A-017015",
+  "slug": "alvin-lucier-i-am-sitting-in-a-room",
+  "title": {
+    "orig": "I Am Sitting in a Room",
+    "en": "I Am Sitting in a Room",
+    "zh": "我坐在一个房间里"
+  },
+  "artist": {
+    "orig": "Alvin Lucier",
+    "en": "Alvin Lucier",
+    "zh": "阿尔文·卢西尔",
+    "mbid": "d1e226c0-63b9-4c64-a533-e94ad21c5180"
+  },
+  "year": 1981,
+  "released": "1981",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "experimental"
+  ],
+  "style": {
+    "en": "sound art, tape process",
+    "zh": "声音艺术，磁带过程"
+  },
+  "label": "Lovely Music, Ltd.",
+  "tracks": 2,
+  "length": "45:00",
+  "mbid": "f4d33251-b889-3f39-9d11-d7673a5617d7",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f4d33251-b889-3f39-9d11-d7673a5617d7",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/I_Am_Sitting_in_a_Room",
+    "wikipedia_zh": null
+  },
+  "start_with": "I Am Sitting in a Room, Part I",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Lucier devised the piece in 1969. He reads a short text describing what he is about to do, records it, plays the tape back into the same room and records it again, over and over. With each generation the room's resonant frequencies are reinforced and the words gradually dissolve into pitched tones, until only the acoustics of the space remain. This 45-minute version on Lovely Music became the reference recording of one of the clearest process works in experimental music.",
+    "zh": "卢西尔 1969 年构思了这件作品。他读一段短文，说明自己接下来要做的事，录下来，再在同一个房间里放出并重新录音，一遍又一遍。每重复一次，房间本身的共振频率就被加强一分，字句渐渐化成带音高的声响，最后只剩下这个空间的声学特征。Lovely Music 这版长四十五分钟，成了实验音乐里这部过程作品的标准录音。"
+  },
+  "checked": "2026-12-12"
+}

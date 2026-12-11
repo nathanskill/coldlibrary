@@ -1,0 +1,44 @@
+{
+  "id": "A-019015",
+  "slug": "ganelin-trio-live-in-east-germany",
+  "title": {
+    "orig": "Live in East Germany",
+    "en": "Live in East Germany",
+    "zh": "东德现场"
+  },
+  "artist": {
+    "orig": "Ganelin / Tarasov / Chekasin",
+    "en": "Ganelin Trio",
+    "zh": "加涅林三重奏",
+    "mbid": "9b854266-8d7c-4ce8-9d71-ae4ba34b12c6"
+  },
+  "year": 1980,
+  "released": "1980",
+  "region": "LT",
+  "lang": "zxx",
+  "genres": [
+    "jazz"
+  ],
+  "style": {
+    "en": "free jazz",
+    "zh": "自由爵士"
+  },
+  "label": "Leo Records",
+  "tracks": 2,
+  "length": "46:30",
+  "mbid": "f816d7bd-7085-45ba-8c27-9b565da97b2f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f816d7bd-7085-45ba-8c27-9b565da97b2f",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Catalogue",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Live in East Germany was issued in 1980 by Leo Records in London, a label run by the Soviet émigré Leo Feigin. The Vilnius-based trio had no bassist: Vyacheslav Ganelin on piano and other keyboards, Vladimir Tarasov on drums and Vladimir Chekasin on saxophones and other horns. The concert is a single continuous suite, Catalogue, split across the two sides of the LP, moving between composed themes and free improvisation.",
+    "zh": "《东德现场》1980年由伦敦的Leo唱片发行，这家厂牌由苏联移民列奥·费金经营。这支以维尔纽斯为基地的三重奏没有贝斯手：加涅林弹钢琴和其他键盘，塔拉索夫打鼓，切卡辛吹萨克斯等管乐。整场演出是一首连续的组曲《目录》，分在唱片两面，在写好的主题和自由即兴之间来回。"
+  },
+  "checked": "2026-12-12"
+}

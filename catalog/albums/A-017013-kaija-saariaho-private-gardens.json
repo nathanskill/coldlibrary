@@ -1,0 +1,45 @@
+{
+  "id": "A-017013",
+  "slug": "kaija-saariaho-private-gardens",
+  "title": {
+    "orig": "Private Gardens",
+    "en": "Private Gardens",
+    "zh": "私人花园"
+  },
+  "artist": {
+    "orig": "Kaija Saariaho",
+    "en": "Kaija Saariaho",
+    "zh": "卡佳·萨里亚霍",
+    "mbid": "456596a9-1d4f-4b47-b4e0-ac402ca672b0"
+  },
+  "year": 1997,
+  "released": "1997-09",
+  "region": "FI",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "electronic"
+  ],
+  "style": {
+    "en": "spectralism, live electronics",
+    "zh": "频谱音乐，现场电子"
+  },
+  "label": "Ondine",
+  "tracks": 11,
+  "length": "63:15",
+  "mbid": "f0c9801e-3ecf-33b6-a4ae-9c36129cfc20",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f0c9801e-3ecf-33b6-a4ae-9c36129cfc20",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Lonh",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Four works by Saariaho for a solo performer and electronics, made in Paris where she worked with IRCAM. Dawn Upshaw sings Lonh, a setting of the twelfth-century troubadour Jaufre Rudel that led to her opera L'Amour de loin; Camilla Hoitenga plays the flute piece Noa Noa, Anssi Karttunen the cello work Près, and Florent Jodelet the percussion cycle Six Japanese Gardens. Electronics prepared in the studio and set off during performance surround each soloist.",
+    "zh": "萨里亚霍的四部独奏与电子作品，都和她在巴黎 IRCAM 的工作有关。道恩·厄普肖唱《Lonh》，词取自十二世纪游吟诗人若弗雷·吕代尔，后来引出歌剧《遥远的爱》；另有长笛曲《Noa Noa》、大提琴曲《Près》和打击乐套曲《六座日本庭园》。每位独奏者周围，都有在工作室预先做好、演出时实时触发的电子声响。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-002047",
+  "slug": "thompson-making-of-the-english-working-class",
+  "category": "history",
+  "title": {
+    "orig": "The Making of the English Working Class",
+    "en": "The Making of the English Working Class",
+    "zh": "英国工人阶级的形成"
+  },
+  "author": {
+    "orig": "Edward Palmer Thompson",
+    "en": "E. P. Thompson",
+    "zh": "E. P. 汤普森",
+    "dates": "1924 – 1993",
+    "dates_zh": "1924 – 1993"
+  },
+  "year": 1963,
+  "year_display": {
+    "en": "1963",
+    "zh": "1963 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United Kingdom",
+    "zh": "英国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q913804",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Thompson argues that class is not a thing or a category but something that happens in relationships over time, and that English workers between about 1780 and 1832 took part in making their own. He rebuilds the world of Methodists, radicals, handloom weavers and Luddites from trial records, sermons, ballads and spy reports, and takes their hopes seriously even where they failed. The book made history from below a method and shaped social history far beyond Britain.",
+    "zh": "汤普森认为，阶级不是一样东西或一个统计类别，而是在人与人的关系中发生的过程；1780 到 1832 年间的英国工人参与了自身的形成。他用审判记录、布道词、歌谣和密探报告，重建卫理公会信徒、激进派、手织工和卢德派的世界，对他们落空的希望也认真对待。自下而上的历史由此成了一种方法，影响远超英国。"
+  },
+  "checked": "2026-12-12"
+}

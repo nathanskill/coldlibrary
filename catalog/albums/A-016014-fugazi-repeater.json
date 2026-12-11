@@ -1,0 +1,45 @@
+{
+  "id": "A-016014",
+  "slug": "fugazi-repeater",
+  "title": {
+    "orig": "Repeater",
+    "en": "Repeater",
+    "zh": "Repeater"
+  },
+  "artist": {
+    "orig": "Fugazi",
+    "en": "Fugazi",
+    "zh": "Fugazi",
+    "mbid": "233fc3f3-6de2-465c-985e-e721dbabbace"
+  },
+  "year": 1990,
+  "released": "1990-01",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "punk",
+    "indie"
+  ],
+  "style": {
+    "en": "post-hardcore",
+    "zh": "后硬核"
+  },
+  "label": "Dischord Records",
+  "tracks": 11,
+  "length": "35:26",
+  "mbid": "c7c2de8e-3c98-3923-a4d9-54c4295d20b4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/c7c2de8e-3c98-3923-a4d9-54c4295d20b4",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Repeater_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Merchandise",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Fugazi's first full album, released on Dischord, the Washington label Ian MacKaye co-founded. Two singers, MacKaye and Guy Picciotto, trade songs over a rhythm section that leans on dub-like space and sudden stops rather than constant speed. The lyrics take on consumerism and urban violence. With cheap shows and no merchandise, the band became the model for independent punk economics, and this album the reference for post-hardcore.",
+    "zh": "Fugazi 第一张完整专辑，由伊恩·麦凯参与创办的华盛顿厂牌 Dischord 发行。麦凯和盖·皮奇奥托两位主唱轮流唱，节奏组靠类似 dub 的留白和急停推进，而不是一直飙速度。歌词写消费主义和城市暴力。乐队坚持低票价、不卖周边，成了独立朋克经营的榜样，这张专辑也成了后硬核的参照。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-016012",
+  "slug": "napalm-death-scum",
+  "title": {
+    "orig": "Scum",
+    "en": "Scum",
+    "zh": "Scum"
+  },
+  "artist": {
+    "orig": "Napalm Death",
+    "en": "Napalm Death",
+    "zh": "Napalm Death",
+    "mbid": "ce7bba8b-026b-4aa6-bddb-f98ed6d595e4"
+  },
+  "year": 1987,
+  "released": "1987",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "metal",
+    "punk"
+  ],
+  "style": {
+    "en": "grindcore",
+    "zh": "碾核"
+  },
+  "label": "Earache Records",
+  "tracks": 28,
+  "length": "33:15",
+  "mbid": "28fde873-9dcd-35f7-9521-8d446ee2753b",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/28fde873-9dcd-35f7-9521-8d446ee2753b",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Scum_(Napalm_Death_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Scum",
+  "score": {
+    "value": 7.6
+  },
+  "review": {
+    "en": "Twenty-eight tracks, recorded in two sessions by two almost entirely different line-ups, with drummer Mick Harris the only player on both sides. It fused hardcore politics with the low tuning of metal and blast-beat drumming at extreme speed, and one track lasts only a few seconds. Its recording is crude and its playing rough, but it defined grindcore and became one of the defining early releases on Earache.",
+    "zh": "二十八首歌，分两次录，两边的阵容几乎全换了，只有鼓手米克·哈里斯两面都在。它把硬核的政治态度、金属的低调弦和极快的爆破鼓揉在一起，有一首只有几秒长。录音和演奏都很粗糙，但碾核这一路由它定型，它也是 Earache 厂牌早期最有代表性的唱片。"
+  },
+  "checked": "2026-12-12"
+}

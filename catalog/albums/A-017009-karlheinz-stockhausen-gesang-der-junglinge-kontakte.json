@@ -1,0 +1,46 @@
+{
+  "id": "A-017009",
+  "slug": "karlheinz-stockhausen-gesang-der-junglinge-kontakte",
+  "title": {
+    "orig": "Gesang der Jünglinge / Kontakte",
+    "en": "Gesang der Jünglinge / Kontakte",
+    "zh": "少年之歌／接触"
+  },
+  "artist": {
+    "orig": "Karlheinz Stockhausen",
+    "en": "Karlheinz Stockhausen",
+    "zh": "卡尔海因茨·施托克豪森",
+    "mbid": "fd09d776-ddfd-4558-afe7-814420d704ed"
+  },
+  "year": 1962,
+  "released": "1962-09",
+  "region": "DE",
+  "lang": "de",
+  "genres": [
+    "electronic",
+    "experimental",
+    "classical"
+  ],
+  "style": {
+    "en": "elektronische Musik",
+    "zh": "电子音乐"
+  },
+  "label": "Deutsche Grammophon",
+  "tracks": 3,
+  "length": "48:10",
+  "mbid": "2e7ae485-3076-41bf-8d3d-25ca8db686eb",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/2e7ae485-3076-41bf-8d3d-25ca8db686eb",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Gesang_der_J%C3%BCnglinge",
+    "wikipedia_zh": null
+  },
+  "start_with": "Gesang der Jünglinge",
+  "score": {
+    "value": 9.2
+  },
+  "review": {
+    "en": "Both works were made at the electronic studio of West German Radio in Cologne. Gesang der Jünglinge, finished in 1956, cuts a boy's voice singing the biblical song of the three youths in the furnace into fragments and blends it with sine tones and noise, an early landmark in joining a recorded voice with electronic sound. Kontakte, completed in 1960, takes its name from the contacts between different kinds of sound, electronic and instrumental. This Deutsche Grammophon disc carried both to a wide audience.",
+    "zh": "两部作品都出自科隆西德广播电台的电子音乐工作室。1956 年完成的《少年之歌》，把男孩唱的圣经火窑三少年颂歌剪成碎片，与正弦音和噪声交织，是人声与电子声结合的早期里程碑。1960 年完成的《接触》，名字指各类声音之间的接触，电子的和器乐的都在其中。这张德意志留声机唱片把两部作品带给了大批听众。"
+  },
+  "checked": "2026-12-12"
+}

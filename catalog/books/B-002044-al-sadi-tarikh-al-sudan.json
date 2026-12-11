@@ -1,0 +1,49 @@
+{
+  "id": "B-002044",
+  "slug": "al-sadi-tarikh-al-sudan",
+  "category": "history",
+  "title": {
+    "orig": "تاريخ السودان",
+    "en": "Tarikh al-Sudan",
+    "zh": "苏丹史"
+  },
+  "author": {
+    "orig": "عبد الرحمن السعدي",
+    "en": "Abd al-Rahman al-Sa'di",
+    "zh": "阿卜杜拉赫曼·萨迪",
+    "dates": "1596 – c. 1656",
+    "dates_zh": "1596 – 约 1656"
+  },
+  "year": 1655,
+  "year_display": {
+    "en": "c. 1655",
+    "zh": "约 1655 年"
+  },
+  "lang": "ar",
+  "origin": {
+    "en": "Timbuktu (Mali)",
+    "zh": "廷巴克图（马里）"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/tarikhessoudanpa00sadauoft",
+      "note": {
+        "en": "French translation by O. Houdas (Leroux, 1900)",
+        "zh": "乌达法译本（勒鲁出版社，1900）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q13217999",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Al-Sa'di, a Timbuktu scholar and official, wrote this Arabic chronicle of the Songhay empire, the earlier kingdom of Mali, and the learned families of Timbuktu and Djenné. Its fullest pages cover the Moroccan invasion of 1591 and the troubled decades after, much of which he knew at first hand. Written from within West Africa rather than by visitors, it is one of the essential sources for the region before European rule.",
+    "zh": "萨迪是廷巴克图的学者兼官员，用阿拉伯文写下桑海帝国、更早的马里王国，以及廷巴克图、杰内两地学者家族的历史。写得最详细的是 1591 年摩洛哥入侵和此后动荡的几十年，许多事他亲身经历。这是西非人自己写的史书，不是外来旅人的见闻，研究欧洲殖民以前的西非离不开它。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-018004",
+  "slug": "ravi-shankar-philip-glass-passages",
+  "title": {
+    "orig": "Passages",
+    "en": "Passages",
+    "zh": "Passages"
+  },
+  "artist": {
+    "orig": "Ravi Shankar & Philip Glass",
+    "en": "Ravi Shankar & Philip Glass",
+    "zh": "拉维·香卡、菲利普·格拉斯",
+    "mbid": null
+  },
+  "year": 1990,
+  "released": "1990-06-26",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "world"
+  ],
+  "style": {
+    "en": "minimalism meets raga",
+    "zh": "极简主义与拉格"
+  },
+  "label": "Private Music",
+  "tracks": 6,
+  "length": "55:21",
+  "mbid": "56a0ff7e-6448-32c4-816e-55670854b41c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/56a0ff7e-6448-32c4-816e-55670854b41c",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Passages_(Ravi_Shankar_and_Philip_Glass_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Offering",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Ravi Shankar and Philip Glass, who had first worked together in Paris in the 1960s, built this album by exchanging themes: each wrote melodies that the other then developed and arranged. Three pieces are credited to each composer, mixing Indian instruments with Glass's repeating figures for winds, strings and voices. The result is closer to Glass's world than to a raga performance, but it is a thoughtful record of a long friendship, and it reached the Billboard world music top three.",
+    "zh": "拉维·香卡和菲利普·格拉斯在六十年代的巴黎就合作过。这张专辑的做法是交换主题：一方写旋律，另一方展开、配器。两人各署名三首，印度乐器和格拉斯为管乐、弦乐、人声写的重复音型交织在一起。整体更靠近格拉斯的世界，而不是一场拉格演奏，但它记下了一段长久的友谊，也进过公告牌世界音乐榜前三。"
+  },
+  "checked": "2026-12-12"
+}

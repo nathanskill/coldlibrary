@@ -1,0 +1,40 @@
+{
+  "id": "B-003040",
+  "slug": "arnheim-art-and-visual-perception",
+  "category": "aesthetics",
+  "title": {
+    "orig": "Art and Visual Perception: A Psychology of the Creative Eye",
+    "en": "Art and Visual Perception",
+    "zh": "艺术与视知觉"
+  },
+  "author": {
+    "orig": "Rudolf Arnheim",
+    "en": "Rudolf Arnheim",
+    "zh": "鲁道夫·阿恩海姆",
+    "dates": "1904 – 2007",
+    "dates_zh": "1904 – 2007"
+  },
+  "year": 1954,
+  "year_display": {
+    "en": "1954; revised edition 1974",
+    "zh": "1954 年；1974 年修订版"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q19690366",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "A psychologist trained in Gestalt theory in Berlin applies its findings to painting, sculpture and architecture, chapter by chapter: balance, shape, form, growth, space, light, colour, movement, dynamics and expression. With many diagrams and examples running from children's drawings to Cézanne, Arnheim shows how the eye organises what it sees into tensions and directed forces. It now reads as a textbook of its era, but it gave art schools a vocabulary for visual structure that is still taught.",
+    "zh": "受过柏林格式塔心理学训练的阿恩海姆，把这门心理学的发现逐章用于绘画、雕塑和建筑：平衡、轮廓、形式、发展、空间、光线、色彩、运动、张力与表现。他借大量图例，从儿童画到塞尚，说明眼睛如何把所见组织成张力和有方向的力。今天读来像那个时代的教科书，但它给艺术院校提供了一套谈论视觉结构的词汇，至今仍在讲授。"
+  },
+  "checked": "2026-12-12"
+}

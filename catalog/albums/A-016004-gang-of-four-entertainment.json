@@ -1,0 +1,46 @@
+{
+  "id": "A-016004",
+  "slug": "gang-of-four-entertainment",
+  "title": {
+    "orig": "Entertainment!",
+    "en": "Entertainment!",
+    "zh": "Entertainment!"
+  },
+  "artist": {
+    "orig": "Gang of Four",
+    "en": "Gang of Four",
+    "zh": "四人帮乐队",
+    "mbid": "d8661c02-f423-4d72-8044-40ff05daf7a1"
+  },
+  "year": 1979,
+  "released": "1979-09-25",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "punk",
+    "rock",
+    "funk"
+  ],
+  "style": {
+    "en": "post-punk",
+    "zh": "后朋克"
+  },
+  "label": "EMI",
+  "tracks": 12,
+  "length": "40:07",
+  "mbid": "d0493944-992b-3534-9174-8320c1879837",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/d0493944-992b-3534-9174-8320c1879837",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Entertainment!",
+    "wikipedia_zh": null
+  },
+  "start_with": "Damaged Goods",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "The Leeds band put funk rhythm under a guitar that cuts in and out in short, scraping bursts, leaving open space where rock records usually fill. Jon King's lyrics treat leisure, romance and work as things shaped by market and power, with lines often split between King and guitarist Andy Gill. Its mix of politics and dance pulse became a model for post-punk, and many groups of the 2000s revival took it as a starting point.",
+    "zh": "这支利兹乐队让放克节奏垫底，上面的吉他一阵一阵刮进来又抽走，摇滚唱片通常填满的地方他们故意空着。乔恩·金的歌词写休闲、恋爱和工作，把它们看成被市场和权力塑造的东西，常由他和吉他手安迪·吉尔分句对答。政治和舞曲律动这样并在一起，成了后朋克的样板，2000 年代复兴潮里不少乐队都从这里起步。"
+  },
+  "checked": "2026-12-12"
+}

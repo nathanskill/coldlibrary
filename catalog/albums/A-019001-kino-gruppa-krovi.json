@@ -1,0 +1,43 @@
+{
+  "id": "A-019001",
+  "slug": "kino-gruppa-krovi",
+  "title": {
+    "orig": "Группа крови",
+    "en": "Gruppa krovi",
+    "zh": "血型"
+  },
+  "artist": {
+    "orig": "Кино",
+    "en": "Kino",
+    "zh": "基诺乐队",
+    "mbid": "064db6e8-fdfb-4acb-a327-fc2de75b37de"
+  },
+  "year": 1988,
+  "released": "1988",
+  "region": "RU",
+  "lang": "ru",
+  "genres": [
+    "rock"
+  ],
+  "style": {
+    "en": "post-punk",
+    "zh": "后朋克"
+  },
+  "tracks": 11,
+  "length": "47:30",
+  "mbid": "7ff1eff0-a8c8-37dc-807e-eea5a9e173b5",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/7ff1eff0-a8c8-37dc-807e-eea5a9e173b5",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Gruppa_krovi",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E8%A1%80%E6%B6%B2%E5%9E%8B_(%E4%B8%93%E8%BE%91)"
+  },
+  "start_with": "Группа крови",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Gruppa krovi is Kino's fifth album, begun in 1987 and recorded largely in drummer Georgy Guryanov's flat before being finished at Alexey Vishnya's studio. The songs keep to short verses and repeated refrains, with Yuri Kasparyan's guitar lines answering Viktor Tsoi's voice. It spread on tape in 1988, the year Tsoi starred in the film The Needle, and its title song topped Nashe Radio's 1999 poll of Russian rock songs.",
+    "zh": "《血型》是Kino的第五张专辑，1987年动工，大部分在鼓手古里亚诺夫的公寓里录成，最后在维什尼亚的录音室收尾。歌都写得短，副歌反复出现，卡斯帕良的吉他和维克多·崔的人声一来一往。1988年它靠磁带流传开来，同年崔主演了电影《针》；同名曲在1999年《我们的电台》俄罗斯摇滚百首评选中排第一。"
+  },
+  "checked": "2026-12-12"
+}

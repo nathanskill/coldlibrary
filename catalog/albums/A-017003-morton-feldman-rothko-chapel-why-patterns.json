@@ -1,0 +1,45 @@
+{
+  "id": "A-017003",
+  "slug": "morton-feldman-rothko-chapel-why-patterns",
+  "title": {
+    "orig": "Rothko Chapel / Why Patterns?",
+    "en": "Rothko Chapel / Why Patterns?",
+    "zh": "罗斯科教堂／为何是图案？"
+  },
+  "artist": {
+    "orig": "Morton Feldman",
+    "en": "Morton Feldman",
+    "zh": "莫顿·费尔德曼",
+    "mbid": "af7c27c0-d1ef-4113-bbd6-63e97963f434"
+  },
+  "year": 1991,
+  "released": "1991",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "experimental"
+  ],
+  "style": {
+    "en": "American experimental, choral and chamber",
+    "zh": "美国实验音乐，合唱与室内乐"
+  },
+  "label": "New Albion Records",
+  "tracks": 6,
+  "length": "53:40",
+  "mbid": "589c0b15-8fc2-3826-8217-527d71eefe77",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/589c0b15-8fc2-3826-8217-527d71eefe77",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Rothko Chapel 1",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Feldman wrote Rothko Chapel in 1971 for the Houston chapel that houses Mark Rothko's dark late paintings: wordless chorus, soprano and alto, viola, celesta and percussion, moving slowly with long silences. Near the end a viola melody he had written as a teenager surfaces. This recording, with the UC Berkeley Chamber Chorus under Philip Brett, pairs it with the half-hour trio Why Patterns? from 1978, played by the California EAR Unit, so two sides of his 1970s writing sit on one disc.",
+    "zh": "1971 年费尔德曼为休斯敦的罗斯科教堂写下这部作品，那里挂着马克·罗斯科晚年的深色画作。无词合唱、两位女声独唱、中提琴、钢片琴和打击乐缓缓推进，留有大段静默，尾声浮现一段他少年时写的中提琴旋律。这版由菲利普·布雷特指挥伯克利室内合唱团，另收 1978 年的三重奏《为何是图案？》。"
+  },
+  "checked": "2026-12-12"
+}

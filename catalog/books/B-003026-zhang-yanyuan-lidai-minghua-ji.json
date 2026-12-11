@@ -1,0 +1,49 @@
+{
+  "id": "B-003026",
+  "slug": "zhang-yanyuan-lidai-minghua-ji",
+  "category": "aesthetics",
+  "title": {
+    "orig": "歷代名畫記",
+    "en": "Record of Famous Painters of All the Dynasties",
+    "zh": "历代名画记"
+  },
+  "author": {
+    "orig": "張彥遠",
+    "en": "Zhang Yanyuan",
+    "zh": "张彦远",
+    "dates": "c. 815 – 877",
+    "dates_zh": "约 815 – 877"
+  },
+  "year": 847,
+  "year_display": {
+    "en": "847",
+    "zh": "847 年"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/歷代名畫記",
+      "note": {
+        "en": "Classical Chinese text, ten juan",
+        "zh": "文言原文，十卷"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q18833828",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Finished in 847, this is the first full history of Chinese painting. The opening three juan are theory: the origins and fortunes of painting, the six laws, the brushwork of the great early masters, mounting, seals and collecting. The remaining seven give lives of some 370 painters down to the author's own day. Much of what is known about painting before the Song survives only through Zhang, and his judgments still frame the field.",
+    "zh": "成书于 847 年，是第一部通史式的中国绘画史。前三卷是画论，谈绘画的源流与兴废、六法、顾陆张吴的用笔、装裱、印记与鉴藏；后七卷是约三百七十位画家的小传，一直写到作者自己的时代。宋以前绘画的许多知识只靠这部书留存，它的判断至今仍是这一领域的框架。"
+  },
+  "checked": "2026-12-12"
+}

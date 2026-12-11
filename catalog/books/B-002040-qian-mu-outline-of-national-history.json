@@ -1,0 +1,40 @@
+{
+  "id": "B-002040",
+  "slug": "qian-mu-outline-of-national-history",
+  "category": "history",
+  "title": {
+    "orig": "國史大綱",
+    "en": "An Outline of the National History",
+    "zh": "国史大纲"
+  },
+  "author": {
+    "orig": "錢穆",
+    "en": "Qian Mu",
+    "zh": "钱穆",
+    "dates": "1895 – 1990",
+    "dates_zh": "1895 – 1990"
+  },
+  "year": 1940,
+  "year_display": {
+    "en": "1940",
+    "zh": "1940 年"
+  },
+  "lang": "zh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q10926781",
+  "score": {
+    "value": 8.1
+  },
+  "review": {
+    "en": "Qian Mu wrote this survey from his lectures at Peking University and finished it in a village in Yunnan during the war with Japan. It runs from antiquity to the Qing in compressed chapters, with long notes on land, examinations and regional economies, and its opening pages ask readers to approach their own past with understanding rather than contempt. Critics have found it too sympathetic to the imperial order, yet it remains one of the most widely read general histories in Chinese.",
+    "zh": "钱穆在北大讲中国通史，抗战时避居云南乡间写成此书。全书从上古写到清代，篇幅紧凑，田制、科举、区域经济处注文很多；卷首要读者对本国历史抱「温情与敬意」，不要一味贬斥。批评者认为它对帝制过于回护，但它至今仍是读者最多的中文通史之一。"
+  },
+  "checked": "2026-12-12"
+}

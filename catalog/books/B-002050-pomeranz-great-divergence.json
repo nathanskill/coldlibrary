@@ -1,0 +1,40 @@
+{
+  "id": "B-002050",
+  "slug": "pomeranz-great-divergence",
+  "category": "history",
+  "title": {
+    "orig": "The Great Divergence: China, Europe, and the Making of the Modern World Economy",
+    "en": "The Great Divergence",
+    "zh": "大分流"
+  },
+  "author": {
+    "orig": "Kenneth Pomeranz",
+    "en": "Kenneth Pomeranz",
+    "zh": "彭慕兰",
+    "dates": "b. 1958",
+    "dates_zh": "1958 年生"
+  },
+  "year": 2000,
+  "year_display": {
+    "en": "2000",
+    "zh": "2000 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q116245202",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Pomeranz compares the Yangzi delta with England rather than China with Europe as a whole, and argues that around 1750 their living standards, markets and ecological pressures were broadly similar. England pulled ahead, he suggests, mainly because coal lay close to its industry and because the Americas relieved its shortage of land. His figures and comparisons have been heavily contested, but the book changed the terms of the debate on why industrialisation began where it did.",
+    "zh": "彭慕兰不拿整个中国去比整个欧洲，而是拿长江三角洲比英格兰，认为 1750 年前后两地的生活水平、市场和生态压力大体相当。英国后来居上，他认为主要因为煤矿靠近产业中心，美洲又替它缓解了土地不足。书中的数据和比较引起很多争议，但关于工业化为何从那里开始的讨论，从此换了一套问法。"
+  },
+  "checked": "2026-12-12"
+}

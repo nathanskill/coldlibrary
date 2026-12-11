@@ -1,0 +1,49 @@
+{
+  "id": "B-003028",
+  "slug": "guo-xi-linquan-gaozhi",
+  "category": "aesthetics",
+  "title": {
+    "orig": "林泉高致",
+    "en": "The Lofty Message of Forests and Streams",
+    "zh": "林泉高致"
+  },
+  "author": {
+    "orig": "郭熙",
+    "en": "Guo Xi",
+    "zh": "郭熙",
+    "dates": "c. 1020 – c. 1090",
+    "dates_zh": "约 1020 – 约 1090"
+  },
+  "year": 1117,
+  "year_display": {
+    "en": "11th century; compiled by his son Guo Si, with a preface by Xu Guangning dated 1117",
+    "zh": "11 世纪；其子郭思整理，许光凝序作于 1117 年（政和七年）"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/林泉高致集",
+      "note": {
+        "en": "Classical Chinese text, with Guo Si's notes",
+        "zh": "文言原文，附郭思注"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q10347712",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "The teachings of an eleventh-century court landscape painter, gathered and annotated by his son Guo Si. Guo Xi explains how mountains change with the seasons and the hour, how a good landscape offers places one could walk, gaze at, wander through and live in, and how distance works in three ways: looking up at a height, looking deep into a range, and looking level across to far hills. Practical and vivid, it remains the clearest statement of what Northern Song landscape painting set out to do.",
+    "zh": "北宋宫廷山水画家郭熙的画论，由儿子郭思整理并加注。他讲山在四时朝暮中的变化，讲好的山水要可行、可望、可游、可居，又把画中的远分为高远、深远、平远三种。文字切实生动，至今仍是理解北宋山水用意最清楚的说明。"
+  },
+  "checked": "2026-12-12"
+}

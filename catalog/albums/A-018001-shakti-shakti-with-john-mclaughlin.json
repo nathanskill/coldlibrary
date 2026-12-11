@@ -1,0 +1,46 @@
+{
+  "id": "A-018001",
+  "slug": "shakti-shakti-with-john-mclaughlin",
+  "title": {
+    "orig": "Shakti with John McLaughlin",
+    "en": "Shakti with John McLaughlin",
+    "zh": "Shakti with John McLaughlin"
+  },
+  "artist": {
+    "orig": "Shakti",
+    "en": "Shakti",
+    "zh": "Shakti",
+    "mbid": "1eb30e7e-e374-4de7-8d13-ae5855ae6df8"
+  },
+  "year": 1976,
+  "released": "1976",
+  "region": "IN",
+  "lang": "zxx",
+  "genres": [
+    "jazz",
+    "world",
+    "classical"
+  ],
+  "style": {
+    "en": "Indo-jazz fusion",
+    "zh": "印度爵士融合"
+  },
+  "label": "Columbia",
+  "tracks": 3,
+  "length": "52:06",
+  "mbid": "d4fbe619-8eda-3529-ac2b-974613f281d1",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/d4fbe619-8eda-3529-ac2b-974613f281d1",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Shakti_(Shakti_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Joy",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "The English guitarist John McLaughlin left electric fusion behind for an acoustic group with four Indian musicians: L. Shankar on violin, Zakir Hussain on tabla, and Ramnad Raghavan and T. H. Vinayakram on South Indian percussion. Recorded live, the album gives its three pieces room to grow, the last filling an entire side. Carnatic rhythmic cycles and jazz improvisation meet here on equal terms, and the group set a pattern for East-West ensembles that followed.",
+    "zh": "英国吉他手约翰·麦克劳克林放下电声融合，和四位印度乐手组成原声乐队：L. 香卡拉小提琴，扎基尔·侯赛因打塔布拉鼓，拉姆纳德·拉加万和维纳亚克拉姆负责南印度打击乐。这张现场录音只有三首，最后一首占满整面。卡纳提克的节奏循环和爵士即兴在这里平起平坐，后来许多东西方合奏都沿着这条路走。"
+  },
+  "checked": "2026-12-12"
+}

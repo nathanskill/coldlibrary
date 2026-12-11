@@ -1,0 +1,49 @@
+{
+  "id": "B-002038",
+  "slug": "ma-duanlin-wenxian-tongkao",
+  "category": "history",
+  "title": {
+    "orig": "文獻通考",
+    "en": "Comprehensive Examination of Literature",
+    "zh": "文献通考"
+  },
+  "author": {
+    "orig": "馬端臨",
+    "en": "Ma Duanlin",
+    "zh": "马端临",
+    "dates": "1245/1254 – 1322/1323",
+    "dates_zh": "1245/1254 – 1322/1323"
+  },
+  "year": 1307,
+  "year_display": {
+    "en": "completed c. 1307; printed 1322",
+    "zh": "约 1307 年成书，1322 年刊行"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China (Yuan)",
+    "zh": "中国（元）"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/文獻通考",
+      "note": {
+        "en": "Chinese text (Chinese Wikisource)",
+        "zh": "原文（中文维基文库）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q2625547",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Ma Duanlin, son of a Song chief minister, withdrew after the Mongol conquest and extended the Tongdian down to 1224 in 348 chapters and twenty-four sections. The title states his method: wen for the documents themselves, xian for what later scholars said about them, followed by his own judgement. It adds sections on bibliography and the natural world and remains a standard reference for Song institutions.",
+    "zh": "马端临是南宋宰相马廷鸾之子，入元后不仕，续《通典》而下至南宋宁宗嘉定末年，成书三百四十八卷，分二十四考。书名本身就是方法：「文」是原始典籍，「献」是后人议论，最后附上自己的按语。新增经籍、物异等门类，查宋代制度至今仍离不开它。"
+  },
+  "checked": "2026-12-12"
+}

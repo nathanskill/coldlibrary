@@ -1,0 +1,45 @@
+{
+  "id": "A-016006",
+  "slug": "bad-brains-bad-brains",
+  "title": {
+    "orig": "Bad Brains",
+    "en": "Bad Brains",
+    "zh": "Bad Brains"
+  },
+  "artist": {
+    "orig": "Bad Brains",
+    "en": "Bad Brains",
+    "zh": "Bad Brains",
+    "mbid": "e919b253-da5b-4aae-a444-6a368376a2d6"
+  },
+  "year": 1982,
+  "released": "1982",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "punk",
+    "reggae"
+  ],
+  "style": {
+    "en": "hardcore punk and reggae",
+    "zh": "硬核朋克与雷鬼"
+  },
+  "label": "ROIR",
+  "tracks": 15,
+  "length": "34:01",
+  "mbid": "458f4bdf-ffbe-3643-977a-73e80d3d7b08",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/458f4bdf-ffbe-3643-977a-73e80d3d7b08",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Bad_Brains_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Banned in D.C.",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Four Black musicians from Washington who had started as a jazz fusion group played hardcore faster and with more precision than almost anyone, then dropped into full reggae songs between the bursts. The debut came out on cassette only, through the New York label ROIR. Its speed and musicianship raised the bar for the D.C. scene and for later hardcore, and its reggae side was unusual for a punk record of its time.",
+    "zh": "这四位来自华盛顿的黑人乐手起初玩爵士融合，后来把硬核弹得比几乎所有人都快、都准，快歌之间又插进地道的雷鬼。首张专辑只出了卡带，由纽约的 ROIR 发行。它的速度和演奏功底抬高了华盛顿场景乃至后来硬核的门槛，整段的雷鬼在当时的朋克唱片里也很少见。"
+  },
+  "checked": "2026-12-12"
+}

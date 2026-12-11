@@ -1,0 +1,45 @@
+{
+  "id": "A-019013",
+  "slug": "goran-bregovic-underground",
+  "title": {
+    "orig": "Underground",
+    "en": "Underground",
+    "zh": "地下"
+  },
+  "artist": {
+    "orig": "Goran Bregović",
+    "en": "Goran Bregović",
+    "zh": "戈兰·布雷戈维奇",
+    "mbid": "883ece23-2779-4091-b527-62eb07ee79d4"
+  },
+  "year": 1995,
+  "released": "1995",
+  "region": "RS",
+  "lang": "sr",
+  "genres": [
+    "soundtrack",
+    "world"
+  ],
+  "style": {
+    "en": "Balkan brass",
+    "zh": "巴尔干铜管"
+  },
+  "label": "Mercury Records",
+  "tracks": 11,
+  "length": "44:33",
+  "mbid": "c6f11cbd-8deb-39f1-b36b-6660c02aee89",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/c6f11cbd-8deb-39f1-b36b-6660c02aee89",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Underground_(soundtrack)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Kalasnjikov",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Goran Bregović's album for Emir Kusturica's Underground, which won the Palme d'Or in 1995, mixes music from the film with pieces the film inspired. The Boban Marković Orchestra carries much of it, and Cesária Évora sings Ausência. Kalašnjikov and Mesečina went on to become standards for brass bands and tavern musicians in the Balkans and well beyond.",
+    "zh": "布雷戈维奇为库斯图里卡获1995年金棕榈奖的电影《地下》做了这张专辑，既有片中音乐，也有受电影启发另写的曲子。博班·马尔科维奇铜管乐团是主力，佛得角歌手塞萨莉亚·埃沃拉唱了《Ausência》。《卡拉什尼科夫》和《月光》后来成了巴尔干内外铜管乐队和小酒馆的常备曲目。"
+  },
+  "checked": "2026-12-12"
+}

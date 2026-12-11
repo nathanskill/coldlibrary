@@ -1,0 +1,44 @@
+{
+  "id": "A-017006",
+  "slug": "sofia-gubaidulina-offertorium",
+  "title": {
+    "orig": "Offertorium",
+    "en": "Offertorium",
+    "zh": "奉献"
+  },
+  "artist": {
+    "orig": "Sofia Gubaidulina",
+    "en": "Sofia Gubaidulina",
+    "zh": "索菲亚·古拜杜丽娜",
+    "mbid": "fc69035e-f525-4648-9089-5943db021fc5"
+  },
+  "year": 1989,
+  "released": "1989-07-20",
+  "region": "RU",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "violin concerto, late Soviet modernism",
+    "zh": "小提琴协奏曲，苏联晚期现代音乐"
+  },
+  "label": "Deutsche Grammophon",
+  "tracks": 8,
+  "length": "69:25",
+  "mbid": "f89c377c-d866-3423-b575-2421bdf89b55",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f89c377c-d866-3423-b575-2421bdf89b55",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Offertorium",
+    "wikipedia_zh": null
+  },
+  "start_with": "Offertorium",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Offertorium is a violin concerto Gubaidulina wrote in 1980 for Gidon Kremer and revised twice. It takes the royal theme of Bach's Musical Offering, splits it among the orchestra, then strips a note from each end at every variation until it can no longer be recognised; at the close it is rebuilt note by note in reverse. Kremer, who gave the 1981 Vienna premiere, recorded the final version here with the Boston Symphony under Charles Dutoit, coupled with her chamber setting of T. S. Eliot.",
+    "zh": "《奉献》是古拜杜丽娜 1980 年为基顿·克雷默写的小提琴协奏曲，1982、1986 年两度修改。她把巴赫《音乐的奉献》的“国王主题”拆给乐队，每段变奏头尾各削去一个音，直到认不出，结尾再倒过来逐音重建。1981 年在维也纳首演的克雷默，在此与迪图瓦和波士顿交响乐团录下定稿，另收她为艾略特诗作谱写的室内乐。"
+  },
+  "checked": "2026-12-12"
+}

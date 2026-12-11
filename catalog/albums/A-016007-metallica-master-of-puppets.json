@@ -1,0 +1,44 @@
+{
+  "id": "A-016007",
+  "slug": "metallica-master-of-puppets",
+  "title": {
+    "orig": "Master of Puppets",
+    "en": "Master of Puppets",
+    "zh": "傀儡之王"
+  },
+  "artist": {
+    "orig": "Metallica",
+    "en": "Metallica",
+    "zh": "金属乐队",
+    "mbid": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab"
+  },
+  "year": 1986,
+  "released": "1986-03-03",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "metal"
+  ],
+  "style": {
+    "en": "thrash metal",
+    "zh": "激流金属"
+  },
+  "label": "Elektra",
+  "tracks": 8,
+  "length": "53:59",
+  "mbid": "3d00fb45-f8ab-3436-a8e1-b4bfc4d66913",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/3d00fb45-f8ab-3436-a8e1-b4bfc4d66913",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Master_of_Puppets",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%82%80%E5%84%A1%E4%B9%8B%E7%8E%8B"
+  },
+  "start_with": "Master of Puppets",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Recorded in Copenhagen with Flemming Rasmussen, the third Metallica album sets long, multi-part songs about addiction, war and manipulation against tight thrash riffing. It was the last album with bassist Cliff Burton, who died on tour that September. It sold half a million copies in its first year with almost no radio play, and it later became the first metal recording chosen for the US National Recording Registry.",
+    "zh": "第三张专辑在哥本哈根和制作人弗莱明·拉斯穆森一起录，写成瘾、战争和操控，歌很长、分好几段，底下是紧密的激流金属段落。这是贝斯手克利夫·伯顿的最后一张专辑，那年九月他在巡演途中遇难。几乎没有电台播放，头一年也卖出五十万张，后来成为第一张入选美国国家录音档案的金属专辑。"
+  },
+  "checked": "2026-12-12"
+}

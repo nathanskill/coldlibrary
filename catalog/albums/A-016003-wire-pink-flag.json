@@ -1,0 +1,45 @@
+{
+  "id": "A-016003",
+  "slug": "wire-pink-flag",
+  "title": {
+    "orig": "Pink Flag",
+    "en": "Pink Flag",
+    "zh": "Pink Flag"
+  },
+  "artist": {
+    "orig": "Wire",
+    "en": "Wire",
+    "zh": "Wire",
+    "mbid": "7f2a8098-50e3-451c-8696-c5d9f64f4762"
+  },
+  "year": 1977,
+  "released": "1977-11",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "punk",
+    "rock"
+  ],
+  "style": {
+    "en": "art punk",
+    "zh": "艺术朋克"
+  },
+  "label": "Harvest",
+  "tracks": 21,
+  "length": "35:10",
+  "mbid": "9facb8b5-4b02-3f28-9f4a-61cb9b8fd7aa",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9facb8b5-4b02-3f28-9f4a-61cb9b8fd7aa",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Pink_Flag",
+    "wikipedia_zh": null
+  },
+  "start_with": "Ex Lion Tamer",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Twenty-one tracks in about thirty-five minutes, several of them ending well before the one-minute mark. Wire, a London quartet with art-school roots, treated punk as a set of materials to cut down, so songs stop the moment an idea is stated. Producer Mike Thorne kept it spare. Hardcore bands later covered its songs, and post-punk took its sense of form.",
+    "zh": "二十一首歌，总长约三十五分钟，好几首不到一分钟就收住。Wire 是有艺术学院背景的伦敦四人乐队，他们把朋克当成可以裁剪的材料，一个想法说完歌就停，不重复也不铺垫。制作人迈克·索恩把声音留得很素。后来的硬核乐队翻唱过其中的歌，后朋克则从它学到了对形式的讲究。"
+  },
+  "checked": "2026-12-12"
+}

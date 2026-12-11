@@ -1,0 +1,45 @@
+{
+  "id": "A-017004",
+  "slug": "pauline-oliveros-deep-listening",
+  "title": {
+    "orig": "Deep Listening",
+    "en": "Deep Listening",
+    "zh": "深度聆听"
+  },
+  "artist": {
+    "orig": "Pauline Oliveros",
+    "en": "Pauline Oliveros",
+    "zh": "波琳·奥利弗罗斯",
+    "mbid": "62c31c9d-d2d9-4b2a-9549-4be129e9559a"
+  },
+  "year": 1989,
+  "released": "1989",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "experimental",
+    "ambient"
+  ],
+  "style": {
+    "en": "improvised drone, site-specific acoustics",
+    "zh": "即兴持续音，场地声学"
+  },
+  "label": "New Albion Records",
+  "tracks": 4,
+  "length": "63:16",
+  "mbid": "12662817-30a8-39f7-888e-4454d79091d1",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/12662817-30a8-39f7-888e-4454d79091d1",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Lear",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Oliveros, trombonist Stuart Dempster and the vocalist Panaiotis recorded these four improvisations in 1988 inside a disused underground water cistern at Fort Worden in Washington State, a space with a reverberation of about 45 seconds. Accordion, trombone and voices work with the echo rather than against it, letting each sound hang and overlap. The album named both the trio, which became the Deep Listening Band, and the listening practice Oliveros taught for the rest of her life.",
+    "zh": "1988 年，奥利弗罗斯和长号手斯图尔特·登普斯特、歌手帕奈奥蒂斯走进华盛顿州沃登堡一座废弃的地下蓄水池，录下这四段即兴。池里的混响长约四十五秒，手风琴、长号和人声都顺着回声走，让每个声音悬在空中、彼此交叠。这张唱片的名字后来成了三人乐队的名字，也成了奥利弗罗斯此后一直教授的聆听方法。"
+  },
+  "checked": "2026-12-12"
+}

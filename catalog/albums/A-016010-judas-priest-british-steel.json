@@ -1,0 +1,44 @@
+{
+  "id": "A-016010",
+  "slug": "judas-priest-british-steel",
+  "title": {
+    "orig": "British Steel",
+    "en": "British Steel",
+    "zh": "British Steel"
+  },
+  "artist": {
+    "orig": "Judas Priest",
+    "en": "Judas Priest",
+    "zh": "犹大圣徒",
+    "mbid": "6b335658-22c8-485d-93de-0bc29a1d0349"
+  },
+  "year": 1980,
+  "released": "1980-04-14",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "metal"
+  ],
+  "style": {
+    "en": "heavy metal",
+    "zh": "重金属"
+  },
+  "label": "CBS",
+  "tracks": 9,
+  "length": "36:03",
+  "mbid": "5bd56af7-2bd6-392e-a815-b39354e3780d",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/5bd56af7-2bd6-392e-a815-b39354e3780d",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/British_Steel_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Breaking the Law",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Recorded at Tittenhurst Park with Tom Allom, British Steel trims Judas Priest's songs to short, hard-edged forms with chorus-led hooks. Two singles from it reached the British top 20, and the album became the band's commercial breakthrough. It is more compact and less ambitious than their seventies records, but its clean riffs and leather-and-studs image set a common picture of what heavy metal looked like.",
+    "zh": "专辑在蒂顿赫斯特庄园录制，制作人汤姆·阿洛姆。它把乐队的歌削短削硬，副歌一上来就抓人。两首单曲进了英国前二十，专辑也成了乐队商业上的突破。比起七十年代那几张，它更紧凑，野心小一些，但干净的段落加上皮衣铆钉的形象，定下了很多人心中重金属的样子。"
+  },
+  "checked": "2026-12-12"
+}

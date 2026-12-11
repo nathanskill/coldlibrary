@@ -1,0 +1,40 @@
+{
+  "id": "B-002048",
+  "slug": "le-roy-ladurie-montaillou",
+  "category": "history",
+  "title": {
+    "orig": "Montaillou, village occitan de 1294 à 1324",
+    "en": "Montaillou",
+    "zh": "蒙塔尤"
+  },
+  "author": {
+    "orig": "Emmanuel Le Roy Ladurie",
+    "en": "Emmanuel Le Roy Ladurie",
+    "zh": "埃马纽埃尔·勒华拉杜里",
+    "dates": "1929 – 2023",
+    "dates_zh": "1929 – 2023"
+  },
+  "year": 1975,
+  "year_display": {
+    "en": "1975",
+    "zh": "1975 年"
+  },
+  "lang": "fr",
+  "origin": {
+    "en": "France",
+    "zh": "法国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q667002",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Between 1318 and 1325 Bishop Jacques Fournier, later Pope Benedict XII, questioned the villagers of a Pyrenean hamlet about Cathar heresy, and his register survives. Le Roy Ladurie reads it as an anthropologist would, reconstructing households, shepherds' migrations, love affairs, gossip and ideas about the soul. Critics have pointed out that he treats translated, coerced testimony too directly, yet the book showed how much of ordinary medieval life a single source can hold.",
+    "zh": "1318 至 1325 年间，帕米耶主教富尼耶（后来的教皇本笃十二世）追查清洁派异端，审问比利牛斯山中一个小村的村民，留下了记录。勒华拉杜里像人类学家那样读这份档案，重建了家户、牧人转场、私情、闲话和灵魂观念。批评者说他对转译过、逼问得来的供词用得太直接，但此书让人看到一份材料能装下多少中世纪村民的生活。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-018009",
+  "slug": "pandit-pran-nath-earth-groove",
+  "title": {
+    "orig": "Earth Groove",
+    "en": "Earth Groove",
+    "zh": "Earth Groove"
+  },
+  "artist": {
+    "orig": "पंडित प्राण नाथ",
+    "en": "Pandit Pran Nath",
+    "zh": "潘迪特·普兰·纳特",
+    "mbid": "f72dd357-1c27-4f39-bb72-0d3c9004d3f1"
+  },
+  "year": 1968,
+  "released": "1968",
+  "region": "IN",
+  "lang": "hi",
+  "genres": [
+    "classical",
+    "traditional"
+  ],
+  "style": {
+    "en": "Kirana khayal",
+    "zh": "基拉纳派克亚尔"
+  },
+  "label": "Douglas",
+  "tracks": 2,
+  "mbid": "fba3da83-f4a0-4c1a-b180-f3afea42cb28",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/fba3da83-f4a0-4c1a-b180-f3afea42cb28",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Raaga Bhoopali",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Pandit Pran Nath, a khayal singer of the Kirana tradition, made this album for Alan Douglas's label two years before his first trip to the United States in 1970. Each side holds a single raga, Bhoopali and Asavari, sung with the slow, sustained approach to pitch his school is known for. The record matters as much for what came after: La Monte Young, Marian Zazeela and Terry Riley became his students, and his teaching left a lasting mark on American minimalism.",
+    "zh": "潘迪特·普兰·纳特是基拉纳派克亚尔歌唱家，这张唱片为阿兰·道格拉斯的厂牌所录，1970年他才首次赴美。每面一首拉格，Bhoopali和Asavari，用的是这一派出名的慢速长音、讲究音准的唱法。它的分量也在后来：拉蒙特·扬、玛丽安·扎泽拉和特里·莱利都拜他为师，他的教学深深影响了美国极简主义。"
+  },
+  "checked": "2026-12-12"
+}

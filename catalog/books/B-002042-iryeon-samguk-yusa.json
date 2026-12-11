@@ -1,0 +1,49 @@
+{
+  "id": "B-002042",
+  "slug": "iryeon-samguk-yusa",
+  "category": "history",
+  "title": {
+    "orig": "三國遺事",
+    "en": "Memorabilia of the Three Kingdoms",
+    "zh": "三国遗事"
+  },
+  "author": {
+    "orig": "一然",
+    "en": "Iryeon",
+    "zh": "一然",
+    "dates": "1206 – 1289",
+    "dates_zh": "1206 – 1289"
+  },
+  "year": 1281,
+  "year_display": {
+    "en": "c. 1280s",
+    "zh": "约 13 世纪 80 年代"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "Korea (Goryeo)",
+    "zh": "朝鲜半岛（高丽）"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/三國遺事",
+      "note": {
+        "en": "Classical Chinese text (Chinese Wikisource)",
+        "zh": "汉文原文（中文维基文库）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q485538",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "The Buddhist monk Iryeon compiled these five books after the Mongol invasions of Goryeo, gathering what the official Samguk sagi had left out: founding legends, local tales, monastery records and Buddhist miracles. It holds the earliest written account of the Dangun founding myth and the largest surviving body of hyangga, the oldest Korean poetry. As history it is credulous, but much of early Korean culture survives only here.",
+    "zh": "僧人一然在蒙古侵入高丽之后编成此书，共五卷，专收官修《三国史记》不录的东西：建国传说、地方故事、寺院记录和佛教灵验。檀君开国神话最早见于此书，现存的乡歌大多也靠它保留下来。作为史书它过于轻信，但朝鲜早期文化有许多只能在这里找到。"
+  },
+  "checked": "2026-12-12"
+}

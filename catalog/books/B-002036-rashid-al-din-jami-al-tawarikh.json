@@ -1,0 +1,49 @@
+{
+  "id": "B-002036",
+  "slug": "rashid-al-din-jami-al-tawarikh",
+  "category": "history",
+  "title": {
+    "orig": "جامع التواریخ",
+    "en": "Compendium of Chronicles",
+    "zh": "史集"
+  },
+  "author": {
+    "orig": "رشیدالدین فضل‌الله همدانی",
+    "en": "Rashid al-Din",
+    "zh": "拉施特",
+    "dates": "1247 – 1318",
+    "dates_zh": "1247 – 1318"
+  },
+  "year": 1307,
+  "year_display": {
+    "en": "completed c. 1307–1310",
+    "zh": "约 1307 至 1310 年间成书"
+  },
+  "lang": "fa",
+  "origin": {
+    "en": "Ilkhanate (Iran)",
+    "zh": "伊利汗国（伊朗）"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/india.history.resource.87460",
+      "note": {
+        "en": "Persian text ed. E. Blochet, vol. 2 (Gibb Memorial, 1911)",
+        "zh": "布洛歇校订的波斯文本第二卷（吉布纪念丛书，1911）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q1262004",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Rashid al-Din, a physician who became vizier to the Mongol rulers of Iran, was asked by Ghazan Khan for a history of the Mongols and went on to cover much of the known world: China, India, the Turks, the Jews and the Franks. He used Mongol oral tradition and informants from the court, and the copies made in his Tabriz workshop are among the great illustrated manuscripts. He was executed in 1318, but the work is still a primary source for the Mongol empire.",
+    "zh": "拉施特本是医生，后来做了伊利汗国的宰相。合赞汗要他写一部蒙古史，他又往外扩展，写到中国、印度、突厥、犹太人和法兰克人。书中用了蒙古人的口传和宫廷里的知情人，在大不里士作坊抄绘的本子也是插图抄本中的精品。他 1318 年被处死，这部书至今仍是研究蒙古帝国的第一手史料。"
+  },
+  "checked": "2026-12-12"
+}

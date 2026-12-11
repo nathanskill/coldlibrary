@@ -1,0 +1,45 @@
+{
+  "id": "A-018012",
+  "slug": "vilayat-khan-music-of-india-no-2",
+  "title": {
+    "orig": "Music of India No. 2",
+    "en": "Music of India No. 2",
+    "zh": "印度音乐 第二辑"
+  },
+  "artist": {
+    "orig": "विलायत ख़ान",
+    "en": "Vilayat Khan",
+    "zh": "维拉亚特·汗",
+    "mbid": "9c467fd6-886b-4683-a6e8-bba5b4fd663d"
+  },
+  "year": 1963,
+  "released": "1963",
+  "region": "IN",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "traditional"
+  ],
+  "style": {
+    "en": "Hindustani classical",
+    "zh": "印度斯坦古典音乐"
+  },
+  "label": "His Master’s Voice",
+  "tracks": 2,
+  "length": "44:36",
+  "mbid": "ca5ca2f4-8978-49ed-8e90-1c6ae1dbe8c2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/ca5ca2f4-8978-49ed-8e90-1c6ae1dbe8c2",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Raga Suha Sugrai",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Vilayat Khan shaped a sitar style modelled on the human voice, known as gayaki ang, and this 1963 Indian LP pairs him with his younger brother Imrat Khan on the deeper surbahar. One side is the raga Suha Sugrai, the other a thumri in Pilu, a lighter form close to song. The duet of sitar and surbahar, two related instruments in different registers, makes it an unusual and valuable record of the brothers playing together.",
+    "zh": "维拉亚特·汗发展出模仿人声的西塔琴风格，称为「歌唱式」。这张1963年的印度密纹唱片里，他和弟弟伊姆拉特·汗合奏，后者弹音域更低的苏尔巴哈尔琴。一面是拉格Suha Sugrai，一面是Pilu调的图姆里，一种接近歌曲的轻古典形式。同族乐器高低对答，让它成为兄弟合奏少见而珍贵的记录。"
+  },
+  "checked": "2026-12-12"
+}

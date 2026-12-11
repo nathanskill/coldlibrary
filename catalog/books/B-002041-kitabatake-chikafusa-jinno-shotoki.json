@@ -1,0 +1,49 @@
+{
+  "id": "B-002041",
+  "slug": "kitabatake-chikafusa-jinno-shotoki",
+  "category": "history",
+  "title": {
+    "orig": "神皇正統記",
+    "en": "Chronicle of Gods and Sovereigns",
+    "zh": "神皇正统记"
+  },
+  "author": {
+    "orig": "北畠親房",
+    "en": "Kitabatake Chikafusa",
+    "zh": "北畠亲房",
+    "dates": "1293 – 1354",
+    "dates_zh": "1293 – 1354"
+  },
+  "year": 1339,
+  "year_display": {
+    "en": "1339; revised 1343",
+    "zh": "1339 年成书，1343 年修订"
+  },
+  "lang": "ja",
+  "origin": {
+    "en": "Japan",
+    "zh": "日本"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://ja.wikisource.org/wiki/神皇正統記",
+      "note": {
+        "en": "Japanese text (Japanese Wikisource)",
+        "zh": "原文（日文维基文库）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q1049788",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "Kitabatake Chikafusa, a court noble fighting for the Southern Court during Japan's civil war, wrote this history while besieged in Hitachi. It traces the imperial line from the age of the gods to his own day in order to argue which branch was legitimate, and it judges each ruler by moral conduct. It is a partisan book with a thesis, but an early sustained attempt to read Japanese history as a whole, and later thinkers on the imperial institution drew on it heavily.",
+    "zh": "南北朝内乱时，北畠亲房站在南朝一边，被困常陆期间写成此书。他从神代一直写到当代，用皇统的传承论证哪一支才是正统，并以德行评断历代天皇。这是一部有立场、有论点的书，却也是较早把日本历史当成整体来解释的尝试，后来讨论天皇制度的学者多从中取材。"
+  },
+  "checked": "2026-12-12"
+}

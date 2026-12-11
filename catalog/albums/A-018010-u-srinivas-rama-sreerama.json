@@ -1,0 +1,45 @@
+{
+  "id": "A-018010",
+  "slug": "u-srinivas-rama-sreerama",
+  "title": {
+    "orig": "Rama Sreerama",
+    "en": "Rama Sreerama",
+    "zh": "Rama Sreerama"
+  },
+  "artist": {
+    "orig": "U. Srinivas",
+    "en": "U. Srinivas",
+    "zh": "U. 斯里尼瓦斯",
+    "mbid": "248024d7-41ae-48d9-8484-16ee21a140f4"
+  },
+  "year": 1994,
+  "released": "1994-06",
+  "region": "IN",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "traditional"
+  ],
+  "style": {
+    "en": "Carnatic mandolin",
+    "zh": "卡纳提克曼陀林"
+  },
+  "label": "Real World",
+  "tracks": 6,
+  "length": "66:12",
+  "mbid": "a7640bc2-1e83-332c-89e5-c75c4257c46e",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/a7640bc2-1e83-332c-89e5-c75c4257c46e",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Rama Sreerama (Ragam, Thanam, Pallavi) & Ragamalika",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "U. Srinivas took up the mandolin at five, later moved to an electric instrument for its longer sustain, and gave his first Carnatic concert at nine. This Real World album is a straight classical programme rather than a crossover: six pieces in the South Indian repertoire, at its centre a ragam-tanam-pallavi with a ragamalika running close to half an hour. It shows how an instrument with no history in the tradition was made to carry its fine ornaments and long improvised forms.",
+    "zh": "U. 斯里尼瓦斯五岁开始弹曼陀林，后来为求延音改用电曼陀林，九岁首次登台。这张Real World专辑不是跨界作品，而是正规的古典曲目：六首南印度传统曲，中心是一段拉格姆-塔南-帕拉维接拉格玛利卡，将近半小时。一件在这个传统里毫无渊源的乐器怎样承载精细装饰和长篇即兴，这里给出了答案。"
+  },
+  "checked": "2026-12-12"
+}

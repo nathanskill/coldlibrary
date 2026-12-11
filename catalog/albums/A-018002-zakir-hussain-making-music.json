@@ -1,0 +1,45 @@
+{
+  "id": "A-018002",
+  "slug": "zakir-hussain-making-music",
+  "title": {
+    "orig": "Making Music",
+    "en": "Making Music",
+    "zh": "Making Music"
+  },
+  "artist": {
+    "orig": "Zakir Hussain",
+    "en": "Zakir Hussain",
+    "zh": "扎基尔·侯赛因",
+    "mbid": "a198b33b-a907-462d-a437-b6cc1b98b8f7"
+  },
+  "year": 1987,
+  "released": "1987-05",
+  "region": "IN",
+  "lang": "zxx",
+  "genres": [
+    "jazz",
+    "world"
+  ],
+  "style": {
+    "en": "chamber fusion",
+    "zh": "室内融合"
+  },
+  "label": "ECM Records",
+  "tracks": 8,
+  "length": "49:16",
+  "mbid": "7c805e7b-b4d8-39db-9cef-45cf85a88927",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/7c805e7b-b4d8-39db-9cef-45cf85a88927",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Making_Music_(Zakir_Hussain_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Making Music",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Zakir Hussain recorded this quartet session for ECM in 1986 with Hariprasad Chaurasia on bansuri, John McLaughlin on acoustic guitar and the Norwegian saxophonist Jan Garbarek. Six of the eight pieces are his own, lightly arranged, with the tabla often setting the frame rather than leading. At least one critic judged it short of what the four names promised, yet it remains a clear document of improvisers from different traditions responding to one another.",
+    "zh": "扎基尔·侯赛因1986年为ECM录下这张四重奏，同场有吹班苏里竹笛的哈里普拉萨德·乔拉西亚、弹原声吉他的约翰·麦克劳克林，以及挪威萨克斯手扬·加尔巴雷克。八首曲子有六首是他自己写的，编排清简，塔布拉鼓常常只搭框架。有乐评认为它配不上四人的名气，但作为不同传统即兴者相互应和的记录，它依然清楚可信。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-017005",
+  "slug": "julius-eastman-unjust-malaise",
+  "title": {
+    "orig": "Unjust Malaise",
+    "en": "Unjust Malaise",
+    "zh": "不公的不适"
+  },
+  "artist": {
+    "orig": "Julius Eastman",
+    "en": "Julius Eastman",
+    "zh": "朱利叶斯·伊斯门",
+    "mbid": "13f33e84-7305-4ba0-8c7f-39742dca43d0"
+  },
+  "year": 2005,
+  "released": "2005-11-01",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "experimental"
+  ],
+  "style": {
+    "en": "post-minimalism",
+    "zh": "后简约主义"
+  },
+  "label": "New World Records",
+  "tracks": 8,
+  "length": "193:54",
+  "mbid": "713267fa-b00d-4976-a2ef-274567ada892",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/713267fa-b00d-4976-a2ef-274567ada892",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Stay on It",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Eastman, a Black and openly gay composer, singer and pianist, died in 1990, by which time many of his scores had been impounded or scattered. This three-CD set was assembled by the composer Mary Jane Leach from surviving tapes of concerts and broadcasts. It includes Stay on It, The Holy Presence of Joan d'Arc for ten cellos, and the long multi-piano pieces from a 1980 Northwestern University concert, where repeated cells accumulate into blocks of sound. Its release helped bring his music back into performance.",
+    "zh": "伊斯门是黑人，也是公开的同性恋者，身兼作曲、演唱和钢琴，1990 年去世时，许多乐谱已被查封或散失。作曲家玛丽·简·利奇用残存的音乐会和广播录音编成这套三张 CD，收有《Stay on It》、为十把大提琴写的《圣女贞德的神圣临在》，以及 1980 年西北大学音乐会上的多架钢琴长曲。这套唱片帮他的音乐重回舞台。"
+  },
+  "checked": "2026-12-12"
+}

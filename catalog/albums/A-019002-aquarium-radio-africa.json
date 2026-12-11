@@ -1,0 +1,43 @@
+{
+  "id": "A-019002",
+  "slug": "aquarium-radio-africa",
+  "title": {
+    "orig": "Радио Африка",
+    "en": "Radio Africa",
+    "zh": "非洲电台"
+  },
+  "artist": {
+    "orig": "Аквариум",
+    "en": "Aquarium",
+    "zh": "水族馆乐队",
+    "mbid": "8d741103-d319-4cc8-9f4f-9926b5bf112a"
+  },
+  "year": 1983,
+  "released": "1983",
+  "region": "RU",
+  "lang": "ru",
+  "genres": [
+    "rock"
+  ],
+  "style": {
+    "en": "art rock",
+    "zh": "艺术摇滚"
+  },
+  "tracks": 14,
+  "length": "48:38",
+  "mbid": "037d8c9f-da11-3a77-8569-19cfb5bfe37c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/037d8c9f-da11-3a77-8569-19cfb5bfe37c",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Radio_Africa",
+    "wikipedia_zh": null
+  },
+  "start_with": "Капитан Африка",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Radio Africa was taped in 1983 in a state-owned mobile studio; the notes to a later reissue say the band paid the technician to get access. Boris Grebenshchikov's songs range from new wave and psychedelia to a tango and stretches of free improvisation, with guests including saxophonist Igor Butman and pianist Sergey Kuryokhin. It circulated as a tape album, and that range is why it is often called the White Album of Russian rock.",
+    "zh": "《非洲电台》1983年录于一台国营流动录音车，后来再版的说明里写着，乐队是给技术员塞了钱才用上它的。格列边希科夫的歌从新浪潮、迷幻一路走到探戈和自由即兴，萨克斯手布特曼、钢琴家库廖欣都来客串。它以磁带专辑的形式流传，因为路子杂，常被称作俄罗斯摇滚的《白色专辑》。"
+  },
+  "checked": "2026-12-12"
+}

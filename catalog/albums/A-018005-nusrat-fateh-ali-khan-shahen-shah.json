@@ -1,0 +1,45 @@
+{
+  "id": "A-018005",
+  "slug": "nusrat-fateh-ali-khan-shahen-shah",
+  "title": {
+    "orig": "Shahen-Shah",
+    "en": "Shahen-Shah",
+    "zh": "众王之王"
+  },
+  "artist": {
+    "orig": "نصرت فتح علی خان",
+    "en": "Nusrat Fateh Ali Khan",
+    "zh": "努斯拉特·法帖·阿里·汗",
+    "mbid": "5968383c-11c1-4c5b-ada0-504a38cec8e7"
+  },
+  "year": 1989,
+  "released": "1989",
+  "region": "PK",
+  "lang": "ur",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "qawwali",
+    "zh": "卡瓦力"
+  },
+  "label": "Real World",
+  "tracks": 6,
+  "length": "71:14",
+  "mbid": "ee54a568-93ac-33c0-917f-009c13886c50",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/ee54a568-93ac-33c0-917f-009c13886c50",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Kali Kali Zulfon Ke Phande Nah Dalo",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Nusrat Fateh Ali Khan's first album for Real World presents his party in straight qawwali form, without the studio fusion of his later work for the label. The six pieces each run eleven to fourteen minutes, long enough for the call and response between lead voice and chorus, the harmonium and the clapping to build in stages. Sung in Urdu and Punjabi, it introduced many listeners outside South Asia to the full shape of a Sufi devotional performance.",
+    "zh": "这是努斯拉特·法帖·阿里·汗在Real World的第一张专辑，呈现的是他的乐团原本的卡瓦力演唱，没有后来那些录音室融合。六首歌每首十一到十四分钟，足够让领唱与合唱的呼应、簧风琴和拍手一层层推上去。歌词用乌尔都语和旁遮普语，许多南亚以外的听众从这里第一次见到苏菲派虔敬演唱的完整样子。"
+  },
+  "checked": "2026-12-12"
+}

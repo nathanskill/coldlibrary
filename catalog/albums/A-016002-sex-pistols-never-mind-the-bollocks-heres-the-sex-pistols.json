@@ -1,0 +1,45 @@
+{
+  "id": "A-016002",
+  "slug": "sex-pistols-never-mind-the-bollocks-heres-the-sex-pistols",
+  "title": {
+    "orig": "Never Mind the Bollocks, Here's the Sex Pistols",
+    "en": "Never Mind the Bollocks, Here's the Sex Pistols",
+    "zh": "别管鸟事，性手枪来了"
+  },
+  "artist": {
+    "orig": "Sex Pistols",
+    "en": "Sex Pistols",
+    "zh": "性手枪",
+    "mbid": "e5db18cb-4b1f-496d-a308-548b611090d3"
+  },
+  "year": 1977,
+  "released": "1977-10-28",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "punk",
+    "rock"
+  ],
+  "style": {
+    "en": "British punk",
+    "zh": "英国朋克"
+  },
+  "label": "Virgin",
+  "tracks": 12,
+  "length": "38:27",
+  "mbid": "e959a4b3-6306-3c45-9df6-e7241dae9ea3",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/e959a4b3-6306-3c45-9df6-e7241dae9ea3",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Never_Mind_the_Bollocks,_Here%27s_the_Sex_Pistols",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%88%A5%E7%AE%A1%E9%B3%A5%E4%BA%8B%EF%BC%8C%E6%80%A7%E6%89%8B%E6%A7%8D%E4%BE%86%E4%BA%86%EF%BC%81"
+  },
+  "start_with": "Holidays in the Sun",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "The band's only studio album arrived after most of its singles had already caused their scandals, and it still went to number one in Britain. Chris Thomas and Bill Price built a thick, layered guitar sound, with Steve Jones playing most of the bass. A shop's display of the title led to an obscenity case, which ended in acquittal. As a document of 1977 it remains the reference point.",
+    "zh": "这是乐队唯一的录音室专辑，发行时大部分单曲早已闹出过风波，照样冲上英国榜首。制作人克里斯·托马斯和比尔·普赖斯把吉他叠得很厚，贝斯大多由史蒂夫·琼斯代弹。有唱片店把片名摆在橱窗里，引来一场淫秽官司，最后判了无罪。要说 1977 年的英国朋克，人们首先拿它作参照。"
+  },
+  "checked": "2026-12-12"
+}

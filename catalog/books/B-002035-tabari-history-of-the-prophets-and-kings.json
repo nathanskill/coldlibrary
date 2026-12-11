@@ -1,0 +1,57 @@
+{
+  "id": "B-002035",
+  "slug": "tabari-history-of-the-prophets-and-kings",
+  "category": "history",
+  "title": {
+    "orig": "تاريخ الرسل والملوك",
+    "en": "History of the Prophets and Kings",
+    "zh": "历代先知与帝王史"
+  },
+  "author": {
+    "orig": "محمد بن جرير الطبري",
+    "en": "al-Tabari",
+    "zh": "塔巴里",
+    "dates": "839 – 922/923",
+    "dates_zh": "839 – 922/923"
+  },
+  "year": 915,
+  "year_display": {
+    "en": "completed c. 915",
+    "zh": "约 915 年成书"
+  },
+  "lang": "ar",
+  "origin": {
+    "en": "Baghdad",
+    "zh": "巴格达"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://ar.wikisource.org/wiki/تاريخ_الطبري",
+      "note": {
+        "en": "Arabic text (Arabic Wikisource)",
+        "zh": "阿拉伯文原文（阿拉伯文维基文库）"
+      }
+    },
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/india.history.resource.85692",
+      "note": {
+        "en": "Leiden edition by de Goeje and others, vol. 1 (Brill, 1879)",
+        "zh": "德胡耶等校订的莱顿本第一卷（博睿，1879）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q129048",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Tabari runs from the Creation to the year 915, setting the early Islamic centuries out year by year. His method is to give each report with its chain of transmitters and, where accounts disagree, to print them side by side and leave the reader to judge. The result is vast and often repetitive, but nearly every later Arabic and Persian chronicle of the early caliphate draws on it, and the modern English translation fills forty volumes.",
+    "zh": "塔巴里从创世一直写到 915 年，伊斯兰早期几百年按年排列。他每条记载都附上传述人的链条，说法互相矛盾时就并列抄出，判断留给读者。全书浩繁，重复不少，可后来阿拉伯文和波斯文写早期哈里发时代的史书，几乎都从这里取材；现代英译本足有四十卷。"
+  },
+  "checked": "2026-12-12"
+}

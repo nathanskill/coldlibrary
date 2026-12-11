@@ -1,0 +1,45 @@
+{
+  "id": "A-017007",
+  "slug": "tan-dun-ghost-opera",
+  "title": {
+    "orig": "Ghost Opera",
+    "en": "Ghost Opera",
+    "zh": "鬼戏"
+  },
+  "artist": {
+    "orig": "Tan Dun",
+    "en": "Tan Dun",
+    "zh": "谭盾",
+    "mbid": "0a94a7ff-f7f4-4b07-8a3b-c3daa4ce2fb8"
+  },
+  "year": 1997,
+  "released": "1997-03-18",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "experimental"
+  ],
+  "style": {
+    "en": "contemporary string quartet with pipa",
+    "zh": "当代弦乐四重奏与琵琶"
+  },
+  "label": "Nonesuch",
+  "tracks": 5,
+  "length": "35:46",
+  "mbid": "40990180-6454-3cc9-8371-5dd6d54f774f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/40990180-6454-3cc9-8371-5dd6d54f774f",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Ghost Opera: Act II: Earth Dance",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Tan Dun wrote Ghost Opera in 1994 for the Kronos Quartet and the pipa player Wu Man, drawing on the ritual ghost operas of his native Hunan. Besides their instruments the five players handle bowls of water, stones, paper and metal, and the five acts thread together a Bach prelude, lines from Shakespeare and a Hunan folk song. This disc is the recording by the five musicians the piece was written for.",
+    "zh": "1994 年谭盾为克罗诺斯四重奏和琵琶演奏家吴蛮写了《鬼戏》，素材来自家乡湖南祭祀用的鬼戏。五位乐手除了乐器，还要拨弄水、石头、纸和金属，五幕里串起一首巴赫前奏曲、几句莎士比亚和一首湖南民歌。这张唱片由作品题献的五位乐手录制。"
+  },
+  "checked": "2026-12-12"
+}

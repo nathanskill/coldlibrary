@@ -1,0 +1,49 @@
+{
+  "id": "B-002043",
+  "slug": "leo-africanus-description-of-africa",
+  "category": "history",
+  "title": {
+    "orig": "Cosmographia de Affrica",
+    "en": "Description of Africa",
+    "zh": "非洲志"
+  },
+  "author": {
+    "orig": "al-Ḥasan ibn Muḥammad al-Wazzān / Giovanni Leone",
+    "en": "Leo Africanus",
+    "zh": "利奥·阿非利加努斯",
+    "dates": "c. 1494 – c. 1550",
+    "dates_zh": "约 1494 – 约 1550"
+  },
+  "year": 1550,
+  "year_display": {
+    "en": "completed 1526; printed 1550",
+    "zh": "1526 年写成，1550 年刊行"
+  },
+  "lang": "it",
+  "origin": {
+    "en": "Italy",
+    "zh": "意大利"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/india.history.resource.88579",
+      "note": {
+        "en": "John Pory's English translation (1600), Hakluyt Society edition, vol. 1 (1896)",
+        "zh": "波里英译本（1600），哈克卢特学会版第一卷（1896）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q18205780",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Born in Granada and raised in Fez, al-Hasan al-Wazzan travelled as a diplomat across North Africa and the Sahel, was captured by Christian corsairs and presented to Pope Leo X, who had him baptised. In Rome he wrote this account of the cities, peoples and trade of Africa as far as Timbuktu. Printed by Ramusio in 1550, it was Europe's main description of the region for two centuries and is still read for what an insider saw.",
+    "zh": "瓦赞生于格拉纳达，在非斯长大，作为使节走遍北非和撒哈拉南缘，后被基督徒海盗俘获，献给教皇利奥十世并受洗。他在罗马写下这部书，记述非洲各地的城市、民族和商路，一直写到廷巴克图。1550 年由拉穆西奥刊印后，两百年间欧洲人认识这片土地主要靠它。"
+  },
+  "checked": "2026-12-12"
+}

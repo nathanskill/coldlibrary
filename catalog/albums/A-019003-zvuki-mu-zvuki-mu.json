@@ -1,0 +1,45 @@
+{
+  "id": "A-019003",
+  "slug": "zvuki-mu-zvuki-mu",
+  "title": {
+    "orig": "Звуки Му",
+    "en": "Zvuki Mu",
+    "zh": "Zvuki Mu"
+  },
+  "artist": {
+    "orig": "Звуки Му",
+    "en": "Zvuki Mu",
+    "zh": "Zvuki Mu",
+    "mbid": "d88d05da-e1a3-463a-97b1-245482550dfd"
+  },
+  "year": 1989,
+  "released": "1989",
+  "region": "RU",
+  "lang": "ru",
+  "genres": [
+    "rock",
+    "experimental"
+  ],
+  "style": {
+    "en": "art rock",
+    "zh": "艺术摇滚"
+  },
+  "label": "Opal Records",
+  "tracks": 10,
+  "length": "38:20",
+  "mbid": "59110b9b-c7c1-360a-80a3-306f399a5427",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/59110b9b-c7c1-360a-80a3-306f399a5427",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Zvuki_Mu_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Forgotten Sex",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Zvuki Mu's only internationally released album was produced by Brian Eno, recorded in twelve days in Moscow in November 1988 and mixed at AIR Studios in London. It gathers songs from the band's earlier tape albums Simple Things and Crimea, plus one new song, all written around Pyotr Mamonov's stage persona. Eno wanted to keep the band's rawness while Mamonov wanted a smooth finish, and the album was not issued in Russia until 1998.",
+    "zh": "这是Zvuki Mu唯一在海外发行的专辑，由布莱恩·伊诺制作，1988年11月在莫斯科用十二天录完，再到伦敦AIR录音室混音。内容多取自乐队早先的磁带专辑《简单的事》和《克里米亚》，另加一首新歌。录制时伊诺想保留乐队的粗粝，马莫诺夫却想要平滑干净，两人谈不拢；俄罗斯本土直到1998年才出版。"
+  },
+  "checked": "2026-12-12"
+}

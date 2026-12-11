@@ -1,0 +1,44 @@
+{
+  "id": "A-016005",
+  "slug": "black-flag-damaged",
+  "title": {
+    "orig": "Damaged",
+    "en": "Damaged",
+    "zh": "Damaged"
+  },
+  "artist": {
+    "orig": "Black Flag",
+    "en": "Black Flag",
+    "zh": "黑旗乐队",
+    "mbid": "9941a936-196a-4a62-ae53-a69cbc33f20e"
+  },
+  "year": 1981,
+  "released": "1981-11-16",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "punk"
+  ],
+  "style": {
+    "en": "hardcore punk",
+    "zh": "硬核朋克"
+  },
+  "label": "SST Records",
+  "tracks": 15,
+  "length": "35:32",
+  "mbid": "2cf40300-0f67-3136-9b84-57104f1f7a50",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/2cf40300-0f67-3136-9b84-57104f1f7a50",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Damaged_(Black_Flag_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Rise Above",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "The first Black Flag album, and the first with Henry Rollins, who had joined that year. Greg Ginn's guitar is atonal and harsh, and the songs move from party jokes to paranoia and self-loathing. A distributor refused to handle it as anti-parent, and the legal fight that followed blocked the band from releasing records under its name for a time. It remains a founding record of American hardcore and of SST, the label Ginn ran.",
+    "zh": "黑旗的第一张专辑，也是亨利·罗林斯当年加入后的第一张。格雷格·吉恩的吉他刺耳又不讲调性，歌从派对玩笑一路走到被害妄想和自我厌恶。有发行商嫌它反家长而拒绝经手，随后的官司一度让乐队不能用自己的名字出唱片。它是美国硬核的奠基唱片之一，也是吉恩自己的 SST 厂牌的门面。"
+  },
+  "checked": "2026-12-12"
+}

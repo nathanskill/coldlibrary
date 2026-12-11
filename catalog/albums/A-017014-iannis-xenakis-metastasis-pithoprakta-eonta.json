@@ -1,0 +1,45 @@
+{
+  "id": "A-017014",
+  "slug": "iannis-xenakis-metastasis-pithoprakta-eonta",
+  "title": {
+    "orig": "Metastasis / Pithoprakta / Eonta",
+    "en": "Metastasis / Pithoprakta / Eonta",
+    "zh": "变形／颗粒行动／存在"
+  },
+  "artist": {
+    "orig": "Iannis Xenakis",
+    "en": "Iannis Xenakis",
+    "zh": "伊阿尼斯·泽纳基斯",
+    "mbid": "4083d781-7973-4717-8e1b-0f8786437709"
+  },
+  "year": 1965,
+  "released": "1965",
+  "region": "FR",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "experimental"
+  ],
+  "style": {
+    "en": "stochastic music",
+    "zh": "随机音乐"
+  },
+  "label": "Le Chant du Monde",
+  "tracks": 3,
+  "length": "38:10",
+  "mbid": "78400cad-0828-351a-8446-e800d9a90d1e",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/78400cad-0828-351a-8446-e800d9a90d1e",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Metastaseis_(Xenakis)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Metastasis",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Xenakis trained as an engineer and worked in Le Corbusier's studio before turning to composition. Metastaseis of 1954 gives each string player of the orchestra a separate part, and its sliding glissandi are drawn from the same geometry he later used for the Philips Pavilion. Pithoprakta applies probability to swarms of plucked and struck notes. Maurice Le Roux conducts the ORTF orchestra in both, and in Eonta the pianist Yuji Takahashi is set against a small group of brass.",
+    "zh": "泽纳基斯学的是工程，在勒·柯布西耶的事务所工作过，后来才转向作曲。1954 年的《变形》让每位弦乐手各拉一个独立声部，层层滑奏的形状和他后来设计飞利浦馆用的是同一套几何。《颗粒行动》用概率安排成群的拨奏和敲击，两首都由莫里斯·勒鲁指挥；《存在》让钢琴家高桥悠治与一小队铜管对峙。"
+  },
+  "checked": "2026-12-12"
+}

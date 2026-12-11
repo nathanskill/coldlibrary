@@ -1,0 +1,49 @@
+{
+  "id": "B-003027",
+  "slug": "abhinavagupta-abhinavabharati",
+  "category": "aesthetics",
+  "title": {
+    "orig": "अभिनवभारती",
+    "en": "Abhinavabharati (Commentary on the Natyashastra)",
+    "zh": "《舞论》注疏（新护注）"
+  },
+  "author": {
+    "orig": "अभिनवगुप्त",
+    "en": "Abhinavagupta",
+    "zh": "新护（阿毗那婆笈多）",
+    "dates": "c. 950 – c. 1020",
+    "dates_zh": "约 950 – 约 1020"
+  },
+  "year": 1000,
+  "year_display": {
+    "en": "c. 1000",
+    "zh": "约 1000 年"
+  },
+  "lang": "sa",
+  "origin": {
+    "en": "Kashmir",
+    "zh": "克什米尔"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://sa.wikisource.org/wiki/नाट्यशास्त्रव्याख्या_अभिनवभारती",
+      "note": {
+        "en": "Sanskrit text, by chapter",
+        "zh": "梵文原文，分章"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q4667440",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Abhinavagupta's commentary on the Natyashastra survives incomplete and in corrupt manuscripts, and it is hard going. Its centre is the treatment of rasa in the sixth chapter, where he weighs earlier theories and argues that aesthetic relish arises when emotions shown on stage are generalised, freed from any one person's interest, and savoured by the receptive spectator. That account became the classical Indian theory of aesthetic experience and is still debated by philosophers of art.",
+    "zh": "新护为《舞论》所作的注疏，抄本残缺讹误，读来艰涩。全书的核心在第六章论“味”：他逐一检讨前人的说法，提出舞台上呈现的情感经过“普遍化”，脱离了任何个人的利害，才被有心的观众品尝为味。这一解释成为印度古典美学讲审美经验的主流学说，至今仍有哲学家讨论。"
+  },
+  "checked": "2026-12-12"
+}

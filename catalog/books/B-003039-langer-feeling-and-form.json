@@ -1,0 +1,40 @@
+{
+  "id": "B-003039",
+  "slug": "langer-feeling-and-form",
+  "category": "aesthetics",
+  "title": {
+    "orig": "Feeling and Form: A Theory of Art",
+    "en": "Feeling and Form",
+    "zh": "情感与形式"
+  },
+  "author": {
+    "orig": "Susanne K. Langer",
+    "en": "Susanne K. Langer",
+    "zh": "苏珊·朗格",
+    "dates": "1895 – 1985",
+    "dates_zh": "1895 – 1985"
+  },
+  "year": 1953,
+  "year_display": {
+    "en": "1953",
+    "zh": "1953 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q42189885",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Langer extends the theory of symbols from her Philosophy in a New Key into a full account of the arts. Each art, she argues, creates a virtual image that gives form to the life of feeling: painting makes virtual space, music virtual time, dance a play of virtual powers, literature virtual memory and history. The system can feel schematic and academic philosophy mostly set it aside, but its close attention to how each art works has kept it in use among musicians, dancers and critics.",
+    "zh": "朗格把《哲学新解》中的符号理论扩展为一套完整的艺术论。她认为每门艺术都创造一种“虚幻”形象，为情感赋形：绘画造出虚幻的空间，音乐造出虚幻的时间，舞蹈是虚幻力量的交互，文学造出虚幻的记忆与历史。体系有时显得公式化，学院哲学也多把它搁在一边，但它对各门艺术如何运作的细致观察，至今仍为乐、舞与批评界所用。"
+  },
+  "checked": "2026-12-12"
+}

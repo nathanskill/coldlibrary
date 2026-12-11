@@ -1,0 +1,46 @@
+{
+  "id": "A-019011",
+  "slug": "ivo-papasov-orpheus-ascending",
+  "title": {
+    "orig": "Orpheus Ascending",
+    "en": "Orpheus Ascending",
+    "zh": "奥菲斯升天"
+  },
+  "artist": {
+    "orig": "Ivo Papasov & His Bulgarian Wedding Band",
+    "en": "Ivo Papasov and His Bulgarian Wedding Band",
+    "zh": "伊沃·帕帕佐夫与保加利亚婚礼乐队",
+    "mbid": "a9f1b43f-9120-4f40-9638-701270466267"
+  },
+  "year": 1989,
+  "released": "1989",
+  "region": "BG",
+  "lang": "bg",
+  "genres": [
+    "traditional",
+    "world",
+    "jazz"
+  ],
+  "style": {
+    "en": "Bulgarian wedding music",
+    "zh": "保加利亚婚礼音乐"
+  },
+  "label": "Hannibal",
+  "tracks": 7,
+  "length": "53:25",
+  "mbid": "c9b2358f-eba2-3561-be34-eb07ee90a841",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/c9b2358f-eba2-3561-be34-eb07ee90a841",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Kopanitsa",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Orpheus Ascending was issued in 1989 by Hannibal, the label Joe Boyd founded, the first of two albums that brought Ivo Papasov's Bulgarian wedding music to an international audience. Papasov, a Roma clarinettist, led a band that took Thracian dance forms such as the kopanitsa and ruchenitsa, with their asymmetric meters, and opened them up with fast improvised solos that borrow from jazz. Its seven tracks run to more than fifty minutes.",
+    "zh": "《奥菲斯升天》1989年由乔·博伊德创办的Hannibal唱片发行，是把伊沃·帕帕佐夫的保加利亚婚礼音乐带给国际听众的两张专辑中的第一张。帕帕佐夫是罗姆人单簧管手，他的乐队以色雷斯舞曲为底，比如节拍不对称的科帕尼察和鲁切尼察，再用借自爵士的快速即兴把它们撑开。七首曲子总长五十多分钟。"
+  },
+  "checked": "2026-12-12"
+}

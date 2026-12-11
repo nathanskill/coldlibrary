@@ -1,0 +1,45 @@
+{
+  "id": "A-016001",
+  "slug": "ramones-ramones",
+  "title": {
+    "orig": "Ramones",
+    "en": "Ramones",
+    "zh": "Ramones"
+  },
+  "artist": {
+    "orig": "Ramones",
+    "en": "Ramones",
+    "zh": "雷蒙斯乐队",
+    "mbid": "d6ed7887-a401-47a8-893c-34b967444d26"
+  },
+  "year": 1976,
+  "released": "1976-04-23",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "punk",
+    "rock"
+  ],
+  "style": {
+    "en": "New York punk",
+    "zh": "纽约朋克"
+  },
+  "label": "Sire Records",
+  "tracks": 14,
+  "length": "29:13",
+  "mbid": "7de1e321-4a53-3feb-b83e-f1dab88bf952",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/7de1e321-4a53-3feb-b83e-f1dab88bf952",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Ramones_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Blitzkrieg Bop",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Fourteen songs in under half an hour, cut cheaply in about a week in early 1976. The four Ramones stripped rock back to fast downstrokes, three chords and deadpan lines about boredom, glue and B-movie violence. It sold modestly at first, yet British bands formed after the group's London shows that July, and nearly every punk record since has used its template.",
+    "zh": "十四首歌不到半小时，1976 年初只花一周左右、很少的钱录完。四个雷蒙斯把摇滚削到只剩快速下拨、三个和弦，唱的是无聊、吸胶和 B 级片里的暴力，口气一本正经。首发销量平平，但那年七月他们在伦敦演出后，一批英国乐队跟着组了起来，此后几乎所有朋克唱片都在用这张定下的格式。"
+  },
+  "checked": "2026-12-12"
+}

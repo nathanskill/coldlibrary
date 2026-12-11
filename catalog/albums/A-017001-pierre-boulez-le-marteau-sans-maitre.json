@@ -1,0 +1,45 @@
+{
+  "id": "A-017001",
+  "slug": "pierre-boulez-le-marteau-sans-maitre",
+  "title": {
+    "orig": "Le Marteau sans maître",
+    "en": "Le Marteau sans maître",
+    "zh": "无主之锤"
+  },
+  "artist": {
+    "orig": "Pierre Boulez",
+    "en": "Pierre Boulez",
+    "zh": "皮埃尔·布列兹",
+    "mbid": "3bce590b-479f-42ca-b9e0-82883e0db9a2"
+  },
+  "year": 1964,
+  "released": "1964",
+  "region": "FR",
+  "lang": "fr",
+  "genres": [
+    "classical",
+    "experimental"
+  ],
+  "style": {
+    "en": "serialism, chamber cantata",
+    "zh": "序列主义，室内康塔塔"
+  },
+  "label": "Disques Adès",
+  "tracks": 9,
+  "length": "32:32",
+  "mbid": "0274c95d-3619-45ed-9064-f37ff7292276",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/0274c95d-3619-45ed-9064-f37ff7292276",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Le_Marteau_sans_ma%C3%AEtre",
+    "wikipedia_zh": null
+  },
+  "start_with": "Le Marteau sans maître : III. \"l'artisanat furieux\"",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Boulez wrote this nine-movement cycle between 1953 and 1955, setting three short poems by René Char for alto voice and six players: alto flute, xylorimba, vibraphone, percussion, guitar and viola. The voice sings in only four movements, and the instrumental commentaries around them are built with strict serial methods. Here the composer conducts it himself; the piece became one of the best-known scores of the postwar avant-garde.",
+    "zh": "布列兹在 1953 至 1955 年间写成这部九个乐章的作品，为女低音和六件乐器谱写勒内·夏尔的三首短诗，乐器是中音长笛、木琴马林巴、颤音琴、打击乐、吉他和中提琴。人声只在四个乐章出现，其余是器乐评注，用严格的序列手法写成。这张由作曲家本人指挥，这部作品后来成了战后先锋派最有名的总谱之一。"
+  },
+  "checked": "2026-12-12"
+}

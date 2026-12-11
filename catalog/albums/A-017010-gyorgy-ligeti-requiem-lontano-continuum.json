@@ -1,0 +1,45 @@
+{
+  "id": "A-017010",
+  "slug": "gyorgy-ligeti-requiem-lontano-continuum",
+  "title": {
+    "orig": "Requiem / Lontano / Continuum",
+    "en": "Requiem / Lontano / Continuum",
+    "zh": "安魂曲／远方／连续"
+  },
+  "artist": {
+    "orig": "György Ligeti",
+    "en": "György Ligeti",
+    "zh": "利盖蒂·捷尔吉",
+    "mbid": "da5e774b-026a-4117-82a4-11d246c05a8b"
+  },
+  "year": 1969,
+  "released": "1969",
+  "region": "AT",
+  "lang": "la",
+  "genres": [
+    "classical",
+    "experimental"
+  ],
+  "style": {
+    "en": "micropolyphony",
+    "zh": "微复调"
+  },
+  "label": "Wergo",
+  "tracks": 3,
+  "length": "40:54",
+  "mbid": "bbd3c31a-a7d3-4c43-8c65-baa5f510026d",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/bbd3c31a-a7d3-4c43-8c65-baa5f510026d",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Requiem_(Ligeti)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Requiem",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Three Ligeti works from the 1960s, each in an early recording by the performers who first championed it. In the Requiem of 1963 to 1965, Michael Gielen conducts the Hessian Radio orchestra and Bavarian Radio Chorus through dense clusters of voices whose individual lines blur into a moving mass; its Kyrie is the music Stanley Kubrick used in 2001. Lontano does the same with orchestra, and Continuum, played by its dedicatee Antoinette Vischer, applies it to the harpsichord at high speed.",
+    "zh": "三部利盖蒂六十年代的作品，都由最早推广它们的演奏者录制。《安魂曲》由米夏埃尔·吉伦指挥，密集的声部各自行进，汇成缓缓移动的音团，其中的《垂怜经》就是库布里克在《2001太空漫游》里用的音乐。《远方》把同样的手法交给乐队，《连续》由题献者安托瓦妮特·菲舍尔在羽管键琴上高速弹出。"
+  },
+  "checked": "2026-12-12"
+}

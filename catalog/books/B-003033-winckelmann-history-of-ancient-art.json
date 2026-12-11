@@ -1,0 +1,57 @@
+{
+  "id": "B-003033",
+  "slug": "winckelmann-history-of-ancient-art",
+  "category": "aesthetics",
+  "title": {
+    "orig": "Geschichte der Kunst des Alterthums",
+    "en": "The History of Ancient Art",
+    "zh": "古代艺术史"
+  },
+  "author": {
+    "orig": "Johann Joachim Winckelmann",
+    "en": "Johann Joachim Winckelmann",
+    "zh": "约翰·约阿希姆·温克尔曼",
+    "dates": "1717 – 1768",
+    "dates_zh": "1717 – 1768"
+  },
+  "year": 1763,
+  "year_display": {
+    "en": "late 1763 (title page dated 1764)",
+    "zh": "1763 年末（扉页署 1764 年）"
+  },
+  "lang": "de",
+  "origin": {
+    "en": "Italy (written in Rome)",
+    "zh": "意大利（写于罗马）"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/johannwinckelman00winc",
+      "note": {
+        "en": "Scan of the first edition (Dresden, 1764), German",
+        "zh": "初版扫描本（德累斯顿，1764），德文"
+      }
+    },
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/gri_33125009752219",
+      "note": {
+        "en": "Scan of G. Henry Lodge's English translation (London, 1881), vol. 1",
+        "zh": "洛奇英译本扫描（伦敦，1881），第一卷"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q3974015",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Winckelmann wrote this in Rome while librarian to Cardinal Albani, and it was the first attempt to tell the history of ancient art as a history of styles rather than of artists' lives. He traces Egyptian, Etruscan and above all Greek art through phases of growth, perfection and decline, and ties them to climate and political freedom. Much of it rests on Roman copies and has since been corrected, but it shaped neoclassical taste, German literature and the study of archaeology.",
+    "zh": "温克尔曼在罗马任阿尔巴尼红衣主教的图书馆员时写成此书，第一次不按艺术家生平、而按风格演变来叙述古代艺术。他讲埃及、伊特鲁里亚，尤其是希腊艺术如何经历生长、成熟与衰落，并把这些变化归于气候与政治自由。书中许多论断依据的是罗马仿制品，后来多被修正，但它塑造了新古典主义的趣味、德国文学和考古学。"
+  },
+  "checked": "2026-12-12"
+}

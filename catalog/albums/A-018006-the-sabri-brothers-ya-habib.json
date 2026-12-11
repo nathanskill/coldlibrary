@@ -1,0 +1,45 @@
+{
+  "id": "A-018006",
+  "slug": "the-sabri-brothers-ya-habib",
+  "title": {
+    "orig": "Ya Habib",
+    "en": "Ya Habib",
+    "zh": "Ya Habib"
+  },
+  "artist": {
+    "orig": "صابری برادران",
+    "en": "The Sabri Brothers",
+    "zh": "萨布里兄弟",
+    "mbid": "758cdd59-8341-4500-a7b7-37341258dc15"
+  },
+  "year": 1990,
+  "released": "1990-05",
+  "region": "PK",
+  "lang": "ur",
+  "genres": [
+    "traditional",
+    "world"
+  ],
+  "style": {
+    "en": "qawwali",
+    "zh": "卡瓦力"
+  },
+  "label": "Real World",
+  "tracks": 4,
+  "length": "70:38",
+  "mbid": "9d0d2b14-cc7d-35b0-b6aa-23cfaf07f7a2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9d0d2b14-cc7d-35b0-b6aa-23cfaf07f7a2",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Saqia Aur Pila",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Led by Ghulam Farid Sabri and Maqbool Ahmed Sabri, the Karachi ensemble was among the first qawwali groups to perform widely in the West, years before Nusrat Fateh Ali Khan's fame abroad. This Real World album holds only four pieces, the opening one close to twenty-seven minutes, so each hymn has space to rise from a quiet start to full chorus. It is a fine record of the brothers' forceful, declamatory style of devotional singing.",
+    "zh": "这支卡拉奇乐团由古拉姆·法里德·萨布里和马克布勒·艾哈迈德·萨布里带领，早在努斯拉特成名海外之前就到西方演出，是最早走出去的卡瓦力乐团之一。这张Real World专辑只有四首，开篇一首将近二十七分钟，每首颂歌都能从低声起头一路推到全体合唱。兄弟俩铿锵有力的唱法在这里留下了很好的记录。"
+  },
+  "checked": "2026-12-12"
+}

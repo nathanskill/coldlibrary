@@ -1,0 +1,49 @@
+{
+  "id": "B-003030",
+  "slug": "vasari-lives-of-the-artists",
+  "category": "aesthetics",
+  "title": {
+    "orig": "Le vite de' più eccellenti architetti, pittori, et scultori italiani",
+    "en": "Lives of the Most Excellent Painters, Sculptors and Architects",
+    "zh": "艺苑名人传"
+  },
+  "author": {
+    "orig": "Giorgio Vasari",
+    "en": "Giorgio Vasari",
+    "zh": "乔尔乔·瓦萨里",
+    "dates": "1511 – 1574",
+    "dates_zh": "1511 – 1574"
+  },
+  "year": 1550,
+  "year_display": {
+    "en": "1550; enlarged edition 1568",
+    "zh": "1550 年；1568 年增订版"
+  },
+  "lang": "it",
+  "origin": {
+    "en": "Italy",
+    "zh": "意大利"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/25326",
+      "note": {
+        "en": "Gaston du C. de Vere's translation of the 1568 edition (1912–15), vol. 1 of 10",
+        "zh": "德维尔据 1568 年版的英译本（1912–15），十卷之第一卷"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q1645493",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "A painter and architect from Arezzo wrote the lives of Italian artists from Cimabue to Michelangelo, first in 1550 and in a much enlarged edition in 1568. He tells the story as a rebirth of the arts in three ages, climbing to Michelangelo, and in doing so more or less founded the history of art as a discipline. He favours Florence, repeats gossip and gets many facts wrong, but most accounts of the Renaissance still start from his anecdotes and judgments.",
+    "zh": "阿雷佐出身的画家兼建筑师瓦萨里，为从契马布埃到米开朗琪罗的意大利艺术家立传，1550 年初版，1568 年大幅增订。他把这段历史讲成艺术在三个时期里的复兴，一路攀升到米开朗琪罗，由此几乎开创了艺术史这门学问。他偏爱佛罗伦萨，采信传闻，事实多有出入，但讲文艺复兴的书至今大多从他的轶事和评断起步。"
+  },
+  "checked": "2026-12-12"
+}

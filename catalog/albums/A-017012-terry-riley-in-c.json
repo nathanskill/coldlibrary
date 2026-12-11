@@ -1,0 +1,45 @@
+{
+  "id": "A-017012",
+  "slug": "terry-riley-in-c",
+  "title": {
+    "orig": "In C",
+    "en": "In C",
+    "zh": "In C"
+  },
+  "artist": {
+    "orig": "Terry Riley",
+    "en": "Terry Riley",
+    "zh": "特里·赖利",
+    "mbid": "7bf257bf-19a8-4205-8ae8-98511e50b719"
+  },
+  "year": 1968,
+  "released": "1968",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "experimental"
+  ],
+  "style": {
+    "en": "minimalism",
+    "zh": "简约主义"
+  },
+  "label": "Columbia Masterworks",
+  "tracks": 2,
+  "length": "43:00",
+  "mbid": "01a680ee-20db-38b9-9325-cba238da8d7e",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/01a680ee-20db-38b9-9325-cba238da8d7e",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/In_C",
+    "wikipedia_zh": null
+  },
+  "start_with": "In C",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "In C, first performed in San Francisco in 1964, is a single page of 53 short melodic figures. Any number of players work through them in order, each deciding when to move on, over a steady pulse of high Cs on the piano. This 1968 Columbia album, made by Riley with musicians from the State University of New York at Buffalo, was the first recording and spread the piece worldwide. It is often cited as the starting point of musical minimalism.",
+    "zh": "《In C》1964 年在旧金山首演，乐谱只有一页，写着 53 个短小的旋律片段。人数不限，乐手按顺序演奏，各自决定何时进入下一个片段，底下由钢琴不停敲出高音 C 作为脉动。这张 1968 年哥伦比亚唱片是作品的第一版录音，由赖利和纽约州立大学布法罗分校的乐手录成，把它带到了世界各地。它常被看作简约主义音乐的起点。"
+  },
+  "checked": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "A-019004",
+  "slug": "nautilus-pompilius-razluka",
+  "title": {
+    "orig": "Разлука",
+    "en": "Razluka",
+    "zh": "离别"
+  },
+  "artist": {
+    "orig": "Наутилус Помпилиус",
+    "en": "Nautilus Pompilius",
+    "zh": "鹦鹉螺乐队",
+    "mbid": "247efe0f-80f1-477c-a4a0-b5cb1b8c832e"
+  },
+  "year": 1986,
+  "released": "1986-08",
+  "region": "RU",
+  "lang": "ru",
+  "genres": [
+    "rock"
+  ],
+  "style": {
+    "en": "new wave",
+    "zh": "新浪潮"
+  },
+  "tracks": 11,
+  "mbid": "b9f9d987-e3d0-3897-8509-fcede0191c7d",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/b9f9d987-e3d0-3897-8509-fcede0191c7d",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Скованные одной цепью",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Razluka, Nautilus Pompilius's third album, was recorded in August 1986 in a basement of the Sverdlovsk architectural institute, partly reworking songs from a session the band had abandoned. Vyacheslav Butusov wrote the music and sang, and most lyrics came from Ilya Kormiltsev. Songs such as Skovannye odnoy tsepyu and Kazanova travelled across the country on tape, and the album is one of those in Alexander Kushnir's book on a hundred Soviet rock tape albums.",
+    "zh": "《离别》是鹦鹉螺乐队的第三张专辑，1986年8月在斯维尔德洛夫斯克建筑学院的地下室录成，有一部分改自乐队自己放弃的一次录音。布图索夫作曲并主唱，歌词大多出自科尔米利采夫。《被同一条锁链锁住》《卡萨诺瓦》等歌靠磁带传遍全国，库什尼尔写一百张苏联摇滚磁带专辑的书里也有它。"
+  },
+  "checked": "2026-12-12"
+}

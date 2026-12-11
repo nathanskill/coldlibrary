@@ -1,0 +1,45 @@
+{
+  "id": "A-017002",
+  "slug": "la-monte-young-the-well-tuned-piano-81-x-25",
+  "title": {
+    "orig": "The Well‐Tuned Piano 81 X 25 6:17:50–11:18:59 PM NYC",
+    "en": "The Well-Tuned Piano 81 X 25 6:17:50–11:18:59 PM NYC",
+    "zh": "调律完善的钢琴 81 X 25"
+  },
+  "artist": {
+    "orig": "La Monte Young",
+    "en": "La Monte Young",
+    "zh": "拉·蒙特·扬",
+    "mbid": "40fa96a1-d9c0-4092-a0f9-ca1de5aa125a"
+  },
+  "year": 1987,
+  "released": "1987",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "experimental"
+  ],
+  "style": {
+    "en": "just intonation, drone minimalism",
+    "zh": "纯律，持续音简约主义"
+  },
+  "label": "Gramavision",
+  "tracks": 8,
+  "length": "302:07",
+  "mbid": "794575ac-003f-4e60-be3d-83b225282cdc",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/794575ac-003f-4e60-be3d-83b225282cdc",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Well-Tuned_Piano",
+    "wikipedia_zh": null
+  },
+  "start_with": "The Well‐Tuned Piano 81 X 25 6:17:50–11:18:59 PM NYC, Part 1",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Young began The Well-Tuned Piano in 1964 and kept extending it as an improvisation on a piano retuned to his own just-intonation scale. This five-CD set documents one complete performance, given in New York on 25 October 1981 on a Bösendorfer and lasting about five hours. The timings in the title are the clock times of that evening. It is the fullest document of a composer to whom much of drone minimalism's long durations and pure tunings can be traced.",
+    "zh": "扬从 1964 年起写《调律完善的钢琴》，此后不断扩充，在一架按他自己的纯律音阶重新调律的钢琴上即兴展开。这套五张 CD 记录了一场完整演出：1981 年 10 月 25 日在纽约，用一台贝森朵夫钢琴，长约五小时，标题里的时刻就是那晚的起止时间。持续音简约主义的超长时长和纯律，大多要追溯到他，这是他最完整的一份录音。"
+  },
+  "checked": "2026-12-12"
+}

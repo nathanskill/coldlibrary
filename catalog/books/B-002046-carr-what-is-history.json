@@ -1,0 +1,40 @@
+{
+  "id": "B-002046",
+  "slug": "carr-what-is-history",
+  "category": "history",
+  "title": {
+    "orig": "What Is History?",
+    "en": "What Is History?",
+    "zh": "历史是什么？"
+  },
+  "author": {
+    "orig": "Edward Hallett Carr",
+    "en": "E. H. Carr",
+    "zh": "E. H. 卡尔",
+    "dates": "1892 – 1982",
+    "dates_zh": "1892 – 1982"
+  },
+  "year": 1961,
+  "year_display": {
+    "en": "1961",
+    "zh": "1961 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United Kingdom",
+    "zh": "英国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q1766046",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Carr's 1961 Trevelyan lectures at Cambridge ask what a historical fact is and answer that it becomes one only when a historian selects it. He tells readers to study the historian before the history, and argues for causation, social context and the idea of progress against narrative for its own sake. Geoffrey Elton wrote a book-length reply, and the exchange has been the starting point of historiography courses in English ever since.",
+    "zh": "这是卡尔 1961 年在剑桥的特里维廉讲座。他追问什么才算历史事实，回答是：一件事要经过史家挑选才成为史实，所以读史之前先要了解写史的人。他强调因果、社会背景和进步观念，反对为叙事而叙事。埃尔顿专门写书回应，这场争论后来成了英语世界史学方法课的起点。"
+  },
+  "checked": "2026-12-12"
+}

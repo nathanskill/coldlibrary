@@ -1,0 +1,44 @@
+{
+  "id": "A-017008",
+  "slug": "seiji-ozawa-messiaen-turangalila-takemitsu-november-steps",
+  "title": {
+    "orig": "Messiaen: Turangalîla Symphony / Takemitsu: November Steps",
+    "en": "Messiaen: Turangalîla Symphony / Takemitsu: November Steps",
+    "zh": "梅西安：图伦加利拉交响曲／武满彻：十一月的阶梯"
+  },
+  "artist": {
+    "orig": "小澤征爾",
+    "en": "Seiji Ozawa",
+    "zh": "小泽征尔",
+    "mbid": "98c3e4e1-2f01-4ead-911f-8d4b95a6c461"
+  },
+  "year": 1968,
+  "released": "1968",
+  "region": "CA",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "20th-century orchestral",
+    "zh": "二十世纪管弦乐"
+  },
+  "label": "RCA Red Seal",
+  "tracks": 11,
+  "length": "97:26",
+  "mbid": "0e621b00-c38d-4b11-b69f-05d6a544fdf8",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/0e621b00-c38d-4b11-b69f-05d6a544fdf8",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/November_Steps",
+    "wikipedia_zh": null
+  },
+  "start_with": "November Steps",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Ozawa recorded this double album with the Toronto Symphony, of which he was then music director. Its fourth side holds the first recording of Toru Takemitsu's November Steps, commissioned by the New York Philharmonic and premiered under Ozawa in 1967, with Kinshi Tsuruta on biwa and Katsuya Yokoyama on shakuhachi. The two Japanese instruments are not blended into the orchestra but answer it across long pauses. The other three sides carry Messiaen's ten-movement Turangalîla Symphony.",
+    "zh": "小泽征尔当时是多伦多交响乐团的音乐总监，这套双张唱片就是和这个乐团录的。第四面是武满彻《十一月的阶梯》的首版录音，这部作品由纽约爱乐委约，1967 年由小泽首演，鹤田锦史弹琵琶，横山胜也吹尺八。两件日本乐器并不融进乐队，而是隔着长长的停顿与乐队应答。其余三面是梅西安十个乐章的《图伦加利拉交响曲》。"
+  },
+  "checked": "2026-12-12"
+}

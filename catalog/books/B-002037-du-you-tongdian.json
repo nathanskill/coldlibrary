@@ -1,0 +1,49 @@
+{
+  "id": "B-002037",
+  "slug": "du-you-tongdian",
+  "category": "history",
+  "title": {
+    "orig": "通典",
+    "en": "Comprehensive Institutions",
+    "zh": "通典"
+  },
+  "author": {
+    "orig": "杜佑",
+    "en": "Du You",
+    "zh": "杜佑",
+    "dates": "735 – 812",
+    "dates_zh": "735 – 812"
+  },
+  "year": 801,
+  "year_display": {
+    "en": "presented to the throne 801",
+    "zh": "801 年进呈"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China (Tang)",
+    "zh": "中国（唐）"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/通典",
+      "note": {
+        "en": "Chinese text (Chinese Wikisource)",
+        "zh": "原文（中文维基文库）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q2615272",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Du You spent more than thirty years on two hundred chapters that trace each institution of Chinese government from antiquity to the mid-Tang: revenue, examinations, offices, rites, music, the army, law, provinces and frontiers. He put the economy first, on the view that government begins with feeding people. It is the first of the great institutional encyclopedias and the model for the later works in the same form.",
+    "zh": "杜佑用三十多年写成二百卷，把历代典章一项项从上古理到盛唐：食货、选举、职官、礼、乐、兵、刑、州郡、边防。他把食货放在第一，认为治国先要让百姓有饭吃。这是第一部贯通古今的典制通史，后来马端临等人的同类著作都以它为样板。"
+  },
+  "checked": "2026-12-12"
+}

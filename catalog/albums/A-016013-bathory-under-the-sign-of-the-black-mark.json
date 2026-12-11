@@ -1,0 +1,44 @@
+{
+  "id": "A-016013",
+  "slug": "bathory-under-the-sign-of-the-black-mark",
+  "title": {
+    "orig": "Under the Sign of the Black Mark",
+    "en": "Under the Sign of the Black Mark",
+    "zh": "Under the Sign of the Black Mark"
+  },
+  "artist": {
+    "orig": "Bathory",
+    "en": "Bathory",
+    "zh": "Bathory",
+    "mbid": "d292b4cd-37bd-4a88-a823-8710f273cc31"
+  },
+  "year": 1987,
+  "released": "1987-05-11",
+  "region": "SE",
+  "lang": "en",
+  "genres": [
+    "metal"
+  ],
+  "style": {
+    "en": "black metal",
+    "zh": "黑金属"
+  },
+  "label": "Under One Flag",
+  "tracks": 10,
+  "length": "35:59",
+  "mbid": "1c00d633-95b2-3dc4-b57b-91df5d8d476f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1c00d633-95b2-3dc4-b57b-91df5d8d476f",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Under_the_Sign_of_the_Black_Mark",
+    "wikipedia_zh": null
+  },
+  "start_with": "Enter the Eternal Fire",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "Bathory was essentially Quorthon's project, and its third album was made cheaply with a rough mix. Shrieked vocals, tremolo guitars and occult themes are pushed further here than on the first two records, and slower pieces point toward the epic style he took up next. Its production and playing are limited, yet it strongly shaped the Norwegian black metal scene of the early 1990s.",
+    "zh": "Bathory 基本是 Quorthon 一个人的项目，这张第三专辑低成本录成，混音粗糙。尖叫式唱腔、震音吉他和神秘学题材，比前两张走得更远，几首慢歌也预示了他下一步的史诗路线。录音和演奏都有局限，但它深刻影响了九十年代初兴起的挪威黑金属。"
+  },
+  "checked": "2026-12-12"
+}

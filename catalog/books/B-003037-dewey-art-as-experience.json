@@ -1,0 +1,40 @@
+{
+  "id": "B-003037",
+  "slug": "dewey-art-as-experience",
+  "category": "aesthetics",
+  "title": {
+    "orig": "Art as Experience",
+    "en": "Art as Experience",
+    "zh": "艺术即经验"
+  },
+  "author": {
+    "orig": "John Dewey",
+    "en": "John Dewey",
+    "zh": "约翰·杜威",
+    "dates": "1859 – 1952",
+    "dates_zh": "1859 – 1952"
+  },
+  "year": 1934,
+  "year_display": {
+    "en": "1934",
+    "zh": "1934 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q2690629",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Grown from lectures Dewey gave at Harvard in 1931, the book refuses to separate art from ordinary life. Art, he argues, is experience made whole and intense, continuous with the rhythms of work, perception and need, and the habit of setting it apart in museums obscures this. The prose is long-winded and the examples thin, but it is the founding text of pragmatist aesthetics and has come back into favour with designers and art educators.",
+    "zh": "此书由杜威 1931 年在哈佛的讲座发展而来，拒绝把艺术同日常生活分开。他认为，艺术是被完成、被强化的经验，与劳动、知觉和需要的节奏一脉相连；把艺术供进博物馆的习惯，反而遮蔽了这一点。文字冗长，例证单薄，但它是实用主义美学的奠基之作，后来又在设计界和艺术教育界重新受到重视。"
+  },
+  "checked": "2026-12-12"
+}

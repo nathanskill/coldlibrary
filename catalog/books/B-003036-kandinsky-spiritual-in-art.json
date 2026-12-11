@@ -1,0 +1,49 @@
+{
+  "id": "B-003036",
+  "slug": "kandinsky-spiritual-in-art",
+  "category": "aesthetics",
+  "title": {
+    "orig": "Über das Geistige in der Kunst, insbesondere in der Malerei",
+    "en": "Concerning the Spiritual in Art",
+    "zh": "论艺术的精神"
+  },
+  "author": {
+    "orig": "Wassily Kandinsky",
+    "en": "Wassily Kandinsky",
+    "zh": "瓦西里·康定斯基",
+    "dates": "1866 – 1944",
+    "dates_zh": "1866 – 1944"
+  },
+  "year": 1911,
+  "year_display": {
+    "en": "1911 (title page dated 1912)",
+    "zh": "1911 年（扉页署 1912 年）"
+  },
+  "lang": "de",
+  "origin": {
+    "en": "Germany",
+    "zh": "德国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/46203",
+      "note": {
+        "en": "German text, third edition (Munich, 1912)",
+        "zh": "德文原文，第三版（慕尼黑，1912）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q51584128",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Published in Munich at the end of 1911, as Kandinsky was moving toward abstraction, this short book argues that art must answer an inner necessity and speak to the soul as music does. It sets out a psychology of colour and form, with yellow pressing outward and blue drawing inward, inside a spiritual and partly Theosophical view of history. The reasoning is loose and much of the colour theory is personal, but as a painter's manifesto it helped open the way to abstract art.",
+    "zh": "1911 年底在慕尼黑出版，正值康定斯基走向抽象之际。这本小书主张艺术应服从“内在需要”，像音乐一样直接诉诸心灵，并在一种带神智学色彩的精神史观里，讲出一套色彩与形状的心理学：黄色向外扩张，蓝色向内收敛。论证松散，色彩理论多出于个人感受，但作为画家的宣言，它为抽象艺术开了路。"
+  },
+  "checked": "2026-12-12"
+}

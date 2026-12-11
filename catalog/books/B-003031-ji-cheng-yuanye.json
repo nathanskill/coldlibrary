@@ -1,0 +1,40 @@
+{
+  "id": "B-003031",
+  "slug": "ji-cheng-yuanye",
+  "category": "aesthetics",
+  "title": {
+    "orig": "園冶",
+    "en": "The Craft of Gardens",
+    "zh": "园冶"
+  },
+  "author": {
+    "orig": "計成",
+    "en": "Ji Cheng",
+    "zh": "计成",
+    "dates": "1582 – c. 1642",
+    "dates_zh": "1582 – 约 1642"
+  },
+  "year": 1634,
+  "year_display": {
+    "en": "1634 (completed 1631)",
+    "zh": "1634 年刊行（1631 年成稿）"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q8060090",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "The first Chinese book given wholly to the making of gardens, by a late Ming painter turned garden designer. In three short volumes Ji Cheng covers choosing a site, laying out halls and pavilions, railings, windows, walls, paving, building rockeries and choosing stones, and ends on borrowing views from the scenery beyond the wall. Printed in 1634, it was long neglected in China and survived through copies kept in Japan; scholars brought it back into wide use in the 1930s.",
+    "zh": "第一部专论造园的中国书，作者计成是明末由画家转行的造园家。三卷篇幅不大，讲相地、立基、屋宇、栏杆、门窗、墙垣、铺地、掇山与选石，最后以“借景”收束，把墙外的山水也纳入园中。此书 1634 年刊行后在国内久被冷落，靠流传日本的刻本保存下来，二十世纪三十年代才经学者重新刊布。"
+  },
+  "checked": "2026-12-12"
+}

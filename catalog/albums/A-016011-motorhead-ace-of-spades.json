@@ -1,0 +1,45 @@
+{
+  "id": "A-016011",
+  "slug": "motorhead-ace-of-spades",
+  "title": {
+    "orig": "Ace of Spades",
+    "en": "Ace of Spades",
+    "zh": "黑桃 A"
+  },
+  "artist": {
+    "orig": "Motörhead",
+    "en": "Motörhead",
+    "zh": "摩托头",
+    "mbid": "57961a97-3796-4bf7-9f02-a985a8979ae9"
+  },
+  "year": 1980,
+  "released": "1980-11-08",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "metal",
+    "rock"
+  ],
+  "style": {
+    "en": "speed rock",
+    "zh": "速度摇滚"
+  },
+  "label": "Bronze",
+  "tracks": 12,
+  "length": "36:32",
+  "mbid": "51d51de2-0312-4798-8529-bed2ae2581c6",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/51d51de2-0312-4798-8529-bed2ae2581c6",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Ace_of_Spades_(Mot%C3%B6rhead_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Ace of Spades",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Lemmy, Fast Eddie Clarke and Phil Taylor recorded this with producer Vic Maile for Bronze, and it reached number four in Britain. Lemmy's distorted bass works almost as a rhythm guitar, and the songs run on gambling, the road and bad behaviour at full tilt. The title track overshadows the rest. Punks and metal fans both claimed the trio, and thrash drew heavily on its speed.",
+    "zh": "莱米、快手埃迪·克拉克和菲尔·泰勒三人跟制作人维克·梅尔为 Bronze 录了这张，英国榜最高第四。莱米把失真贝斯当节奏吉他用，歌里是赌博、巡演路上和各种胡闹，一路全速。同名曲的名气盖过了其余各首。朋克和金属乐迷都认这支三人乐队，激流金属的速度也有不少从这里来。"
+  },
+  "checked": "2026-12-12"
+}

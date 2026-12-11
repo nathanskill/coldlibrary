@@ -1,0 +1,40 @@
+{
+  "id": "B-003029",
+  "slug": "zeami-fushikaden",
+  "category": "aesthetics",
+  "title": {
+    "orig": "風姿花伝",
+    "en": "Fūshikaden (The Transmission of the Flower through Forms)",
+    "zh": "风姿花传"
+  },
+  "author": {
+    "orig": "世阿弥",
+    "en": "Zeami Motokiyo",
+    "zh": "世阿弥",
+    "dates": "1363 – 1443",
+    "dates_zh": "1363 – 1443"
+  },
+  "year": 1400,
+  "year_display": {
+    "en": "c. 1400–1418",
+    "zh": "约 1400–1418 年"
+  },
+  "lang": "ja",
+  "origin": {
+    "en": "Japan",
+    "zh": "日本"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q8193468",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "Zeami wrote these notes on noh over nearly two decades as secret instruction for his heirs, and they stayed in private hands until a printed edition appeared in 1909. He sets out training age by age, the art of imitation across many kinds of role, and above all the flower, the freshness an actor must keep producing for each audience. Exact about craft and shrewd about spectators, it is one of the great treatises on performance in any language.",
+    "zh": "世阿弥用近二十年写下这部能乐秘传，留给家中传人，直到 1909 年才排印出版。书中按年龄讲习艺，讲各类角色的模拟（物真似），核心是“花”：演员必须为每一批观众不断生出的新鲜感。对技艺的说明精确，对观众心理的体察老到，放在任何语言里都是第一流的表演论。"
+  },
+  "checked": "2026-12-12"
+}

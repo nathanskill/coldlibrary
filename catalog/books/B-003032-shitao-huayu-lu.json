@@ -1,0 +1,49 @@
+{
+  "id": "B-003032",
+  "slug": "shitao-huayu-lu",
+  "category": "aesthetics",
+  "title": {
+    "orig": "苦瓜和尚畫語錄",
+    "en": "Monk Bitter Melon's Remarks on Painting",
+    "zh": "苦瓜和尚画语录"
+  },
+  "author": {
+    "orig": "石濤",
+    "en": "Shitao",
+    "zh": "石涛",
+    "dates": "c. 1642 – 1707",
+    "dates_zh": "约 1642 – 1707"
+  },
+  "year": 1700,
+  "year_display": {
+    "en": "c. 1700",
+    "zh": "约 1700 年"
+  },
+  "lang": "lzh",
+  "origin": {
+    "en": "China",
+    "zh": "中国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/wiki/苦瓜和尚畫語錄",
+      "note": {
+        "en": "Classical Chinese text, eighteen chapters",
+        "zh": "文言原文，十八章"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q10426916",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Eighteen short chapters by an individualist painter of the early Qing who was born into the Ming imperial house. Shitao grounds all painting in what he calls the single stroke, the origin from which every form unfolds, and insists that a painter must find his own method rather than copy the ancients. The language is compressed and sometimes cloudy, but against an orthodox taste built on imitating old masters it was a bold claim for the self, and modern Chinese painters have leaned on it heavily.",
+    "zh": "清初画家石涛的画论，共十八章。石涛出身明宗室，他把一切绘画归于“一画”，视之为万象由此展开的本源，并主张画家要自立其法，不可一味临摹古人。文字凝练，有时玄奥难解，但在以仿古为正宗的时风里，这是为画家自我张目的大胆主张，近现代中国画家从中取益甚多。"
+  },
+  "checked": "2026-12-12"
+}

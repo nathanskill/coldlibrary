@@ -1,0 +1,45 @@
+{
+  "id": "A-018003",
+  "slug": "nikhil-banerjee-afternoon-ragas",
+  "title": {
+    "orig": "Afternoon Ragas",
+    "en": "Afternoon Ragas",
+    "zh": "午后拉格"
+  },
+  "artist": {
+    "orig": "Nikhil Banerjee",
+    "en": "Nikhil Banerjee",
+    "zh": "尼希尔·班纳吉",
+    "mbid": "470577f4-55be-4486-af40-a78c83609e0e"
+  },
+  "year": 1992,
+  "released": "1992",
+  "region": "IN",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "traditional"
+  ],
+  "style": {
+    "en": "Hindustani classical",
+    "zh": "印度斯坦古典音乐"
+  },
+  "label": "Raga Records",
+  "tracks": 8,
+  "length": "77:29",
+  "mbid": "33d136c0-2d42-45f8-bb03-e3308082f8a6",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/33d136c0-2d42-45f8-bb03-e3308082f8a6",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Afternoon_Ragas",
+    "wikipedia_zh": null
+  },
+  "start_with": "Rag Bhimplasri — Alap",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Nikhil Banerjee, a sitarist of the Maihar school, recorded these two afternoon ragas, Bhimpalasi and Multani, in 1970, but they stayed unreleased until 1992, six years after his death. Each raga is laid out in full, from unmetered alap through compositions in rising tempo to jhala. At over seventy-seven minutes, this unhurried disc is one of the best places to follow his patient, inward way of building a raga.",
+    "zh": "尼希尔·班纳吉是迈哈尔学派的西塔琴家，这两首午后拉格Bhimpalasi和Multani录于1970年，却直到1992年才出版，那时他已去世六年。每首拉格都完整走过无节拍的阿拉普、由慢到快的乐曲，再到贾拉。这张七十七分钟的从容长碟是认识他耐心内敛、一层层搭起拉格的好地方。"
+  },
+  "checked": "2026-12-12"
+}

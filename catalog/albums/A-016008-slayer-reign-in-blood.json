@@ -1,0 +1,44 @@
+{
+  "id": "A-016008",
+  "slug": "slayer-reign-in-blood",
+  "title": {
+    "orig": "Reign in Blood",
+    "en": "Reign in Blood",
+    "zh": "血之王朝"
+  },
+  "artist": {
+    "orig": "Slayer",
+    "en": "Slayer",
+    "zh": "杀手乐队",
+    "mbid": "bdacc37b-8633-4bf8-9dd5-4662ee651aec"
+  },
+  "year": 1986,
+  "released": "1986-10-07",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "metal"
+  ],
+  "style": {
+    "en": "thrash metal",
+    "zh": "激流金属"
+  },
+  "label": "Def Jam Recordings",
+  "tracks": 10,
+  "length": "29:01",
+  "mbid": "dbf1b3c0-1efb-4e5f-9fe1-4c42b144aa24",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/dbf1b3c0-1efb-4e5f-9fe1-4c42b144aa24",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Reign_in_Blood",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E8%A1%80%E4%B9%8B%E7%8E%8B%E6%9C%9D"
+  },
+  "start_with": "Raining Blood",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Ten songs in about twenty-nine minutes. Rick Rubin, coming from hip hop at Def Jam, gave Slayer a dry, clear sound in place of the reverb typical of metal production then, so the speed and the guitar trade-offs stay legible. Columbia declined to distribute it over its subject matter, and Geffen took it on. Thrash and death metal bands have measured their pace against it ever since.",
+    "zh": "十首歌约二十九分钟。从嘻哈那边过来的 Def Jam 制作人里克·鲁宾，没用当时金属唱片常见的厚混响，给了 Slayer 干燥清楚的声音，速度和两把吉他的交替都分得清。哥伦比亚唱片因题材拒绝发行，改由格芬接手。此后的激流和死亡金属乐队，一直拿它当速度的尺子。"
+  },
+  "checked": "2026-12-12"
+}

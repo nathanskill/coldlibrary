@@ -1,0 +1,49 @@
+{
+  "id": "B-003034",
+  "slug": "schiller-aesthetic-education",
+  "category": "aesthetics",
+  "title": {
+    "orig": "Über die ästhetische Erziehung des Menschen, in einer Reihe von Briefen",
+    "en": "On the Aesthetic Education of Man",
+    "zh": "审美教育书简"
+  },
+  "author": {
+    "orig": "Friedrich Schiller",
+    "en": "Friedrich Schiller",
+    "zh": "弗里德里希·席勒",
+    "dates": "1759 – 1805",
+    "dates_zh": "1759 – 1805"
+  },
+  "year": 1795,
+  "year_display": {
+    "en": "1795",
+    "zh": "1795 年"
+  },
+  "lang": "de",
+  "origin": {
+    "en": "Germany",
+    "zh": "德国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/6798",
+      "note": {
+        "en": "A nineteenth-century English translation, in a collection of his aesthetic essays",
+        "zh": "十九世纪英译本，收在席勒美学文集中"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q331159",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Twenty-seven letters, first written for the Danish prince who had granted Schiller a pension and then reworked for his journal Die Horen in 1795. Shaken by the course of the French Revolution, Schiller asks how people could become fit for freedom, and answers that beauty must do it: a play drive mediates between the pull of the senses and the demand for form. The argument is dense and idealistic, yet it set the terms for a century of thinking about art and education.",
+    "zh": "二十七封书信，最初写给资助席勒的丹麦奥古斯滕堡公爵，后经改写，1795 年发表在他主编的《季节女神》上。法国大革命的走向让席勒追问：人要怎样才配得上自由。他的回答是美：游戏冲动在感性冲动与形式冲动之间居中调和。论证繁密，理想色彩浓厚，却为此后一个世纪关于艺术与教育的思考定下了议题。"
+  },
+  "checked": "2026-12-12"
+}

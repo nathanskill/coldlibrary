@@ -1,0 +1,45 @@
+{
+  "id": "A-017011",
+  "slug": "luciano-berio-sinfonia",
+  "title": {
+    "orig": "Sinfonia",
+    "en": "Sinfonia",
+    "zh": "交响曲"
+  },
+  "artist": {
+    "orig": "Luciano Berio",
+    "en": "Luciano Berio",
+    "zh": "卢恰诺·贝里奥",
+    "mbid": "d61e77cc-80b3-4586-bf4e-91fe7f13165e"
+  },
+  "year": 1969,
+  "released": "1969",
+  "region": "IT",
+  "lang": "mul",
+  "genres": [
+    "classical",
+    "experimental"
+  ],
+  "style": {
+    "en": "collage, postwar avant-garde",
+    "zh": "拼贴，战后先锋派"
+  },
+  "label": "Columbia Masterworks",
+  "tracks": 4,
+  "length": "26:37",
+  "mbid": "931ed16e-338d-42dc-9eb5-c468fdbf2b27",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/931ed16e-338d-42dc-9eb5-c468fdbf2b27",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Sinfonia_(1968_Berio_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Sinfonia: Section III",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "The New York Philharmonic commissioned Sinfonia for its 125th season, and Berio recorded it with the orchestra and the eight amplified voices of the Swingle Singers soon after the 1968 premiere. This is the original four-section version; he added a fifth the next year. The third section runs the scherzo of Mahler's Second Symphony underneath a stream of quotations from Bach, Beethoven, Debussy, Ravel, Stravinsky and others, with spoken text from Beckett, a landmark of musical collage.",
+    "zh": "纽约爱乐为第一百二十五个乐季委约了这部《交响曲》，1968 年首演后不久，贝里奥指挥乐团和八位扩音演唱的斯温格尔歌手录下它，这是最初的四乐章版，第五乐章第二年才加上。第三乐章以马勒第二交响曲的谐谑曲为底，上面流过巴赫、德彪西、拉威尔、斯特拉文斯基等人的大量引用和贝克特的文字，是音乐拼贴的里程碑。"
+  },
+  "checked": "2026-12-12"
+}

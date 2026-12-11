@@ -1,0 +1,45 @@
+{
+  "id": "A-019009",
+  "slug": "laibach-opus-dei",
+  "title": {
+    "orig": "Opus Dei",
+    "en": "Opus Dei",
+    "zh": "Opus Dei"
+  },
+  "artist": {
+    "orig": "Laibach",
+    "en": "Laibach",
+    "zh": "莱巴赫乐队",
+    "mbid": "c779e090-909f-4403-a90e-c1d08cdbb719"
+  },
+  "year": 1987,
+  "released": "1987-03-23",
+  "region": "SI",
+  "lang": "de",
+  "genres": [
+    "electronic",
+    "experimental"
+  ],
+  "style": {
+    "en": "industrial",
+    "zh": "工业音乐"
+  },
+  "label": "Mute",
+  "tracks": 8,
+  "length": "36:59",
+  "mbid": "6c5d92c6-d16b-31ad-a424-2d18b058734e",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6c5d92c6-d16b-31ad-a424-2d18b058734e",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Opus_Dei_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Geburt einer Nation",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Opus Dei, Laibach's third album, was released by Mute in 1987. It recasts pop songs in martial industrial arrangements: Opus's Live Is Life appears twice, in German and English, and Queen's One Vision becomes Geburt einer Nation. The closing The Great Seal sets words from Churchill's 1940 speech and later became the anthem of the NSK State, the conceptual state of the art collective to which Laibach belongs.",
+    "zh": "莱巴赫的第三张专辑，1987年由Mute发行。奥地利乐队Opus的《Live Is Life》被改成德语、英语两个版本，皇后乐队的《One Vision》变成德语的《一个民族的诞生》，都套进军乐式的工业编排。结尾的《大印》用了丘吉尔1940年演讲的词，后来成了莱巴赫所属艺术团体NSK设立的概念国家的国歌。"
+  },
+  "checked": "2026-12-12"
+}

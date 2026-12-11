@@ -1,0 +1,49 @@
+{
+  "id": "B-002045",
+  "slug": "garcilaso-royal-commentaries-of-the-incas",
+  "category": "history",
+  "title": {
+    "orig": "Comentarios Reales de los Incas",
+    "en": "Royal Commentaries of the Incas",
+    "zh": "印卡王室述评"
+  },
+  "author": {
+    "orig": "Inca Garcilaso de la Vega",
+    "en": "Inca Garcilaso de la Vega",
+    "zh": "印卡·加西拉索·德拉维加",
+    "dates": "1539 – 1616",
+    "dates_zh": "1539 – 1616"
+  },
+  "year": 1609,
+  "year_display": {
+    "en": "Part I 1609; Part II 1617",
+    "zh": "第一部 1609 年，第二部 1617 年"
+  },
+  "lang": "es",
+  "origin": {
+    "en": "Spain",
+    "zh": "西班牙"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/firstpartofroyal01vega",
+      "note": {
+        "en": "Clements Markham's English translation, vol. 1 (Hakluyt Society, 1869)",
+        "zh": "马卡姆英译本第一卷（哈克卢特学会，1869）"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q83599",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "The son of a Spanish captain and an Inca noblewoman, Garcilaso left Peru at twenty and wrote this history decades later in Spain, from his mother's family's stories, letters from old schoolfellows and the Spanish chroniclers he set out to correct. Part I describes Inca rulers, laws, religion and daily life, Part II the conquest and civil wars. Its picture of the Incas is idealised, but it is the first major history of the Andes by a writer of mixed descent.",
+    "zh": "加西拉索的父亲是西班牙军官，母亲是印卡贵族。他二十岁离开秘鲁，几十年后在西班牙写成此书，依据母亲家族的讲述、旧同学的来信，以及他想要纠正的西班牙编年史。第一部写印卡诸王、法律、宗教和日常生活，第二部写征服与内战。他笔下的印卡有理想化之处，但这是混血作者写安第斯历史的第一部大书。"
+  },
+  "checked": "2026-12-12"
+}
