@@ -1,0 +1,40 @@
+{
+  "id": "B-007035",
+  "slug": "sacks-the-man-who-mistook-his-wife-for-a-hat",
+  "category": "science",
+  "title": {
+    "orig": "The Man Who Mistook His Wife for a Hat",
+    "en": "The Man Who Mistook His Wife for a Hat",
+    "zh": "错把妻子当帽子的人"
+  },
+  "author": {
+    "orig": "Oliver Sacks",
+    "en": "Oliver Sacks",
+    "zh": "奥利弗·萨克斯",
+    "dates": "1933–2015",
+    "dates_zh": "1933–2015"
+  },
+  "year": 1985,
+  "year_display": {
+    "en": "1985",
+    "zh": "1985 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q2603302",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "In the title case a man can describe features of an object and still fail to recognize what is in front of him. Sacks builds a narrative around the space between those abilities. The best question the book leaves a reader with concerns the things a clinical label can identify and the parts of a life that it leaves out.",
+    "zh": "标题里的那位男子说得出眼前物体的一些特征，却认不出这件东西。萨克斯把这两种能力之间的间隙写成了故事。这些临床叙事给读者留下一道好题目，当我们用一个诊断给困难命名时，究竟看清了什么，又把这个人的哪些生活经验留在了名称之外？"
+  },
+  "checked": "2026-12-14"
+}

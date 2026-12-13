@@ -1,0 +1,40 @@
+{
+  "id": "B-006034",
+  "slug": "said-orientalism",
+  "category": "thought",
+  "title": {
+    "orig": "Orientalism",
+    "en": "Orientalism",
+    "zh": "东方学"
+  },
+  "author": {
+    "orig": "Edward W. Said",
+    "en": "Edward W. Said",
+    "zh": "爱德华·萨义德",
+    "dates": "1935–2003",
+    "dates_zh": "1935–2003"
+  },
+  "year": 1978,
+  "year_display": {
+    "en": "1978",
+    "zh": "1978 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q1574967",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Said reads European scholarship and literature about the Orient alongside the institutions that made such writing authoritative. A description can travel from one writer to another until an inherited picture looks like an independent observation. The book became a starting point for postcolonial studies and drew long replies, among them a public exchange with Bernard Lewis.",
+    "zh": "萨义德把欧洲有关东方的学术和文学写作，放回赋予这些文字权威的制度中考察。一幅图景在作者之间反复转述，传来的说法慢慢有了亲眼观察的面貌。后殖民研究常从这本书讲起，它也招来许多反驳，与伯纳德·刘易斯的公开论争便是其中一场。"
+  },
+  "checked": "2026-12-14"
+}

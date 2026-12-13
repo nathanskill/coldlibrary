@@ -1,0 +1,41 @@
+{
+  "id": "A-032009",
+  "slug": "jagjit-singh-gulzar-marasim",
+  "title": {
+    "orig": "Marasim",
+    "en": "Marasim",
+    "zh": "Marasim"
+  },
+  "artist": {
+    "orig": "Jagjit Singh & Gulzar",
+    "en": "Jagjit Singh & Gulzar",
+    "zh": "贾吉特·辛格与古尔扎尔"
+  },
+  "year": 1999,
+  "released": "1999-05",
+  "region": "IN",
+  "lang": "ur",
+  "genres": [
+    "world",
+    "pop"
+  ],
+  "style": {
+    "en": "Ghazal",
+    "zh": "加扎尔"
+  },
+  "mbid": "ec1bd304-d3ed-3551-b082-978ec19426ca",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/ec1bd304-d3ed-3551-b082-978ec19426ca",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Ek Purana Mausam Lauta",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Gulzar has speaking tracks of his own on this collaboration with ghazal singer Jagjit Singh. A voice reciting words and a voice carrying them through a tune thus have separate places on the record. The division is worth attending to in a genre where a listener may come equally for the poet and for the singer.",
+    "zh": "古尔扎尔与加扎尔歌手贾吉特·辛格合作这张唱片，诗人亲自朗诵的段落也单独列了曲目。念出诗句的人和把它唱成旋律的人，在唱片上各有位置。对于既有人为诗而来、也有人为歌者而来的加扎尔，这个安排尤其值得留意。"
+  },
+  "checked": "2026-12-14"
+}

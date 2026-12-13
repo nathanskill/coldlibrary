@@ -1,0 +1,40 @@
+{
+  "id": "A-033003",
+  "slug": "jacqueline-du-pre-janet-baker-elgar-cello-concerto-sea-pictures",
+  "title": {
+    "orig": "Cello Concerto / Sea Pictures",
+    "en": "Cello Concerto / Sea Pictures",
+    "zh": "埃尔加：大提琴协奏曲与海景"
+  },
+  "artist": {
+    "orig": "Jacqueline du Pré & Janet Baker",
+    "en": "Jacqueline du Pré & Janet Baker",
+    "zh": "杰奎琳·杜普蕾与珍妮特·贝克"
+  },
+  "year": 1965,
+  "released": "1965",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Concerto and orchestral song",
+    "zh": "协奏曲与管弦乐伴奏歌曲"
+  },
+  "mbid": "d872a65a-4bdc-39b5-aba5-81c567d63410",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/d872a65a-4bdc-39b5-aba5-81c567d63410",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Cello Concerto in E Minor, Op. 85: I. Adagio - Moderato",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Jacqueline du Pré recorded the Elgar concerto with John Barbirolli and the London Symphony Orchestra at Kingsway Hall in August 1965, needing only two sessions, when she was twenty. EMI coupled it with Janet Baker singing Sea Pictures under the same conductor. Barbirolli had played in the cello section at the concerto's 1919 premiere, and critics still most often cite this version as the reference for the work.",
+    "zh": "杜普蕾 1965 年 8 月在伦敦金斯威音乐厅录下埃尔加大提琴协奏曲，巴比罗利指挥伦敦交响乐团，只用了两场录音时段，她当时二十岁。EMI 把它和同一指挥、珍妮特·贝克演唱的《海景》配成一张。巴比罗利年轻时在 1919 年首演的乐队里拉过大提琴。乐评谈这首协奏曲，最常拿来作参照的仍是这一版。"
+  },
+  "checked": "2026-12-14"
+}

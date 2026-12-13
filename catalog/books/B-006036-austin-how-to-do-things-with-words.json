@@ -1,0 +1,40 @@
+{
+  "id": "B-006036",
+  "slug": "austin-how-to-do-things-with-words",
+  "category": "thought",
+  "title": {
+    "orig": "How to Do Things with Words",
+    "en": "How to Do Things with Words",
+    "zh": "如何以言行事"
+  },
+  "author": {
+    "orig": "J. L. Austin",
+    "en": "J. L. Austin",
+    "zh": "J. L. 奥斯汀",
+    "dates": "1911–1960",
+    "dates_zh": "1911–1960"
+  },
+  "year": 1962,
+  "year_display": {
+    "en": "1962",
+    "zh": "1962 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United Kingdom",
+    "zh": "英国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q230356",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "A promise can fail in ways that have little to do with the truth of a sentence. Austin uses such ordinary cases to ask what a speaker does in speaking and what circumstances allow the act to come off. The lectures keep the abandoned distinctions visible, so the reader can watch examples do real work on a theory.",
+    "zh": "一句许诺可能落空，原因和句子的真假没有多大关系。奥斯汀从这种日常情形追问，说出一句话时，人究竟做了什么，这件事又要在什么条件下才算成立。讲稿保留了那些提出后又被放弃的区分，读者可以亲眼看例子怎样迫使理论改变。"
+  },
+  "checked": "2026-12-14"
+}

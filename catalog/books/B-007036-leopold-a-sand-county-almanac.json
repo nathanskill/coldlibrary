@@ -1,0 +1,40 @@
+{
+  "id": "B-007036",
+  "slug": "leopold-a-sand-county-almanac",
+  "category": "science",
+  "title": {
+    "orig": "A Sand County Almanac",
+    "en": "A Sand County Almanac",
+    "zh": "沙乡年鉴"
+  },
+  "author": {
+    "orig": "Aldo Leopold",
+    "en": "Aldo Leopold",
+    "zh": "奥尔多·利奥波德",
+    "dates": "1887–1948",
+    "dates_zh": "1887–1948"
+  },
+  "year": 1949,
+  "year_display": {
+    "en": "1949",
+    "zh": "1949 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q4659340",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Leopold begins with a year on a piece of Wisconsin land. The calendar makes a demanding discipline for the observer, since a month with little apparent activity still needs its entry. By the time he sets out his land ethic, plants, animals and soils already have places in the reader’s recollection of that year.",
+    "zh": "利奥波德先写威斯康星州一块土地上的一年。按月份记事，给观察者定下了一条规矩，再平静的月份也得为它写上一笔。到了他讨论土地伦理的时候，植物、动物和土壤早已在这一年的记忆里各有位置，读者知道这条伦理牵涉的是谁。"
+  },
+  "checked": "2026-12-14"
+}

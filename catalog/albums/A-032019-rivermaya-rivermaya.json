@@ -1,0 +1,44 @@
+{
+  "id": "A-032019",
+  "slug": "rivermaya-rivermaya",
+  "title": {
+    "orig": "RiverMaya",
+    "en": "RiverMaya",
+    "zh": "RiverMaya"
+  },
+  "artist": {
+    "orig": "Rivermaya",
+    "en": "Rivermaya",
+    "zh": "Rivermaya",
+    "mbid": "915a3ad2-45c7-4a37-90f6-16f57aeddbde"
+  },
+  "year": 1994,
+  "released": "1994",
+  "region": "PH",
+  "lang": "mul",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "style": {
+    "en": "Pinoy rock",
+    "zh": "菲律宾摇滚"
+  },
+  "label": "BMG Records Pilipinas",
+  "tracks": 11,
+  "mbid": "b642c153-e3b5-3ac1-b4d6-297d9ddf8087",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/b642c153-e3b5-3ac1-b4d6-297d9ddf8087",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Rivermaya_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "214",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "The first Rivermaya album brings together singer Bamboo Mañalac, songwriter and keyboard player Rico Blanco and guitarist Perf de Castro. Ulan and 214 give two routes into that line-up. The album keeps their work together in its original setting even for listeners who first encountered those songs as separate hits.",
+    "zh": "Rivermaya 的首张专辑留下了主唱 Bamboo Mañalac、键盘手兼词曲作者 Rico Blanco 和吉他手 Perf de Castro 一起工作时的阵容。《Ulan》和《214》是两个入口。熟悉热门单曲的人，可以在这里把歌放回最初这群人的曲目表里。"
+  },
+  "checked": "2026-12-14"
+}

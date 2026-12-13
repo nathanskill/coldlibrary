@@ -1,0 +1,43 @@
+{
+  "id": "A-033006",
+  "slug": "murray-perahia-bach-goldberg-variations",
+  "title": {
+    "orig": "Goldberg Variations",
+    "en": "Goldberg Variations",
+    "zh": "巴赫：哥德堡变奏曲"
+  },
+  "artist": {
+    "orig": "Murray Perahia",
+    "en": "Murray Perahia",
+    "zh": "默里·佩拉希亚",
+    "mbid": "71131221-cda2-4d28-8348-4574412d9c9f"
+  },
+  "year": 2000,
+  "released": "2000-09-01",
+  "region": "GB",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Keyboard variations",
+    "zh": "键盘变奏曲"
+  },
+  "label": "Sony Classical",
+  "tracks": 32,
+  "mbid": "50b9063a-f8be-3bdc-994d-767eea756bee",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/50b9063a-f8be-3bdc-994d-767eea756bee",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Goldberg Variations, BWV 988: Aria",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Murray Perahia's Goldberg Variations, released by Sony Classical in 2000, gives the aria, the thirty variations and the returning aria a track each. It won the 2001 Gramophone Award for instrumental recording and was nominated for a Grammy the same year. Unlike Glenn Gould's 1955 recording, which leaves out the repeats, Perahia observes most of them, so the same design unfolds at nearly twice the length.",
+    "zh": "佩拉希亚的《哥德堡变奏曲》2000 年由索尼古典发行，开头的咏叹调、三十段变奏和重现的咏叹调各占一轨。这张唱片获得 2001 年《留声机》器乐类大奖，同年入围格莱美。古尔德 1955 年那版不做反复，佩拉希亚保留了大部分反复，同一个结构展开到将近两倍的篇幅。"
+  },
+  "checked": "2026-12-14"
+}

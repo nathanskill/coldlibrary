@@ -1,0 +1,42 @@
+{
+  "id": "A-032007",
+  "slug": "fuzon-saagar",
+  "title": {
+    "orig": "ساگر",
+    "en": "Saagar",
+    "zh": "Saagar"
+  },
+  "artist": {
+    "orig": "Fuzön",
+    "en": "Fuzön",
+    "zh": "Fuzön"
+  },
+  "year": 2002,
+  "released": "2002",
+  "region": "PK",
+  "lang": "ur",
+  "genres": [
+    "pop",
+    "rock",
+    "world"
+  ],
+  "style": {
+    "en": "Raga-based pop rock",
+    "zh": "融入拉格的流行摇滚"
+  },
+  "mbid": "2cb5f2a7-3737-3c82-9994-de9a1a780c6b",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/2cb5f2a7-3737-3c82-9994-de9a1a780c6b",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Saagar_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Ankhon Ke Sagar",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Saagar brought Shafqat Amanat Ali’s singing into a Karachi studio partnership with guitarist Shallum Xavier and keyboard player Imran Momina. The group worked with Hindustani ragas in a pop song format. Its small line-up makes the musical problem unusually clear. A melodic tradition, a singer and two instrumental partners all have to find their places within the length of a song.",
+    "zh": "在卡拉奇，主唱沙夫卡特·阿马纳特·阿里与吉他手沙卢姆·泽维尔、键盘手伊姆兰·莫米纳做了这张专辑。三个人要把北印度拉格的材料写进流行歌曲。编制虽小，任务却很具体，一段有来历的旋律、一个人声和两位器乐伙伴，得在一首歌的长度里各得其所。"
+  },
+  "checked": "2026-12-14"
+}

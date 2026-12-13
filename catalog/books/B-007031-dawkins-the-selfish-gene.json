@@ -1,0 +1,40 @@
+{
+  "id": "B-007031",
+  "slug": "dawkins-the-selfish-gene",
+  "category": "science",
+  "title": {
+    "orig": "The Selfish Gene",
+    "en": "The Selfish Gene",
+    "zh": "自私的基因"
+  },
+  "author": {
+    "orig": "Richard Dawkins",
+    "en": "Richard Dawkins",
+    "zh": "理查德·道金斯",
+    "dates": "1941–",
+    "dates_zh": "1941–"
+  },
+  "year": 1976,
+  "year_display": {
+    "en": "1976",
+    "zh": "1976 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United Kingdom",
+    "zh": "英国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q212789",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Dawkins changes the unit in which the reader keeps count. A behaviour costly to one animal can still favour copies of a gene carried by its relatives. Working through such examples is more illuminating than taking the adjective in the title literally. The value of the metaphor lies in the different questions it makes possible.",
+    "zh": "道金斯请读者换一个计算得失的单位。一项行为让某只动物付出代价，却仍可能有利于亲属所携带的同一基因的拷贝。书名中的「自私」若只按日常意思去读，很容易错过这些例子的用意。这个比喻真正改变的是读者接下来会问的问题。"
+  },
+  "checked": "2026-12-14"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-006039",
+  "slug": "russell-the-problems-of-philosophy",
+  "category": "thought",
+  "title": {
+    "orig": "The Problems of Philosophy",
+    "en": "The Problems of Philosophy",
+    "zh": "哲学问题"
+  },
+  "author": {
+    "orig": "Bertrand Russell",
+    "en": "Bertrand Russell",
+    "zh": "伯特兰·罗素",
+    "dates": "1872–1970",
+    "dates_zh": "1872–1970"
+  },
+  "year": 1912,
+  "year_display": {
+    "en": "1912",
+    "zh": "1912 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United Kingdom",
+    "zh": "英国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q3393210",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Russell starts with a table whose colour and shape seem to change as the observer moves. By keeping that piece of furniture before the reader he can introduce the distance between an appearance and a claim about what exists. The example makes an inviting entrance even for someone who later disputes his account of sense-data.",
+    "zh": "罗素从面前的一张桌子讲起。观察者换一个位置，它的颜色和形状看上去就有了变化。让同一件家具始终留在眼前，哲学家便能带读者看见，从感觉出发到断言某物存在，中间究竟隔了几步。即使后来不接受他的感觉材料学说，这个入口也值得一走。"
+  },
+  "checked": "2026-12-14"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-001044",
+  "slug": "lewis-mere-christianity",
+  "category": "faith",
+  "title": {
+    "orig": "Mere Christianity",
+    "en": "Mere Christianity",
+    "zh": "返璞归真"
+  },
+  "author": {
+    "orig": "C. S. Lewis",
+    "en": "C. S. Lewis",
+    "zh": "C. S. 路易斯",
+    "dates": "1898–1963",
+    "dates_zh": "1898–1963"
+  },
+  "year": 1952,
+  "year_display": {
+    "en": "1952",
+    "zh": "1952 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United Kingdom",
+    "zh": "英国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q1078487",
+  "score": {
+    "value": 8.1
+  },
+  "review": {
+    "en": "The book grew out of wartime BBC talks, and Lewis still writes for someone who might turn the dial at any moment. A dispute about fairness gives him a place to begin an argument about moral law. The quick move from a familiar grievance to a large conclusion makes his reasoning unusually easy to follow and to question.",
+    "zh": "这些文字出自路易斯战时在英国广播公司的讲话。他从一场关于公不公平的争执讲起，带听众一步步走到道德律的问题。从日常委屈推到很大的结论，中间的几步走得特别快。读者看得见他的推理，也容易指出自己在哪一步想停下来。"
+  },
+  "checked": "2026-12-14"
+}

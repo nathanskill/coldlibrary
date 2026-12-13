@@ -1,0 +1,40 @@
+{
+  "id": "B-007038",
+  "slug": "hardy-a-mathematicians-apology",
+  "category": "science",
+  "title": {
+    "orig": "A Mathematician's Apology",
+    "en": "A Mathematician's Apology",
+    "zh": "一个数学家的辩白"
+  },
+  "author": {
+    "orig": "G. H. Hardy",
+    "en": "G. H. Hardy",
+    "zh": "G. H. 哈代",
+    "dates": "1877–1947",
+    "dates_zh": "1877–1947"
+  },
+  "year": 1940,
+  "year_display": {
+    "en": "1940",
+    "zh": "1940 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United Kingdom",
+    "zh": "英国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q619599",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Hardy offers a practising mathematician’s reasons for valuing a proof and lets examples bear part of the argument. His own tastes are so clearly declared that a reader can agree about the beauty of a demonstration and dispute the conclusions he draws about useful work. The essay makes that disagreement possible in unusually little space.",
+    "zh": "哈代写下一个数学家珍视证明的理由，还请具体的证明替自己做一部分辩护。他把自己的趣味交代得很清楚。读者完全可以同意某个证明很美，同时质疑他对数学用处的判断。这篇短文的好处，就在它用很少的篇幅给这样的分歧留下了位置。"
+  },
+  "checked": "2026-12-14"
+}

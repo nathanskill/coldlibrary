@@ -1,0 +1,40 @@
+{
+  "id": "B-001049",
+  "slug": "smith-the-religions-of-man",
+  "category": "faith",
+  "title": {
+    "orig": "The Religions of Man",
+    "en": "The Religions of Man",
+    "zh": "人的宗教"
+  },
+  "author": {
+    "orig": "Huston Smith",
+    "en": "Huston Smith",
+    "zh": "休斯顿·史密斯",
+    "dates": "1919–2016",
+    "dates_zh": "1919–2016"
+  },
+  "year": 1958,
+  "year_display": {
+    "en": "1958",
+    "zh": "1958 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q16979667",
+  "score": {
+    "value": 8.1
+  },
+  "review": {
+    "en": "Smith developed this introduction out of his teaching and a television course in St. Louis. He asks what a religious practice looks like to the person who has undertaken it. That sympathetic question gives the book continuity across traditions. Later editions use the title The World’s Religions, a useful clue when looking for the original in a catalogue.",
+    "zh": "史密斯把自己在圣路易斯讲过的课和电视课程写成了书。要理解一种宗教实践，先问问正在实践它的人从中看到了什么，这个问题贯穿各章。一九五八年初版题作《人的宗教》，后来改题 The World's Religions。两种书名都能在书目里遇见。"
+  },
+  "checked": "2026-12-14"
+}

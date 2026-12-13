@@ -1,0 +1,40 @@
+{
+  "id": "B-001042",
+  "slug": "suzuki-zen-mind-beginners-mind",
+  "category": "faith",
+  "title": {
+    "orig": "Zen Mind, Beginner's Mind",
+    "en": "Zen Mind, Beginner's Mind",
+    "zh": "禅者的初心"
+  },
+  "author": {
+    "orig": "鈴木俊隆",
+    "en": "Shunryu Suzuki",
+    "zh": "铃木俊隆",
+    "dates": "1904–1971",
+    "dates_zh": "1904–1971"
+  },
+  "year": 1970,
+  "year_display": {
+    "en": "1970",
+    "zh": "1970 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q8068956",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "A student recorded Suzuki’s talks to a small Zen group in California. Their origins in a practice room matter. A remark on posture or breathing poses a difficulty that someone sitting on a cushion can actually try out. The short chapters preserve that distance between grasping an instruction and finding out what it asks of the body.",
+    "zh": "铃木俊隆在加州给一小群禅修者讲课，学生把这些话录了下来。书里说到坐姿、呼吸，坐在蒲团上的人当即就能试一试。短短一章留出的余地，恰好够人发现，听懂一句指点和用身体把它做到，中间还有一段路。"
+  },
+  "checked": "2026-12-14"
+}

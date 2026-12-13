@@ -1,0 +1,43 @@
+{
+  "id": "A-032010",
+  "slug": "jagjit-and-chitra-singh-a-milestone",
+  "title": {
+    "orig": "A Milestone",
+    "en": "A Milestone",
+    "zh": "A Milestone"
+  },
+  "artist": {
+    "orig": "Jagjit Singh & Chitra Singh",
+    "en": "Jagjit Singh & Chitra Singh",
+    "zh": "贾吉特·辛格与奇特拉·辛格"
+  },
+  "year": 1980,
+  "released": "1980",
+  "region": "IN",
+  "lang": "ur",
+  "genres": [
+    "world",
+    "pop"
+  ],
+  "style": {
+    "en": "Ghazal",
+    "zh": "加扎尔"
+  },
+  "label": "EMI",
+  "tracks": 10,
+  "mbid": "f4dad13b-d85f-4c2b-8268-392773f6bfec",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/f4dad13b-d85f-4c2b-8268-392773f6bfec",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Mil kar juda hue to na soya karenge ham",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Jagjit and Chitra Singh share the billing on this Indian ghazal LP. The original programme is short enough to keep the separate poems in view as the singers take their turns. That distribution of attention is one of the attractions of the format. A listener can begin with a single setting and still find a quite different voice elsewhere on the record.",
+    "zh": "印度的加扎尔唱片里，贾吉特·辛格和奇特拉·辛格常常联名出现。这张密纹唱片把一首首诗分别列出，谁来唱哪一篇，也成了曲序的一部分。听众可以先为其中一首诗停下来，再循着署名找下去，在同一张专辑上认识另一位歌者。"
+  },
+  "checked": "2026-12-14"
+}

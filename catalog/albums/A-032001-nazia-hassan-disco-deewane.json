@@ -1,0 +1,43 @@
+{
+  "id": "A-032001",
+  "slug": "nazia-hassan-disco-deewane",
+  "title": {
+    "orig": "ڈسکو دیوانے",
+    "en": "Disco Deewane",
+    "zh": "Disco Deewane"
+  },
+  "artist": {
+    "orig": "Nazia Hassan",
+    "en": "Nazia Hassan",
+    "zh": "娜齐娅·哈桑",
+    "mbid": "c2110835-2d01-400a-8c66-22b65c6eecbf"
+  },
+  "year": 1981,
+  "released": "1981-04-03",
+  "region": "GB",
+  "lang": "ur",
+  "genres": [
+    "pop",
+    "dance"
+  ],
+  "style": {
+    "en": "Pakistani disco",
+    "zh": "巴基斯坦迪斯科"
+  },
+  "tracks": 10,
+  "mbid": "0357492b-70bd-4043-a861-6900fd886590",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/0357492b-70bd-4043-a861-6900fd886590",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Disco_Deewane",
+    "wikipedia_zh": null
+  },
+  "start_with": "Disco Deewane, Part I",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "The original LP divides its title song into two parts. The first arrives near the beginning, the second closes the other side, and eight more songs share the space between and around them. That layout gives some idea of how much more Nazia Hassan’s debut offered a record buyer who came looking for the famous dance number.",
+    "zh": "原版唱片把同名曲分成两段，第一段很早就出现，第二段要等到翻面后才在结尾重逢。整张唱片还有另外八首歌。冲着一首舞曲来买唱片的人，就这样被娜齐娅·哈桑的首张专辑领着走了两面，最后才回到原来那支曲子。"
+  },
+  "checked": "2026-12-14"
+}

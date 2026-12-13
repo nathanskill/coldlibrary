@@ -1,0 +1,42 @@
+{
+  "id": "A-032016",
+  "slug": "bodyslam-believe",
+  "title": {
+    "orig": "Believe",
+    "en": "Believe",
+    "zh": "Believe"
+  },
+  "artist": {
+    "orig": "bodyslam",
+    "en": "bodyslam",
+    "zh": "bodyslam",
+    "mbid": "3330d920-689e-40aa-94cf-96a86217272a"
+  },
+  "year": 2005,
+  "released": "2005-04-22",
+  "region": "TH",
+  "lang": "th",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "style": {
+    "en": "Thai rock",
+    "zh": "泰国摇滚"
+  },
+  "mbid": "6fa2f67a-2106-43ff-95b5-c5a9e8dd18af",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6fa2f67a-2106-43ff-95b5-c5a9e8dd18af",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "ขอบฟ้า",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Believe marks Bodyslam’s move from Music Bugs to Genie Records. The new line-up included guitarist Yod and drummer Chad. Khop Fa, the second song on the album, gives a concrete place to start tracing the history of that line-up, which came together at the same moment as the change of label.",
+    "zh": "Bodyslam 从 Music Bugs 转到 Genie Records，也在这时候迎来吉他手 Yod 和鼓手 Chad。第二首《ขอบฟ้า》给了认识这套阵容的一个起点。在一张唱片上，既能找到乐队换了东家的印记，也能找到后来一起站上舞台的人。"
+  },
+  "checked": "2026-12-14"
+}

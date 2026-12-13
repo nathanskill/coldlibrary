@@ -1,0 +1,51 @@
+{
+  "id": "B-006031",
+  "slug": "mill-on-liberty",
+  "category": "thought",
+  "title": {
+    "orig": "On Liberty",
+    "en": "On Liberty",
+    "zh": "论自由"
+  },
+  "author": {
+    "orig": "John Stuart Mill",
+    "en": "John Stuart Mill",
+    "zh": "约翰·斯图尔特·密尔",
+    "dates": "1806–1873",
+    "dates_zh": "1806–1873"
+  },
+  "year": 1859,
+  "year_display": {
+    "en": "1859",
+    "zh": "1859 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United Kingdom",
+    "zh": "英国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/onliberty03millgoog",
+      "note": {
+        "en": "London, 1859. Scan of the English text.",
+        "zh": "1859 年伦敦版，英文原书扫描。"
+      }
+    }
+  ],
+  "stacks": [
+    "S-005204"
+  ],
+  "wikidata": "Q1055881",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Mill asks what authority a majority may exercise over someone whose opinions or habits it dislikes. The chapter on discussion gives a particularly demanding case. Even a person holding a true belief may cease to understand it if nobody is free to challenge it. That observation makes an abstract liberty matter to the person who already has the floor.",
+    "zh": "密尔问，多数人遇到自己不喜欢的见解和生活方式，究竟可以管到哪一步。论讨论自由的一章把难题交给了自认正确的人。一个信念即使是真的，若再也没有人能反驳，持有它的人也可能渐渐说不出自己信它的理由。"
+  },
+  "checked": "2026-12-14"
+}

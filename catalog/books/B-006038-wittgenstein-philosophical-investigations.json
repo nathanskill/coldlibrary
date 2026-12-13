@@ -1,0 +1,40 @@
+{
+  "id": "B-006038",
+  "slug": "wittgenstein-philosophical-investigations",
+  "category": "thought",
+  "title": {
+    "orig": "Philosophische Untersuchungen",
+    "en": "Philosophical Investigations",
+    "zh": "哲学研究"
+  },
+  "author": {
+    "orig": "Ludwig Wittgenstein",
+    "en": "Ludwig Wittgenstein",
+    "zh": "路德维希·维特根斯坦",
+    "dates": "1889–1951",
+    "dates_zh": "1889–1951"
+  },
+  "year": 1953,
+  "year_display": {
+    "en": "1953",
+    "zh": "1953 年"
+  },
+  "lang": "de",
+  "origin": {
+    "en": "United Kingdom",
+    "zh": "英国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q772496",
+  "score": {
+    "value": 9.2
+  },
+  "review": {
+    "en": "Wittgenstein asks a reader to imagine people learning a game, following an instruction or finding a use for a word. The short remarks leave room for an objection and often give it the next turn. One achievement of the book is that its reader acquires a practical habit of testing a generalisation against another ordinary case.",
+    "zh": "维特根斯坦请读者设想，有人学着玩一种游戏，照着命令做事，或者刚学会一个词的用法。短短的评注里常给异议留个位子，下一段就轮到对方开口。这样读下去，遇到一句笼统判断时，人会养成习惯，另找一个寻常例子试试它是否站得住。"
+  },
+  "checked": "2026-12-14"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "B-001040",
+  "slug": "book-of-mormon",
+  "category": "faith",
+  "title": {
+    "orig": "Book of Mormon",
+    "en": "Book of Mormon",
+    "zh": "摩尔门经"
+  },
+  "author": null,
+  "year": 1830,
+  "year_display": {
+    "en": "1830",
+    "zh": "1830 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": {
+    "en": "Latter Day Saint movement",
+    "zh": "后期圣徒运动"
+  },
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/Book_of_Mormon_(1830)",
+      "note": {
+        "en": "English text of the 1830 Palmyra edition",
+        "zh": "1830 年帕尔迈拉版英文原文"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q459842",
+  "score": null,
+  "unscored": "scripture",
+  "review": {
+    "en": "Mormon and his son Moroni appear in these pages as keepers of records. The account passes through many other hands before the reader reaches their farewells. The 1830 printing in Palmyra preserves an early arrangement of the chapters. It gives readers a way to follow the narrative in the form its first readers knew.",
+    "zh": "摩尔门和他的儿子摩罗乃在经中保管、编写记录，书里还收进了他们所征引的其他叙述者的记载。一八三〇年在帕尔迈拉印行的初版保留了早期的分章方式。循着那一版的次序，可以看到这部经典最初以怎样的面貌来到读者手中。"
+  },
+  "checked": "2026-12-14"
+}

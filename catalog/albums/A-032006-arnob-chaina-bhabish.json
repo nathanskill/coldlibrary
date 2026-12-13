@@ -1,0 +1,42 @@
+{
+  "id": "A-032006",
+  "slug": "arnob-chaina-bhabish",
+  "title": {
+    "orig": "চাইনা ভাবিস",
+    "en": "Chaina Bhabish",
+    "zh": "Chaina Bhabish"
+  },
+  "artist": {
+    "orig": "অর্ণব",
+    "en": "Arnob",
+    "zh": "Arnob",
+    "mbid": "907267db-d40d-4b1c-894a-3ee471df0744"
+  },
+  "year": 2005,
+  "released": "2005",
+  "region": "BD",
+  "lang": "bn",
+  "genres": [
+    "pop",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "Bengali singer-songwriter",
+    "zh": "孟加拉语唱作"
+  },
+  "mbid": "6e4ea0ea-c99b-42b9-918a-580cca39be9c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/6e4ea0ea-c99b-42b9-918a-580cca39be9c",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Chaina_Bhabish",
+    "wikipedia_zh": null
+  },
+  "start_with": "Amar Hariye Jawa",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Arnob’s first solo album opens with Amar Hariye Jawa and runs to thirteen songs, released on CD by Ektaar Music. A Dhaka newspaper was already reviewing it in May 2005 and took notice of its illustrated cover as well as the songs. Until then he had been known as a member of the band Bangla, and this was the first full record to carry his name alone.",
+    "zh": "孟加拉歌手 Arnob 的首张个人专辑以《Amar Hariye Jawa》开篇，共十三首，由 Ektaar Music 发行 CD。达卡的报纸在二〇〇五年五月就评过这张唱片，歌之外还特别提到了封套的插画。此前人们多半是在乐队 Bangla 里认识他，这是第一张只署他一个人名字的完整唱片。"
+  },
+  "checked": "2026-12-14"
+}

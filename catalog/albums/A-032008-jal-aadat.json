@@ -1,0 +1,42 @@
+{
+  "id": "A-032008",
+  "slug": "jal-aadat",
+  "title": {
+    "orig": "Aadat",
+    "en": "Aadat",
+    "zh": "Aadat"
+  },
+  "artist": {
+    "orig": "Jal",
+    "en": "Jal",
+    "zh": "Jal",
+    "mbid": "5b1d4609-4b22-44b2-8bef-1f089734c987"
+  },
+  "year": 2004,
+  "released": "2004-09-27",
+  "region": "PK",
+  "lang": "ur",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "style": {
+    "en": "Pakistani pop rock",
+    "zh": "巴基斯坦流行摇滚"
+  },
+  "mbid": "150cfad7-387a-3369-bc96-d025f70b958a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/150cfad7-387a-3369-bc96-d025f70b958a",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Aadat_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Aadat",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Several songs on Jal’s album also appear under different names on former singer Atif Aslam’s solo record Jal Pari. Farhan Saeed takes the lead vocal here, alongside guitarist Goher Mumtaz. Following one song across the two records gives a better sense of the band’s early history than treating a familiar title as proof that two recordings are identical.",
+    "zh": "Jal 这张专辑中的几首歌，也以不同名称出现在前主唱阿蒂夫·阿斯拉姆的个人唱片《Jal Pari》里。这个版本由法尔汗·赛义德主唱，戈赫尔·穆姆塔兹弹吉他。挑一首歌，对照两套署名，乐队早期的人事和作品怎样分头走便清楚得多。"
+  },
+  "checked": "2026-12-14"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "B-006032",
+  "slug": "wollstonecraft-a-vindication-of-the-rights-of-woman",
+  "category": "thought",
+  "title": {
+    "orig": "A Vindication of the Rights of Woman",
+    "en": "A Vindication of the Rights of Woman",
+    "zh": "女权辩护"
+  },
+  "author": {
+    "orig": "Mary Wollstonecraft",
+    "en": "Mary Wollstonecraft",
+    "zh": "玛丽·沃斯通克拉夫特",
+    "dates": "1759–1797",
+    "dates_zh": "1759–1797"
+  },
+  "year": 1792,
+  "year_display": {
+    "en": "1792",
+    "zh": "1792 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United Kingdom",
+    "zh": "英国"
+  },
+  "tradition": null,
+  "full_text": "free",
+  "read": [
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/vindicationofrig00wol",
+      "note": {
+        "en": "Boston, 1792. Scan of the English text.",
+        "zh": "1792 年波士顿版，英文原书扫描。"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q300646",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Wollstonecraft follows an argument about education into the household. An upbringing that rewards a girl for pleasing others gives the adult little chance to exercise the judgement that moral responsibility requires. The book gains force whenever it follows that connection all the way from an apparently harmless accomplishment to the dependence it can help sustain.",
+    "zh": "沃斯通克拉夫特把教育问题一路追到家庭里。一个女孩如果从小只因讨人喜欢而得到赞许，长大后便很难获得独立判断的机会，偏偏人们又要她为自己的行为负责。书中最有力的段落，正是从一项看似无害的才艺追问到它所维系的依附关系。"
+  },
+  "checked": "2026-12-14"
+}

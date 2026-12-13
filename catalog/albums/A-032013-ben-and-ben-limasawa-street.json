@@ -1,0 +1,44 @@
+{
+  "id": "A-032013",
+  "slug": "ben-and-ben-limasawa-street",
+  "title": {
+    "orig": "Limasawa Street",
+    "en": "Limasawa Street",
+    "zh": "Limasawa Street"
+  },
+  "artist": {
+    "orig": "Ben&Ben",
+    "en": "Ben&Ben",
+    "zh": "Ben&Ben",
+    "mbid": "c064274e-5d1e-4ac9-aee5-7b984856fd43"
+  },
+  "year": 2019,
+  "released": "2019-05-12",
+  "region": "PH",
+  "lang": "mul",
+  "genres": [
+    "folk",
+    "pop"
+  ],
+  "style": {
+    "en": "Filipino folk pop",
+    "zh": "菲律宾民谣流行"
+  },
+  "label": "Sony Music Philippines",
+  "tracks": 13,
+  "mbid": "1bfacc9d-1f0b-42ae-94b4-a52a183408a5",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/1bfacc9d-1f0b-42ae-94b4-a52a183408a5",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Limasawa_Street",
+    "wikipedia_zh": null
+  },
+  "start_with": "Pagtingin",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "The Guico twins front a band that writes in both Filipino and English. On this debut, Pagtingin leads directly into Fall, and the run from Talaarawan to Hummingbird makes the change of language visible again. The record gives the two repertoires one shared sequence and gives a listener several chances to cross between them.",
+    "zh": "吉科家的双胞胎兄弟领着乐队，用菲律宾语和英语写歌。首张专辑里，《Pagtingin》之后紧接着《Fall》，《Talaarawan》之后又是《Hummingbird》。两种语言共用一条曲序，听者只要按顺序往下走，就会几次跨过它们之间的界线。"
+  },
+  "checked": "2026-12-14"
+}

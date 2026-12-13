@@ -1,0 +1,40 @@
+{
+  "id": "B-007033",
+  "slug": "sagan-cosmos",
+  "category": "science",
+  "title": {
+    "orig": "Cosmos",
+    "en": "Cosmos",
+    "zh": "宇宙"
+  },
+  "author": {
+    "orig": "Carl Sagan",
+    "en": "Carl Sagan",
+    "zh": "卡尔·萨根",
+    "dates": "1934–1996",
+    "dates_zh": "1934–1996"
+  },
+  "year": 1980,
+  "year_display": {
+    "en": "1980",
+    "zh": "1980 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q1194705",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Sagan planned the book alongside the television series, giving each of its thirteen chapters a counterpart on screen. On the page a reader can stop between an account of an old observation and a picture returned by a spacecraft. That pause makes room for one of his recurring questions. How did anyone come to know this?",
+    "zh": "萨根写书时也在制作同名电视节目，十三章和十三集各有对应。书页有一种电视画面给不了的停顿。一边是早期观察者的记录，一边是航天器传回的图像，读者可以在两者之间停下来，重问萨根始终关心的那件事，人是怎样知道这些的？"
+  },
+  "checked": "2026-12-14"
+}

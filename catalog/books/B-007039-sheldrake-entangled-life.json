@@ -1,0 +1,40 @@
+{
+  "id": "B-007039",
+  "slug": "sheldrake-entangled-life",
+  "category": "science",
+  "title": {
+    "orig": "Entangled Life",
+    "en": "Entangled Life",
+    "zh": "纠缠的生命"
+  },
+  "author": {
+    "orig": "Merlin Sheldrake",
+    "en": "Merlin Sheldrake",
+    "zh": "梅林·谢尔德雷克",
+    "dates": "1987–",
+    "dates_zh": "1987–"
+  },
+  "year": 2020,
+  "year_display": {
+    "en": "2020",
+    "zh": "2020 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United Kingdom",
+    "zh": "英国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q98686638",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Sheldrake uses lichens and relationships between fungi and plant roots to ask where one organism ends and another begins. The familiar outline of an individual turns out to be a poor guide to who is doing the work. The book is strongest where a question about identity can be followed into a specific biological partnership.",
+    "zh": "谢尔德雷克从地衣以及真菌与植物根系的关系问起，一个生物体的边界究竟在哪里。沿着眼睛可见的轮廓去找，常常没法认全一起工作的各方。书里最耐人寻味的地方，是一个有关个体身份的问题，最终可以落到一对具体的生物伙伴身上。"
+  },
+  "checked": "2026-12-14"
+}

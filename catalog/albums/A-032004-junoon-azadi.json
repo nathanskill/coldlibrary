@@ -1,0 +1,42 @@
+{
+  "id": "A-032004",
+  "slug": "junoon-azadi",
+  "title": {
+    "orig": "آزادی",
+    "en": "Azadi",
+    "zh": "Azadi"
+  },
+  "artist": {
+    "orig": "Junoon",
+    "en": "Junoon",
+    "zh": "Junoon",
+    "mbid": "c06c8a2d-6a60-48dd-8c1b-9ca002f5e812"
+  },
+  "year": 1997,
+  "released": "1997-08-14",
+  "region": "PK",
+  "lang": "ur",
+  "genres": [
+    "rock",
+    "world"
+  ],
+  "style": {
+    "en": "Sufi rock",
+    "zh": "苏菲摇滚"
+  },
+  "mbid": "ed553df5-a565-3abc-9f7f-397c177a6bd2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/ed553df5-a565-3abc-9f7f-397c177a6bd2",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Azadi_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Sayonee",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Junoon made a rock album with room for a South Asian devotional tradition. Sayonee and Yaar Bina both became singles, giving two quite distinct points of entry to a record often represented by just the former. Putting them back in album order restores the scale of the band’s undertaking and the importance of the songs around its best-known one.",
+    "zh": "Junoon 把南亚苏菲传统带进了摇滚专辑。《Sayonee》和《Yaar Bina》都单独发行过，今天讲到这张唱片却常常只提到前一首。照原来的次序把两首歌放回去，中间那些不太出名的曲目也有了位置，乐队这一次想做多大一件事才看得清。"
+  },
+  "checked": "2026-12-14"
+}

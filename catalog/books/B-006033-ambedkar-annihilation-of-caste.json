@@ -1,0 +1,40 @@
+{
+  "id": "B-006033",
+  "slug": "ambedkar-annihilation-of-caste",
+  "category": "thought",
+  "title": {
+    "orig": "Annihilation of Caste",
+    "en": "Annihilation of Caste",
+    "zh": "消灭种姓"
+  },
+  "author": {
+    "orig": "B. R. Ambedkar",
+    "en": "B. R. Ambedkar",
+    "zh": "安贝德卡",
+    "dates": "1891–1956",
+    "dates_zh": "1891–1956"
+  },
+  "year": 1936,
+  "year_display": {
+    "en": "1936",
+    "zh": "1936 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "British India",
+    "zh": "英属印度"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q16134186",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Ambedkar wrote this address for a reform society in Lahore. The invitation was withdrawn and he printed the text himself in 1936. Knowing the intended audience sharpens the argument, which asks how far declared reformers will follow their own reasoning about the religious authority behind caste. Gandhi answered it in his weekly Harijan, and the next edition carried that exchange.",
+    "zh": "安贝德卡原应在拉合尔向一个改革团体发表这篇演说。邀请被撤回，他便在一九三六年自行印行了讲稿。知道原先的听众是谁，许多追问就有了分量：他质疑种姓制度所援引的宗教权威，也在问已经赞成改革的人，肯把自己的道理贯彻到哪一步。甘地在《哈里真》周刊上作了回应，再版时收入了这番往来。"
+  },
+  "checked": "2026-12-14"
+}

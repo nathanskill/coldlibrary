@@ -1,0 +1,44 @@
+{
+  "id": "A-032015",
+  "slug": "dewa-bintang-lima",
+  "title": {
+    "orig": "Bintang Lima",
+    "en": "Bintang Lima",
+    "zh": "Bintang Lima"
+  },
+  "artist": {
+    "orig": "Dewa",
+    "en": "Dewa",
+    "zh": "Dewa",
+    "mbid": "a36d5b2b-ccd3-47ec-83fb-73bd69f5687c"
+  },
+  "year": 2000,
+  "released": "2000-05-15",
+  "region": "ID",
+  "lang": "id",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "style": {
+    "en": "Indonesian pop rock",
+    "zh": "印尼流行摇滚"
+  },
+  "label": "Aquarius Musikindo",
+  "tracks": 11,
+  "mbid": "e262aab6-c8c8-451c-9979-42b5074352af",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/e262aab6-c8c8-451c-9979-42b5074352af",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Roman Picisan",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "The fifth album introduced Once Mekel as the singer and shortened the name on the record to Dewa. The opening Mukadimah comes before Roman Picisan, giving the programme a short threshold of its own. The change of name, the new voice and that deliberately placed opening make this a good place to meet the band a second time.",
+    "zh": "到了第五张专辑，乐队请 Once Mekel 主唱，唱片上署名也缩短成了 Dewa。《Roman Picisan》之前特地排了一首《Mukadimah》作引。换了名字，也换了领唱的人，再有这样一个开场，这张唱片很适合让熟悉旧阵容的人重新认识乐队。"
+  },
+  "checked": "2026-12-14"
+}

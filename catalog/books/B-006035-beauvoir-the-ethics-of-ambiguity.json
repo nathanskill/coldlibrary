@@ -1,0 +1,40 @@
+{
+  "id": "B-006035",
+  "slug": "beauvoir-the-ethics-of-ambiguity",
+  "category": "thought",
+  "title": {
+    "orig": "Pour une morale de l’ambiguïté",
+    "en": "The Ethics of Ambiguity",
+    "zh": "模糊性的道德"
+  },
+  "author": {
+    "orig": "Simone de Beauvoir",
+    "en": "Simone de Beauvoir",
+    "zh": "西蒙娜·德·波伏瓦",
+    "dates": "1908–1986",
+    "dates_zh": "1908–1986"
+  },
+  "year": 1947,
+  "year_display": {
+    "en": "1947",
+    "zh": "1947 年"
+  },
+  "lang": "fr",
+  "origin": {
+    "en": "France",
+    "zh": "法国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q2363200",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Beauvoir begins with a difficulty for an ethics of freedom. The person who chooses a course of action shares a world with others who must also be able to choose. The pressure is greatest where a commitment promises liberation at the cost of someone else’s present freedom. Those cases give the philosophical argument a human measure.",
+    "zh": "波伏瓦从自由本身带给伦理学的一个难题写起。一个人选定了要走的路，还得和同样需要选择的他人生活在一起。尤其难办的是，有些事业许诺未来的解放，眼下却要别人交出自由。书里这些两难处，让抽象论证有了人的尺度。"
+  },
+  "checked": "2026-12-14"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "A-033011",
+  "slug": "carreras-domingo-pavarotti-mehta-in-concert",
+  "title": {
+    "orig": "In Concert",
+    "en": "In Concert",
+    "zh": "三大男高音罗马音乐会"
+  },
+  "artist": {
+    "orig": "José Carreras, Plácido Domingo & Luciano Pavarotti",
+    "en": "José Carreras, Plácido Domingo & Luciano Pavarotti",
+    "zh": "卡雷拉斯、多明戈与帕瓦罗蒂"
+  },
+  "year": 1990,
+  "released": "1990-09-05",
+  "region": "IT",
+  "lang": "mul",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Live operatic recital",
+    "zh": "歌剧选段现场音乐会"
+  },
+  "label": "London Classics",
+  "tracks": 17,
+  "mbid": "e998acfb-9fec-338d-909b-3f0d31fe1406",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/e998acfb-9fec-338d-909b-3f0d31fe1406",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Recondita armonia",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Carreras, Domingo and Pavarotti first sang together on 7 July 1990 at the Baths of Caracalla in Rome, on the eve of the World Cup final, with Zubin Mehta conducting. The album gives each tenor solo arias and songs before the joint medleys and Nessun dorma. It won the 1991 Grammy for best classical vocal performance, and The Washington Post reported in 1995 that it had sold ten million copies, the largest figure for any classical album.",
+    "zh": "1990 年 7 月 7 日，世界杯决赛前夜，卡雷拉斯、多明戈和帕瓦罗蒂在罗马卡拉卡拉浴场第一次同台，祖宾·梅塔指挥。唱片先排三人各自的咏叹调和歌曲，最后是合唱的串烧和《今夜无人入睡》。它获得 1991 年格莱美最佳古典声乐演唱奖。《华盛顿邮报》1995 年报道其销量已达一千万张，在古典唱片里最多。"
+  },
+  "checked": "2026-12-14"
+}

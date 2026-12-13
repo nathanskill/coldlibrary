@@ -1,0 +1,43 @@
+{
+  "id": "A-033005",
+  "slug": "keith-jarrett-shostakovich-24-preludes-and-fugues",
+  "title": {
+    "orig": "24 Preludes and Fugues, op. 87",
+    "en": "24 Preludes and Fugues, Op. 87",
+    "zh": "肖斯塔科维奇：二十四首前奏曲与赋格"
+  },
+  "artist": {
+    "orig": "Keith Jarrett",
+    "en": "Keith Jarrett",
+    "zh": "基思·贾勒特",
+    "mbid": "061c4920-3ea6-4835-98f6-02f3b82f5e3a"
+  },
+  "year": 1992,
+  "released": "1992-06",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Solo piano",
+    "zh": "钢琴独奏"
+  },
+  "label": "ECM New Series",
+  "tracks": 24,
+  "mbid": "c11f7773-a87e-3625-93d0-a3ddce2d46b8",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/c11f7773-a87e-3625-93d0-a3ddce2d46b8",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "24 Preludes and Fugues, op. 87: No. 1 in C major",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Keith Jarrett, known first as a jazz improviser, recorded all twenty-four of Shostakovich's preludes and fugues for ECM New Series, issued on two discs in 1992. Shostakovich began the cycle after hearing Bach played at a Leipzig competition in 1950 and finished it the next year. It runs through the keys in relative pairs around the circle of fifths: C major, A minor, G major, E minor and onward.",
+    "zh": "基思·贾勒特以爵士即兴成名，1992 年在 ECM 新系列出版这套双碟，录下肖斯塔科维奇全部二十四组前奏曲与赋格。作曲家 1950 年在莱比锡的巴赫比赛上听过演奏后动笔，次年完成。全套按五度循环排列关系大小调，从 C 大调、a 小调到 G 大调、e 小调，一路走下去。"
+  },
+  "checked": "2026-12-14"
+}

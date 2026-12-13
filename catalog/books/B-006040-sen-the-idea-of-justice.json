@@ -1,0 +1,40 @@
+{
+  "id": "B-006040",
+  "slug": "sen-the-idea-of-justice",
+  "category": "thought",
+  "title": {
+    "orig": "The Idea of Justice",
+    "en": "The Idea of Justice",
+    "zh": "正义的理念"
+  },
+  "author": {
+    "orig": "Amartya Sen",
+    "en": "Amartya Sen",
+    "zh": "阿马蒂亚·森",
+    "dates": "1933–",
+    "dates_zh": "1933–"
+  },
+  "year": 2009,
+  "year_display": {
+    "en": "2009",
+    "zh": "2009 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "Published in Britain and the United States",
+    "zh": "英、美两地出版"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q3064031",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Sen asks how people can compare two possible changes to their circumstances when they disagree about the shape of a perfectly just society. The comparison directs attention to what particular people are actually able to do. Its usefulness is clearest when different parties can identify the same remediable wrong for quite different reasons.",
+    "zh": "森问，假如人们无法就一个完全正义的社会应是什么样子达成一致，还能不能比较眼前两种改变。这样的比较让人去看具体的人究竟有机会做什么。各方理由虽不相同，却都能指出同一件有待纠正的不公，此时书里的思路尤其有用。"
+  },
+  "checked": "2026-12-14"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "A-032003",
+  "slug": "lucky-ali-sunoh",
+  "title": {
+    "orig": "सुनो",
+    "en": "Sunoh",
+    "zh": "Sunoh"
+  },
+  "artist": {
+    "orig": "Lucky Ali",
+    "en": "Lucky Ali",
+    "zh": "Lucky Ali",
+    "mbid": "06de7d6b-72fc-43a6-88b4-dc4c495e5607"
+  },
+  "year": 1996,
+  "released": "1996-05-06",
+  "region": "IN",
+  "lang": "hi",
+  "genres": [
+    "pop",
+    "folk"
+  ],
+  "style": {
+    "en": "Indipop",
+    "zh": "印度流行"
+  },
+  "mbid": "a8e4456d-a799-3af2-b31a-ae4e4de749ac",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/a8e4456d-a799-3af2-b31a-ae4e4de749ac",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Sunoh",
+    "wikipedia_zh": null
+  },
+  "start_with": "O Sanam",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "O Sanam opens Lucky Ali’s first album, with the title song coming immediately after it. Syed Aslam Noor wrote the lyrics for the collection. Those two facts make this a particularly neat starting point for Indian pop outside film. One can follow the choices of a singer and a lyricist from one song straight into the next.",
+    "zh": "《O Sanam》为 Lucky Ali 的第一张专辑开场，接下来就是同名曲。整张唱片的词由赛义德·阿斯拉姆·努尔执笔。要从印度电影歌曲之外认识当地的流行音乐，这是个很好的起点，可以逐首看同一位歌手和同一位词作者怎样合作。"
+  },
+  "checked": "2026-12-14"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "A-033008",
+  "slug": "yo-yo-ma-six-evolutions-bach-cello-suites",
+  "title": {
+    "orig": "Six Evolutions: Bach Cello Suites",
+    "en": "Six Evolutions: Bach Cello Suites",
+    "zh": "巴赫：六首无伴奏大提琴组曲"
+  },
+  "artist": {
+    "orig": "Yo-Yo Ma",
+    "en": "Yo-Yo Ma",
+    "zh": "马友友",
+    "mbid": "62fe877d-b7a5-43e8-952e-2610d7614bff"
+  },
+  "year": 2018,
+  "released": "2018-08-17",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Unaccompanied cello",
+    "zh": "无伴奏大提琴"
+  },
+  "label": "Sony Classical",
+  "tracks": 36,
+  "mbid": "e2b4d441-2a47-4752-9ced-6a53f83e01e1",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/e2b4d441-2a47-4752-9ced-6a53f83e01e1",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Cello Suite No. 1 in G Major, BWV 1007: I. Prélude",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Six Evolutions is Yo-Yo Ma's third complete recording of Bach's cello suites, after a first set in the early 1980s that won a Grammy and a second in the late 1990s made alongside a series of film and dance collaborations. Released by Sony Classical in 2018 and presented as his final recording of the cycle, it gives every movement of the six suites its own track, thirty-six in all.",
+    "zh": "这是马友友第三次完整录制巴赫六首无伴奏大提琴组曲。第一次在 1980 年代初，得过格莱美；第二次在 1990 年代后期，与一系列电影和舞蹈合作同时进行。2018 年索尼古典发行这一版时，称它是马友友最后一次录这套作品。六首组曲每个乐章各占一轨，共三十六轨。"
+  },
+  "checked": "2026-12-14"
+}

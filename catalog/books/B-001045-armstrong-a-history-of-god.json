@@ -1,0 +1,40 @@
+{
+  "id": "B-001045",
+  "slug": "armstrong-a-history-of-god",
+  "category": "faith",
+  "title": {
+    "orig": "A History of God",
+    "en": "A History of God",
+    "zh": "神的历史"
+  },
+  "author": {
+    "orig": "Karen Armstrong",
+    "en": "Karen Armstrong",
+    "zh": "凯伦·阿姆斯特朗",
+    "dates": "1944–",
+    "dates_zh": "1944–"
+  },
+  "year": 1993,
+  "year_display": {
+    "en": "1993",
+    "zh": "1993 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United Kingdom",
+    "zh": "英国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q4118932",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Armstrong follows the idea of one God through Jewish, Christian and Muslim histories. A word can survive for centuries while the people using it come to mean quite different things. Keeping the three traditions in view gives the reader somewhere to take a question when the answer offered in one chapter seems too familiar.",
+    "zh": "阿姆斯特朗沿着犹太教、基督教和伊斯兰教的历史，追问人们所说的独一之神指什么。同一个词可以传上几百年，使用它的人却对它有了不同理解。把三条历史并排来看，一章中仿佛理所当然的解释，到了另一章便重新成了问题。"
+  },
+  "checked": "2026-12-14"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "A-032002",
+  "slug": "vital-signs-vital-signs-1",
+  "title": {
+    "orig": "Vital Signs 1",
+    "en": "Vital Signs 1",
+    "zh": "Vital Signs 1"
+  },
+  "artist": {
+    "orig": "Vital Signs",
+    "en": "Vital Signs",
+    "zh": "Vital Signs",
+    "mbid": "b8cdb71e-77ea-45f1-a058-cdfce0472c18"
+  },
+  "year": 1989,
+  "released": "1989-03-01",
+  "region": "PK",
+  "lang": "ur",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "style": {
+    "en": "Pakistani pop rock",
+    "zh": "巴基斯坦流行摇滚"
+  },
+  "mbid": "9eacb0b7-fedd-3cc4-9971-7bb1c380f0f9",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/9eacb0b7-fedd-3cc4-9971-7bb1c380f0f9",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Vital_Signs_1",
+    "wikipedia_zh": null
+  },
+  "start_with": "Dil Dil Pakistan",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Dil Dil Pakistan was already known when Vital Signs made this first album. Keyboard player Rohail Hyatt took on production, and Shoaib Mansoor supplied words for much of the programme. For a listener arriving by way of the famous single, the record offers a chance to follow the same collaboration across a whole set of songs.",
+    "zh": "乐队做首张专辑时，《Dil Dil Pakistan》已经传开。键盘手罗海尔·哈亚特担任制作，许多歌的词出自肖艾布·曼苏尔。熟悉那首单曲的人可以换个角度，看看这群人怎样把一首歌里的合作延续下来，撑起一整张唱片。"
+  },
+  "checked": "2026-12-14"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "A-033001",
+  "slug": "igor-stravinsky-columbia-symphony-the-rite-of-spring",
+  "title": {
+    "orig": "Le Sacre du printemps",
+    "en": "Le Sacre du printemps",
+    "zh": "春之祭"
+  },
+  "artist": {
+    "orig": "Игорь Стравинский",
+    "en": "Igor Stravinsky",
+    "zh": "伊戈尔·斯特拉文斯基",
+    "mbid": "c278de2c-9696-4fdf-a919-0781cd945e2c"
+  },
+  "year": 1961,
+  "released": "1961",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Ballet",
+    "zh": "芭蕾音乐"
+  },
+  "label": "Columbia Masterworks",
+  "tracks": 2,
+  "mbid": "614ec39d-54b3-47e4-95f1-8603ea28f111",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/614ec39d-54b3-47e4-95f1-8603ea28f111",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Beginning",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Stravinsky recorded his 1913 ballet with the Columbia Symphony Orchestra in New York in January 1960, and Columbia issued it the following year on two LP sides labelled only Beginning and Conclusion. It is the composer's late account of a score he had first recorded in 1929. The Sacrificial Dance from this recording was later chosen for the Voyager Golden Record.",
+    "zh": "斯特拉文斯基 1960 年 1 月在纽约指挥哥伦比亚交响乐团，录下自己 1913 年的芭蕾舞剧，次年由哥伦比亚唱片发行，两面只标「开始」和「结束」。他早在 1929 年就录过这部作品，这是晚年的又一次交代。其中的《献祭之舞》后来被选进旅行者号探测器携带的金唱片。"
+  },
+  "checked": "2026-12-14"
+}

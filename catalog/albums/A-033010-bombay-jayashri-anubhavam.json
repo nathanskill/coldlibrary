@@ -1,0 +1,43 @@
+{
+  "id": "A-033010",
+  "slug": "bombay-jayashri-anubhavam",
+  "title": {
+    "orig": "Anubhavam",
+    "en": "Anubhavam",
+    "zh": "Anubhavam"
+  },
+  "artist": {
+    "orig": "Bombay S. Jayashri",
+    "en": "Bombay Jayashri",
+    "zh": "Bombay Jayashri",
+    "mbid": "fc5db44d-8b22-4b0c-8005-00c60553662d"
+  },
+  "year": 1998,
+  "released": "1998-01-01",
+  "region": "IN",
+  "lang": "mul",
+  "genres": [
+    "classical",
+    "traditional"
+  ],
+  "style": {
+    "en": "Carnatic vocal music",
+    "zh": "南印度卡纳提克声乐"
+  },
+  "tracks": 12,
+  "mbid": "c7c588cd-d1e5-47b3-bc28-eb91a479604f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/c7c588cd-d1e5-47b3-bc28-eb91a479604f",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Tunga Tarange",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "Bombay Jayashri sings twelve devotional compositions on this 1998 album, and every track title gives its raga and tala, from Tunga Tarange in Hamsadhwani to a closing ragamalika, a single song that passes through several ragas. These are short pieces of the kind usually sung in the later part of a Carnatic concert, so the album serves as a compact introduction to that lighter repertoire.",
+    "zh": "Bombay Jayashri 在这张 1998 年的唱片里唱了十二首宗教题材的短曲，每首曲名都注明所用的拉格和塔拉。开头是哈姆萨德瓦尼调的《Tunga Tarange》，收尾是一首拉格串联曲，一首歌里接连换几种拉格。这类短曲在卡纳提克音乐会上通常排在后半场，整张唱片可以当作这类轻型曲目的简明入门。"
+  },
+  "checked": "2026-12-14"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "A-033002",
+  "slug": "john-cage-atlas-eclipticalis-with-winter-music",
+  "title": {
+    "orig": "Atlas Eclipticalis with Winter Music",
+    "en": "Atlas Eclipticalis with Winter Music",
+    "zh": "黄道星图与冬之乐"
+  },
+  "artist": {
+    "orig": "John Cage",
+    "en": "John Cage",
+    "zh": "约翰·凯奇",
+    "mbid": "76325a9d-6c25-4649-96b1-84e9b99d6b4b"
+  },
+  "year": 2007,
+  "released": "2007-02",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical",
+    "experimental"
+  ],
+  "style": {
+    "en": "Indeterminate ensemble music",
+    "zh": "不确定性合奏音乐"
+  },
+  "mbid": "60c2d2a8-0dd8-4d67-b828-77ae47a04d23",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/60c2d2a8-0dd8-4d67-b828-77ae47a04d23",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Atlas Eclipticalis - Winter Music (Recorded 11 December 1983, 6:30PM)",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Cage wrote Atlas Eclipticalis in 1961, placing its notes according to the positions of stars on astronomical charts, and allowed Winter Music to be played with it. Mode first issued these Seattle performances on four LPs in 1986. This three-CD edition keeps both concerts of 11 December 1983, at 6:30 and 8:30, with Cage conducting the New Performance Group, and adds a 1988 orchestral version and a twenty-piano Winter Music.",
+    "zh": "凯奇 1961 年写《黄道星图》，音符的位置按星图上恒星的方位来定，并允许与《冬之乐》同时演奏。Mode 在 1986 年先以四张黑胶发行这批西雅图录音。这套三碟版收齐 1983 年 12 月 11 日晚六点半和八点半两场，凯奇指挥新演奏团，另加 1988 年的管弦乐版和二十架钢琴的《冬之乐》。"
+  },
+  "checked": "2026-12-14"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-033007",
+  "slug": "kronos-quartet-pieces-of-africa",
+  "title": {
+    "orig": "Pieces of Africa",
+    "en": "Pieces of Africa",
+    "zh": "Pieces of Africa"
+  },
+  "artist": {
+    "orig": "Kronos Quartet",
+    "en": "Kronos Quartet",
+    "zh": "克罗诺斯四重奏",
+    "mbid": "f5586dfa-7031-4af0-8042-19b6a1170389"
+  },
+  "year": 1992,
+  "released": "1992-02",
+  "region": "US",
+  "lang": "mul",
+  "genres": [
+    "classical",
+    "world"
+  ],
+  "style": {
+    "en": "Contemporary chamber music",
+    "zh": "当代室内乐"
+  },
+  "label": "Elektra Nonesuch",
+  "tracks": 12,
+  "mbid": "23b30602-5a61-31b0-9970-fa6edc849ca9",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/23b30602-5a61-31b0-9970-fa6edc849ca9",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Pieces_of_Africa",
+    "wikipedia_zh": null
+  },
+  "start_with": "Mai Nozipo",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Kronos Quartet commissioned works from seven African composers for this 1992 Nonesuch album, and several of them play on it: Dumisani Maraire on mbira, Foday Musa Suso on kora, Hamza El Din on the tar frame drum in Escalay. Kevin Volans's White Man Sleeps fills five tracks. The Library of Congress added the album to the National Recording Registry in 2024.",
+    "zh": "克罗诺斯四重奏为这张 1992 年的 Nonesuch 唱片向七位非洲作曲家委约作品，其中几位亲自上阵：马莱雷弹姆比拉琴，苏索弹科拉琴，哈姆扎·埃尔丁在《Escalay》里打框鼓。沃兰斯的《White Man Sleeps》分作五轨。2024 年，美国国会图书馆把这张唱片收入国家录音档案。"
+  },
+  "checked": "2026-12-14"
+}

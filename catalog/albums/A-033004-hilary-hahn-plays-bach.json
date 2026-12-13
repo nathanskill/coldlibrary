@@ -1,0 +1,43 @@
+{
+  "id": "A-033004",
+  "slug": "hilary-hahn-plays-bach",
+  "title": {
+    "orig": "Hilary Hahn Plays Bach",
+    "en": "Hilary Hahn Plays Bach",
+    "zh": "希拉里·哈恩演奏巴赫"
+  },
+  "artist": {
+    "orig": "Hilary Hahn",
+    "en": "Hilary Hahn",
+    "zh": "希拉里·哈恩",
+    "mbid": "93dbb52a-3d19-4f64-adc6-524f1921765b"
+  },
+  "year": 1997,
+  "released": "1997",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "classical"
+  ],
+  "style": {
+    "en": "Unaccompanied violin",
+    "zh": "无伴奏小提琴"
+  },
+  "label": "Sony Classical",
+  "tracks": 16,
+  "mbid": "483a60d3-e319-375b-ac0a-3562ecb9eff7",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/483a60d3-e319-375b-ac0a-3562ecb9eff7",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Partita no. 3 in E major, BWV 1006: I. Preludio",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Hilary Hahn's first album, recorded at the Troy Savings Bank Music Hall in New York State and released by Sony Classical in 1997, takes three of Bach's six solo violin works: the E major and D minor partitas and the C major sonata. The D minor partita ends with the Chaconne, which falls in the middle of the programme. She recorded the remaining three works only in 2018, for another label.",
+    "zh": "这是希拉里·哈恩的第一张唱片，在纽约州特洛伊储蓄银行音乐厅录音，1997 年由索尼古典发行。巴赫六部无伴奏小提琴作品她先录了三部：E 大调和 d 小调两首帕蒂塔，加上 C 大调奏鸣曲，d 小调帕蒂塔末尾的《恰空》落在唱片中段。其余三部，她直到 2018 年才在另一家唱片公司录齐。"
+  },
+  "checked": "2026-12-14"
+}

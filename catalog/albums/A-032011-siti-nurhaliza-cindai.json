@@ -1,0 +1,44 @@
+{
+  "id": "A-032011",
+  "slug": "siti-nurhaliza-cindai",
+  "title": {
+    "orig": "Cindai",
+    "en": "Cindai",
+    "zh": "Cindai"
+  },
+  "artist": {
+    "orig": "Siti Nurhaliza",
+    "en": "Siti Nurhaliza",
+    "zh": "茜蒂·诺哈丽莎",
+    "mbid": "bcf6637d-a789-49c1-b2b2-dc789fb7df02"
+  },
+  "year": 1997,
+  "released": "1997-11-17",
+  "region": "MY",
+  "lang": "ms",
+  "genres": [
+    "pop",
+    "folk"
+  ],
+  "style": {
+    "en": "Traditional Malay pop",
+    "zh": "马来传统流行"
+  },
+  "label": "Suria Records",
+  "tracks": 10,
+  "mbid": "cb95cd16-a2e2-332f-a5c6-39b2a8a20820",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/cb95cd16-a2e2-332f-a5c6-39b2a8a20820",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Cindai",
+    "wikipedia_zh": null
+  },
+  "start_with": "Cindai",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "The title song and Joget Berhibur bookend Siti Nurhaliza’s third album. Both were new songs on a programme built largely from traditional material in fresh arrangements. The sequence gives the new compositions a precise job, welcoming a pop audience to a Malay repertoire and bringing that journey to its close.",
+    "zh": "茜蒂·诺哈丽莎的第三张专辑以《Cindai》开头，以《Joget Berhibur》收尾。两首都是新作，中间的曲目多是马来传统歌曲的新编。把新歌放在这两个位置很有意思，它们一道领着熟悉这位流行歌手的人进入传统曲目，又一道给整趟行程收尾。"
+  },
+  "checked": "2026-12-14"
+}

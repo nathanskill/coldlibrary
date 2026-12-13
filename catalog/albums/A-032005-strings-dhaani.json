@@ -1,0 +1,43 @@
+{
+  "id": "A-032005",
+  "slug": "strings-dhaani",
+  "title": {
+    "orig": "دھانی",
+    "en": "Dhaani",
+    "zh": "Dhaani"
+  },
+  "artist": {
+    "orig": "Strings",
+    "en": "Strings",
+    "zh": "Strings",
+    "mbid": "15ef2fc8-bc67-4ee5-8013-ea16592a8820"
+  },
+  "year": 2003,
+  "released": "2003-09-01",
+  "region": "PK",
+  "lang": "ur",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "style": {
+    "en": "Pakistani pop rock",
+    "zh": "巴基斯坦流行摇滚"
+  },
+  "tracks": 10,
+  "mbid": "b2797513-353a-3c10-aba7-ccf7c5756744",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/b2797513-353a-3c10-aba7-ccf7c5756744",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Dhaani",
+    "wikipedia_zh": null
+  },
+  "start_with": "Dhaani",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Strings open with the song that gives this collection its name. Two later collaborations extend the palette of the Pakistani duo, with Hariharan joining Bolo Bolo and Sagarika appearing on Pal. The sequencing lets a reader of the credits trace where the partnership opens up to another voice and where the programme returns to its two principals.",
+    "zh": "巴基斯坦二人组合 Strings 把同名曲放在开头，也给客座歌手各留了一首鲜明的作品。哈里哈兰参加《Bolo Bolo》，萨加里卡出现在《Pal》。沿着曲序读下去，很容易追出这张唱片怎样让第三个声音加入，又怎样回到两位主角身上。"
+  },
+  "checked": "2026-12-14"
+}

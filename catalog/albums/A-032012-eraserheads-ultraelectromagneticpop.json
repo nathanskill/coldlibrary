@@ -1,0 +1,44 @@
+{
+  "id": "A-032012",
+  "slug": "eraserheads-ultraelectromagneticpop",
+  "title": {
+    "orig": "UltraElectroMagneticPop!",
+    "en": "UltraElectroMagneticPop!",
+    "zh": "UltraElectroMagneticPop!"
+  },
+  "artist": {
+    "orig": "Eraserheads",
+    "en": "Eraserheads",
+    "zh": "Eraserheads",
+    "mbid": "b1640065-cc2f-4f92-ac4f-eb2d9f31d8da"
+  },
+  "year": 1993,
+  "released": "1993-07",
+  "region": "PH",
+  "lang": "fil",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "style": {
+    "en": "Pinoy rock",
+    "zh": "菲律宾摇滚"
+  },
+  "label": "Musiko Records",
+  "tracks": 12,
+  "mbid": "c6425be5-e49a-3efa-95a8-f2006e9c7d06",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/c6425be5-e49a-3efa-95a8-f2006e9c7d06",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Ultraelectromagneticpop%21",
+    "wikipedia_zh": null
+  },
+  "start_with": "Pare Ko",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "The Eraserheads met at the University of the Philippines and made their first album with Ed Formoso, sharing production credit under the name Dem. Pare Ko sits early in the programme, alongside songs in Filipino and English. The credits preserve an important stage in the group’s development, when making the record was still very much a band undertaking.",
+    "zh": "Eraserheads 的成员在菲律宾大学相识，首张专辑由乐队与埃德·福尔莫索共同制作，乐队在制作栏里用了 Dem 这个名字。《Pare Ko》很早出场，与菲律宾语和英语歌曲同列。除了这些歌，署名也留下了一段历史，那时做唱片仍是几位成员一起承担的工作。"
+  },
+  "checked": "2026-12-14"
+}

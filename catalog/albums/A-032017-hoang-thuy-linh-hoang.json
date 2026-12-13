@@ -1,0 +1,44 @@
+{
+  "id": "A-032017",
+  "slug": "hoang-thuy-linh-hoang",
+  "title": {
+    "orig": "Hoàng",
+    "en": "Hoàng",
+    "zh": "Hoàng"
+  },
+  "artist": {
+    "orig": "Hoàng Thùy Linh",
+    "en": "Hoàng Thùy Linh",
+    "zh": "黄垂玲",
+    "mbid": "9ad9a4d3-10a6-4765-b1a4-8100d2cda756"
+  },
+  "year": 2019,
+  "released": "2019-10-20",
+  "region": "VN",
+  "lang": "vi",
+  "genres": [
+    "pop",
+    "electronic"
+  ],
+  "style": {
+    "en": "Vietnamese folk-influenced pop",
+    "zh": "融入民间音乐的越南流行"
+  },
+  "label": "Hãng Đĩa Thời Đại (Times Records)",
+  "tracks": 9,
+  "mbid": "e4badba1-b23b-4dcf-b5b5-a20426601dd4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/e4badba1-b23b-4dcf-b5b5-a20426601dd4",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Để Mị Nói Cho Mà Nghe",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "The name Mị in Để Mị Nói Cho Mà Nghe brings a character from Vietnamese literature into a pop song. Hoàng Thùy Linh places it immediately after the brief opening of an album that also turns to folk and ritual imagery. A reader can follow those references back out of the songs and into their different histories.",
+    "zh": "《Để Mị Nói Cho Mà Nghe》把越南文学里的人物 Mị 请进了一首流行歌。黄垂玲把它放在简短的开场之后，专辑接下来还会借用民间故事和仪式里的形象。沿着这些名字往回找，一张篇幅不长的唱片就多出了好几条通向本地文化的路。"
+  },
+  "checked": "2026-12-14"
+}

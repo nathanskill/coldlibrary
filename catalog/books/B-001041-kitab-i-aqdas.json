@@ -1,0 +1,45 @@
+{
+  "id": "B-001041",
+  "slug": "kitab-i-aqdas",
+  "category": "faith",
+  "title": {
+    "orig": "الكتاب الأقدس",
+    "en": "Kitáb-i-Aqdas",
+    "zh": "亚格达斯经"
+  },
+  "author": null,
+  "year": 1873,
+  "year_display": {
+    "en": "c. 1873 (written)",
+    "zh": "约 1873 年成书"
+  },
+  "lang": "ar",
+  "origin": {
+    "en": "‘Akká, Ottoman Palestine",
+    "zh": "奥斯曼时期的阿卡"
+  },
+  "tradition": {
+    "en": "Bahá’í Faith",
+    "zh": "巴哈伊信仰"
+  },
+  "full_text": "free",
+  "read": [
+    {
+      "name": "ويكي مصدر · Wikisource",
+      "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%A3%D9%82%D8%AF%D8%B3",
+      "note": {
+        "en": "Arabic original",
+        "zh": "阿拉伯文原文"
+      }
+    }
+  ],
+  "stacks": [],
+  "wikidata": "Q687339",
+  "score": null,
+  "unscored": "scripture",
+  "review": {
+    "en": "Bahá’u’lláh wrote this book in Arabic in ‘Akká. Passages on prayer, fasting and conduct address individual believers, while others address rulers and religious communities. Manuscript copies circulated before the Arabic text went to press in Bombay in 1890–91. The change of medium helps trace how this Bahá’í scripture reached readers beyond the city where it was written.",
+    "zh": "巴哈欧拉在阿卡用阿拉伯语写下这部经典。关于祈祷、斋戒和日常行为的段落面向信徒，有些段落则向君主和宗教团体说话。经文先以抄本流传，到一八九〇至九一年间才在孟买付印。成书地和初印地，标出了它早期传播的两站。"
+  },
+  "checked": "2026-12-14"
+}

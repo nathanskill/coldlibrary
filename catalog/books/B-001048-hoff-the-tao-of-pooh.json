@@ -1,0 +1,40 @@
+{
+  "id": "B-001048",
+  "slug": "hoff-the-tao-of-pooh",
+  "category": "faith",
+  "title": {
+    "orig": "The Tao of Pooh",
+    "en": "The Tao of Pooh",
+    "zh": "小熊维尼之道"
+  },
+  "author": {
+    "orig": "Benjamin Hoff",
+    "en": "Benjamin Hoff",
+    "zh": "本杰明·霍夫",
+    "dates": "1946–",
+    "dates_zh": "1946–"
+  },
+  "year": 1982,
+  "year_display": {
+    "en": "1982",
+    "zh": "1982 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q4154961",
+  "score": {
+    "value": 7.2
+  },
+  "review": {
+    "en": "Hoff gives an account of Daoism through conversations with the inhabitants of the Hundred Acre Wood. Pooh’s unhurried way of meeting a difficulty makes a concrete starting point for thinking about effortless action. The device works best on that small scale, where a reader can keep both the idea and the bear in view.",
+    "zh": "霍夫让百亩森林里的小熊和伙伴走进一场谈论道家的对话。维尼碰到难题时那种从容，给想了解「无为」的读者一个可以想象的情景。这样的写法在小处最见长，读者既能抓住一个念头，又始终看得见故事里的那头熊。"
+  },
+  "checked": "2026-12-14"
+}

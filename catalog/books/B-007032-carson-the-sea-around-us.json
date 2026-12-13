@@ -1,0 +1,40 @@
+{
+  "id": "B-007032",
+  "slug": "carson-the-sea-around-us",
+  "category": "science",
+  "title": {
+    "orig": "The Sea Around Us",
+    "en": "The Sea Around Us",
+    "zh": "我们周围的海洋"
+  },
+  "author": {
+    "orig": "Rachel Carson",
+    "en": "Rachel Carson",
+    "zh": "卡森",
+    "dates": "1907–1964",
+    "dates_zh": "1907–1964"
+  },
+  "year": 1951,
+  "year_display": {
+    "en": "1951",
+    "zh": "1951 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q7762748",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Carson makes a single subject out of moving water, the ocean floor and the long history of the basins that contain the sea. A change of scale often does the explanatory work. A surface familiar to anyone standing on a shore becomes one thin part of a system with a history of its own.",
+    "zh": "卡森把流动的水、海底的地形和容纳海水的盆地写进同一部历史。视野的伸缩本身就在解释事情。一个站在岸边的人原本只看到熟悉的海面，读下去才发现，这层表面很薄，底下还有一个拥有自身历史、一直在变化的世界。"
+  },
+  "checked": "2026-12-14"
+}

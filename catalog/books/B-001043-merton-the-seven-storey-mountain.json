@@ -1,0 +1,40 @@
+{
+  "id": "B-001043",
+  "slug": "merton-the-seven-storey-mountain",
+  "category": "faith",
+  "title": {
+    "orig": "The Seven Storey Mountain",
+    "en": "The Seven Storey Mountain",
+    "zh": "七重山"
+  },
+  "author": {
+    "orig": "Thomas Merton",
+    "en": "Thomas Merton",
+    "zh": "托马斯·默顿",
+    "dates": "1915–1968",
+    "dates_zh": "1915–1968"
+  },
+  "year": 1948,
+  "year_display": {
+    "en": "1948",
+    "zh": "1948 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q7763461",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Merton was already living at the Abbey of Gethsemani in Kentucky when he wrote about the life that had brought him there. His title borrows the mountain from Dante’s Purgatorio. That image gives the memoir its shape, though much of its interest lies in how little the younger man knows about the destination his older self can name.",
+    "zh": "默顿写这本回忆录时，已经住进肯塔基州的革责玛尼修院。书名借来了但丁《炼狱篇》里的山，为回望往事的人指出一条上山的路。有意思的是，年轻时的默顿并不知道终点在哪里。读者可以同时看见他当年的犹疑和写作时的笃定。"
+  },
+  "checked": "2026-12-14"
+}

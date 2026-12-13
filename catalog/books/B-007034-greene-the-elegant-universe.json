@@ -1,0 +1,40 @@
+{
+  "id": "B-007034",
+  "slug": "greene-the-elegant-universe",
+  "category": "science",
+  "title": {
+    "orig": "The Elegant Universe",
+    "en": "The Elegant Universe",
+    "zh": "宇宙的琴弦"
+  },
+  "author": {
+    "orig": "Brian Greene",
+    "en": "Brian Greene",
+    "zh": "布赖恩·格林",
+    "dates": "1963–",
+    "dates_zh": "1963–"
+  },
+  "year": 1999,
+  "year_display": {
+    "en": "1999",
+    "zh": "1999 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q785107",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "Greene introduces relativity and quantum mechanics before asking how a theory of vibrating strings might bring them together. The order matters for a general reader. It makes it possible to distinguish the difficulty that motivates a proposed theory from the evidence that would be needed to establish the proposal itself.",
+    "zh": "格林先领读者走过相对论和量子力学，再问一个关于振动的弦的理论怎样有可能把两者接起来。对普通读者来说，这个次序很要紧。先弄清物理学家遇到了什么难题，就比较容易分辨提出一个设想的理由，以及要证实它还缺少的证据。"
+  },
+  "checked": "2026-12-14"
+}

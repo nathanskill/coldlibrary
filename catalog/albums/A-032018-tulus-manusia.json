@@ -1,0 +1,42 @@
+{
+  "id": "A-032018",
+  "slug": "tulus-manusia",
+  "title": {
+    "orig": "Manusia",
+    "en": "Manusia",
+    "zh": "Manusia"
+  },
+  "artist": {
+    "orig": "Tulus",
+    "en": "Tulus",
+    "zh": "Tulus",
+    "mbid": "704371d3-c46f-484c-bbcc-5bc9ddd22c8d"
+  },
+  "year": 2022,
+  "released": "2022-03-03",
+  "region": "ID",
+  "lang": "id",
+  "genres": [
+    "pop",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "Indonesian pop",
+    "zh": "印尼流行"
+  },
+  "mbid": "3ad413ee-099c-4d01-9979-7c4c57d488ae",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/3ad413ee-099c-4d01-9979-7c4c57d488ae",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "Tujuh Belas",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Tulus worked on these ten songs over two years, taking the Indonesian word for a human being as the title of the collection. Tujuh Belas opens it and Satu Kali closes it. The modest scale suits the premise, allowing several quite different situations to stand alongside one another without asking a single song to speak for everyone.",
+    "zh": "Tulus 用两年做成这十首歌，把印尼语里表示「人」的词放在封面上。《Tujuh Belas》开篇，《Satu Kali》收尾。题目很大，他却把它交给十段长度有限的叙述去承担。各首歌可以保留自己所处的情境，不必有哪一首替所有人说话。"
+  },
+  "checked": "2026-12-14"
+}

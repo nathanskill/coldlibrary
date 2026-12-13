@@ -1,0 +1,42 @@
+{
+  "id": "A-032020",
+  "slug": "sheila-on-7-sheila-on-7",
+  "title": {
+    "orig": "Sheila on 7",
+    "en": "Sheila on 7",
+    "zh": "Sheila on 7"
+  },
+  "artist": {
+    "orig": "Sheila on 7",
+    "en": "Sheila on 7",
+    "zh": "Sheila on 7",
+    "mbid": "f39c0afd-e66a-492b-ab1e-9b6acf98614a"
+  },
+  "year": 1999,
+  "released": "1999-05-07",
+  "region": "ID",
+  "lang": "id",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "style": {
+    "en": "Indonesian pop rock",
+    "zh": "印尼流行摇滚"
+  },
+  "mbid": "fcd8083b-f96a-3703-9218-cba4e29051a4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/fcd8083b-f96a-3703-9218-cba4e29051a4",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Sheila_on_7_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Kita",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Kita follows Tertatih on the self-titled debut of this Yogyakarta band. Guitarist Eross Candra would become closely identified with the group’s songwriting. Going back to the first album makes it possible to place an often remembered single next to the songs with which the band first presented itself to an Indonesian audience.",
+    "zh": "日惹乐队 Sheila on 7 用团名给首张专辑题名，《Tertatih》之后紧接着《Kita》。吉他手 Eross Candra 后来成了团里最受人熟悉的词曲作者。回到这张唱片，一首流传很广的歌身边，还能找到乐队当年一同介绍给印尼听众的那些作品。"
+  },
+  "checked": "2026-12-14"
+}
