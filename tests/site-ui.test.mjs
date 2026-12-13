@@ -59,8 +59,9 @@ test('reference search retries a failed download on the next query and renders i
     const box = new Element({ '[data-ref-list]': [list], '[data-ref-count]': [status] });
     const document = browserDoc(lang, { '[data-ref-search]': [form], '[data-ref-results]': [box] });
     const local = { r: 'sample/index', i: 'R-000001', c: 'history', k: 'tool', s: 30, n: { en: 'A map.', zh: '地图。' }, t: [] };
+    const entries = Array.from({ length: 88 }, (_, i) => ({ ...local, r: local.r + i }));
     let calls = 0;
-    run('reference', document, { fetch: async () => { if (++calls === 1) throw Error('offline'); return { ok: true, json: async () => ({ entries: [local] }) }; } });
+    run('reference', document, { fetch: async () => { if (++calls === 1) throw Error('offline'); return { ok: true, json: async () => ({ entries }) }; } });
     input.fire('input');
     await setImmediate();
     assert.match(status.textContent, lang === 'zh' ? /没加载/ : /could not load/);
@@ -68,6 +69,8 @@ test('reference search retries a failed download on the next query and renders i
     await setImmediate();
     assert.equal(calls, 2);
     assert.equal(box.hidden, false);
+    assert.equal(status.textContent, lang === 'zh' ? '共 88 条' : 'Matches: 88');
+    assert.equal((list.innerHTML.match(/<li /g) || []).length, 88);
     assert.ok(list.innerHTML.includes(local.n[lang]));
     assert.ok(list.innerHTML.includes((lang === 'zh' ? 'href="/' : 'href="/en/') + 'reference/history#R-000001'));
     input.value = ''; input.fire('input');

@@ -54,8 +54,8 @@
         return { x: x, s: s + Math.log(x.s + 1) / 10 };
       }).sort((a, b) => b.s - a.s);
       box.hidden = false;
-      count.textContent = hits.length ? '' : T('Nothing matches.', '没有符合的条目。');
-      list.innerHTML = hits.slice(0, 60).map((h) => row(h.x)).join('');
+      count.textContent = hits.length ? T('Matches: ' + hits.length, '共 ' + hits.length + ' 条') : T('Nothing matches.', '没有符合的条目。');
+      list.innerHTML = hits.map((h) => row(h.x)).join('');
     };
     var load = () => {
       waiting = true;
