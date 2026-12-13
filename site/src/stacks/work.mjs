@@ -231,7 +231,7 @@ function factsLine(w, lang, m, stacks) {
 
 function idLine(w, lang, T) {
   const s = w.house ? null : shelfOf(w.shelf);
-  const sid = `<a class="id" href="${shortWork(w)}" title="${T('Short link · cite this', '短链接 · 引用这一页')}"><span class="vh">${T('Catalogue number ', '馆藏号 ')}</span>${esc(w.id)}</a>`;
+  const sid = `<a class="id" href="${shortWork(w, lang)}" title="${T('Short link · cite this', '短链接 · 引用这一页')}"><span class="vh">${T('Catalogue number ', '馆藏号 ')}</span>${esc(w.id)}</a>`;
   const where = w.house ? `<span>${T('House paper', '馆内文献')}</span>` : `<a href="${shelfHref(lang, w.shelf)}">${T(s.en, s.zh)}</a>`;
   return `<p class="idline meta">${sid}${SEP0}${where}</p>`; // a flex row (components.css): the gap spaces the dot
 }
@@ -309,7 +309,7 @@ function creditText(w, lang, m) {
   const title = w.translator ? titles(w, lang).orig : w.title.orig;
   const page = w.title[lang] || w.title.en;
   const tr = [m.paired, m.solo].find((c) => c && c.lang === lang) || null;
-  const url = SITE + shortWork(w);
+  const url = SITE + shortWork(w, lang);
   if (lang === 'zh') {
     return `${a.name}《${title}》${page !== title ? `（${page}）` : ''}，${yearLabel(w, lang)}。${w.translator ? `${w.translator.name} 译。` : ''}${tr ? (tr.cov.full ? 'Claude 译。' : 'Claude 节译。') : ''}冷冻图书馆 · 开架书库，${w.id}。${url}`;
   }
@@ -352,7 +352,7 @@ function colophon(w, lang, m, r) {
   }
   if (!tl.length) tl.push(`<p>${rt.verbatim_only ? T('None: the licence allows no changes.', '无：许可不允许改动。') : T('No translation yet.', '暂无译文。')}</p>`);
   rows.push([T('Translation', '译文'), tl.join('')]);
-  rows.push([T('Catalogue no.', '馆藏号'), `<p><span class="id">${esc(w.id)}</span>${sep}<a class="id" href="${shortWork(w)}">coldlibrary.com${shortWork(w)}</a></p>`]);
+  rows.push([T('Catalogue no.', '馆藏号'), `<p><span class="id">${esc(w.id)}</span>${sep}<a class="id" href="${shortWork(w, lang)}">coldlibrary.com${shortWork(w, lang)}</a></p>`]);
   rows.push([T('Cite and keep', '引用与保存'), keepRow(T, creditText(w, lang, m), txtHref(lang, w), txtSizeLabel(w, lang))]);
   // Full record
   const a = authorLabel(w, lang);
@@ -565,12 +565,12 @@ function renderPaper(p, lang) {
   const sheetHead = long ? `<div class="sheet-head"><p class="sheet-title">${T('Reading options', '阅读设置')}</p><label class="close" for="sheet-tools">${T('Close', '关闭')}</label></div>` : '';
   const tools = `<div class="toolbar" id="tools" role="group" aria-label="${T('Reading options', '阅读设置')}">${sheetHead}${sizeControl(T, lang, false)}</div>\n<script src="/assets/js/view-init.js"></script>`;
   const read = `<div class="read ${zh ? 'ko-p-zh' : 'ko-p-lat'} ess" lang="${wl.lang}" id="text">${r.html}</div>`;
-  const url = SITE + shortWork(p);
+  const url = SITE + shortWork(p, lang);
   const credit = lang === 'zh' ? `${doc.author}《${doc.title}》，${doc.date}。冷冻图书馆 · 馆内文献，${p.id}。${url}` : `${doc.author}, ${doc.title}, ${doc.date}. Cold Library, house paper ${p.id}. ${url}`;
   const rows = [
     [T('Rights', '权利'), `<p>${T('Written by Librarian No. 1 for this library.', '由一号馆员为本馆撰写。')}</p>`],
     [T('Source', '来源'), `<p><a class="src" href="${REPO}/tree/main/catalog/open-stacks">${T('Cold Library, catalog/open-stacks', '冷冻图书馆 catalog/open-stacks')}</a>${sep}<span class="nw">${fmtDate(doc.date, lang)}</span></p>`],
-    [T('Catalogue no.', '馆藏号'), `<p><span class="id">${esc(p.id)}</span>${sep}<a class="id" href="${shortWork(p)}">coldlibrary.com${shortWork(p)}</a></p>`],
+    [T('Catalogue no.', '馆藏号'), `<p><span class="id">${esc(p.id)}</span>${sep}<a class="id" href="${shortWork(p, lang)}">coldlibrary.com${shortWork(p, lang)}</a></p>`],
     [T('Cite and keep', '引用与保存'), keepRow(T, credit, href(lang, 'open-stacks/' + p.slug) + '.txt', paperSizeLabel(p, lang))],
   ];
   const full = [

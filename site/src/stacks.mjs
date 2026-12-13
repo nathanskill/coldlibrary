@@ -120,7 +120,7 @@ function authorsOf(works) {
 export const workHref = (lang, w) => href(lang, 'open-stacks/' + w.slug);
 export const plateHref = (lang, p) => href(lang, 'open-stacks/plates/' + p.slug);
 export const shelfHref = (lang, key) => href(lang, 'open-stacks/' + key);
-export const shortWork = (w) => '/s/' + w.id.slice(2);
+export const shortWork = (w, lang = 'zh') => href(lang, 's/' + w.id.slice(2));
 export const shortPlate = (p) => '/g/' + p.id.slice(2);
 export const textLang = (w) => String(w.lang || 'en');
 export const isChineseText = (w) => /^(lzh|zh)/.test(textLang(w));

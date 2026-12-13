@@ -5,6 +5,7 @@
 // outputs.mjs exports it. The old plainText()/plainSize() format is retired: plainText() now returns the real file.
 import { txtFile, txtSize, fmtSize } from '../outputs.mjs';
 import { SITE, href } from '../lib.mjs';
+import { shortWork } from '../stacks.mjs';
 
 const T = (lang) => (en, zh) => (lang === 'zh' ? zh : en);
 // The build date, exactly as outputs.mjs computes it (only its length affects the size).
@@ -37,7 +38,7 @@ export function paperText(p, lang, date = today()) {
   const s = p[lang] || p.en;
   const head = [s.title, s.author, s.date].filter(Boolean).join('\n');
   const facts = [
-    `${tt('Cold Library · house paper', '冷冻图书馆 · 馆内文献')} · ${p.id} · ${SITE}/s/${p.id.slice(2)}`,
+    `${tt('Cold Library · house paper', '冷冻图书馆 · 馆内文献')} · ${p.id} · ${SITE}${shortWork(p, lang)}`,
     s.author ? tt(`Written for this library by ${s.author}.`, `${s.author}${/[A-Za-z0-9.]$/.test(s.author) ? ' ' : ''}为本馆撰写。`) : '',
     tt(`Generated ${date} from ${SITE}${href('en', 'open-stacks/' + p.slug)}`, `生成于 ${date}，来自 ${SITE}${href('zh', 'open-stacks/' + p.slug)}`),
   ];

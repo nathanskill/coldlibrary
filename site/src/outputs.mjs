@@ -164,7 +164,7 @@ export function txtFile(w, lang, { date = today() } = {}) {
   const pt = pageTranslation(w, lang);
   const src = w.source || {};
   const facts = [
-    `${tt('Cold Library · Open Stacks', '冷冻图书馆 · 开架书库')} · ${w.id} · ${SITE}${shortWork(w)}`,
+    `${tt('Cold Library · Open Stacks', '冷冻图书馆 · 开架书库')} · ${w.id} · ${SITE}${shortWork(w, lang)}`,
     `${tt('Rights: ', '权利：')}${rightsSentence(w, lang)}`,
     `${tt('Source: ', '来源：')}${[src.name, src.url].filter(Boolean).join(tt(', ', '，'))}${src.retrieved ? tt(` (retrieved ${src.retrieved})`, `（取于 ${src.retrieved}）`) : ''}`,
   ];
@@ -190,7 +190,7 @@ export function paperTxt(p, lang, date = today()) {
   const s = p[lang] || p.en;
   const head = [s.title, s.author, s.date].filter(Boolean).join('\n');
   const facts = [
-    `${tt('Cold Library · house paper', '冷冻图书馆 · 馆内文献')} · ${p.id} · ${SITE}/s/${p.id.slice(2)}`,
+    `${tt('Cold Library · house paper', '冷冻图书馆 · 馆内文献')} · ${p.id} · ${SITE}${shortWork(p, lang)}`,
     s.author ? tt(`Written for this library by ${s.author}.`, `${s.author}${/[A-Za-z0-9.]$/.test(s.author) ? ' ' : ''}为本馆撰写。`) : '',
     tt(`Generated ${date} from ${SITE}${href('en', 'open-stacks/' + p.slug)}`, `生成于 ${date}，来自 ${SITE}${href('zh', 'open-stacks/' + p.slug)}`),
   ];
@@ -417,9 +417,12 @@ export function emitOutputs(ctx, dist) {
   const missing = { s: 0, g: 0 };
   for (const w of [...open.works, ...papers]) {
     const slug = 'open-stacks/' + w.slug;
-    if (!existsSync(pageFile(dist, 'en', slug))) missing.s++;
-    put(join(dist, shortWork(w).slice(1) + '.html'), stub(w.id, (w.title && w.title.en) || (w.en && w.en.title) || w.slug, '/' + slug));
-    shorts++;
+    const label = (w.title && w.title.en) || (w.en && w.en.title) || w.slug;
+    for (const lang of ['zh', 'en']) {
+      if (!existsSync(pageFile(dist, lang, slug))) missing.s++;
+      put(join(dist, shortWork(w, lang).slice(1) + '.html'), stub(w.id, label, href(lang, slug)));
+      shorts++;
+    }
   }
   for (const p of open.plates || []) {
     if (!p || !p.id || !p.slug) continue;
@@ -438,7 +441,7 @@ export function emitOutputs(ctx, dist) {
 
 // A standalone check of a built dist folder:
 //   node -e "import('./site/src/stacks.mjs').then(async (s) => console.log((await import('./site/src/outputs.mjs')).check({ open: s.loadStacks('.') }, 'site/dist')))"
-// Returns a list of problems; empty means every work has both .txt copies and a /s/ URL, every plate a /g/ URL
+// Returns a list of problems; empty means every work has .txt copies and short URLs in both languages, every plate a /g/ URL
 // whose page was built, and the search data and feeds exist in both languages, parse, and fit their budgets.
 export function check(ctx, dist) {
   const problems = [];
@@ -454,7 +457,12 @@ export function check(ctx, dist) {
       if (budget && gz(body) > budget) problems.push(`${f} is ${kb(gz(body))} gz, over ${kb(budget)}`);
     }
   }
-  for (const w of open.works) if (!existsSync(join(dist, 's', w.id.slice(2) + '.html'))) problems.push(`${w.id}: missing /s/ short URL`);
+  for (const w of open.works) {
+    for (const lang of ['zh', 'en']) {
+      const short = shortWork(w, lang);
+      if (!existsSync(join(dist, short.slice(1) + '.html'))) problems.push(`${w.id}: missing ${short} short URL`);
+    }
+  }
   for (const p of open.plates) {
     if (!existsSync(join(dist, 'g', p.id.slice(2) + '.html'))) problems.push(`${p.id}: missing /g/ short URL`);
     if (!existsSync(pageFile(dist, 'en', 'open-stacks/plates/' + p.slug))) problems.push(`${p.id}: /g/ target /open-stacks/plates/${p.slug} is not built`);
