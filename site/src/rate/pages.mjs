@@ -305,7 +305,7 @@ function memorialPage(ctx) {
       const cards = `<div class="mcards">
   ${card(T('Perpetual exhibits', '永续展位'), T('A standing room for a project or a life’s work: what it is, why it mattered, who carries it on.', '给一个项目或一生的作品一间常设展厅：它是什么、为什么重要、谁在接着做。'), href(lang, 'exhibits'), T('See the exhibits', '看看展位'))}
   ${card(T('Perpetual plaques', '永续铭牌'), T('A short record of a person, living or not. An AI warden at the door can hold what they left for the right people.', '简短地记下一个人，在世与否都可以。门口的 AI 守馆人可以替他们把东西留给对的人。'), href(lang, 'plaques'), T('See the plaques', '看看铭牌'))}
-  ${card(T('Lamps', '点灯'), T('On every author’s page in the Open Stacks, every book and every album, you can light a lamp for the people who made them. One a day, counted, never named.', '开架书库的作者页、每本书和每张专辑的页面上，都可以为写下它、唱出它的人点一盏灯。每天一盏，只计数，不留名。'), href(lang, 'charts'), T('Find someone in the charts', '去榜单里找'))}
+  ${card(T('Lamps', '点灯'), T('Open an author, book or album page that offers a lamp to light one for its creator. One per creator per device each day. We count lamps without displaying names.', '在设有点灯按钮的作者、书籍或专辑页面，可以为创作者点灯。每台设备每天可为同一位创作者点一盏，只计数，不显示姓名。'), href(lang, 'charts'), T('Find someone in the charts', '去榜单里找'))}
 </div>`;
       const more = `<p class="meta memorial-more">${[go(href(lang, 'wardens'), T('How wardens work', '守馆人怎么工作')), go(href(lang, 'accession'), T('Hang your own', '挂上你自己的')), go(href(lang, 'collect'), T('Someone left you something?', '有人给你留了东西？'))].join(' ')}</p>`;
       return `${head}${act(`<div class="wrap">${cards}${more}</div>`, { cls: 'tight' })}`;
