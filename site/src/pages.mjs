@@ -1129,8 +1129,8 @@ page({
       act(sec({
         id: 'holds', side: true,
         h: T('Holds, and never holds', '存了什么，从不存什么'),
-        body: `<dl class="tomb"><dt>${T('Holds', '存了')}</dt><dd>${T('Librarians: email, pen name, number, language, listed or not, dates. Exhibits and plaques: the public layer, the recognised layer as ciphertext nobody here can read, the warden questions, lamps and their notes. A salted hash of your network address for one day, to stop abuse.', '馆员：邮箱、笔名、编号、语言、是否公开、日期。展位和铭牌：公开层、谁都读不了的认可层密文、守馆人的问题、灯和留言。另外，为了防滥用，把你的网络地址加盐散列后保存一天。')}</dd>
-  <dt>${T('Never holds', '从不保存')}</dt><dd>${T('Warden answers, keys, shares, sealed files, funds, cookies, analytics.', '守馆人问题的答案、钥匙、份额、封存的文件、资金、Cookie、统计数据。')}</dd>
+        body: `<dl class="tomb"><dt>${T('Holds', '存了')}</dt><dd>${T('Librarians: email, pen name, number, language, listed or not, dates. Exhibits and plaques: the public layer, the recognised layer as ciphertext nobody here can read, the warden questions, lamps and their notes. Reader ratings and tribute lamps: the work or creator, the rating or lamp record, and a hashed device identifier. A salted hash of your network address for one day, to stop abuse.', '馆员：邮箱、笔名、编号、语言、是否公开、日期。展位和铭牌：公开层、谁都读不了的认可层密文、守馆人的问题、灯和留言。读者评分和纪念点灯会记下对应的作品或创作者、所给的分数或点灯记录，以及设备标识的散列值。另外，为了防滥用，把你的网络地址加盐散列后保存一天。')}</dd>
+  <dt>${T('Never holds', '从不保存')}</dt><dd>${T('Warden answers, keys, shares, sealed files, funds, cookies, or visitor traffic analytics.', '守馆人问题的答案、钥匙、份额、封存的文件、资金、Cookie、网站访问行为统计。')}</dd>
   <dt>${T('What librarians can see', '馆员能看到什么')}</dt><dd>${T('The public layer of an application, once, to check it is yours to share and harms nobody.', '申请的公开层，看一遍，确认是你有权公开的、不伤害任何人。')}</dd></dl>`,
       }) + sec({
         id: 'audit', side: true,
