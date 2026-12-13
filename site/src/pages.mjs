@@ -503,8 +503,8 @@ page({
   slug: '',
   title: { en: 'Lobby', zh: '大厅' },
   description: {
-    en: 'A quiet library that rates what lasts and remembers who made it: works to read in full, and books and albums from every tradition, each with the librarian’s score and readers’ scores.',
-    zh: '一座安静的图书馆：给留得下来的东西打分，也记住做出它们的人。可以读全文的作品，各个传统的书和专辑，都有馆员评分和读者评分。',
+    en: 'A quiet library that rates what lasts and remembers who made it: works to read in full, and books and albums from every tradition. Most entries have a librarian’s score and accept reader ratings.',
+    zh: '一座安静的图书馆：给留得下来的东西打分，也记住做出它们的人。可以读全文的作品，各个传统的书和专辑，大多有馆员评分，也开放读者评分。',
   },
   scripts: ['rate'],
   render: (lang, ctx) => {

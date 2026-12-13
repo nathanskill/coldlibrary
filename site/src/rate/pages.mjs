@@ -210,7 +210,7 @@ function booksIndex(ctx) {
   return {
     slug: 'books',
     title: { en: 'The Catalogue', zh: '书目' },
-    description: (lang) => t(lang)(`${cat.books.length} books the library rates without holding their text: scripture, history, aesthetics, world and Chinese literature.`, `本馆评分、但不收全文的 ${cat.books.length} 本书：经典、历史、美学、世界文学和中文文学。`),
+    description: (lang) => t(lang)(`${cat.books.length} books with catalogue entries rather than full text, covering scripture, history, aesthetics, world and Chinese literature.`, `书目收录 ${cat.books.length} 本书的资料，涵盖经典、历史、美学、世界文学和中文文学。`),
     bodyClass: () => 'rate rate-books',
     scripts: ['rate'],
     render: (lang) => {
@@ -219,7 +219,7 @@ function booksIndex(ctx) {
       const head = ph({
         lang,
         h1: T('The Catalogue', '书目'),
-        lede: T('Books the library rates without holding their full text. Old ones link to free copies; books still in copyright get a score and a short review, never the text.', '不收全文、只打分的书。公版书附免费阅读链接，有版权的只写短评。'),
+        lede: T('Find editions, reading links and short reviews here. Most titles accept ratings. Scripture held sacred by a living faith is listed without a score.', '这里有书目、阅读链接和短评。大部分书开放评分，仍被信众奉为经典的文本只收录、不评分。'),
         facts: [T(`${books.length} books`, `${books.length} 本书`), T(`plus ${ctx.open.works.length} works to read in full in the Open Stacks`, `另有 ${ctx.open.works.length} 部作品可在开架书库读全文`)].join(sep),
         cls: 'rate-ph',
       });
