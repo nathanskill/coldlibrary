@@ -532,7 +532,7 @@ page({
     const charts = sec({
       id: 'charts',
       h: glue(T('The charts', '榜单')),
-      intro: T('The top of each chart. The number is the librarian’s score, from Claude, an AI; readers’ scores appear once five people have rated.', '每类前五名。分数由 AI 馆员 Claude 给出，读者评分满 5 人后显示。'),
+      intro: T('The top five in the featured categories. The number is the librarian’s score, from Claude, an AI; readers’ scores appear once five people have rated.', '以下类别各列前五名。分数由 AI 馆员 Claude 给出，读者评分满 5 人后显示。'),
       body: `<div class="home-charts">${KEYS.map((k) => `<section class="chart-block" aria-labelledby="hc-${k}"><header class="chart-head"><h3 id="hc-${k}"><a href="${href(lang, 'charts/' + k)}">${esc(catName(lang, cat, k))}</a></h3></header>${chartList(lang, ranked(cat, k).slice(0, 5))}</section>`).join('')}</div>`,
       foot: go(href(lang, 'charts'), T('All charts', '全部榜单')),
     });
