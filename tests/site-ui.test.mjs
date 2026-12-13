@@ -102,6 +102,40 @@ test('floor directory uses native modal controls and theme buttons expose their 
   }
 });
 
+test('language links keep the current Open Stacks search and House Rules anchor', () => {
+  for (const lang of ['zh', 'en']) {
+    const prefix = lang === 'en' ? '/en' : '';
+    const otherPrefix = lang === 'en' ? '' : '/en';
+    const opener = (path, suffix) => {
+      const location = new URL('https://example.test' + prefix + path + suffix);
+      const link = Object.assign(new Element({}, { 'data-switch-lang': lang === 'zh' ? 'en' : 'zh' }), {
+        href: location.origin + otherPrefix + path,
+      });
+      const document = browserDoc(lang, { '[data-switch-lang]': [link] });
+      document.documentElement = new Element();
+      document.getElementById = () => null;
+      class Noon extends Date { constructor() { super(2026, 11, 14, 12); } }
+      run('chrome', document, { Date: Noon, location, navigator: { language: lang }, URL, URLSearchParams });
+      return { location, link };
+    };
+
+    const search = opener('/open-stacks/search', '?q=moon&shelf=poetry&extra=ignored');
+    assert.equal(new URL(search.link.href).search, '?q=moon&shelf=poetry');
+    search.location.search = '?q=%E6%B1%9F%E9%9B%AA&sort=title';
+    search.link.fire('click');
+    assert.equal(search.link.href, 'https://example.test' + otherPrefix + '/open-stacks/search?q=%E6%B1%9F%E9%9B%AA&sort=title');
+    search.location.search = '';
+    search.link.fire('pointerdown');
+    assert.equal(new URL(search.link.href).search, '');
+
+    const rules = opener('/rules', '#ledger');
+    assert.equal(new URL(rules.link.href).hash, '#ledger');
+    rules.location.hash = '#holds';
+    rules.link.fire('contextmenu');
+    assert.equal(rules.link.href, 'https://example.test' + otherPrefix + '/rules#holds');
+  }
+});
+
 test('Open Stacks search keeps excerpt ranking for either arrival order and can retry a failed file', async () => {
   for (const catalogFirst of [true, false]) {
     const input = Object.assign(new Element(), { form: new Element(), value: '' });

@@ -26,7 +26,27 @@
   });
 
   /* language: remember the choice; suggest the other version once, with a dot, when the browser disagrees */
-  $$('[data-switch-lang]').forEach(function (a) { a.addEventListener('click', function () { store('cl-lang', a.getAttribute('data-switch-lang')); }); });
+  $$('[data-switch-lang]').forEach(function (a) {
+    var destination = a.href;
+    function syncTarget() {
+      var next = new URL(destination);
+      if (/\/open-stacks\/search$/.test(location.pathname)) {
+        var current = new URLSearchParams(location.search);
+        ['q', 'shelf', 'form', 'era', 'lang', 'tag', 'sort', 'view', 'pick', 'tr'].forEach(function (key) {
+          if (current.has(key)) next.searchParams.set(key, current.get(key));
+        });
+      }
+      if (/\/rules$/.test(location.pathname)) next.hash = location.hash;
+      a.href = next.href;
+    }
+    syncTarget();
+    a.addEventListener('pointerdown', syncTarget);
+    a.addEventListener('contextmenu', syncTarget);
+    a.addEventListener('click', function () {
+      syncTarget();
+      store('cl-lang', a.getAttribute('data-switch-lang'));
+    });
+  });
   (function () {
     if (store('cl-lang')) return;
     var nav = (navigator.language || '').toLowerCase();
