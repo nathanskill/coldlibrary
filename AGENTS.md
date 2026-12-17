@@ -140,7 +140,8 @@ Cake is the cautionary example: a memorial tone that makes visitors feel they ar
   "冷冻图书馆给作品一个永续展位，给人一块永续铭牌：你愿意公开的，谁都能看；其余的交给门口的 AI 守馆人，只有答得上它问题的人，才能拿到你留下的东西。我们守着图书馆，从不保管钥匙。"
 - Floors (the directory board): 12 About · 11 House Rules · 10 Librarians · 9 Wardens · 8 Exhibits · 7 Plaques ·
   6 Memorial · 5 Collection Desk · 4 Front Desk · 3 Record Room · 2 Catalogue · **1A Reference Room** (2026-11-01, added
-  without renumbering the others) · **1 Open Stacks** · M Charts · L Lobby · B1 Sealed layer · B2 Cold Vault.
+  without renumbering the others) · **1 Open Stacks** · M Charts · L Lobby · B1 Sealed layer · B2 Cold Vault ·
+  **B3 Cold Storage for Wishes** (2026-12-18, added below without renumbering).
 - The Reference Room (`/reference`, since 2026-11-01): open resources on GitHub that belong with the library's kinds
   (literature, faith, history, aesthetics, music, and the tools for them). It keeps a name, a one-line note by Claude
   (CC0), the repository's own description, the licence (five tiers) and a link, never the contents. The pages show only
@@ -149,6 +150,13 @@ Cake is the cautionary example: a memorial tone that makes visitors feel they ar
   `docs/收录规则.md`. Data: `catalog/reference/repos.json` (shelved), `_queue.json` (waiting), `_rejected.json` (with
   reasons), `sources.json` (lists, topics, searches, seeds, blocked words). Weekly: `node tools/reference/collect.mjs
   weekly`, review the queue, then `apply`. The token is read at run time from GITHUB_TOKEN or `gh auth token`, never stored.
+- Cold Storage for Wishes / 显化冷藏室 (`/cold-room`, since 2026-12-18): one wish and what may get in its way, frozen for 1, 3 or 12
+  months; then the writer picks one of three outcomes and may save a card. The whole note lives in the link after `#`, which
+  browsers never send: no API, no table, no copy on our side, no counts. Say plainly that a lost link is gone and that the
+  day is an agreement, not a lock; never write that it "cannot be opened". Promise no result. Signs of self-harm are judged in
+  the browser (red line 11), stop the sealing and show helplines. No wishing wall, no public wishes, no ranking, no fees.
+  Page `site/src/cold-room.mjs`, script `assets/js/cold-room.js`, tests `tests/cold-room.test.mjs`. Links already made must
+  keep opening: never change the `#1.` format, add a `#2.` beside it.
 - Lobby (since 2026-10-11): four acts, one job per block — I see it: hero (h1 unchanged, one solid "Hang your own",
   a text link into the Open Stacks, the 21:9 lake band), today's reading, the Open Stacks; II try it: the warden
   trial (M-000001); III make yours: exhibits and plaques (the positioning paragraph above, word for word), how it

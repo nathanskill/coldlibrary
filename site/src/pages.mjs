@@ -546,6 +546,7 @@ page({
   ${card(T('Perpetual plaques', '永续铭牌'), T('A short record of a person, living or not, with an AI warden at the door.', '记下一个人，在世与否都可以。'), href(lang, 'plaques'), T('Plaques', '铭牌'))}
   ${card(T('Lamps', '点灯'), T('Light a lamp for a writer or a musician on our shelves. One a day, counted, never named.', '给喜欢的作家和音乐人点一盏灯，每天一盏，不留名。'), href(lang, 'memorial'), T('The memorial hall', '纪念'))}
 </div>`,
+      foot: go(href(lang, 'cold-room'), T('Cold Storage for Wishes: write one down, open it later', '显化冷藏室：写一句想要的，到日子再拆')),
     });
 
     return [

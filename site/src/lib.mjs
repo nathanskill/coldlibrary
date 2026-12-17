@@ -86,6 +86,7 @@ export const FLOORS = [
   { code: 'L', slug: '', en: 'Lobby', zh: '大厅', what_en: 'Where everyone comes in from the cold.', what_zh: '从外面的冷里走进来的地方。' },
   { code: 'B1', slug: 'sealed', en: 'Sealed layer', zh: '封存层', what_en: 'Things kept for later, sealed offline.', what_zh: '留给以后的东西，离线封存。' },
   { code: 'B2', slug: 'vault', en: 'Cold Vault', zh: '冷库', what_en: 'Crypto assets in your own contract. Testnet only.', what_zh: '加密资产放在你自己的合约里。目前只在测试网。' },
+  { code: 'B3', slug: 'cold-room', en: 'Cold Storage for Wishes', zh: '显化冷藏室', what_en: 'Write one down, freeze it, open it later.', what_zh: '写一句想要的，冻起来，到日子再拆。' },
 ];
 export const floorOf = (slug) => FLOORS.find((f) => f.slug === String(slug).split('/')[0]);
 

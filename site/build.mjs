@@ -20,6 +20,7 @@ import { checkStacks } from '../tools/stacks-check.mjs';
 import { loadCatalog, rateIds, entryData } from './src/catalog.mjs';
 import { ratePages } from './src/rate/pages.mjs';
 import { loadReference, referencePages, referenceIndex } from './src/reference.mjs';
+import { coldRoomPage } from './src/cold-room.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '..');
@@ -64,7 +65,7 @@ try {
 } catch (e) { console.warn('rate-ids could not be checked: ' + e.message); }
 
 const housePages = new Set([...PAGES, ...items.map(itemPage)]);
-const all = [...housePages, ...stackPages(ctx), ...workPages(ctx), ...ratePages(ctx), ...referencePages(ctx)];
+const all = [...housePages, ...stackPages(ctx), ...workPages(ctx), ...ratePages(ctx), ...referencePages(ctx), coldRoomPage];
 const seen = new Set();
 for (const p of all) { if (seen.has(p.slug)) throw new Error(`two pages claim the slug "${p.slug}"`); seen.add(p.slug); }
 

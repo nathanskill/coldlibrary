@@ -1,0 +1,34 @@
+/* ---------- Cold Storage for Wishes (2026-12-18): one short form, one block of ice, one card ---------- */
+.cr-ph { padding-bottom: var(--s5); }
+.cold-room .act.tight { padding-top: 0; }
+.cr { max-width: 34em; }
+.cr-form .field { margin-bottom: var(--s5); gap: var(--s2); }
+.cr-form label[for="wish"], .cr-form label[for="snag"], .cr-span legend { font-size: var(--t4); color: var(--ink); }
+.cr-form textarea { min-height: 76px; font-family: var(--f-serif); font-size: var(--t3); line-height: 1.5; resize: none; }
+.cr-form textarea::placeholder { color: var(--ink-3); opacity: .7; }
+.cr-span { border: 0; margin: 0 0 var(--s5); padding: 0; min-width: 0; }
+.cr-span legend { padding: 0; margin-bottom: var(--s2); }
+.cr-span .seg label { min-height: 44px; padding: 0 var(--s4); font-size: var(--t4); }
+.cr-go .btn { min-width: 10em; }
+.cr-ice { display: flex; flex-direction: column; justify-content: flex-end; min-height: 240px; padding: var(--s5); margin-bottom: var(--s5); border: 1px solid var(--line-2); border-radius: var(--radius);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--tone-snow) 46%, var(--surface)), var(--surface) 62%, color-mix(in srgb, var(--tone-snow) 24%, var(--surface))); }
+.cr-ice p { margin: var(--s2) 0 0; color: var(--ink-2); }
+.cr-panel h2:focus { outline: none; }
+.cr-keep { color: var(--ink); }
+.cr-panel [data-cr-said] { min-height: 1.5em; margin-top: var(--s3); }
+.cr-panel [data-cr-manual] textarea { font: 400 16px/1.5 var(--f-mono); overflow-wrap: anywhere; }
+.cr-wish { font-family: var(--f-serif); white-space: pre-line; overflow-wrap: anywhere; margin-bottom: var(--s5); }
+.cr-snag { margin-bottom: var(--s6); white-space: pre-line; overflow-wrap: anywhere; }
+.cr-snag .meta { display: block; }
+.cr-card { width: 100%; max-width: 360px; border-radius: var(--radius); margin-bottom: var(--s4); }
+.cr .hotlines { margin: var(--s4) 0; }
+/* once something is sealed, the invitation above steps back */
+.cold-room[data-cr-at]:not([data-cr-at="write"]) .cr-ph .lede { display: none; }
+@media (max-width: 599px) {
+  .cr-ph { padding-top: var(--s6); padding-bottom: var(--s4); }
+  .cr-ph .lede { margin-top: var(--s3); font-size: var(--t4); }
+  .cr-form .field, .cr-form .cr-span { margin-bottom: var(--s4); }
+  .cr-form .btn { width: 100%; }
+  .cr-ends .seg { display: grid; }
+  .cr-ends .seg label + input + label { border-left: 0; border-top: 1px solid var(--line-2); }
+}
