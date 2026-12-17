@@ -26,7 +26,7 @@
     var cur = 0;
     arts.forEach(function (a, i) { if (!a.hidden) cur = i; });
     function dayIndex() {
-      var f = (($('[data-day]') || body).getAttribute('data-founded') || '2026-10-04').split('-'), d = new Date();
+      var f = '2026-10-04'.split('-'), d = new Date();
       return Math.max(1, Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(+f[0], +f[1] - 1, +f[2])) / 86400000) + 1);
     }
     function ready(a) {

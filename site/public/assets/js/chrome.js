@@ -53,14 +53,6 @@
     if ((!ZH && nav.indexOf('zh') === 0) || (ZH && nav && nav.indexOf('zh') !== 0)) $$('.lang-link').forEach(function (a) { a.classList.add('suggest'); });
   })();
 
-  /* day counter, in the visitor's own calendar day */
-  $$('[data-day]').forEach(function (n) {
-    var f = (n.getAttribute('data-founded') || '2026-10-04').split('-');
-    var start = Date.UTC(+f[0], +f[1] - 1, +f[2]), d = new Date();
-    var day = Math.max(1, Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - start) / 86400000) + 1);
-    n.textContent = T('day ' + day, '第 ' + day + ' 天');
-  });
-
   /* floor directory: a small dialog */
   var dir = doc.getElementById('directory');
   function openDir() {

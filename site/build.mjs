@@ -155,7 +155,7 @@ writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 // llms.txt: what this site is, for language models (llmstxt.org). Counts come from the catalogue, so they never go stale.
 writeFileSync(join(dist, 'llms.txt'), `# 冷冻图书馆 Cold Library
 
-> A quiet, non-profit library at ${SITE} that rates what lasts and remembers who made it. 一座非营利的图书馆：给留得下来的东西打分，也记住做出它们的人。It never holds keys, files or money, and executes nothing. Chinese at /, English at /en/.
+> A quiet, non-profit library at ${SITE}. The books and records here are thoughts made real; the Eternal Room is for the ones still to come. 一座非营利的图书馆。这里的书和唱片是已经成真的念头，永恒屋里放着还没成真的。It never holds keys, files or money, and executes nothing. Chinese at /, English at /en/.
 
 ## Collections 馆藏
 

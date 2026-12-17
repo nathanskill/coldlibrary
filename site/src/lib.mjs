@@ -18,13 +18,6 @@ export const htmlLang = (lang) => (lang === 'zh' ? 'zh-CN' : 'en');
 // Classical Chinese is tagged zh-Hant / zh-Hans in HTML (browsers do not map lzh to Chinese glyph forms).
 export const tagOf = (lang) => String(lang || 'en').replace(/^lzh-/, 'zh-').replace(/^lzh$/, 'zh-Hant');
 
-// Days the library has been open, counting the founding day as day 1.
-export function dayNumber(today = new Date()) {
-  const start = Date.UTC(2026, 9, 4);
-  const now = Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate());
-  return Math.max(1, Math.floor((now - start) / 86400000) + 1);
-}
-
 // ---------- glyphs: the Chinese serif is sliced per page, so templates register what they set in serif ----------
 const HAN = /[　-〿㐀-䶿一-鿿豈-﫿＀-￯]|[\u{20000}-\u{2ebef}]/gu;
 let glyphs = null;
@@ -142,7 +135,6 @@ export function header(lang, slug) {
 export function footer(lang) {
   const T = t(lang);
   const li = (slug, en, zh) => `<li><a href="${href(lang, slug)}">${T(en, zh)}</a></li>`;
-  const claims = [T('Non-profit', '非营利'), T('open source', '开源'), T('no cookies', '不用 Cookie'), T('no ads', '没有广告'), T('no token', '没有代币'), T('not a legal will', '不是法律遗嘱'), T('18+', '仅限 18 岁以上')];
   return `<footer class="site-foot">
   <div class="wrap">
     <div class="grid foot-cols">
@@ -152,8 +144,6 @@ export function footer(lang) {
       <div class="foot-col"><h2>${T('About', '关于')}</h2><ul>${li('about', 'About the library', '关于这座馆')}${li('rules', 'House rules & ledger', '馆规与账本')}${li('librarians', 'Librarians', '馆员')}<li><button class="linkish" type="button" data-open-directory aria-controls="directory" aria-haspopup="dialog">${T('Floor directory', '楼层指引')}</button></li><li><a href="${lang === 'en' ? '/en' : ''}/open-stacks/feed.xml">${T('New accessions (feed)', '新入藏（订阅）')}</a></li><li><a href="${REPO}">${T('Source on GitHub', 'GitHub 源代码')}</a></li></ul></div>
     </div>
     <div class="foot-lines">
-      <p>${claims.map((c) => `<span class="nw">${c}</span>`).join(' <span class="sep" aria-hidden="true">·</span> ')}</p>
-      <p>${T('Open since', '开馆于')} ${FOUNDED} <span class="sep" aria-hidden="true">·</span> <span data-day data-founded="${FOUNDED}">${T('day ' + dayNumber(), '第 ' + dayNumber() + ' 天')}</span> <span class="sep" aria-hidden="true">·</span> ${T('Set in IBM Plex and Noto Serif SC, served from this site.', '字体 IBM Plex 与思源宋体（Noto Serif SC），由本站自己提供。')}</p>
       <p><a href="${href(lang, 'warm-room')}">${T('Not okay right now? The Warm Room', '如果你现在不太好：暖房')}${ARROW}</a></p>
     </div>
   </div>
@@ -184,8 +174,8 @@ function jsonLd(data) {
 
 function siteData(lang) {
   const T = t(lang);
-  const description = T('A non-profit library that rates what lasts and remembers who made it: public-domain works to read in full, books and albums with scores, perpetual exhibits and plaques. It never holds keys, files or money.',
-    '一座非营利的图书馆：给留得下来的东西打分，也记住做出它们的人。可读全文的公版作品、带评分的书和专辑、永续展位和铭牌。从不保管钥匙、文件和钱。');
+  const description = T('A non-profit library. The books and records here are thoughts made real; the Eternal Room is for the ones still to come. Public-domain works to read in full, books and albums with scores, perpetual exhibits and plaques. It never holds keys, files or money.',
+    '一座非营利的图书馆。这里的书和唱片是已经成真的念头，永恒屋里放着还没成真的。可读全文的公版作品、带评分的书和专辑、永续展位和铭牌。从不保管钥匙、文件和钱。');
   return jsonLd({ '@graph': [
     { '@type': 'WebSite', '@id': SITE + '/#website', name: '冷冻图书馆 Cold Library', alternateName: ['Cold Library', '冷冻图书馆'], url: SITE + '/', description, inLanguage: ['zh-CN', 'en'], publisher: { '@id': SITE + '/#organization' },
       potentialAction: { '@type': 'SearchAction', target: SITE + href(lang, 'open-stacks/search') + '?q={search_term_string}', 'query-input': 'required name=search_term_string' } },
@@ -199,7 +189,7 @@ export function layout({ lang, slug, title, description, body, image = '/assets/
   // the 404 page keeps the lobby's links (slug '') but its own title, and is never indexed
   if (notFound) noindex = true;
   const structured = noindex ? '' : entity ? jsonLd({ ...entity, description, mainEntityOfPage: canonical }) : !slug ? siteData(lang) : '';
-  const fullTitle = slug || notFound ? `${title} — ${T('Cold Library', '冷冻图书馆')}` : T('Cold Library — rate what lasts, remember who made it', '冷冻图书馆 Cold Library — Rate what lasts');
+  const fullTitle = slug || notFound ? `${title} — ${T('Cold Library', '冷冻图书馆')}` : T('Cold Library — Everything here was once only a thought', '冷冻图书馆 Cold Library — 显化我们的世界');
   return `<!doctype html>
 <html lang="${htmlLang(lang)}">
 <head>

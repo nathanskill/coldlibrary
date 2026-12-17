@@ -1,6 +1,6 @@
 # Cold Library
 
-**Rate what lasts. Remember who made it.** [coldlibrary.com/en](https://coldlibrary.com/en) · [中文](README.zh.md)
+**Everything here was once only a thought.** [coldlibrary.com/en](https://coldlibrary.com/en) · [中文](README.zh.md)
 
 Since 2026-10-15 Cold Library is a quiet rating library. Works you can read in full (the **Open Stacks**), books whose text we do not hold (the **Catalogue**: scripture, history, aesthetics, world and Chinese literature) and albums from every continent (the **Record Room**) each carry the librarian's score, from Claude, an AI, with a reason, and readers' anonymous star ratings. Scripture of a living faith is collected, not scored. Albums are information only: no audio, covers or lyrics. Anyone may light a lamp for the writers and musicians on the shelves. Rules for scores: `catalog/SCORING.md`.
 

@@ -1,6 +1,6 @@
 # 冷冻图书馆 Cold Library
 
-**给留得下来的东西打分，也记住做出它们的人。** [coldlibrary.com](https://coldlibrary.com/) · [English](README.md)
+**显化我们的世界。** [coldlibrary.com](https://coldlibrary.com/) · [English](README.md)
 
 2026 年 10 月 15 日起，冷冻图书馆是一座安静的打分图书馆。可以读全文的作品（**开架书库**）、只收书目不收正文的书（**书目**：经典、历史、美学、世界与中文文学）、来自各大洲的专辑（**唱片室**），都有馆员评分（AI Claude 给出，附理由）和读者的匿名打星。仍被信众奉为经典的文本只收录、不评分。专辑只收信息，不放音频、封面和歌词。每个人都可以为书架上的作家和音乐人点一盏灯。评分规则见 `catalog/SCORING.md`。
 

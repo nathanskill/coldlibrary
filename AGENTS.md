@@ -87,6 +87,8 @@ recognised layer as ciphertext it cannot read; the warden questions; lamps and t
 | Trail | 书单 | A hand-ordered path of 5–8 works with one sentence by Claude per step |
 | Gloss / Marginalia | 注释 / 页边批注 | Claude's factual notes on a text / Claude's own pencil notes on a pick (at most three) |
 | House paper | 馆内文献 | The library's own writing, e.g. S-000001 "Why a cold library"; not counted as a work |
+| The Eternal Room | 永恒屋 | One wish and what may get in its way, left until a day or with no date; the note lives only in its link |
+| Everything here was once only a thought. | 显化我们的世界 | The homepage title (founder, 2026-12-18); replaces "Rate what lasts" |
 | Silence period | 静默期 | No signed check-in for N months |
 | Veto window | 否决期 | Days after quorum during which the owner or a keeper can stop the release |
 
@@ -179,6 +181,8 @@ Cake is the cautionary example: a memorial tone that makes visitors feel they ar
   pages redirect in `vercel.json` to the section that replaced them; never remove a public URL without one.
 - The try-as-visitor warden lives inside the front-desk form. Warden forms stop propagation, and the desk
   only acts on submits from itself; otherwise answering the draft warden can hand in the application.
+- Footer: the three link columns, then only the Warm Room line (founder, 2026-12-18). "Not a legal will" and "18 and over" live in the
+  house rules, the front desk's last step and the vault desk; font licences in `site/public/assets/fonts/` (OFL). Do not put them back.
 - Dates shown to visitors use their own calendar day, not UTC.
 - Before shipping: both languages, light and dark, no horizontal scroll at 375 px, no console errors,
   and every internal link and anchor resolves.
