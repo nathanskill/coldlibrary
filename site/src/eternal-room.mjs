@@ -30,7 +30,7 @@ export const eternalRoomPage = {
 <form class="cr-form" data-cr="write" hidden>
   ${area('wish', T('What do you want?', '想要什么'), T('A room with a window by March', '三月前搬进有窗的房间'), ' required')}
   ${area('snag', T('What might get in the way?', '最可能卡在哪'), T('Losing steam after two viewings', '看了两家就懒得看了'))}
-  <fieldset class="cr-span"><legend>${T('Keep it for', '封多久')}</legend><div class="seg">${span(1, T('1 month', '1 个月'))}${span(3, T('3 months', '3 个月'))}${span(12, T('1 year', '1 年'))}${span(0, T('Always', '一直留着'))}</div></fieldset>
+  <fieldset class="cr-span"><legend>${T('How long?', '留多久')}</legend><div class="seg">${span(1, T('1 month', '1 个月'))}${span(3, T('3 months', '3 个月'))}${span(12, T('1 year', '1 年'))}${span(0, T('Always', '一直留着'))}</div></fieldset>
   <p class="cr-go"><button class="btn" type="submit">${T('Seal it', '封起来')}</button></p>
 </form>
 <section class="cr-panel" data-cr="ice" hidden aria-labelledby="cr-ice-h">

@@ -517,7 +517,7 @@ page({
     const hero = `<section class="sec hero" aria-labelledby="h-hero">
   <div class="wrap grid"><div class="c-main">
     <h1 id="h-hero">${h1}</h1>
-    <p class="lede">${T(`The books and records here are thoughts made real; the <a href="${href(lang, 'eternal-room')}">Eternal Room</a> holds the ones not yet real.`, `这里的书和唱片是已经成真的念头，<a href="${href(lang, 'eternal-room')}">永恒屋</a>里放着还没成真的。`)}</p>
+    <p class="lede">${T(`The books and records here are thoughts made real; the <a href="${href(lang, 'eternal-room')}">Eternal Room</a> is for the ones still to come.`, `这里的书和唱片是已经成真的念头，<a href="${href(lang, 'eternal-room')}">永恒屋</a>里放着还没成真的。`)}</p>
     <div class="home-search">${searchBox(lang, { big: true })}</div>
     ${metaLine(facts)}
     <div class="actions">${go(href(lang, 'charts'), T('The charts', '看榜单'))}${go(href(lang, 'open-stacks'), T('The Open Stacks', '开架书库'))}${go(href(lang, 'music'), T('The Record Room', '唱片室'))}${go(href(lang, 'reference'), T('The Reference Room', '资料室'))}</div>
