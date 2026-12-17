@@ -511,13 +511,13 @@ page({
     const T = t(lang);
     const cat = ctx.cat;
     const c = counts(ctx.open);
-    // What is on the shelves was once only a thought; the cold room keeps the ones not real yet (founder, 2026-12-18).
+    // What is on the shelves was once only a thought; the Eternal Room keeps the ones not real yet (founder, 2026-12-18).
     const h1 = T('Everything here was once <span class="nw">only a thought.</span>', '显化<span class="nw">我们的世界</span>');
     const facts = [T(`${num(lang, c.works)} works to read in full`, `${c.works} 部可读全文`), T(`${num(lang, cat.books.length)} books`, `${cat.books.length} 本书`), T(`${num(lang, cat.albums.length)} albums`, `${cat.albums.length} 张专辑`)];
     const hero = `<section class="sec hero" aria-labelledby="h-hero">
   <div class="wrap grid"><div class="c-main">
     <h1 id="h-hero">${h1}</h1>
-    <p class="lede">${T(`The books and records here are thoughts made real; the <a href="${href(lang, 'cold-room')}">cold room</a> holds the ones not yet real.`, `这里的书和唱片是已经成真的念头，<a href="${href(lang, 'cold-room')}">冷藏室</a>里封着还没成真的。`)}</p>
+    <p class="lede">${T(`The books and records here are thoughts made real; the <a href="${href(lang, 'eternal-room')}">Eternal Room</a> holds the ones not yet real.`, `这里的书和唱片是已经成真的念头，<a href="${href(lang, 'eternal-room')}">永恒屋</a>里放着还没成真的。`)}</p>
     <div class="home-search">${searchBox(lang, { big: true })}</div>
     ${metaLine(facts)}
     <div class="actions">${go(href(lang, 'charts'), T('The charts', '看榜单'))}${go(href(lang, 'open-stacks'), T('The Open Stacks', '开架书库'))}${go(href(lang, 'music'), T('The Record Room', '唱片室'))}${go(href(lang, 'reference'), T('The Reference Room', '资料室'))}</div>
@@ -546,7 +546,7 @@ page({
   ${card(T('Perpetual plaques', '永续铭牌'), T('A short record of a person, living or not, with an AI warden at the door.', '记下一个人，在世与否都可以。'), href(lang, 'plaques'), T('Plaques', '铭牌'))}
   ${card(T('Lamps', '点灯'), T('Light a lamp for a writer or a musician on our shelves. One a day, counted, never named.', '给喜欢的作家和音乐人点一盏灯，每天一盏，不留名。'), href(lang, 'memorial'), T('The memorial hall', '纪念'))}
 </div>`,
-      foot: go(href(lang, 'cold-room'), T('Cold Storage for Wishes: write one down, open it later', '显化冷藏室：写一句想要的，到日子再拆')),
+      foot: go(href(lang, 'eternal-room'), T('The Eternal Room: write one wish down, come back later', '永恒屋：写一句想要的，以后再看')),
     });
 
     return [

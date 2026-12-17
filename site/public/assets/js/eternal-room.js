@@ -1,4 +1,4 @@
-/* Cold Library — Cold Storage for Wishes 显化冷藏室 (2026-12-18). Makes no request of any kind. The note is written into the
+/* Cold Library — The Eternal Room 永恒屋 (2026-12-18). Makes no request of any kind. The note is written into the
    link after "#", which browsers never send to a server, and it is kept nowhere else. The opening day is a promise
    kept by this page, not a lock: whoever can decode the link can read it early, and the page says so. */
 (() => {
@@ -21,7 +21,7 @@
   // Same day of the month, or the month's last day (31 January + 1 month = 28 or 29 February).
   function addMonths(x, m) { var last = new Date(x.getFullYear(), x.getMonth() + m + 1, 0).getDate(); return new Date(x.getFullYear(), x.getMonth() + m, Math.min(x.getDate(), last)); }
 
-  /* ---------- the link: #1.<base64url of [sealed, opens, wish, snag]>[.<outcome>] ---------- */
+  /* ---------- the link: #1.<base64url of [sealed, opens, wish, snag]>[.<outcome>]; opens is empty when there is no day ---------- */
   function encode(n) {
     var b = new TextEncoder().encode(JSON.stringify([n.sealed, n.opens, n.wish, n.snag])), s = '';
     for (var i = 0; i < b.length; i++) s += String.fromCharCode(b[i]);
@@ -33,12 +33,12 @@
       var s = atob(m[1].replace(/-/g, '+').replace(/_/g, '/')), b = new Uint8Array(s.length);
       for (var i = 0; i < s.length; i++) b[i] = s.charCodeAt(i);
       var a = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(b));
-      if (!Array.isArray(a) || a.length !== 4 || !a.every((x) => typeof x === 'string') || !isDay(a[0]) || !isDay(a[1])) return null;
+      if (!Array.isArray(a) || a.length !== 4 || !a.every((x) => typeof x === 'string') || !isDay(a[0]) || (a[1] && !isDay(a[1]))) return null;
       if (!a[2] || a[2].length > MAX || a[3].length > MAX) return null;
       return { sealed: a[0], opens: a[1], wish: a[2], snag: a[3], out: m[2] || '' };
     } catch (e) { return null; }
   }
-  function link() { return location.origin + location.pathname + encode({ sealed: note.sealed, opens: note.opens, wish: note.wish, snag: note.snag }); }
+  function link() { return location.origin + location.pathname + encode({ sealed: note.sealed, opens: note.opens, wish: note.wish, snag: note.snag, out: note.opens ? '' : note.out }); }
   // The sealed link replaces the address, so a refresh, the history and a bookmark all keep it.
   function keep() { history.replaceState(null, '', location.pathname + encode(note)); langLinks(); }
   function langLinks() { $$('[data-switch-lang]').forEach((a) => { a.setAttribute('href', a.getAttribute('href').split('#')[0] + location.hash); }); }
@@ -58,11 +58,12 @@
     if (focus) { window.scrollTo(0, 0); var h = $('[data-cr="' + name + '"] h2'); if (h) h.focus({ preventScroll: true }); }
   }
   function ice(fresh) {
-    var n = daysTo(note.opens);
-    $('[data-cr-ice-title]').textContent = fresh ? T('Frozen.', '封好了。') : T('Still frozen.', '还冻着。');
-    $('[data-cr-ice-sub]').textContent = fresh ? T('Opens on ' + say(note.opens) + '.', say(note.opens) + '拆。')
+    var n = note.opens ? daysTo(note.opens) : 0;
+    $('[data-cr-ics]').hidden = !note.opens; $('[data-cr-look]').hidden = !!note.opens;
+    $('[data-cr-ice-title]').textContent = !note.opens ? T('Kept.', '留下了。') : fresh ? T('Sealed.', '封好了。') : T('Still sealed.', '还封着。');
+    $('[data-cr-ice-sub]').textContent = !note.opens ? T('There is no opening day. Come back any time with your link.', '没有开封日，随时凭链接回来看。') : fresh ? T('Opens on ' + say(note.opens) + '.', say(note.opens) + '拆。')
       : T('Opens on ' + say(note.opens) + ', in ' + n + (n === 1 ? ' day' : ' days') + '. This page waits until then. That is an agreement, not a lock: anyone who knows how can read the link early.', say(note.opens) + '拆，还有 ' + n + ' 天。没到日子这里不拆。这是约定，不是锁，懂技术的人能提前看到。');
-    $('[data-cr-said]').textContent = ''; $('[data-cr-manual]').hidden = true;
+    said(''); $('[data-cr-manual]').hidden = true;
     show('ice', fresh);
   }
   function opened(focus) {
@@ -70,7 +71,9 @@
     $('[data-cr-snag]').textContent = note.snag;
     $('[data-cr-snag-row]').hidden = !note.snag;
     $$('[name="outcome"]').forEach((r) => { r.checked = r.value === note.out; });
-    $('[data-cr-card]').hidden = true;
+    $('[data-cr-since]').textContent = note.opens ? '' : T('Left here on ' + say(note.sealed), say(note.sealed) + '留下的');
+    $('[data-cr-card]').hidden = true; $('[data-cr-save]').hidden = true; said('');
+    $('[data-cr-stay]').hidden = !note.opens; $('[data-cr="open"] [data-cr-copy]').hidden = !!note.opens;
     show('open', focus);
     if (note.out) card();
   }
@@ -79,21 +82,22 @@
     langLinks();
     if (location.hash.length > 1 && /^#\d/.test(location.hash) && !note) return show('bad');
     if (!note) return show('write');
+    if (!note.opens) return opened(false);
     if (daysTo(note.opens) > 0) { note.out = ''; return ice(false); }
     if (note.out) return opened(false);
-    $('[data-cr-due-sub]').textContent = T('Frozen on ' + say(note.sealed) + '.', say(note.sealed) + '封的。');
+    $('[data-cr-due-sub]').textContent = T('Sealed on ' + say(note.sealed) + '.', say(note.sealed) + '封的。');
     show('due');
   }
 
-  /* ---------- write and freeze ---------- */
+  /* ---------- write and seal ---------- */
   var form = $('form[data-cr]');
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     var w = form.elements.wish, s = form.elements.snag, wish = w.value.trim(), snag = s.value.trim();
     if (!wish) { w.value = ''; w.reportValidity(); return; }
     if (harm(wish) || harm(snag)) return show('care', true);
-    var now = new Date();
-    note = { sealed: ymd(now), opens: ymd(addMonths(now, +form.elements.months.value)), wish: wish, snag: snag, out: '' };
+    var now = new Date(), m = +form.elements.months.value;
+    note = { sealed: ymd(now), opens: m ? ymd(addMonths(now, m)) : '', wish: wish, snag: snag, out: '' };
     keep(); form.reset(); ice(true);
   });
   $('[data-cr-back]').addEventListener('click', () => { show('write'); form.elements.wish.focus(); });
@@ -107,9 +111,9 @@
   }
   function ics() {
     var t = (s) => s.replace(/\\/g, '\\\\').replace(/([,;])/g, '\\$1').replace(/\n/g, '\\n');
-    var title = T('Cold Storage for Wishes: open your frozen note', '显化冷藏室：到日子了，去拆那一句'), u = link();
+    var title = T('The Eternal Room: open your sealed note', '永恒屋：到日子了，去拆那一句'), u = link();
     var id = [].map.call(crypto.getRandomValues(new Uint8Array(8)), (x) => ('0' + x.toString(16)).slice(-2)).join('');
-    return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Cold Library//Cold Room//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT',
+    return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Cold Library//Eternal Room//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT',
       'UID:' + id + '@coldlibrary.com', 'DTSTAMP:' + new Date().toISOString().replace(/[-:]|\.\d+/g, ''),
       'DTSTART:' + note.opens + 'T090000', 'DTEND:' + note.opens + 'T091500', 'SUMMARY:' + t(title), 'DESCRIPTION:' + t(u), 'URL:' + u, 'TRANSP:TRANSPARENT',
       'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + t(title), 'TRIGGER:PT0M', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].map(fold).join('\r\n') + '\r\n';
@@ -119,19 +123,22 @@
     a.href = u; a.download = name; d.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => { URL.revokeObjectURL(u); }, 60000);
   }
-  function said(s) { $('[data-cr-said]').textContent = s; }
+  function said(s) { $$('[data-cr-said]').forEach((x) => { x.textContent = s; }); }
   $('[data-cr-ics]').addEventListener('click', () => {
-    download(new Blob([ics()], { type: 'text/calendar;charset=utf-8' }), 'cold-room-' + note.opens + '.ics');
+    download(new Blob([ics()], { type: 'text/calendar;charset=utf-8' }), 'eternal-room-' + note.opens + '.ics');
     said(T('Open the downloaded file to add the day.', '打开刚下载的文件，就加进日历了。'));
   });
-  function byHand() { var b = $('[data-cr-manual]'), i = $('#cr-link'); i.value = link(); b.hidden = false; i.focus(); i.select(); }
-  $('[data-cr-copy]').addEventListener('click', () => {
+  function byHand() { ice(true); var b = $('[data-cr-manual]'), i = $('#cr-link'); i.value = link(); b.hidden = false; i.focus(); i.select(); }
+  $$('[data-cr-copy]').forEach((c) => { c.addEventListener('click', () => {
     if (!navigator.clipboard) return byHand();
     navigator.clipboard.writeText(link()).then(() => { said(T('Copied. Put it somewhere you will find it.', '复制好了，存到你找得到的地方。')); }, byHand);
-  });
+  }); });
+  $('[data-cr-look]').addEventListener('click', () => { opened(true); });
+  // Keeping an opened note: the same words and outcome, in a link without a day.
+  $('[data-cr-stay]').addEventListener('click', () => { note.opens = ''; keep(); ice(true); });
 
   /* ---------- open, and the card ---------- */
-  $('[data-cr-open]').addEventListener('click', () => { if (note && daysTo(note.opens) <= 0) opened(true); });
+  $('[data-cr-open]').addEventListener('click', () => { if (note && note.opens && daysTo(note.opens) <= 0) opened(true); });
   $$('[name="outcome"]').forEach((r) => { r.addEventListener('change', () => { note.out = r.value; keep(); card(); }); });
   $('[data-cr-again]').addEventListener('click', (e) => { e.preventDefault(); history.pushState(null, '', location.pathname); route(); window.scrollTo(0, 0); });
 
@@ -159,7 +166,7 @@
     ['M3 7h34', 'M5 7v11h30V7', 'M5 11.5h30', 'M11 11.5V18M17 11.5V18M23 11.5V18M29 11.5V18', 'M1 21.5h38', 'M6 24.5h28M11 27h18'].forEach((p, i) => { g.globalAlpha = [1, 1, .55, .7, 1, .4][i]; g.stroke(new Path2D(p)); });
     g.globalAlpha = 1; g.fillStyle = '#F2A04E'; g.fillRect(23.6, 12.6, 4.8, 4.6); g.restore();
     g.textBaseline = 'alphabetic'; g.fillStyle = '#A9B4B9'; g.font = '400 32px ' + SANS;
-    g.fillText(T('Cold Library', '冷冻图书馆'), X + 122, 142);
+    g.fillText(T('Cold Library  ·  The Eternal Room', '冷冻图书馆  ·  永恒屋'), X + 122, 142);
     // The largest size that fits, then the narrowest measure with the same number of lines, so no last line is one character.
     function block(text, font, size, min, lh, maxH) {
       var l, m, n, k;
@@ -176,7 +183,7 @@
     g.strokeStyle = 'rgba(230,236,239,0.24)'; g.beginPath(); g.moveTo(X, 1170); g.lineTo(W - X, 1170); g.stroke();
     g.font = '400 60px ' + SERIF; g.fillStyle = '#C9A465'; g.fillText(OUT[note.out], X, 1256);
     g.font = '400 28px ' + SANS; g.fillStyle = '#7F8B91';
-    g.fillText(say(note.sealed) + ' – ' + say(note.opens), X, 1326);
+    g.fillText(note.opens ? say(note.sealed) + ' – ' + say(note.opens) : say(note.sealed), X, 1326);
     return c;
   }
   function card() {
@@ -189,13 +196,13 @@
         if (cardUrl) URL.revokeObjectURL(cardUrl);
         cardBlob = b; cardUrl = URL.createObjectURL(b);
         var i = $('.cr-card'); i.src = cardUrl; i.alt = note.wish + ' · ' + OUT[note.out];
-        $('[data-cr-card]').hidden = false;
+        $('[data-cr-card]').hidden = false; $('[data-cr-save]').hidden = false;
       }, 'image/png');
     });
   }
   // Phones save pictures from the share sheet; elsewhere the picture is downloaded.
   $('[data-cr-save]').addEventListener('click', () => {
-    var name = 'cold-room-' + note.opens + '.png', f;
+    var name = 'eternal-room-' + (note.opens || note.sealed) + '.png', f;
     try { f = new File([cardBlob], name, { type: 'image/png' }); } catch (e) { f = null; }
     if (f && matchMedia('(pointer: coarse)').matches && navigator.canShare && navigator.canShare({ files: [f] })) {
       navigator.share({ files: [f] }).catch((e) => { if (!e || e.name !== 'AbortError') download(cardBlob, name); });

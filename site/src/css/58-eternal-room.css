@@ -1,6 +1,6 @@
-/* ---------- Cold Storage for Wishes (2026-12-18): one short form, one block of ice, one card ---------- */
+/* ---------- The Eternal Room (2026-12-18): one short form, one block of ice, one card; a note may stay without a date ---------- */
 .cr-ph { padding-bottom: var(--s5); }
-.cold-room .act.tight { padding-top: 0; }
+.eternal-room .act.tight { padding-top: 0; }
 .cr { max-width: 34em; }
 .cr-form .field { margin-bottom: var(--s5); gap: var(--s2); }
 .cr-form label[for="wish"], .cr-form label[for="snag"], .cr-span legend { font-size: var(--t4); color: var(--ink); }
@@ -23,12 +23,14 @@
 .cr-card { width: 100%; max-width: 360px; border-radius: var(--radius); margin-bottom: var(--s4); }
 .cr .hotlines { margin: var(--s4) 0; }
 /* once something is sealed, the invitation above steps back */
-.cold-room[data-cr-at]:not([data-cr-at="write"]) .cr-ph .lede { display: none; }
+.eternal-room[data-cr-at]:not([data-cr-at="write"]) .cr-ph .lede { display: none; }
 @media (max-width: 599px) {
   .cr-ph { padding-top: var(--s6); padding-bottom: var(--s4); }
   .cr-ph .lede { margin-top: var(--s3); font-size: var(--t4); }
   .cr-form .field, .cr-form .cr-span { margin-bottom: var(--s4); }
   .cr-form .btn { width: 100%; }
+  .cr-form .seg { display: flex; }
+  .cr-form .seg label { flex: 1 1 auto; justify-content: center; padding: 0 var(--s2); }
   .cr-ends .seg { display: grid; }
   .cr-ends .seg label + input + label { border-left: 0; border-top: 1px solid var(--line-2); }
 }
