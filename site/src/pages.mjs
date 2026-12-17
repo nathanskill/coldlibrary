@@ -511,13 +511,13 @@ page({
     const T = t(lang);
     const cat = ctx.cat;
     const c = counts(ctx.open);
-    // The slogan stays in English on both sites; Chinese gets a plain line under it.
-    const h1 = '<span lang="en">Rate what lasts. <br>Remember who <span class="nw">made it.</span></span>';
+    // What is on the shelves was once only a thought; the cold room keeps the ones not real yet (founder, 2026-12-18).
+    const h1 = T('Everything here was once <span class="nw">only a thought.</span>', '显化<span class="nw">我们的世界</span>');
     const facts = [T(`${num(lang, c.works)} works to read in full`, `${c.works} 部可读全文`), T(`${num(lang, cat.books.length)} books`, `${cat.books.length} 本书`), T(`${num(lang, cat.albums.length)} albums`, `${cat.albums.length} 张专辑`)];
     const hero = `<section class="sec hero" aria-labelledby="h-hero">
   <div class="wrap grid"><div class="c-main">
     <h1 id="h-hero">${h1}</h1>
-    <p class="lede">${T('Literature, faith, history, thought, beauty and music, each rated within its kind by the librarian and by readers.', '书、经典、历史、美学和唱片。馆员打分，你也可以打分。')}</p>
+    <p class="lede">${T(`The books and records here are thoughts made real; the <a href="${href(lang, 'cold-room')}">cold room</a> holds the ones not yet real.`, `这里的书和唱片是已经成真的念头，<a href="${href(lang, 'cold-room')}">冷藏室</a>里封着还没成真的。`)}</p>
     <div class="home-search">${searchBox(lang, { big: true })}</div>
     ${metaLine(facts)}
     <div class="actions">${go(href(lang, 'charts'), T('The charts', '看榜单'))}${go(href(lang, 'open-stacks'), T('The Open Stacks', '开架书库'))}${go(href(lang, 'music'), T('The Record Room', '唱片室'))}${go(href(lang, 'reference'), T('The Reference Room', '资料室'))}</div>
