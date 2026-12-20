@@ -1,0 +1,40 @@
+{
+  "id": "B-008025",
+  "slug": "simon-the-sciences-of-the-artificial",
+  "category": "computing",
+  "title": {
+    "orig": "The Sciences of the Artificial",
+    "en": "The Sciences of the Artificial",
+    "zh": "人工科学"
+  },
+  "author": {
+    "orig": "Herbert A. Simon",
+    "en": "Herbert A. Simon",
+    "zh": "赫伯特·西蒙",
+    "dates": "1916 – 2001",
+    "dates_zh": "1916 – 2001"
+  },
+  "year": 1969,
+  "year_display": {
+    "en": "1969; 3rd edition 1996",
+    "zh": "1969 年；1996 年第三版"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q30078095",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Simon, a founder of artificial intelligence and later a Nobel laureate in economics, began these essays as lectures at MIT in 1968. He asks how there can be a science of things made for a purpose, from firms to programs, and answers with bounded rationality, satisficing in place of optimising, and design as a discipline in its own right. The chapter on the architecture of complexity, on nearly decomposable hierarchies, has been read far beyond computing. The book is short and closely argued.",
+    "zh": "西蒙是人工智能的开创者之一，后获诺贝尔经济学奖。这些文章源于他 1968 年在麻省理工的讲座。他问：从企业到程序，为目的而造的东西能否有一门科学？回答包括有限理性、以「满意」代替「最优」、把设计当作独立的学问。讨论复杂性结构与近似可分解层级的那一章，读者远超计算机界。全书篇幅不长，论证紧密。"
+  },
+  "checked": "2026-12-20"
+}

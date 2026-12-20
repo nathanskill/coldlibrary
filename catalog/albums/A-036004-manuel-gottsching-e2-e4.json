@@ -1,0 +1,45 @@
+{
+  "id": "A-036004",
+  "slug": "manuel-gottsching-e2-e4",
+  "title": {
+    "orig": "E2‐E4",
+    "en": "E2-E4",
+    "zh": "E2-E4"
+  },
+  "artist": {
+    "orig": "Manuel Göttsching",
+    "en": "Manuel Göttsching",
+    "zh": "Manuel Göttsching",
+    "mbid": "00e3ab6b-4c4f-4ed6-991f-461a0ffa01b3"
+  },
+  "year": 1984,
+  "released": "1984",
+  "region": "DE",
+  "lang": "zxx",
+  "genres": [
+    "electronic",
+    "dance",
+    "ambient"
+  ],
+  "style": {
+    "en": "minimal electronic, proto-house",
+    "zh": "极简电子、早期浩室"
+  },
+  "label": "Inteam GmbH",
+  "tracks": 9,
+  "mbid": "07ecedf1-6af6-3fee-b794-60946f503def",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/07ecedf1-6af6-3fee-b794-60946f503def",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/E2-E4",
+    "wikipedia_zh": null
+  },
+  "start_with": "Ruhige Nervosität",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Göttsching, formerly of Ash Ra Tempel, recorded this hour-long piece in one take on 12 December 1981: a sequenced ARP pattern, slowly shifting keyboard chords and, in the second half, long guitar lines. It sat unreleased until 1984, when it appeared on Klaus Schulze's Inteam label, named after the chess opening. It was played heavily at New York's Paradise Garage, and Sueño Latino built a 1989 club hit on it.",
+    "zh": "戈钦曾是Ash Ra Tempel成员，1981年12月12日一气录下这首一小时长曲：ARP音序循环打底，键盘和弦缓缓移动，后半段加入绵长的吉他。搁了三年才在克劳斯·舒尔策的厂牌发行，名字取自象棋开局。纽约Paradise Garage常放它，1989年Sueño Latino又以它为底做出俱乐部热门。"
+  },
+  "checked": "2026-12-20"
+}

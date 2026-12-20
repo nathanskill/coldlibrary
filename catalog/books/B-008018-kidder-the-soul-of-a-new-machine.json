@@ -1,0 +1,40 @@
+{
+  "id": "B-008018",
+  "slug": "kidder-the-soul-of-a-new-machine",
+  "category": "computing",
+  "title": {
+    "orig": "The Soul of a New Machine",
+    "en": "The Soul of a New Machine",
+    "zh": "新机器的灵魂"
+  },
+  "author": {
+    "orig": "Tracy Kidder",
+    "en": "Tracy Kidder",
+    "zh": "特雷西·基德尔",
+    "dates": "1945 – 2026",
+    "dates_zh": "1945 – 2026"
+  },
+  "year": 1981,
+  "year_display": {
+    "en": "1981",
+    "zh": "1981 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q7765374",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Kidder spent about a year and a half with an engineering team at Data General as it raced to build a 32-bit minicomputer, later sold as the Eclipse MV/8000. He follows the manager Tom West and the young hardware and microcode engineers through long nights, internal rivalry and debugging. It reads as reporting, not a textbook, and explains the machine only as far as the people need it. The book won the Pulitzer Prize and the National Book Award in 1982.",
+    "zh": "基德尔在通用数据公司的一个工程团队里待了约一年半，看他们赶造一台 32 位小型机，即后来上市的 Eclipse MV/8000。他跟着负责人汤姆·韦斯特和一群年轻的硬件、微码工程师，写通宵、内部竞争和排错。全书是纪实报道，机器原理只讲到理解这些人所需的程度。此书获得 1982 年普利策奖和美国国家图书奖。"
+  },
+  "checked": "2026-12-20"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "A-035003",
+  "slug": "de-la-soul-3-feet-high-and-rising",
+  "title": {
+    "orig": "3 Feet High and Rising",
+    "en": "3 Feet High and Rising",
+    "zh": "3 Feet High and Rising"
+  },
+  "artist": {
+    "orig": "De La Soul",
+    "en": "De La Soul",
+    "zh": "De La Soul",
+    "mbid": "a8ebde98-7e91-46c7-992c-90039ba42017"
+  },
+  "year": 1989,
+  "released": "1989-05-14",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "hip-hop"
+  ],
+  "style": {
+    "en": "alternative hip hop",
+    "zh": "另类嘻哈"
+  },
+  "label": "Tommy Boy",
+  "mbid": "5243f39c-c344-3989-a0f6-2a2f75a9d827",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/5243f39c-c344-3989-a0f6-2a2f75a9d827",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/3_Feet_High_and_Rising",
+    "wikipedia_zh": null
+  },
+  "start_with": "Eye Know",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "The trio's debut, made with producer Prince Paul, strings songs together with comic interludes framed as a quiz show and draws samples from pop, soft rock, children's records and soul. Its playful tone offered an alternative to the hard-edged rap of the day. That dense collage later proved hard to license: the album stayed off streaming services until 2023, and some samples had to be replayed.",
+    "zh": "三人组和制作人Prince Paul合作的首张专辑，用问答节目式的滑稽过场把歌串起来，采样从流行、软摇滚、儿童唱片一路取到灵魂乐。它的轻松俏皮，给当时强硬的说唱提供了另一条路。只是这样密集的拼贴后来很难逐一取得授权，专辑直到二〇二三年才上流媒体，有些采样还得重新演奏。"
+  },
+  "checked": "2026-12-20"
+}

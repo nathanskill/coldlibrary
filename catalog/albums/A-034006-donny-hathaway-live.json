@@ -1,0 +1,44 @@
+{
+  "id": "A-034006",
+  "slug": "donny-hathaway-live",
+  "title": {
+    "orig": "Live",
+    "en": "Live",
+    "zh": "现场"
+  },
+  "artist": {
+    "orig": "Donny Hathaway",
+    "en": "Donny Hathaway",
+    "zh": "唐尼·哈撒韦",
+    "mbid": "3f6ae36d-ffdb-40cf-98e6-8023cb1c41c9"
+  },
+  "year": 1972,
+  "released": "1972",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "soul"
+  ],
+  "style": {
+    "en": "live soul with jazz-trained band",
+    "zh": "爵士底子的现场灵魂乐"
+  },
+  "label": "ATCO Records",
+  "tracks": 8,
+  "length": "52:50",
+  "mbid": "38a6e889-769d-32c9-9488-ce9fe0d3734a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/38a6e889-769d-32c9-9488-ce9fe0d3734a",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Live_(Donny_Hathaway_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "The Ghetto",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "Side one of this record comes from the Troubadour in Hollywood and side two from the Bitter End in New York, and the crowd is part of the music throughout, clapping and singing back. Hathaway leads from electric piano through songs by Marvin Gaye, Carole King and John Lennon, and two long tracks give room to the band: his own solo on The Ghetto and Willie Weeks's bass feature on Voices Inside. It is regularly listed among the great live albums.",
+    "zh": "这张现场唱片第一面录在好莱坞，第二面录在纽约格林威治村，观众的拍手和跟唱从头到尾都是音乐的一部分。哈撒韦坐在电钢琴前，唱了马文·盖伊、卡罗尔·金和约翰·列侬的歌；两首长曲给乐队留足了地方，一首有他的电钢琴独奏，一首有威利·威克斯的贝斯段落。它常上最佳现场专辑的名单。"
+  },
+  "checked": "2026-12-20"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-008015",
+  "slug": "hunt-thomas-the-pragmatic-programmer",
+  "category": "computing",
+  "title": {
+    "orig": "The Pragmatic Programmer: From Journeyman to Master",
+    "en": "The Pragmatic Programmer",
+    "zh": "程序员修炼之道"
+  },
+  "author": {
+    "orig": "Andrew Hunt and David Thomas",
+    "en": "Andrew Hunt and David Thomas",
+    "zh": "安德鲁·亨特、戴维·托马斯",
+    "dates": "b. 1964; b. 1956",
+    "dates_zh": "1964 年生；1956 年生"
+  },
+  "year": 1999,
+  "year_display": {
+    "en": "1999; 20th anniversary edition 2019",
+    "zh": "1999 年；2019 年二十周年纪念版"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q7758002",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Two consultants wrote down the working habits they wanted every programmer to have, as short sections and numbered tips: take responsibility, automate the repetitive, keep knowledge in one place, prototype, test early. The book named the rule Don't Repeat Yourself and spread the habit of explaining a bug aloud to a rubber duck. It teaches attitude more than technique, which is why it has aged well, and also why some of it reads as common sense once learned.",
+    "zh": "两位顾问把希望每个程序员都有的工作习惯写成短章和编号提示：对工作负责，把重复的事自动化，同一份知识只放一处，先做原型，尽早测试。「不要重复自己」这条规则就是这本书命名的，对着橡皮鸭讲解代码排错的习惯也因它流行。它教的多是态度而非技术，所以不太过时，也因此有些内容学会之后像是常识。"
+  },
+  "checked": "2026-12-20"
+}

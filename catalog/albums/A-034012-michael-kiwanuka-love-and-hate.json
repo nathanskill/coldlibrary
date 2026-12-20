@@ -1,0 +1,44 @@
+{
+  "id": "A-034012",
+  "slug": "michael-kiwanuka-love-and-hate",
+  "title": {
+    "orig": "Love & Hate",
+    "en": "Love & Hate",
+    "zh": "Love & Hate"
+  },
+  "artist": {
+    "orig": "Michael Kiwanuka",
+    "en": "Michael Kiwanuka",
+    "zh": "迈克尔·基瓦努卡",
+    "mbid": "11f570ff-44d9-4e9c-8812-e6d56103c5c1"
+  },
+  "year": 2016,
+  "released": "2016-07-15",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "soul"
+  ],
+  "style": {
+    "en": "orchestral psychedelic soul",
+    "zh": "管弦迷幻灵魂乐"
+  },
+  "label": "Polydor",
+  "tracks": 10,
+  "length": "54:49",
+  "mbid": "c51bb243-59ac-4de0-9a51-4ead3d4e1bf8",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/c51bb243-59ac-4de0-9a51-4ead3d4e1bf8",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Love_%26_Hate_(Michael_Kiwanuka_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Cold Little Heart",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "The London singer's second album was produced with Danger Mouse, Inflo and Paul Butler, and it widens the folk-soul of his debut into long arrangements with strings and layered backing vocals. The opening Cold Little Heart runs for about ten minutes and later became the theme of the television series Big Little Lies, and the first single, Black Man in a White World, came with a video directed by Hiro Murai. Several publications put it among the best albums of 2016.",
+    "zh": "这位伦敦歌手的第二张专辑请了 Danger Mouse 等人一起制作，把首专的民谣灵魂乐扩成带弦乐和多层和声的长篇编曲。开场的《Cold Little Heart》长约十分钟，后来成了电视剧《大小谎言》的片头曲；首支单曲的音乐录像由 Hiro Murai 执导。不少媒体把它列入 2016 年最佳专辑。"
+  },
+  "checked": "2026-12-20"
+}

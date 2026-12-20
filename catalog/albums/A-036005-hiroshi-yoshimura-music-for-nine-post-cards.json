@@ -1,0 +1,45 @@
+{
+  "id": "A-036005",
+  "slug": "hiroshi-yoshimura-music-for-nine-post-cards",
+  "title": {
+    "orig": "Music for Nine Post Cards",
+    "en": "Music for Nine Post Cards",
+    "zh": "Music for Nine Post Cards"
+  },
+  "artist": {
+    "orig": "吉村弘",
+    "en": "Hiroshi Yoshimura",
+    "zh": "吉村弘",
+    "mbid": "9a197894-1a40-4650-89a2-928dcfcd1ef6"
+  },
+  "year": 1982,
+  "released": "1982-05",
+  "region": "JP",
+  "lang": "zxx",
+  "genres": [
+    "ambient",
+    "electronic"
+  ],
+  "style": {
+    "en": "kankyō ongaku (environmental music)",
+    "zh": "环境音乐"
+  },
+  "label": "Sound Process",
+  "tracks": 9,
+  "length": "46:32",
+  "mbid": "ca95b2d5-bbbd-479a-9f4a-155fcaedd090",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/ca95b2d5-bbbd-479a-9f4a-155fcaedd090",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Music_for_Nine_Post_Cards",
+    "wikipedia_zh": null
+  },
+  "start_with": "Water copy",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Yoshimura recorded these short pieces at home on a keyboard and a Fender Rhodes, inspired by Tokyo's newly opened Hara Museum of Contemporary Art, and first sent the museum a copy to be played in its rooms. The title refers to nine spots in the building where the music could sound. It became the first title in Satoshi Ashikawa's Wave Notation series. A 2017 reissue by Empire of Signs, its first outside Japan, made it a reference point for Japanese environmental music.",
+    "zh": "吉村弘在家用一台键盘和芬达罗兹电钢录下这些短曲，灵感来自刚开馆的东京原美术馆，最初就是寄给美术馆在展厅里播放的。标题对应馆内九处播放的位置。它是芦川聪「Wave Notation」系列的第一张。2017年Empire of Signs首次在日本以外再版，它成了日本环境音乐重新被发现时最常被提起的一张。"
+  },
+  "checked": "2026-12-20"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-034003",
+  "slug": "sam-cooke-night-beat",
+  "title": {
+    "orig": "Night Beat",
+    "en": "Night Beat",
+    "zh": "Night Beat"
+  },
+  "artist": {
+    "orig": "Sam Cooke",
+    "en": "Sam Cooke",
+    "zh": "山姆·库克",
+    "mbid": "6c8fd0be-d961-454c-aee0-4366a6dbc993"
+  },
+  "year": 1963,
+  "released": "1963",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "soul",
+    "blues"
+  ],
+  "style": {
+    "en": "small-group late-night blues and soul",
+    "zh": "小编制深夜布鲁斯与灵魂乐"
+  },
+  "label": "RCA Victor",
+  "tracks": 12,
+  "length": "37:33",
+  "mbid": "153b2ad5-97f7-3bab-91f7-259de916295f",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/153b2ad5-97f7-3bab-91f7-259de916295f",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Night_Beat_(Sam_Cooke_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Lost and Lookin’",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Sam Cooke recorded Night Beat over three late-night sessions in Hollywood in February 1963, with a small band that included a sixteen-year-old Billy Preston on organ. Where his singles were often dressed in strings and choirs, this set leaves the voice close to bare on spirituals and blues such as Little Red Rooster and Mean Old World. It got no higher than number 62 on the Billboard album chart, and its standing has grown since.",
+    "zh": "1963 年 2 月，山姆·库克在好莱坞分三个深夜录完这张唱片，伴奏是个小乐队，管风琴手是当时十六岁的比利·普雷斯顿。他的单曲常配弦乐和合唱，这里却几乎只留人声，唱的是灵歌和布鲁斯，比如《Little Red Rooster》《Mean Old World》。当年在公告牌专辑榜只到第 62 位，后来的评价越来越高。"
+  },
+  "checked": "2026-12-20"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "A-034010",
+  "slug": "junior-kimbrough-all-night-long",
+  "title": {
+    "orig": "All Night Long",
+    "en": "All Night Long",
+    "zh": "All Night Long"
+  },
+  "artist": {
+    "orig": "Junior Kimbrough & The Soul Blues Boys",
+    "en": "Junior Kimbrough & the Soul Blues Boys",
+    "zh": "朱尼尔·金布罗与 The Soul Blues Boys",
+    "mbid": "d83c714c-9260-4db4-8d1b-b5334b67018a"
+  },
+  "year": 1992,
+  "released": "1992",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "blues"
+  ],
+  "style": {
+    "en": "North Mississippi hill country blues",
+    "zh": "北密西西比山地布鲁斯"
+  },
+  "label": "Fat Possum Records",
+  "tracks": 10,
+  "mbid": "5be463c7-0a75-3925-91ef-2e0f985f6a9d",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/5be463c7-0a75-3925-91ef-2e0f985f6a9d",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/All_Night_Long_(Junior_Kimbrough_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Meet Me in the City",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "All Night Long was Junior Kimbrough's first released album, cut as a trio with Garry Burnside on bass and Kenny Malone on drums. It is a record of the hill country style of north Mississippi, where songs ride one repeating guitar figure for minutes at a time rather than moving through chord changes. Every song but one is Kimbrough's own. It was one of the first releases on Fat Possum, the Oxford, Mississippi label that went on to record other hill country players.",
+    "zh": "这是朱尼尔·金布罗第一张发行的专辑，三人编制，另两位弹贝斯、打鼓。它记录的是北密西西比山地布鲁斯：一首歌不靠和弦变化往前走，而是一个吉他乐句反复转上好几分钟。除了一首，其余都是金布罗自己的歌。它是密西西比牛津镇 Fat Possum 厂牌最早的几张唱片之一，这家厂牌后来录了不少山地布鲁斯乐手。"
+  },
+  "checked": "2026-12-20"
+}

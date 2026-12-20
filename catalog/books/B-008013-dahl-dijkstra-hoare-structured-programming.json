@@ -1,0 +1,40 @@
+{
+  "id": "B-008013",
+  "slug": "dahl-dijkstra-hoare-structured-programming",
+  "category": "computing",
+  "title": {
+    "orig": "Structured Programming",
+    "en": "Structured Programming",
+    "zh": "结构化程序设计"
+  },
+  "author": {
+    "orig": "O.-J. Dahl, E. W. Dijkstra and C. A. R. Hoare",
+    "en": "Ole-Johan Dahl, Edsger W. Dijkstra and C. A. R. Hoare",
+    "zh": "奥利-约翰·达尔、艾兹赫尔·戴克斯特拉、东尼·霍尔",
+    "dates": "1931 – 2002; 1930 – 2002; 1934 – 2026",
+    "dates_zh": "1931 – 2002；1930 – 2002；1934 – 2026"
+  },
+  "year": 1972,
+  "year_display": {
+    "en": "1972",
+    "zh": "1972 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "Netherlands, United Kingdom and Norway (published in London)",
+    "zh": "荷兰、英国、挪威（伦敦出版）"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q138012844",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Three long essays bound as one volume. Dijkstra's notes argue that a program should be built so its correctness can be reasoned about, step by step refined from the top down. Hoare's notes treat data types as carefully as control flow, and Dahl and Hoare describe the class and object ideas of Simula 67. The book did much to spread the phrase structured programming, and the last part, on Simula's classes, stands near the start of object-oriented programming.",
+    "zh": "这本书是三篇长文合为一册。戴克斯特拉的笔记主张程序要写得能够推理其正确性，自顶向下逐步求精；霍尔的笔记像对待控制流一样认真地对待数据类型；达尔与霍尔则介绍了 Simula 67 的类与对象。「结构化程序设计」一词借此书广为流传；最后一篇讲的 Simula 类，站在面向对象程序设计的源头附近。"
+  },
+  "checked": "2026-12-20"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-036010",
+  "slug": "william-basinski-the-disintegration-loops",
+  "title": {
+    "orig": "The Disintegration Loops",
+    "en": "The Disintegration Loops",
+    "zh": "The Disintegration Loops"
+  },
+  "artist": {
+    "orig": "William Basinski",
+    "en": "William Basinski",
+    "zh": "威廉·巴辛斯基",
+    "mbid": "3b731282-d7f4-41a5-af0a-d0c1c3319802"
+  },
+  "year": 2002,
+  "released": "2002-04-16",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "ambient",
+    "experimental"
+  ],
+  "style": {
+    "en": "tape-loop drone",
+    "zh": "磁带循环长音"
+  },
+  "label": "2062",
+  "tracks": 2,
+  "length": "74:28",
+  "mbid": "29560694-e850-385b-8cee-8d3b41c2bd1c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/29560694-e850-385b-8cee-8d3b41c2bd1c",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Disintegration_Loops",
+    "wikipedia_zh": null
+  },
+  "start_with": "dlp 1.1",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "In the summer of 2001 Basinski set out to digitise tape loops he had made years earlier and found the old tape shedding as it played, so each loop slowly wore away while he recorded it. After watching the World Trade Center fall from Brooklyn that September, he dedicated the work to the victims. This first of four volumes holds two long pieces. Its idea and its timing made it one of the defining ambient works of its decade.",
+    "zh": "2001年夏天，巴辛斯基想把多年前做的磁带循环转成数字档，却发现老磁带边放边掉磁粉，每段循环就在录音过程中一点点消损。那年九月他在布鲁克林目睹世贸中心倒塌，后来把整个系列献给遇难者。这是四卷中的第一卷，收两首长曲。构思本身加上它承载的那一刻，使它成为那十年最有分量的氛围作品之一。"
+  },
+  "checked": "2026-12-20"
+}

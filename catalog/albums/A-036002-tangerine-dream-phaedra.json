@@ -1,0 +1,45 @@
+{
+  "id": "A-036002",
+  "slug": "tangerine-dream-phaedra",
+  "title": {
+    "orig": "Phaedra",
+    "en": "Phaedra",
+    "zh": "Phaedra"
+  },
+  "artist": {
+    "orig": "Tangerine Dream",
+    "en": "Tangerine Dream",
+    "zh": "橘梦乐队",
+    "mbid": "23d8426c-18c7-46e6-a51d-7395bd43c641"
+  },
+  "year": 1974,
+  "released": "1974-02-20",
+  "region": "DE",
+  "lang": "zxx",
+  "genres": [
+    "electronic",
+    "ambient"
+  ],
+  "style": {
+    "en": "Berlin School",
+    "zh": "柏林学派"
+  },
+  "label": "Virgin",
+  "tracks": 4,
+  "length": "37:49",
+  "mbid": "866c88fa-a18b-3739-9814-2ad215e5e11a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/866c88fa-a18b-3739-9814-2ad215e5e11a",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Phaedra_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Phaedra",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Recorded at The Manor in Oxfordshire late in 1973, this was the group's first album for Virgin and the first built on Moog sequencer patterns, the pulsing sound that came to define the Berlin School. With almost no radio play it reached number 15 in the UK on word of mouth and sold far better abroad than at home. It set the template for the long-form sequenced electronic music that followed.",
+    "zh": "1973年底在英国牛津郡的庄园录音室录成，是橘梦签约维京后的第一张，也是第一张以穆格音序器循环为骨架的专辑，那种脉动后来成了柏林学派的标志。几乎没有电台播放，却靠口碑打进英国榜第十五名，在海外卖得远比在德国好。后来的长篇音序电子乐，大都沿着它定下的路子走。"
+  },
+  "checked": "2026-12-20"
+}

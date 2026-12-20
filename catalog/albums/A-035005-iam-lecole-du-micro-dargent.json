@@ -1,0 +1,44 @@
+{
+  "id": "A-035005",
+  "slug": "iam-lecole-du-micro-dargent",
+  "title": {
+    "orig": "L'École du micro d'argent",
+    "en": "L'École du micro d'argent",
+    "zh": "L'École du micro d'argent"
+  },
+  "artist": {
+    "orig": "IAM",
+    "en": "IAM",
+    "zh": "IAM",
+    "mbid": "7aa4a16e-9d5a-41d3-968e-fae1a2c84d05"
+  },
+  "year": 1997,
+  "released": "1997-03-18",
+  "region": "FR",
+  "lang": "fr",
+  "genres": [
+    "hip-hop"
+  ],
+  "style": {
+    "en": "French hip hop",
+    "zh": "法语说唱"
+  },
+  "label": "Delabel",
+  "tracks": 16,
+  "length": "73:50",
+  "mbid": "a475a63d-4481-32e5-b7e0-5c56d8a9a9d6",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/a475a63d-4481-32e5-b7e0-5c56d8a9a9d6",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/L'%C3%89cole_du_micro_d'argent",
+    "wikipedia_zh": null
+  },
+  "start_with": "Nés sous la même étoile",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "The Marseille group's third album sets stories of life in poor suburbs, violence and racism over cinematic, sample-based production. Certified diamond in France, with sales usually put at well over a million, it is often called the best-selling French hip-hop album. The closing track, Demain, c'est loin, runs almost nine minutes and is often named among the high points of French rap.",
+    "zh": "马赛团体IAM的第三张专辑，用电影感很强的采样制作，讲述贫困郊区里的生活、暴力和种族歧视。它在法国获得钻石认证，销量通常被估在一百万张以上，常被称为法国卖得最好的说唱专辑。压轴的《Demain, c'est loin》长近九分钟，常被看作法语说唱的高峰之一。"
+  },
+  "checked": "2026-12-20"
+}

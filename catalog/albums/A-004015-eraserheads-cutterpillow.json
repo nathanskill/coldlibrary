@@ -35,7 +35,15 @@
   },
   "start_with": "Ang Huling El Bimbo",
   "score": {
-    "value": 7.9
+    "value": 8.5,
+    "changed": [
+      {
+        "date": "2026-12-20",
+        "from": 7.9,
+        "en": "Raised: it sat below the band's debut (8.6), though it is the record most often named as their peak.",
+        "zh": "上调：原分低于乐队首张（8.6），而一般公认这张才是他们的代表作。"
+      }
+    ]
   },
   "review": {
     "en": "The third album by the Manila band Eraserheads, led by Ely Buendia, became one of the best-selling records in Philippine history. It moves between English and Tagalog, punk bursts and Beatles-style melody, and closes with Ang Huling El Bimbo, a seven-minute story of youth and loss that has become a national standard. Uneven across fifteen tracks, but central to Filipino rock.",

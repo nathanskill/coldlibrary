@@ -1,0 +1,46 @@
+{
+  "id": "A-036001",
+  "slug": "white-noise-an-electric-storm",
+  "title": {
+    "orig": "An Electric Storm",
+    "en": "An Electric Storm",
+    "zh": "An Electric Storm"
+  },
+  "artist": {
+    "orig": "White Noise",
+    "en": "White Noise",
+    "zh": "White Noise",
+    "mbid": "eebe62ef-b943-4c63-adc0-c638973a5ae4"
+  },
+  "year": 1968,
+  "released": "1968-11-30",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "electronic",
+    "experimental",
+    "pop"
+  ],
+  "style": {
+    "en": "psychedelic tape electronics",
+    "zh": "迷幻磁带电子"
+  },
+  "label": "Island",
+  "tracks": 7,
+  "length": "36:13",
+  "mbid": "50b9663e-3431-3e59-ab27-cb51705ccabf",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/50b9663e-3431-3e59-ab27-cb51705ccabf",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/An_Electric_Storm",
+    "wikipedia_zh": null
+  },
+  "start_with": "Love Without Sound",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "David Vorhaus built this record with Delia Derbyshire and Brian Hodgson of the BBC Radiophonic Workshop, splicing tape and treated sounds under late-sixties pop songs in a small studio in Camden. Island's Chris Blackwell asked for a full album after hearing two tracks; the closing piece was assembled in a single day. It sold poorly at first and later became a touchstone for electronic musicians.",
+    "zh": "这张唱片由大卫·沃豪斯发起，请来BBC电台音响工作室的德莉娅·德比希尔和布莱恩·霍奇森，在伦敦卡姆登的小录音室里剪接磁带、处理声音，再套上六十年代末的流行歌形式。岛屿唱片老板听了两首后要他们做成整张，最后一首只用一天拼完。当年卖得不好，后来成了电子音乐人反复回看的源头之一。"
+  },
+  "checked": "2026-12-20"
+}

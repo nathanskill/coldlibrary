@@ -1,0 +1,45 @@
+{
+  "id": "A-034011",
+  "slug": "erykah-badu-baduizm",
+  "title": {
+    "orig": "Baduizm",
+    "en": "Baduizm",
+    "zh": "Baduizm"
+  },
+  "artist": {
+    "orig": "Erykah Badu",
+    "en": "Erykah Badu",
+    "zh": "艾瑞卡·巴杜",
+    "mbid": "321531fc-db73-4ffa-a959-61a61a2908c1"
+  },
+  "year": 1997,
+  "released": "1997-02-11",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "rnb",
+    "soul"
+  ],
+  "style": {
+    "en": "neo soul",
+    "zh": "新灵魂乐"
+  },
+  "label": "Kedar Entertainment / Universal Records",
+  "tracks": 14,
+  "length": "58:22",
+  "mbid": "45536412-c62c-34fc-9524-0bac1d2542c1",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/45536412-c62c-34fc-9524-0bac1d2542c1",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Baduizm",
+    "wikipedia_zh": null
+  },
+  "start_with": "On & On",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Erykah Badu's debut joined the loose, unhurried beats of hip hop production to jazz phrasing, and reviewers often compared her voice to Billie Holiday's. Recorded in New York, Philadelphia and Dallas during 1996, it entered the US chart at number two, topped the R&B list and won the Grammy for best R&B album. Its success put Badu at the front of the neo soul movement then taking shape around D'Angelo and Maxwell.",
+    "zh": "艾瑞卡·巴杜的首专把嘻哈制作里慢而松的现场律动和爵士式的乐句放在一起，评论常把她的嗓音拿来和比莉·霍利戴比。唱片 1996 年录成，进美国专辑榜第二，登上节奏布鲁斯榜第一，拿了格莱美最佳节奏布鲁斯专辑。这张唱片的成功，让她和迪安杰洛、麦克斯韦一起站到了新灵魂乐的前排。"
+  },
+  "checked": "2026-12-20"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-008028",
+  "slug": "papert-mindstorms",
+  "category": "computing",
+  "title": {
+    "orig": "Mindstorms: Children, Computers, and Powerful Ideas",
+    "en": "Mindstorms",
+    "zh": "因计算机而强大：计算机如何改变我们的思考与学习"
+  },
+  "author": {
+    "orig": "Seymour Papert",
+    "en": "Seymour Papert",
+    "zh": "西摩·佩珀特",
+    "dates": "1928 – 2016",
+    "dates_zh": "1928 – 2016"
+  },
+  "year": 1980,
+  "year_display": {
+    "en": "1980; 2nd edition 1993",
+    "zh": "1980 年；1993 年第二版"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q6863996",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Papert, who worked with Jean Piaget in Geneva before joining MIT, argues that children learn mathematics best by building things with it, and that a computer can be a place to do so. His example is Logo and its turtle, which a child steers with commands and so learns geometry from the inside. He writes against drill and against the computer as a quiz machine. The book shaped educational computing, and the Lego Mindstorms robotics kits were named after it.",
+    "zh": "佩珀特到麻省理工之前，曾在日内瓦与皮亚杰共事。他认为儿童学数学最好是用数学去造东西，计算机可以是这样的场所。例子是 Logo 语言和它的「海龟」：孩子用指令指挥海龟，从里面学会几何。他反对题海操练，也反对把计算机当作出题机器。此书影响了教育计算领域，乐高的 Mindstorms 机器人套件就以它命名。"
+  },
+  "checked": "2026-12-20"
+}

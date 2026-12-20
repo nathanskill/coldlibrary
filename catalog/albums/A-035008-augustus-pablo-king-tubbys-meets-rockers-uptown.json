@@ -1,0 +1,44 @@
+{
+  "id": "A-035008",
+  "slug": "augustus-pablo-king-tubbys-meets-rockers-uptown",
+  "title": {
+    "orig": "King Tubbys Meets Rockers Uptown",
+    "en": "King Tubbys Meets Rockers Uptown",
+    "zh": "King Tubbys Meets Rockers Uptown"
+  },
+  "artist": {
+    "orig": "Augustus Pablo",
+    "en": "Augustus Pablo",
+    "zh": "Augustus Pablo",
+    "mbid": "e2f9c452-7eb0-4782-bc3e-36f2c456ffe0"
+  },
+  "year": 1976,
+  "released": "1976",
+  "region": "JM",
+  "lang": "zxx",
+  "genres": [
+    "reggae",
+    "experimental"
+  ],
+  "style": {
+    "en": "dub",
+    "zh": "达布"
+  },
+  "label": "Yard Music",
+  "tracks": 12,
+  "mbid": "8426fa46-01c5-3343-97f5-0551822542ed",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8426fa46-01c5-3343-97f5-0551822542ed",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/King_Tubbys_Meets_Rockers_Uptown",
+    "wikipedia_zh": null
+  },
+  "start_with": "King Tubby Meets Rockers Uptown",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Augustus Pablo, known for playing reggae on the melodica, produced these rhythms, and the engineer King Tubby remixed them at his small Kingston studio: vocals and instruments dropped in and out, echo and reverb used as instruments in their own right. The title track is a dub of Jacob Miller's Baby I Love You So. It is widely treated as a cornerstone of dub, and so of later remix culture.",
+    "zh": "Augustus Pablo以用口风琴演奏雷鬼闻名，这些节奏由他制作，再交给混音师King Tubby在金斯敦的小录音室里重混：人声和乐器时隐时现，回声和混响本身就成了乐器。同名曲是Jacob Miller《Baby I Love You So》的达布版本。这张唱片常被视为达布的基石，后来的混音文化也由此而来。"
+  },
+  "checked": "2026-12-20"
+}

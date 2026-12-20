@@ -1,0 +1,44 @@
+{
+  "id": "A-034004",
+  "slug": "james-cleveland-peace-be-still",
+  "title": {
+    "orig": "Peace Be Still",
+    "en": "Peace Be Still",
+    "zh": "Peace Be Still"
+  },
+  "artist": {
+    "orig": "James Cleveland and The Angelic Choir",
+    "en": "James Cleveland & the Angelic Choir",
+    "zh": "詹姆斯·克利夫兰与天使唱诗班",
+    "mbid": "12e88ee2-c7c6-496d-bb8c-3c31e366c721"
+  },
+  "year": 1963,
+  "released": "1963",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "gospel"
+  ],
+  "style": {
+    "en": "live mass-choir gospel",
+    "zh": "现场大型唱诗班福音"
+  },
+  "label": "Savoy Records",
+  "tracks": 9,
+  "length": "47:52",
+  "mbid": "ae64e326-618f-30c5-a01e-296fcbac3eee",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/ae64e326-618f-30c5-a01e-296fcbac3eee",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Peace_Be_Still_(James_Cleveland_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Peace Be Still",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "James Cleveland and the Angelic Choir of the First Baptist Church of Nutley, led by Lawrence Roberts, recorded this album before a full congregation at a Newark church on 19 September 1963, and Savoy issued it late that year. It stayed on Billboard's spiritual charts into 1965 and sold several hundred thousand copies, far more than gospel albums then reached. It helped make live recording in church the usual way to record a gospel choir.",
+    "zh": "1963 年 9 月 19 日晚，詹姆斯·克利夫兰和纳特利第一浸信会的天使唱诗班在纽瓦克一座坐满会众的教堂里录下这张唱片，由劳伦斯·罗伯茨牧师带领，Savoy 当年年底出版。它在公告牌灵歌榜上待到 1965 年，卖出几十万张，远超当时福音唱片的销量。此后在教堂现场录唱诗班渐渐成了常规做法。"
+  },
+  "checked": "2026-12-20"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "A-035004",
+  "slug": "dizzee-rascal-boy-in-da-corner",
+  "title": {
+    "orig": "Boy in da Corner",
+    "en": "Boy in da Corner",
+    "zh": "Boy in da Corner"
+  },
+  "artist": {
+    "orig": "Dizzee Rascal",
+    "en": "Dizzee Rascal",
+    "zh": "迪齐·拉斯克尔",
+    "mbid": "1a99cc88-aea3-4fe3-96b9-20791667f65f"
+  },
+  "year": 2003,
+  "released": "2003-07-21",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "hip-hop",
+    "electronic"
+  ],
+  "style": {
+    "en": "grime",
+    "zh": "格莱姆"
+  },
+  "label": "XL Recordings",
+  "tracks": 15,
+  "length": "57:21",
+  "mbid": "01ac6115-0ea4-346d-b022-5bcde31c6264",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/01ac6115-0ea4-346d-b022-5bcde31c6264",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Boy_in_da_Corner",
+    "wikipedia_zh": null
+  },
+  "start_with": "Fix Up, Look Sharp",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Dizzee Rascal, a teenager from Bow in east London, produced nearly all of this debut himself, building sparse, jagged beats out of the pirate-radio garage scene. It won the Mercury Prize in 2003, when he was nineteen. The record carried grime, a British form with its own tempo and vocabulary, from local radio to national attention.",
+    "zh": "迪齐·拉斯克尔是伦敦东区鲍区长大的少年，这张首专几乎全由他自己制作：稀疏、锯齿般的节拍，出自海盗电台的车库舞曲圈子。二〇〇三年它拿下水星奖，他当时十九岁。格莱姆这种有自己速度和语汇的英国说唱，由此从地方电台走到了全国面前。"
+  },
+  "checked": "2026-12-20"
+}

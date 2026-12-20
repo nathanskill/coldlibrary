@@ -1,0 +1,45 @@
+{
+  "id": "A-035012",
+  "slug": "kacey-musgraves-golden-hour",
+  "title": {
+    "orig": "Golden Hour",
+    "en": "Golden Hour",
+    "zh": "Golden Hour"
+  },
+  "artist": {
+    "orig": "Kacey Musgraves",
+    "en": "Kacey Musgraves",
+    "zh": "凯茜·马斯格雷夫斯",
+    "mbid": "d1393ecb-431b-4fde-a6ea-d769f2f040cb"
+  },
+  "year": 2018,
+  "released": "2018-03-30",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "country",
+    "pop"
+  ],
+  "style": {
+    "en": "country pop",
+    "zh": "乡村流行"
+  },
+  "label": "MCA Nashville",
+  "tracks": 13,
+  "length": "45:48",
+  "mbid": "56713bde-f9de-4097-bbe3-41d9d7af32c4",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/56713bde-f9de-4097-bbe3-41d9d7af32c4",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Golden_Hour_(Kacey_Musgraves_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Slow Burn",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Kacey Musgraves co-produced this album with Daniel Tashian and Ian Fitchuk, setting country songwriting inside soft rock, synth textures and touches of disco. It won the Grammy for Album of the Year as well as Best Country Album. Its gentleness is the point and also its limit, but it showed how far Nashville songcraft could travel without losing its shape.",
+    "zh": "凯茜·马斯格雷夫斯和丹尼尔·塔希安、伊恩·菲丘克共同制作了这张专辑，把乡村乐的写法放进软摇滚、合成器的质地和一点迪斯科的律动里。它同时拿下格莱美年度专辑和最佳乡村专辑。温柔是它的长处，也是它的边界，但它证明了纳什维尔的写歌功夫可以走得很远而不走样。"
+  },
+  "checked": "2026-12-20"
+}

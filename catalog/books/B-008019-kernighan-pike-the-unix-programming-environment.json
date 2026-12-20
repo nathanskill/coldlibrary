@@ -1,0 +1,40 @@
+{
+  "id": "B-008019",
+  "slug": "kernighan-pike-the-unix-programming-environment",
+  "category": "computing",
+  "title": {
+    "orig": "The Unix Programming Environment",
+    "en": "The Unix Programming Environment",
+    "zh": "UNIX 编程环境"
+  },
+  "author": {
+    "orig": "Brian W. Kernighan and Rob Pike",
+    "en": "Brian W. Kernighan and Rob Pike",
+    "zh": "布莱恩·柯林汉、罗布·派克",
+    "dates": "b. 1942; b. 1956",
+    "dates_zh": "1942 年生；1956 年生"
+  },
+  "year": 1984,
+  "year_display": {
+    "en": "1984",
+    "zh": "1984 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q7771630",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Two Bell Labs researchers teach Unix as a way of working rather than a list of commands: small programs that each do one thing, joined by pipes, scripted with the shell, extended in C through the standard library and system calls. A running example grows a calculator called hoc with yacc and make. The commands have changed little, so most of the book still works at a terminal today, and its approach shaped how later generations were taught to use Unix-like systems.",
+    "zh": "两位贝尔实验室研究者把 Unix 当作一种工作方式来教，而非命令清单：小程序各做一件事，用管道相连，用 shell 写脚本，再用 C 通过标准库和系统调用扩展。贯穿全书的例子是用 yacc 和 make 做出计算器 hoc。这些命令几十年变化不大，多数内容今天在终端上照样能用，它的教法也影响了后人学类 Unix 系统的方式。"
+  },
+  "checked": "2026-12-20"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "A-035011",
+  "slug": "merle-haggard-and-the-strangers-mama-tried",
+  "title": {
+    "orig": "Mama Tried",
+    "en": "Mama Tried",
+    "zh": "Mama Tried"
+  },
+  "artist": {
+    "orig": "Merle Haggard and The Strangers",
+    "en": "Merle Haggard and The Strangers",
+    "zh": "梅尔·哈格德与The Strangers",
+    "mbid": "deb2448c-6fdf-4d31-921e-757630515dbd"
+  },
+  "year": 1968,
+  "released": "1968",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "country"
+  ],
+  "style": {
+    "en": "Bakersfield sound",
+    "zh": "贝克斯菲尔德之声"
+  },
+  "label": "Capitol Records",
+  "tracks": 12,
+  "length": "31:41",
+  "mbid": "b0367154-a32d-3540-aea9-58414f745e3b",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/b0367154-a32d-3540-aea9-58414f745e3b",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Mama_Tried_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Mama Tried",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "Merle Haggard had served time in San Quentin before his country career, and the title song, a number one country single, draws on that past. The Strangers play the lean, electric Bakersfield style, a West Coast answer to Nashville polish. Alongside his own songs are covers of Folsom Prison Blues and Green Green Grass of Home, fitting a record so concerned with confinement and regret.",
+    "zh": "哈格德走上乡村乐之路前曾在圣昆廷监狱服刑，登上乡村榜冠军的同名曲就取材于这段过去。The Strangers弹的是精瘦、电气化的贝克斯菲尔德之声，是西海岸对纳什维尔精致路线的回应。专辑里还翻唱了《Folsom Prison Blues》等歌，和全篇关于禁锢与悔恨的主题相合。"
+  },
+  "checked": "2026-12-20"
+}

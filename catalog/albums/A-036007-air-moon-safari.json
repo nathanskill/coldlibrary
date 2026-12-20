@@ -1,0 +1,45 @@
+{
+  "id": "A-036007",
+  "slug": "air-moon-safari",
+  "title": {
+    "orig": "Moon Safari",
+    "en": "Moon Safari",
+    "zh": "Moon Safari"
+  },
+  "artist": {
+    "orig": "Air",
+    "en": "Air",
+    "zh": "Air",
+    "mbid": "cb67438a-7f50-4f2b-a6f1-2bb2729fd538"
+  },
+  "year": 1998,
+  "released": "1998-01-16",
+  "region": "FR",
+  "lang": "en",
+  "genres": [
+    "electronic",
+    "pop"
+  ],
+  "style": {
+    "en": "downtempo",
+    "zh": "缓拍电子"
+  },
+  "label": "Source",
+  "tracks": 10,
+  "length": "43:47",
+  "mbid": "b0bf2b77-b8cf-32f6-8893-9741d757b400",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/b0bf2b77-b8cf-32f6-8893-9741d757b400",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Moon_Safari",
+    "wikipedia_zh": null
+  },
+  "start_with": "All I Need",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Nicolas Godin and Jean-Benoît Dunckel, two friends from Versailles, made their debut with vintage Moog and Korg synthesizers, vocoder and Rhodes piano. Singles such as Sexy Boy and Kelly Watch the Stars, plus All I Need sung by Beth Hirsch, reached well beyond club audiences. The record is credited with setting the tone for the downtempo style of the late nineties.",
+    "zh": "来自凡尔赛的戈丹和邓克尔用老式穆格、Korg合成器、声码器和罗兹电钢，做出这张出道专辑。《Sexy Boy》《Kelly Watch the Stars》以及贝丝·赫希演唱的《All I Need》，让它走出了俱乐部的圈子。九十年代末缓拍电子的基调，很大程度上是从这里定下的。"
+  },
+  "checked": "2026-12-20"
+}

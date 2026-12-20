@@ -1,0 +1,46 @@
+{
+  "id": "A-035010",
+  "slug": "lucinda-williams-car-wheels-on-a-gravel-road",
+  "title": {
+    "orig": "Car Wheels on a Gravel Road",
+    "en": "Car Wheels on a Gravel Road",
+    "zh": "砾石路上的车轮"
+  },
+  "artist": {
+    "orig": "Lucinda Williams",
+    "en": "Lucinda Williams",
+    "zh": "露辛达·威廉斯",
+    "mbid": "21685b15-3074-446e-aa1d-ff7157014f53"
+  },
+  "year": 1998,
+  "released": "1998-06-30",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "country",
+    "singer-songwriter",
+    "rock"
+  ],
+  "style": {
+    "en": "alternative country",
+    "zh": "另类乡村"
+  },
+  "label": "Mercury Records",
+  "tracks": 13,
+  "length": "51:48",
+  "mbid": "493de006-33bf-3404-9bb7-1f3b0c22ce05",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/493de006-33bf-3404-9bb7-1f3b0c22ce05",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Car_Wheels_on_a_Gravel_Road",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E7%A4%AB%E7%9F%B3%E8%B7%AF%E4%B8%8A%E7%9A%84%E8%BB%8A%E8%BC%AA"
+  },
+  "start_with": "Drunken Angel",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Six years passed between this and Lucinda Williams's previous album, through repeated sessions with several producers, and it shows in how carefully every song is placed. The songs are rooted in Louisiana and the Deep South: towns, roads and people named precisely. It won the Grammy for Best Contemporary Folk Album and set a standard for the roots-music scene that grew around it.",
+    "zh": "这张专辑和露辛达·威廉斯的上一张之间隔了六年，中间换过几位制作人、反复重录，每首歌的位置都安排得很用心。歌曲扎根在路易斯安那和美国南方腹地，小镇、公路和人物都写得具体。它拿下格莱美最佳当代民谣专辑，也为周围兴起的根源音乐圈立了标准。"
+  },
+  "checked": "2026-12-20"
+}

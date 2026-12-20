@@ -1,0 +1,45 @@
+{
+  "id": "A-034002",
+  "slug": "etta-james-at-last",
+  "title": {
+    "orig": "At Last!",
+    "en": "At Last!",
+    "zh": "At Last!"
+  },
+  "artist": {
+    "orig": "Etta James",
+    "en": "Etta James",
+    "zh": "埃塔·詹姆斯",
+    "mbid": "e22d2f66-881e-41ca-9356-544697ee5f90"
+  },
+  "year": 1960,
+  "released": "1960-11-15",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "rnb",
+    "blues"
+  ],
+  "style": {
+    "en": "orchestral rhythm and blues",
+    "zh": "弦乐伴奏的节奏布鲁斯"
+  },
+  "label": "Argo",
+  "tracks": 10,
+  "length": "28:52",
+  "mbid": "56933d06-34a0-3a49-8e42-7c39f8c356dd",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/56933d06-34a0-3a49-8e42-7c39f8c356dd",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/At_Last!",
+    "wikipedia_zh": null
+  },
+  "start_with": "At Last",
+  "score": {
+    "value": 8.7
+  },
+  "review": {
+    "en": "Etta James's debut album, made for the Chess subsidiary Argo with Leonard and Phil Chess producing, sets her voice against string arrangements meant to reach pop listeners. The ten songs run from Willie Dixon's I Just Want to Make Love to You to Stormy Weather and the title song, an older standard her recording turned into the version most people now know. It is short, under half an hour, and four of its tracks were issued as singles.",
+    "zh": "这是埃塔·詹姆斯的首张专辑，由 Chess 旗下的 Argo 厂牌出版，伦纳德和菲尔·切斯兄弟监制，用弦乐编曲衬她的嗓子，想把她推向流行听众。十首歌从威利·迪克森写的布鲁斯到《Stormy Weather》等老标准曲都有，同名曲原是旧歌，后来人们熟悉的多半就是她这一版。全碟不到半小时，四首发过单曲。"
+  },
+  "checked": "2026-12-20"
+}

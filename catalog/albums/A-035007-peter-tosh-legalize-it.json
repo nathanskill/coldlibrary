@@ -1,0 +1,44 @@
+{
+  "id": "A-035007",
+  "slug": "peter-tosh-legalize-it",
+  "title": {
+    "orig": "Legalize It",
+    "en": "Legalize It",
+    "zh": "Legalize It"
+  },
+  "artist": {
+    "orig": "Peter Tosh",
+    "en": "Peter Tosh",
+    "zh": "彼得·托什",
+    "mbid": "7db6aae5-6644-4513-9bfc-ca2e79d4469c"
+  },
+  "year": 1976,
+  "released": "1976",
+  "region": "JM",
+  "lang": "en",
+  "genres": [
+    "reggae"
+  ],
+  "style": {
+    "en": "roots reggae",
+    "zh": "根源雷鬼"
+  },
+  "label": "Columbia",
+  "tracks": 9,
+  "length": "39:05",
+  "mbid": "3f4929bc-c88d-3f41-910b-5c1c308da8f2",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/3f4929bc-c88d-3f41-910b-5c1c308da8f2",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Legalize_It",
+    "wikipedia_zh": null
+  },
+  "start_with": "Legalize It",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Peter Tosh's first solo album after leaving the Wailers is a roots record built on a tight Kingston rhythm section. The title song, banned on Jamaican radio before the album came out, openly campaigned for cannabis and became the best-known part of the record. The rest mixes Rastafarian devotion with songs of complaint; it is steadier than it is surprising, and matters most as the start of Tosh's own militant voice.",
+    "zh": "这是彼得·托什离开哭泣者乐队后的第一张个人专辑，根源雷鬼的底子，靠一支紧实的金斯敦节奏组撑着。同名曲公开为大麻合法化发声，专辑发行前就在牙买加遭禁，反倒成了整张唱片最出名的部分。其余歌曲在拉斯塔法里的虔敬和不平之鸣之间来回，稳多于新，最大的意义是托什自己那种激进声音从这里开始。"
+  },
+  "checked": "2026-12-20"
+}

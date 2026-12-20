@@ -1,0 +1,40 @@
+{
+  "id": "B-008021",
+  "slug": "russell-norvig-artificial-intelligence-a-modern-approach",
+  "category": "computing",
+  "title": {
+    "orig": "Artificial Intelligence: A Modern Approach",
+    "en": "Artificial Intelligence: A Modern Approach",
+    "zh": "人工智能：一种现代的方法"
+  },
+  "author": {
+    "orig": "Stuart Russell and Peter Norvig",
+    "en": "Stuart Russell and Peter Norvig",
+    "zh": "斯图尔特·罗素、彼得·诺维格",
+    "dates": "b. 1962; b. 1956",
+    "dates_zh": "1962 年生；1956 年生"
+  },
+  "year": 1995,
+  "year_display": {
+    "en": "1995; 4th edition 2020",
+    "zh": "1995 年；2020 年第四版"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q20049394",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Russell and Norvig gathered a scattered field under one idea, the rational agent that perceives its surroundings and acts to do well. Search, logic, planning, probability, decision theory, learning, language, vision and robotics all appear as tools for building such agents. The book became the standard university text in artificial intelligence across the world. Later editions shifted weight toward probability and machine learning, and the fourth added chapters on deep learning and on the ethics and risks of the field.",
+    "zh": "罗素和诺维格用一个概念收拢了原本分散的领域：能感知环境、为做好事情而行动的理性智能体。搜索、逻辑、规划、概率、决策、学习、语言、视觉和机器人，都作为构建它的工具来讲。此书成了世界各地大学人工智能课程的标准教材。后来的版本越来越偏重概率与机器学习，第四版又增加了深度学习，以及这一领域的伦理与风险。"
+  },
+  "checked": "2026-12-20"
+}

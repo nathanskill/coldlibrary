@@ -1,0 +1,45 @@
+{
+  "id": "A-034007",
+  "slug": "bill-withers-still-bill",
+  "title": {
+    "orig": "Still Bill",
+    "en": "Still Bill",
+    "zh": "Still Bill"
+  },
+  "artist": {
+    "orig": "Bill Withers",
+    "en": "Bill Withers",
+    "zh": "比尔·威瑟斯",
+    "mbid": "fd1a2d9d-9bb6-44de-83a3-41560658aba9"
+  },
+  "year": 1972,
+  "released": "1972-05-20",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "soul",
+    "singer-songwriter"
+  ],
+  "style": {
+    "en": "lean, groove-led soul",
+    "zh": "简练、以律动为主的灵魂乐"
+  },
+  "label": "Sussex",
+  "tracks": 10,
+  "length": "36:40",
+  "mbid": "63544e97-de86-3096-8702-250590ae5f90",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/63544e97-de86-3096-8702-250590ae5f90",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Still_Bill",
+    "wikipedia_zh": null
+  },
+  "start_with": "Use Me",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "For his second album Bill Withers produced himself and worked with players from the Watts 103rd Street Rhythm Band, keeping the arrangements spare and the rhythm section in front. Lean on Me went to number one on both the pop and R&B charts and Use Me reached number two, and the album went gold within months. The songs stay with ordinary adult matters, friendship, jealousy and desire, told in a plain first person.",
+    "zh": "第二张专辑由威瑟斯自己监制，伴奏请的是 Watts 103rd Street Rhythm Band 的乐手，编曲很省，节奏组放在前面。《Lean on Me》在流行榜和节奏布鲁斯榜都拿了第一，《Use Me》到了第二，专辑几个月内就是金唱片。歌里写的都是成年人的平常事：友情、嫉妒、欲望，用平实的第一人称讲出来。"
+  },
+  "checked": "2026-12-20"
+}

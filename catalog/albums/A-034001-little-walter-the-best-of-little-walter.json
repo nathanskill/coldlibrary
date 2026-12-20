@@ -1,0 +1,44 @@
+{
+  "id": "A-034001",
+  "slug": "little-walter-the-best-of-little-walter",
+  "title": {
+    "orig": "The Best of Little Walter",
+    "en": "The Best of Little Walter",
+    "zh": "The Best of Little Walter"
+  },
+  "artist": {
+    "orig": "Little Walter",
+    "en": "Little Walter",
+    "zh": "小沃尔特",
+    "mbid": "5545a012-0977-46ff-9d69-39bf5952616f"
+  },
+  "year": 1957,
+  "released": "1957",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "blues"
+  ],
+  "style": {
+    "en": "Chicago electric blues harmonica",
+    "zh": "芝加哥电声布鲁斯口琴"
+  },
+  "label": "Checker",
+  "tracks": 12,
+  "length": "35:44",
+  "mbid": "16bad57a-456a-3579-92ca-651411e71a9e",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/16bad57a-456a-3579-92ca-651411e71a9e",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/The_Best_of_Little_Walter",
+    "wikipedia_zh": null
+  },
+  "start_with": "Juke",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Little Walter's only LP issued in his lifetime gathers the singles he cut for Chess's Checker label between 1952 and 1955, ten of which reached the R&B top ten. Played through a microphone into an amplifier, his harmonica took on the weight of a horn section, and the instrumental Juke shows it at its plainest. Muddy Waters, Willie Dixon and Fred Below are among the players, and the record sits in the Blues Foundation Hall of Fame.",
+    "zh": "这是小沃尔特生前唯一出版的唱片，收录他 1952 到 1955 年间为 Chess 旗下 Checker 厂牌录的单曲，其中十首进过节奏布鲁斯榜前十。他把口琴凑着麦克风接进音箱，吹出接近铜管组的分量，器乐曲《Juke》最能显出这一点。伴奏里有穆迪·沃特斯、威利·迪克森和弗雷德·比洛，唱片入选了布鲁斯基金会名人堂。"
+  },
+  "checked": "2026-12-20"
+}

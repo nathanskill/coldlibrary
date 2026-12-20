@@ -1,0 +1,40 @@
+{
+  "id": "B-008024",
+  "slug": "weizenbaum-computer-power-and-human-reason",
+  "category": "computing",
+  "title": {
+    "orig": "Computer Power and Human Reason: From Judgment to Calculation",
+    "en": "Computer Power and Human Reason",
+    "zh": "计算机能力与人类理性：从判断到计算"
+  },
+  "author": {
+    "orig": "Joseph Weizenbaum",
+    "en": "Joseph Weizenbaum",
+    "zh": "约瑟夫·维森鲍姆",
+    "dates": "1923 – 2008",
+    "dates_zh": "1923 – 2008"
+  },
+  "year": 1976,
+  "year_display": {
+    "en": "1976",
+    "zh": "1976 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q5157465",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Weizenbaum, who wrote the ELIZA program at MIT in the mid-1960s, was troubled when people confided in it and some psychiatrists proposed automated therapy. Here he explains plainly how computers work and then asks what they ought to be used for. His answer separates deciding, which can be computed, from choosing, which rests on human judgment, and argues that some tasks should not be handed to machines even if they could be. The question has only grown more pressing.",
+    "zh": "维森鲍姆六十年代中期在麻省理工写了 ELIZA，看到人们向它倾诉、有精神科医生设想用它自动做心理治疗，深感不安。书里他先把计算机的工作原理讲清楚，再追问计算机应该拿来做什么。他把可以计算的「决定」和依靠人的判断的「选择」区分开，认为有些事即使机器做得到，也不该交给机器。这个问题在今天只显得更迫切。"
+  },
+  "checked": "2026-12-20"
+}

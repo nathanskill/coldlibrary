@@ -1,0 +1,40 @@
+{
+  "id": "B-008017",
+  "slug": "levy-hackers",
+  "category": "computing",
+  "title": {
+    "orig": "Hackers: Heroes of the Computer Revolution",
+    "en": "Hackers",
+    "zh": "黑客：计算机革命的英雄"
+  },
+  "author": {
+    "orig": "Steven Levy",
+    "en": "Steven Levy",
+    "zh": "史蒂文·利维",
+    "dates": "b. 1951",
+    "dates_zh": "1951 年生"
+  },
+  "year": 1984,
+  "year_display": {
+    "en": "1984",
+    "zh": "1984 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q1432544",
+  "score": {
+    "value": 8.1
+  },
+  "review": {
+    "en": "Levy's history follows three generations: the model-railroad and AI Lab programmers at MIT from the late 1950s, the hardware builders around the Homebrew Computer Club in the 1970s, and the young game programmers of the early 1980s. From their habits he drew out a hacker ethic, that information should be free and that hackers should be judged by their work alone. The book gave the word hacker its older, admiring sense for a wide public.",
+    "zh": "利维的这部历史写了三代人：五十年代末起麻省理工模型铁路俱乐部和人工智能实验室的程序员，七十年代围绕自制计算机俱乐部的硬件玩家，以及八十年代初的年轻游戏程序员。他从这些人的习惯里归纳出一套「黑客伦理」：信息应当自由，评价黑客只看他做出的东西。这本书让大众知道了「黑客」一词原本带有敬意的含义。"
+  },
+  "checked": "2026-12-20"
+}

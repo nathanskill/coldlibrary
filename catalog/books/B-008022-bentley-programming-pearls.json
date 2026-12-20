@@ -1,0 +1,40 @@
+{
+  "id": "B-008022",
+  "slug": "bentley-programming-pearls",
+  "category": "computing",
+  "title": {
+    "orig": "Programming Pearls",
+    "en": "Programming Pearls",
+    "zh": "编程珠玑"
+  },
+  "author": {
+    "orig": "Jon Bentley",
+    "en": "Jon Bentley",
+    "zh": "乔恩·本特利",
+    "dates": "b. 1953",
+    "dates_zh": "1953 年生"
+  },
+  "year": 1986,
+  "year_display": {
+    "en": "1986; 2nd edition 1999",
+    "zh": "1986 年；1999 年第二版"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q67956638",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Bentley's columns for Communications of the ACM, gathered into short chapters, each built around a small real problem: sorting a file of telephone numbers in little memory, finding a maximum-sum subarray, writing binary search correctly. The lesson is that careful thought about the problem usually beats clever code, and that back-of-the-envelope estimates and simple proofs belong in everyday programming. It is brief, concrete and full of exercises, and has long been given to programmers learning to think about algorithms in practice.",
+    "zh": "本特利在《ACM 通讯》上的专栏，集成一组短章，每章围绕一个真实的小问题：在很少的内存里给一批电话号码排序，求最大和的连续子数组，把二分查找写对。书里反复说明，把问题想清楚通常胜过巧妙的代码，粗略估算和简单的证明应当是日常编程的一部分。篇幅短，讲得具体，习题很多，长期被用来教程序员在实践中思考算法。"
+  },
+  "checked": "2026-12-20"
+}

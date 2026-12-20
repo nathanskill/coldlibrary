@@ -1,0 +1,44 @@
+{
+  "id": "A-035001",
+  "slug": "wu-tang-clan-enter-the-wu-tang-36-chambers",
+  "title": {
+    "orig": "Enter the Wu-Tang (36 Chambers)",
+    "en": "Enter the Wu-Tang (36 Chambers)",
+    "zh": "勇闯武当三十六式"
+  },
+  "artist": {
+    "orig": "Wu-Tang Clan",
+    "en": "Wu-Tang Clan",
+    "zh": "武当帮",
+    "mbid": "0febdcf7-4e1f-4661-9493-b40427de2c13"
+  },
+  "year": 1993,
+  "released": "1993-11-09",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "hip-hop"
+  ],
+  "style": {
+    "en": "East Coast hardcore hip hop",
+    "zh": "东岸硬核嘻哈"
+  },
+  "label": "Loud Records",
+  "tracks": 12,
+  "length": "58:25",
+  "mbid": "610fb60f-900a-3c42-ac7d-f6b6aa8035f9",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/610fb60f-900a-3c42-ac7d-f6b6aa8035f9",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Enter_the_Wu-Tang_(36_Chambers)",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E5%8B%87%E9%97%96%E6%AD%A6%E7%95%B6%E4%B8%89%E5%8D%81%E5%85%AD%E5%BC%8F"
+  },
+  "start_with": "C.R.E.A.M.",
+  "score": {
+    "value": 9.1
+  },
+  "review": {
+    "en": "The debut of a nine-member Staten Island collective, produced almost entirely by RZA on a tight budget in a cramped, cheap studio, with clips from kung fu films set between verses. Its record deal let members sign solo contracts with other labels, and within a few years the group had seeded a string of landmark solo albums. The gritty, sample-dark sound became a template for New York rap in the mid-1990s.",
+    "zh": "这是斯塔滕岛九人团体的首张专辑，几乎全由RZA制作，预算很紧，录音室又小又便宜，诗节之间穿插着功夫片的片段。他们的合约允许成员去别家唱片公司签个人专辑，几年之内就带出一串重要的个人作品。那种粗粝、阴暗的采样声音，成了九十年代中期纽约说唱的样板。"
+  },
+  "checked": "2026-12-20"
+}

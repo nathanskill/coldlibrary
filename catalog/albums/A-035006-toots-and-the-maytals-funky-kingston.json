@@ -1,0 +1,45 @@
+{
+  "id": "A-035006",
+  "slug": "toots-and-the-maytals-funky-kingston",
+  "title": {
+    "orig": "Funky Kingston",
+    "en": "Funky Kingston",
+    "zh": "Funky Kingston"
+  },
+  "artist": {
+    "orig": "Toots & The Maytals",
+    "en": "Toots & The Maytals",
+    "zh": "Toots & The Maytals",
+    "mbid": "29730ee3-e1c7-4e28-9ccd-3a0e6b0e8103"
+  },
+  "year": 1973,
+  "released": "1973",
+  "region": "JM",
+  "lang": "en",
+  "genres": [
+    "reggae",
+    "soul"
+  ],
+  "style": {
+    "en": "roots reggae",
+    "zh": "根源雷鬼"
+  },
+  "label": "Dragon",
+  "tracks": 8,
+  "length": "37:17",
+  "mbid": "dc7f2fc9-19ff-33e9-aa0d-3c81f91ca633",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/dc7f2fc9-19ff-33e9-aa0d-3c81f91ca633",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Funky_Kingston",
+    "wikipedia_zh": null
+  },
+  "start_with": "Pomp and Pride",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Toots Hibbert grew up singing gospel in church, and this album leans on that: a gospel-trained voice over a Kingston rhythm section, with room for a cover of Louie Louie and nods to American soul. The Maytals had helped name the genre with the 1968 single Do the Reggay. A 1975 American edition with a reshuffled track list introduced the band to many listeners abroad.",
+    "zh": "Toots Hibbert从小在教会唱福音，这张专辑也靠着这一点：受过福音训练的嗓子，压在金斯敦的节奏组上，还翻唱了《Louie Louie》，向美国灵魂乐致意。The Maytals一九六八年的单曲《Do the Reggay》曾帮这个曲风定下名字。一九七五年曲目重排的美国版，让很多海外听众认识了他们。"
+  },
+  "checked": "2026-12-20"
+}

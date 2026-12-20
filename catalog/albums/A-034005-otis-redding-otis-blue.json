@@ -1,0 +1,44 @@
+{
+  "id": "A-034005",
+  "slug": "otis-redding-otis-blue",
+  "title": {
+    "orig": "Otis Blue / Otis Redding Sings Soul",
+    "en": "Otis Blue: Otis Redding Sings Soul",
+    "zh": "Otis Blue"
+  },
+  "artist": {
+    "orig": "Otis Redding",
+    "en": "Otis Redding",
+    "zh": "奥蒂斯·雷丁",
+    "mbid": "82b1f5fd-cd31-41a9-b5d4-7e33f0eb9751"
+  },
+  "year": 1965,
+  "released": "1965-09-15",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "soul"
+  ],
+  "style": {
+    "en": "Memphis soul",
+    "zh": "孟菲斯灵魂乐"
+  },
+  "label": "Volt",
+  "tracks": 11,
+  "length": "33:10",
+  "mbid": "2c8fd4f3-1523-3604-97dd-18ba222e2f3b",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/2c8fd4f3-1523-3604-97dd-18ba222e2f3b",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Otis_Blue/Otis_Redding_Sings_Soul",
+    "wikipedia_zh": null
+  },
+  "start_with": "I’ve Been Loving You Too Long",
+  "score": {
+    "value": 9.3
+  },
+  "review": {
+    "en": "Nearly all of Otis Blue was cut at the Stax studio in Memphis over two days in July 1965, with Booker T. & the M.G.'s, a Stax horn section and Isaac Hayes on piano. Three songs are by Sam Cooke, who had died months earlier, three are Redding's own, including Respect, and one is his recasting of the Rolling Stones' Satisfaction. It was his first album to top the R&B chart, and critics often rank it first among the Southern soul records of the 1960s.",
+    "zh": "几乎全碟都在 1965 年 7 月的两天里于孟菲斯 Stax 录音室录成，由 Stax 班底伴奏。十一首里三首出自几个月前去世的山姆·库克，三首是雷丁自己写的，包括《Respect》，还把滚石的《Satisfaction》改成了灵魂乐。这是他第一张节奏布鲁斯专辑榜冠军，评论界常把它排在六十年代南方灵魂乐的首位。"
+  },
+  "checked": "2026-12-20"
+}

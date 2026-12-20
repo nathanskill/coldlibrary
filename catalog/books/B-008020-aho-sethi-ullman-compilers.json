@@ -1,0 +1,40 @@
+{
+  "id": "B-008020",
+  "slug": "aho-sethi-ullman-compilers",
+  "category": "computing",
+  "title": {
+    "orig": "Compilers: Principles, Techniques, and Tools",
+    "en": "Compilers: Principles, Techniques, and Tools",
+    "zh": "编译原理"
+  },
+  "author": {
+    "orig": "Alfred V. Aho, Ravi Sethi and Jeffrey D. Ullman",
+    "en": "Alfred V. Aho, Ravi Sethi and Jeffrey D. Ullman",
+    "zh": "阿尔弗雷德·阿霍、拉维·塞西、杰弗里·乌尔曼",
+    "dates": "b. 1941; b. 1947; b. 1942",
+    "dates_zh": "1941 年生；1947 年生；1942 年生"
+  },
+  "year": 1986,
+  "year_display": {
+    "en": "1986; 2nd edition 2006 (Monica S. Lam joined)",
+    "zh": "1986 年；2006 年第二版（Monica S. Lam 加入）"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q2994788",
+  "score": {
+    "value": 8.8
+  },
+  "review": {
+    "en": "Called the Dragon Book for its cover, on which a knight faces a dragon labelled with the complexity of compiler design, it covers the whole path from source text to machine code: lexical analysis, parsing, syntax-directed translation, type checking, intermediate code, optimisation and code generation. It ties practice to the theory of automata and formal grammars. For decades it was the standard compilers course text. Aho and Ullman received the Turing Award in 2020, partly for this work.",
+    "zh": "因封面上一名骑士对阵一条写着「编译器设计的复杂性」的龙，人称「龙书」。它讲完从源代码到机器码的全过程：词法分析、语法分析、语法制导翻译、类型检查、中间代码、优化与代码生成，并把实践与自动机和文法理论连起来。几十年来它都是编译原理课程的标准教材。阿霍与乌尔曼 2020 年获图灵奖，此书是理由之一。"
+  },
+  "checked": "2026-12-20"
+}

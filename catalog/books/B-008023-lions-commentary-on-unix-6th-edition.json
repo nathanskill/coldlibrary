@@ -1,0 +1,40 @@
+{
+  "id": "B-008023",
+  "slug": "lions-commentary-on-unix-6th-edition",
+  "category": "computing",
+  "title": {
+    "orig": "Lions' Commentary on UNIX 6th Edition, with Source Code",
+    "en": "Lions' Commentary on UNIX 6th Edition",
+    "zh": "莱昂氏 UNIX 源代码分析"
+  },
+  "author": {
+    "orig": "John Lions",
+    "en": "John Lions",
+    "zh": "约翰·莱昂斯",
+    "dates": "1937 – 1998",
+    "dates_zh": "1937 – 1998"
+  },
+  "year": 1976,
+  "year_display": {
+    "en": "1976–77 as course notes; published 1996",
+    "zh": "1976–77 年作为课程讲义；1996 年正式出版"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "Australia",
+    "zh": "澳大利亚"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q493858",
+  "score": {
+    "value": 8.3
+  },
+  "review": {
+    "en": "At the University of New South Wales, Lions printed the whole kernel of Sixth Edition Unix, about ten thousand lines, with a line-by-line commentary for his operating systems course. When AT&T's later licences stopped it being taught from, copies passed hand to hand as photocopies for some twenty years. It was published openly only in 1996, with permission from the owners of the Unix code. It remains a rare chance to read a complete, working operating system explained in one sitting.",
+    "zh": "莱昂斯在新南威尔士大学教操作系统课时，把 Unix 第六版的整个内核，约一万行代码，连同逐行讲解印成讲义。后来 AT&T 的许可条款不许再拿它授课，讲义便以复印本私下流传了约二十年，直到 1996 年经 Unix 代码版权方同意才正式出版。读者能在一本书里看懂一个完整可运行的操作系统，这样的机会至今仍不多。"
+  },
+  "checked": "2026-12-20"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-008014",
+  "slug": "gamma-helm-johnson-vlissides-design-patterns",
+  "category": "computing",
+  "title": {
+    "orig": "Design Patterns: Elements of Reusable Object-Oriented Software",
+    "en": "Design Patterns",
+    "zh": "设计模式：可复用面向对象软件的基础"
+  },
+  "author": {
+    "orig": "Erich Gamma, Richard Helm, Ralph Johnson and John Vlissides",
+    "en": "Erich Gamma, Richard Helm, Ralph Johnson and John Vlissides",
+    "zh": "埃里希·伽玛、理查德·赫尔姆、拉尔夫·约翰逊、约翰·威利斯迪斯",
+    "dates": "b. 1961; dates not published; b. 1955; 1961 – 2005",
+    "dates_zh": "1961 年生；生年不详；1955 年生；1961 – 2005"
+  },
+  "year": 1994,
+  "year_display": {
+    "en": "1994",
+    "zh": "1994 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q1283101",
+  "score": {
+    "value": 8.4
+  },
+  "review": {
+    "en": "Four authors, soon called the Gang of Four, catalogued twenty-three recurring designs in object-oriented code, sorted into creational, structural and behavioural kinds, each with a name, a motive, a structure and consequences. The idea of a pattern language came from the architect Christopher Alexander. Examples are in C++ and Smalltalk. Its names, such as Observer, Factory Method and Singleton, became a shared vocabulary, though some later critics argued that several patterns only patch gaps in the languages of the day.",
+    "zh": "四位作者人称「四人帮」，把面向对象代码里反复出现的二十三种设计编成目录，分创建型、结构型、行为型三类，各写名称、动机、结构与后果。模式语言的想法来自建筑师亚历山大，示例用 C++ 和 Smalltalk。观察者、工厂方法、单例等名字成了行业通用词汇；也有人批评，有些模式只是在弥补当时语言的不足。"
+  },
+  "checked": "2026-12-20"
+}

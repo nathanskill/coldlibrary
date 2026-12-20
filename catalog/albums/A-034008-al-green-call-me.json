@@ -1,0 +1,44 @@
+{
+  "id": "A-034008",
+  "slug": "al-green-call-me",
+  "title": {
+    "orig": "Call Me",
+    "en": "Call Me",
+    "zh": "Call Me"
+  },
+  "artist": {
+    "orig": "Al Green",
+    "en": "Al Green",
+    "zh": "艾尔·格林",
+    "mbid": "fb7272ba-f130-4f0a-934d-6eeea4c18c9a"
+  },
+  "year": 1973,
+  "released": "1973-07-18",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "soul"
+  ],
+  "style": {
+    "en": "Memphis soul (Hi Records)",
+    "zh": "孟菲斯灵魂乐（Hi 唱片）"
+  },
+  "label": "Hi Records",
+  "tracks": 9,
+  "length": "35:42",
+  "mbid": "edafb37c-f392-3765-9dbd-80616dcb2ad7",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/edafb37c-f392-3765-9dbd-80616dcb2ad7",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Call_Me_(Al_Green_album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "Call Me (Come Back Home)",
+  "score": {
+    "value": 9.0
+  },
+  "review": {
+    "en": "Call Me is the high point of Al Green's work with producer Willie Mitchell and the Hi Records house band in Memphis, a group built around the Hodges brothers and drummers Howard Grimes and Al Jackson Jr. Alongside three top-ten singles it takes in two country songs, by Hank Williams and Willie Nelson, and closes with the gospel-leaning Jesus Is Waiting; a few years later Green became a pastor in Memphis. It was his third number-one soul album.",
+    "zh": "这是艾尔·格林和制作人威利·米切尔、Hi 唱片孟菲斯班底合作的高峰，班底核心是霍奇斯三兄弟和两位鼓手。除了三首打进前十的单曲，它还翻唱了汉克·威廉斯和威利·纳尔逊的两首乡村歌，压轴的《Jesus Is Waiting》带着福音味，几年后他在孟菲斯当了牧师。这是他第三张登上灵魂乐专辑榜首的唱片。"
+  },
+  "checked": "2026-12-20"
+}

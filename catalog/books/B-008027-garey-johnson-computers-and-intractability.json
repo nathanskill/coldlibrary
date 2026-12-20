@@ -1,0 +1,40 @@
+{
+  "id": "B-008027",
+  "slug": "garey-johnson-computers-and-intractability",
+  "category": "computing",
+  "title": {
+    "orig": "Computers and Intractability: A Guide to the Theory of NP-Completeness",
+    "en": "Computers and Intractability",
+    "zh": "计算机与难解性：NP 完全性理论导引"
+  },
+  "author": {
+    "orig": "Michael R. Garey and David S. Johnson",
+    "en": "Michael R. Garey and David S. Johnson",
+    "zh": "迈克尔·加里、戴维·约翰逊",
+    "dates": "b. 1945; 1945 – 2016",
+    "dates_zh": "1945 年生；1945 – 2016"
+  },
+  "year": 1979,
+  "year_display": {
+    "en": "1979",
+    "zh": "1979 年"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q938821",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Two Bell Labs researchers wrote the first book-length guide to NP-completeness, the theory of problems for which no fast algorithm is known and none may exist. They explain how to prove a new problem NP-complete by reduction, and what to do once you have: approximate, restrict the inputs, or accept slower methods. A long appendix lists some three hundred NP-complete problems, which researchers consulted for decades. Its opening cartoon about a programmer who cannot find a fast algorithm is still widely reproduced.",
+    "zh": "两位贝尔实验室研究者写出第一本系统讲 NP 完全性的专著，这套理论关心至今没有快速算法、也许永远不会有的问题。书里讲怎样用归约证明新问题是 NP 完全的，以及证明之后怎么办：近似求解、限制输入，或接受较慢的方法。附录列有约三百个 NP 完全问题，研究者查了几十年。开篇那幅找不到快速算法的漫画至今常被引用。"
+  },
+  "checked": "2026-12-20"
+}

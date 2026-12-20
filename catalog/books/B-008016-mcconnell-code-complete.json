@@ -1,0 +1,40 @@
+{
+  "id": "B-008016",
+  "slug": "mcconnell-code-complete",
+  "category": "computing",
+  "title": {
+    "orig": "Code Complete: A Practical Handbook of Software Construction",
+    "en": "Code Complete",
+    "zh": "代码大全"
+  },
+  "author": {
+    "orig": "Steve McConnell",
+    "en": "Steve McConnell",
+    "zh": "史蒂夫·迈克康奈尔",
+    "dates": "b. 1962",
+    "dates_zh": "1962 年生"
+  },
+  "year": 1993,
+  "year_display": {
+    "en": "1993; 2nd edition 2004",
+    "zh": "1993 年；2004 年第二版"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q5140024",
+  "score": {
+    "value": 7.8
+  },
+  "review": {
+    "en": "A long handbook on construction, the part of software work between design and testing: naming variables, shaping routines, laying out code, defensive programming, debugging and integration. McConnell supports his advice with published studies of programmer productivity and defect rates, and lists checklists at the end of chapters. Its size and thoroughness made it a standard desk reference for working programmers in the 1990s and 2000s. Much of it states sound practice plainly, without a single big idea.",
+    "zh": "一部讲软件「构建」的大部头手册，即设计与测试之间的那段工作：变量命名、子程序划分、代码排版、防御式编程、调试与集成。作者用已发表的生产率和缺陷率研究支撑建议，各章末附检查清单。九十年代到两千年代，它是许多程序员案头的标准参考书。好的做法讲得平实清楚，但没有贯穿全书的大想法。"
+  },
+  "checked": "2026-12-20"
+}

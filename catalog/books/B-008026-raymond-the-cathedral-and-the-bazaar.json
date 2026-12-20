@@ -1,0 +1,40 @@
+{
+  "id": "B-008026",
+  "slug": "raymond-the-cathedral-and-the-bazaar",
+  "category": "computing",
+  "title": {
+    "orig": "The Cathedral and the Bazaar: Musings on Linux and Open Source by an Accidental Revolutionary",
+    "en": "The Cathedral and the Bazaar",
+    "zh": "大教堂与集市"
+  },
+  "author": {
+    "orig": "Eric S. Raymond",
+    "en": "Eric S. Raymond",
+    "zh": "埃里克·雷蒙德",
+    "dates": "b. 1957",
+    "dates_zh": "1957 年生"
+  },
+  "year": 1999,
+  "year_display": {
+    "en": "essay 1997; book 1999",
+    "zh": "1997 年发表论文；1999 年成书"
+  },
+  "lang": "en",
+  "origin": {
+    "en": "United States",
+    "zh": "美国"
+  },
+  "tradition": null,
+  "full_text": "none",
+  "read": [],
+  "stacks": [],
+  "wikidata": "Q467363",
+  "score": {
+    "value": 7.6
+  },
+  "review": {
+    "en": "The title essay contrasts two ways of making software: the cathedral, built by a closed group and released when finished, and the bazaar, developed in public with early and frequent releases, as Linux was. Raymond draws on his own project, the mail program fetchmail, and calls the claim that many reviewers make bugs shallow Linus's Law. The essay helped persuade Netscape to publish its browser's source code in 1998. The book's later essays are looser and more partisan, and its evidence is mostly one person's experience.",
+    "zh": "同名文章对比两种做软件的方式：「大教堂」由小群人封闭开发、做完再发布；「集市」像 Linux 那样公开开发，早发布、常发布。雷蒙德以自己的 fetchmail 为例，把「看的人够多，错误就无处藏身」称为林纳斯定律。此文促成网景公司 1998 年公开浏览器源代码。后面几篇较松散、立场更鲜明，论据多是一人的经验。"
+  },
+  "checked": "2026-12-20"
+}

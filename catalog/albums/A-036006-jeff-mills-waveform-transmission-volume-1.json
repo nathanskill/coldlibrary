@@ -1,0 +1,45 @@
+{
+  "id": "A-036006",
+  "slug": "jeff-mills-waveform-transmission-volume-1",
+  "title": {
+    "orig": "Waveform Transmission, Volume 1",
+    "en": "Waveform Transmission, Volume 1",
+    "zh": "Waveform Transmission, Volume 1"
+  },
+  "artist": {
+    "orig": "Jeff Mills",
+    "en": "Jeff Mills",
+    "zh": "杰夫·米尔斯",
+    "mbid": "470a4ced-1323-4c91-8fd5-0bb3fb4c932a"
+  },
+  "year": 1993,
+  "released": "1993",
+  "region": "US",
+  "lang": "zxx",
+  "genres": [
+    "electronic",
+    "dance"
+  ],
+  "style": {
+    "en": "Detroit techno",
+    "zh": "底特律科技舞曲"
+  },
+  "label": "Tresor",
+  "tracks": 8,
+  "length": "39:08",
+  "mbid": "b23eb64a-51aa-3d95-8c44-bc78af7b0457",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/b23eb64a-51aa-3d95-8c44-bc78af7b0457",
+    "wikipedia_en": null,
+    "wikipedia_zh": null
+  },
+  "start_with": "The Hacker",
+  "score": {
+    "value": 8.0
+  },
+  "review": {
+    "en": "Jeff Mills, a Detroit DJ who co-founded Underground Resistance, made his first solo album for Berlin's Tresor label, a small sign of how closely Detroit techno and the reunified city's clubs were tied. The eight tracks are fast, stripped to drum machine and a few repeating synth figures, and built for DJs to mix. It is a functional record more than an album statement, and a clear document of hard minimal techno taking shape.",
+    "zh": "杰夫·米尔斯是底特律DJ，「地下抵抗」的创办人之一。他的第一张个人专辑交给柏林的Tresor厂牌发行，可见底特律科技舞曲和统一后柏林俱乐部的联系有多紧。八首曲子速度快，只剩鼓机和几段反复的合成器动机，为DJ混音而做。它更像一套工具而非完整的专辑表达，却清楚记录了硬派极简科技舞曲的成形。"
+  },
+  "checked": "2026-12-20"
+}

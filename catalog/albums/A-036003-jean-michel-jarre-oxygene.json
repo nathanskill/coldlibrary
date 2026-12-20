@@ -1,0 +1,45 @@
+{
+  "id": "A-036003",
+  "slug": "jean-michel-jarre-oxygene",
+  "title": {
+    "orig": "Oxygène",
+    "en": "Oxygène",
+    "zh": "氧气"
+  },
+  "artist": {
+    "orig": "Jean-Michel Jarre",
+    "en": "Jean-Michel Jarre",
+    "zh": "让-米歇尔·雅尔",
+    "mbid": "86e2e2ad-6d1b-44fd-9463-b6683718a1cc"
+  },
+  "year": 1976,
+  "released": "1976-12-05",
+  "region": "FR",
+  "lang": "zxx",
+  "genres": [
+    "electronic",
+    "ambient"
+  ],
+  "style": {
+    "en": "synthesizer instrumental",
+    "zh": "合成器器乐"
+  },
+  "label": "Disques Motors",
+  "tracks": 6,
+  "length": "39:45",
+  "mbid": "3055cd07-9b9d-34ed-b227-942ba6977174",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/3055cd07-9b9d-34ed-b227-942ba6977174",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Oxyg%C3%A8ne",
+    "wikipedia_zh": null
+  },
+  "start_with": "Oxygène, Part IV",
+  "score": {
+    "value": 7.9
+  },
+  "review": {
+    "en": "Jarre made these six numbered parts in a makeshift studio in his Paris flat, with help from engineer Michel Geiss, drawing on musique concrète, which he had studied in Pierre Schaeffer's research group. The album reached number one in France, Part IV became an international hit single, and sales ran into the millions worldwide. Its melodies are simple and its textures soft; its real legacy is putting the synthesizer album in ordinary homes.",
+    "zh": "雅尔在巴黎公寓里搭了个简易录音室，在工程师米歇尔·盖斯协助下做出这六段编号乐章，底子里有他从具体音乐传统学来的东西。专辑登上法国榜首，第四部分成了国际热门单曲，全球销量以百万计。旋律简单、音色柔和，它真正的意义在于让合成器专辑走进了普通人家。"
+  },
+  "checked": "2026-12-20"
+}

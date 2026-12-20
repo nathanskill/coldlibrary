@@ -1,0 +1,45 @@
+{
+  "id": "A-036008",
+  "slug": "underworld-dubnobasswithmyheadman",
+  "title": {
+    "orig": "Dubnobasswithmyheadman",
+    "en": "Dubnobasswithmyheadman",
+    "zh": "Dubnobasswithmyheadman"
+  },
+  "artist": {
+    "orig": "Underworld",
+    "en": "Underworld",
+    "zh": "Underworld",
+    "mbid": "ba2f4f3b-0293-4bc8-bb94-2f73b5207343"
+  },
+  "year": 1994,
+  "released": "1994-01-24",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "electronic",
+    "dance"
+  ],
+  "style": {
+    "en": "progressive house, techno",
+    "zh": "前进浩室、科技舞曲"
+  },
+  "label": "Junior Boy’s Own",
+  "tracks": 9,
+  "length": "72:50",
+  "mbid": "3fa924b2-aae8-3ab6-b2d3-f647a8a8e8f6",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/3fa924b2-aae8-3ab6-b2d3-f647a8a8e8f6",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Dubnobasswithmyheadman",
+    "wikipedia_zh": null
+  },
+  "start_with": "Dark & Long",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "Karl Hyde and Rick Smith had led a synth-pop band of the same name in the eighties; with the young DJ Darren Emerson they rebuilt it as a dance act, and this was the result. Long tracks join techno and house rhythms to Hyde's fragmented, overheard-sounding vocals. It showed that a club record could also work as a sustained album, and it opened the way for the group's later success.",
+    "zh": "海德和史密斯八十年代就以同名乐队做合成器流行，后来拉上年轻DJ达伦·艾默生，把乐队整个改造成舞曲组合，这张就是改造后的第一张。长篇曲目把科技舞曲和浩室的节奏，配上海德那种像偶然听来的碎片式人声。它证明俱乐部唱片也能撑起一整张专辑，也为乐队后来的走红铺了路。"
+  },
+  "checked": "2026-12-20"
+}

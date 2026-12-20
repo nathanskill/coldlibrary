@@ -1,0 +1,44 @@
+{
+  "id": "A-035002",
+  "slug": "eric-b-and-rakim-paid-in-full",
+  "title": {
+    "orig": "Paid in Full",
+    "en": "Paid in Full",
+    "zh": "Paid in Full"
+  },
+  "artist": {
+    "orig": "Eric B. & Rakim",
+    "en": "Eric B. & Rakim",
+    "zh": "Eric B. & Rakim",
+    "mbid": "925228de-bbe5-4c7b-b76f-78e382ec9148"
+  },
+  "year": 1987,
+  "released": "1987-07-07",
+  "region": "US",
+  "lang": "en",
+  "genres": [
+    "hip-hop"
+  ],
+  "style": {
+    "en": "golden age hip hop",
+    "zh": "黄金时代嘻哈"
+  },
+  "label": "4th & B'way",
+  "tracks": 10,
+  "length": "45:29",
+  "mbid": "e124668d-731c-3d2f-bd38-facf91df5e27",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/e124668d-731c-3d2f-bd38-facf91df5e27",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Paid_in_Full_(album)",
+    "wikipedia_zh": null
+  },
+  "start_with": "I Know You Got Soul",
+  "score": {
+    "value": 8.9
+  },
+  "review": {
+    "en": "A duo's first album: Eric B. on turntables and loops built from soul and funk records, Rakim on the microphone. Where many rappers of the time shouted, Rakim rhymed in a calm, even voice and packed rhymes inside lines as well as at their ends. Later MCs routinely cite him as the model for complex rhyming, and the album's breaks were reused for years.",
+    "zh": "二人组的首张专辑：Eric B.负责唱盘和取自灵魂乐、放克唱片的循环，Rakim负责说唱。那时很多说唱歌手靠喊，Rakim却用平稳冷静的语气，把韵脚藏进句子中间，不只押在句尾。后来的说唱歌手常把他当作复杂押韵的源头，这张唱片里的鼓点片段也被反复取用多年。"
+  },
+  "checked": "2026-12-20"
+}

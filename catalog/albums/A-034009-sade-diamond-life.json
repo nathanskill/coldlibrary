@@ -1,0 +1,45 @@
+{
+  "id": "A-034009",
+  "slug": "sade-diamond-life",
+  "title": {
+    "orig": "Diamond Life",
+    "en": "Diamond Life",
+    "zh": "钻石人生"
+  },
+  "artist": {
+    "orig": "Sade",
+    "en": "Sade",
+    "zh": "莎黛",
+    "mbid": "67930b3e-e00b-469f-8c74-fd69f20522ec"
+  },
+  "year": 1984,
+  "released": "1984-07-16",
+  "region": "GB",
+  "lang": "en",
+  "genres": [
+    "soul",
+    "jazz",
+    "pop"
+  ],
+  "style": {
+    "en": "jazz-tinged soul, sophisti-pop",
+    "zh": "带爵士味的灵魂乐，精致流行"
+  },
+  "label": "Epic",
+  "tracks": 9,
+  "mbid": "af2a0c41-e612-3232-949d-bdca340c407c",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/af2a0c41-e612-3232-949d-bdca340c407c",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Diamond_Life",
+    "wikipedia_zh": "https://zh.wikipedia.org/wiki/%E9%92%BB%E7%9F%B3%E4%BA%BA%E7%94%9F"
+  },
+  "start_with": "Smooth Operator",
+  "score": {
+    "value": 8.2
+  },
+  "review": {
+    "en": "Sade is a London band named after its singer, Nigerian-born Sade Adu, and this debut was recorded at Power Plant Studios with producer Robin Millar. Its blend of soul, jazz and cool pop, with saxophone and unhurried tempos, set it apart from the busy production of the mid-1980s. Your Love Is King and Smooth Operator were among its four singles, it won the Brit Award for best British album, and its sales passed ten million.",
+    "zh": "Sade 是一支伦敦乐队，以尼日利亚出生的主唱莎黛·阿杜命名，这张首专由罗宾·米勒制作。灵魂乐、爵士和冷静的流行揉在一起，配萨克斯和不急的速度，在八十年代中期的流行唱片里很显眼。单曲有《Smooth Operator》等，它拿了全英音乐奖最佳英国专辑，销量过千万。"
+  },
+  "checked": "2026-12-20"
+}

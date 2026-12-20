@@ -1,0 +1,43 @@
+{
+  "id": "A-035009",
+  "slug": "culture-two-sevens-clash",
+  "title": {
+    "orig": "Two Sevens Clash",
+    "en": "Two Sevens Clash",
+    "zh": "Two Sevens Clash"
+  },
+  "artist": {
+    "orig": "Culture",
+    "en": "Culture",
+    "zh": "Culture",
+    "mbid": "dda3f50d-2205-40c6-8f70-223f2eacd92a"
+  },
+  "year": 1977,
+  "released": "1977",
+  "region": "JM",
+  "lang": "en",
+  "genres": [
+    "reggae"
+  ],
+  "style": {
+    "en": "roots reggae",
+    "zh": "根源雷鬼"
+  },
+  "label": "Joe Gibbs Record Globe",
+  "tracks": 10,
+  "mbid": "04bedda9-4ba9-3a19-8fe3-922b86557d8a",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/04bedda9-4ba9-3a19-8fe3-922b86557d8a",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Two_Sevens_Clash",
+    "wikipedia_zh": null
+  },
+  "start_with": "Two Sevens Clash",
+  "score": {
+    "value": 8.6
+  },
+  "review": {
+    "en": "A vocal group led by Joseph Hill, recorded for producer Joe Gibbs, with Errol Thompson sharing the mixing. The title song turned a prophecy about 7 July 1977, popularly attributed to Marcus Garvey, into a hit, and when the date came many in Kingston stayed indoors. Close harmonies, Rastafarian themes and a song about Garvey's Black Star Line run through a debut that became a touchstone of roots reggae.",
+    "zh": "这是Joseph Hill领唱的声乐组合，为制作人Joe Gibbs录制，Errol Thompson参与混音。同名曲把一则指向一九七七年七月七日、坊间说出自马库斯·加维的预言唱成了热门歌，到了那天，金斯敦很多人闭门不出。紧密的和声、拉斯塔法里的主题和加维的黑星航运贯穿这张首专，它成了根源雷鬼的标杆。"
+  },
+  "checked": "2026-12-20"
+}

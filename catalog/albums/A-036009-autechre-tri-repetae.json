@@ -1,0 +1,45 @@
+{
+  "id": "A-036009",
+  "slug": "autechre-tri-repetae",
+  "title": {
+    "orig": "Tri Repetae",
+    "en": "Tri Repetae",
+    "zh": "Tri Repetae"
+  },
+  "artist": {
+    "orig": "Autechre",
+    "en": "Autechre",
+    "zh": "Autechre",
+    "mbid": "410c9baf-5469-44f6-9852-826524b80c61"
+  },
+  "year": 1995,
+  "released": "1995-11-06",
+  "region": "GB",
+  "lang": "zxx",
+  "genres": [
+    "electronic",
+    "experimental"
+  ],
+  "style": {
+    "en": "IDM",
+    "zh": "智能舞曲"
+  },
+  "label": "Warp",
+  "tracks": 10,
+  "length": "72:33",
+  "mbid": "8b3d1836-e3cd-35eb-a8cd-d03d56bcc6f8",
+  "links": {
+    "musicbrainz": "https://musicbrainz.org/release-group/8b3d1836-e3cd-35eb-a8cd-d03d56bcc6f8",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Tri_Repetae",
+    "wikipedia_zh": null
+  },
+  "start_with": "Clipper",
+  "score": {
+    "value": 8.5
+  },
+  "review": {
+    "en": "Sean Booth and Rob Brown's third album for Warp moved away from the warmer melodies of Incunabula and Amber toward sparse, repeating rhythms and metallic textures, a shift linked to friends in Sheffield's glitch and experimental scene. The Designers Republic gave it a plain coloured sleeve to match. It is regularly named among the most influential electronic albums, and a key record of what came to be called IDM.",
+    "zh": "这是布斯和布朗在Warp的第三张专辑。相比前两张较温暖的旋律，它转向稀疏、反复的节奏和金属质感的音色，这受了谢菲尔德一帮做故障音乐和实验电子的朋友影响。The Designers Republic配了一个纯色封面。它常被列为影响最大的电子专辑之一，也是后来所谓智能舞曲的关键唱片。"
+  },
+  "checked": "2026-12-20"
+}
