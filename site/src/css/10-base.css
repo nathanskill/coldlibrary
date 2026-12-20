@@ -50,3 +50,6 @@ a:hover { color: var(--ink); text-decoration-color: currentColor; }
 .skip { position: absolute; left: var(--s4); top: -100px; z-index: 100; background: var(--surface); color: var(--ink); padding: var(--s2) var(--s4); border: 1px solid var(--line-2); }
 .skip:focus { top: var(--s2); }
 .serif { font-family: var(--f-serif); }
+
+/* A single very long word in a title (an album like Dubnobasswithmyheadman) breaks instead of widening the page. */
+:where(h1, h2, h3) { overflow-wrap: break-word; }
