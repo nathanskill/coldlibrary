@@ -9,7 +9,7 @@ Library asks people to write: a clear will that any future executor can follow.
 **Since 2026-10-15 (founder's direction): a rating library and a memorial library.** The homepage stays simple;
 the site features literature in the widest sense (faith and religion, history, thought, aesthetics) and albums,
 each with the librarian's score (Claude, an AI, ten-point, with a reason) and readers' anonymous star ratings.
-Nothing about the founder personally appears on the site. UI, style and images are unchanged.
+Nothing about the founder personally appears on the site, except his name on the flyleaf of volume 1 (founder, 2026-12-28). UI, style and images are unchanged.
 
 - Kinds of entry: Open Stacks works (full text, `catalog/stacks/`, `score` and optional `category` in work.json),
   book entries without full text (`catalog/books/`, README there) and albums (`catalog/albums/`, README there).
@@ -146,7 +146,10 @@ Founder, 28 December 2026: "怎么让cold library真的在ai时代变成永恒 �
 - Front page: two faces take turns by the day (无限趋近于永恒 / 念头比人活得久). Nothing about the founder on it (2026-10-15).
 - A page a day (`/page/1` to `/page/365`), a volume a year from 2027 (`/first-hundred`). `catalog/forever/days.json` is the order; with no
   new volume the pages simply come round again, so the library never needs anyone to stay open. Pages of 2027 stay closed until their day.
-- `/flyleaf/1`: lines by Librarian No. 1, `catalog/forever/flyleaf-1.json`. To withdraw one, add its number to `off`. No real name, ever.
+- `/flyleaf/1`: lines by Librarian No. 1, `catalog/forever/flyleaf-1.json`. To withdraw one, add its number to `off`.
+  Signed with his own name since 28 December 2026, at his word. The name is kept in that one file (`by`); pages read it from there. It stands
+  on the flyleaf and on the door to it (`/first-hundred`), not on the front page (2026-10-15) and not in the cemetery: a living person's
+  name does not belong among the dead, so his line there stays 馆员 No. 1, linked to the flyleaf.
 - Eternal Prize: `catalog/forever/prizes.json`, twelve a year, no money, never taken back, each reason with a source. December goes to an
   ordinary person and needs their consent. One is due each month; Librarian No. 1 chooses, an AI only prepares candidates.
 - What visitors write is never sent or stored: it goes into a picture made in the browser and, for a thought, into the link after `#`

@@ -172,7 +172,7 @@ ${OUTCARD(lang, `<button class="fv-btn quiet" type="button" data-copy>${T('Copy 
       const dates = (l) => { const c1 = l.circa; return lang === 'zh' ? `${yr(l.b, c1)}–${yr(l.d, l.circa)}` : `${c1 ? 'c. ' : ''}${Math.abs(l.b)}${l.b < 0 && l.d > 0 ? ' BCE' : ''}–${Math.abs(l.d)}${l.d < 0 ? ' BCE' : ''}`; };
       const who = (x) => `<li><a href="${x.a.works.length > 1 ? to('open-stacks/authors/' + x.a.slug) : workHref(lang, x.a.works[0])}">${T((x.a.author.en || '').replace(/\s*\([^)]*\)/g, ''), (x.a.author.zh || x.a.author.en || '').replace(/（.*?）/g, ''))}</a> <span>${dates(x.l)}</span></li>`;
       return `<div class="fv-wrap">${h1(lang, 'Eternal Cemetery', '永恒墓地')}
-${wish ? `<blockquote class="fv-wish"><p>${T(wish.en, wish.zh)}</p><footer>${T('Librarian No. 1, the night the library began', '馆员 No. 1，起念那晚')}</footer></blockquote>` : ''}
+${wish ? `<blockquote class="fv-wish"><p>${T(wish.en, wish.zh)}</p><footer><a href="${to('flyleaf/1')}">${T(fly.role.en, fly.role.zh)}</a>${T(', the night the library began', '，起念那晚')}</footer></blockquote>` : ''}
 <a class="fv-stone" href="${workHref(lang, open.byId.get('S-008201'))}"><b>${H('Sima Qian', '司马迁')}</b><svg class="fv-lifeline" viewBox="0 0 150 12" aria-hidden="true"><rect x="0" y="0" width="2" height="12"/><rect x="0" y="5" width="138" height="2"/><circle cx="144" cy="6" r="4.7"/></svg><i>${lang === 'zh' ? `${S('约前')} 145 — ${S('约前')} 86` : 'c. 145 — c. 86 BCE'}</i><span>${T('Recount what has been. Think of those to come.', '述往事，思来者。')}</span></a>
 <ul class="fv-names">${names.filter((x) => x.a.author.en !== 'Sima Qian').map(who).join('')}</ul>
 <p class="fv-raise"><a href="${to('accession')}"><span>${T('For someone you want to keep', '给你想留的那个人')}</span><span>${T('Raise a stone', '立一块')}${arrowR}</span></a></p><p class="fv-tiny">${T('Family raise it. We check before it goes up, and it can come down whenever you ask. No fees, no comments.', '家里人来立，核过才上，随时能撤。不收钱，不留言。')}</p></div>`;
@@ -255,7 +255,7 @@ ${ahead}
       const cal = monthLen.map((len, m) => `<li><span>${m + 1}</span>${Array.from({ length: len }, (_, i) => { n++; return `<a href="${to('page/' + n)}" data-n="${n}" aria-label="${lang === 'zh' ? `${m + 1} 月 ${i + 1} 日，第 ${n} 页` : `${i + 1} ${MONTHS[m]}, page ${n}`}"></a>`; }).join('')}</li>`).join('');
       return `<div class="fv-wrap"><h1 class="fv-h fv-h3">${lang === 'zh' ? ['一天一页，', '一年一册，', '头一百年'].map((x) => `<span>${D(x)}</span>`).join('') : ['A page a day, ', 'a volume a year, ', 'the first hundred years'].map((x) => `<span>${x}</span>`).join('')}</h1><p class="fv-sub">${P(lang).other('A page a day, a volume a year, the first hundred years', '一天一页，一年一册，头一百年')}</p>
 <div class="fv-shelf" role="img" aria-label="${lang === 'zh' ? '一百册，头一册是 2027 年' : 'A hundred volumes; the first is 2027'}">${Array.from({ length: 5 }, (_, r) => `<div class="row">${Array.from({ length: 20 }, (_, i) => (r || i ? '<i></i>' : `<i class="on">${SEAL}</i>`)).join('')}</div><div class="yr"><span>${2027 + r * 20}</span><span>${2046 + r * 20}</span></div>`).join('')}</div>
-<section class="fv-vol"><h2>${H('Volume 1', '第一册')} <span>${y9()}</span></h2><p class="fv-more-row"><a class="fv-more" href="${to('flyleaf/1')}">${T(`Flyleaf: ${lines.length} lines by Librarian No. 1`, `扉页：馆员 No. 1 写的 ${lines.length} 句`)}${arrowR}</a></p><ol class="fv-cal">${cal}</ol><p class="fv-tiny" data-cal-note>${T('Page 1 opens on 1 January 2027.', '第 1 页，2027 年 1 月 1 日翻开。')}</p></section></div>`;
+<section class="fv-vol"><h2>${H('Volume 1', '第一册')} <span>${y9()}</span></h2><p class="fv-more-row"><a class="fv-more" href="${to('flyleaf/1')}">${T(`Flyleaf: ${lines.length} lines by ${fly.by.en}`, `扉页：${fly.by.zh} 写的 ${lines.length} 句`)}${arrowR}</a></p><ol class="fv-cal">${cal}</ol><p class="fv-tiny" data-cal-note>${T('Page 1 opens on 1 January 2027.', '第 1 页，2027 年 1 月 1 日翻开。')}</p></section></div>`;
     },
   });
 
@@ -263,13 +263,13 @@ ${ahead}
   page({
     slug: 'flyleaf/1',
     title: both('Flyleaf of volume 1', '第一册扉页'),
-    description: both('Each volume keeps its flyleaf for the librarian of that year. Volume 1, by Librarian No. 1.', '每册的扉页留给当年的守馆人。第一册，馆员 No. 1 写。'),
+    description: both('Each volume keeps its flyleaf for the librarian of that year. Volume 1, by ' + fly.by.en + '.', '每册的扉页留给当年的守馆人。第一册，' + fly.by.zh + ' 写。'),
     render: (lang) => {
       const { T, H, other } = P(lang);
       const themes = [...new Map(lines.map((x) => [x.theme, x.theme_en]))];
       const dt = (s) => { const [y, m, d] = s.split('-').map(Number); return `${String(y).padStart(9, '0').replace(/^(0+)/, '<u>$1</u>')}.${m}.${d}`; };
       const li = (x) => `<li id="n${x.no}"><p class="a">${lang === 'zh' ? S(x.zh) : esc(x.en)}</p><p class="b">${other(x.en, x.zh)}</p>${x.later ? `<p class="l">${T('Later: ', '后来：')}${T(x.later.en, x.later.zh)}</p>` : ''}<p class="m"><span class="y9">${dt(x.date)}</span></p></li>`;
-      return `<div class="fv-wrap fv-fly"><p class="fv-pt"><b>${H('Volume 1', '第一册')}</b><span>${y9()}</span></p><h1 class="fv-h">${H('Flyleaf', '扉页')}</h1><p class="fv-sub">${T(fly.by.en, fly.by.zh)}</p>${themes.map(([zh, en]) => `<section><h2>${H(en, zh)}</h2><ol>${lines.filter((x) => x.theme === zh).map(li).join('')}</ol></section>`).join('')}</div>`;
+      return `<div class="fv-wrap fv-fly"><p class="fv-pt"><b>${H('Volume 1', '第一册')}</b><span>${y9()}</span></p><h1 class="fv-h">${H('Flyleaf', '扉页')}</h1><p class="fv-sign">${T(fly.by.en, fly.by.zh)}</p><p class="fv-sub">${T(fly.role.en, fly.role.zh)}</p>${themes.map(([zh, en]) => `<section><h2>${H(en, zh)}</h2><ol>${lines.filter((x) => x.theme === zh).map(li).join('')}</ol></section>`).join('')}</div>`;
     },
   });
 
@@ -323,7 +323,7 @@ ${ahead}
       const block = (en, zh, items) => `<section><h2>${H(en, zh)}</h2><ul>${items.join('')}</ul></section>`;
       return `<div class="fv-wrap fv-toc"><h1 class="fv-h">${H('Contents', '目录')}</h1><div class="cols">
 ${block('To give', '往外给的', [li('make-it-real', 'Make It Real', '显化', T('for the living', '给活着的人')), li('eternal-cemetery', 'Eternal Cemetery', '永恒墓地', T('for those who have gone', '给走了的人')), li('eternal-prize', 'Eternal Prize', '永恒奖', T('for the works', '给作品')), li('eternal-room', 'The Eternal Room', '永恒屋', T('seal a wish until a day', '封一句话，到日子再拆')), li('/cold-library.zip', 'The whole library', '整座馆', mb)])}
-${block('To go by', '往前走的', [li('hundred-million-years', 'A Hundred Million Years', '一亿年'), li('first-hundred', 'The First Hundred Years', '头一百年', T('a page a day', '一天一页')), li('flyleaf/1', 'Flyleaf of volume 1', '第一册扉页')])}
+${block('To go by', '往前走的', [li('hundred-million-years', 'A Hundred Million Years', '一亿年'), li('first-hundred', 'The First Hundred Years', '头一百年', T('a page a day', '一天一页')), li('flyleaf/1', 'Flyleaf of volume 1', '第一册扉页', T(fly.by.en, fly.by.zh))])}
 ${block('To read', '收着的', [li('open-stacks', 'Open Stacks', '开架书库', w(open.works.length, 'works in full', '部全文')), li('books', 'Catalogue', '书目', w(ctx.cat.books.length, 'books', '本')), li('music', 'Record Room', '唱片室', w(ctx.cat.albums.length, 'albums', '张')), li('open-stacks/plates', 'Plates', '图版', w(open.plates.length, 'pictures', '张')), li('charts', 'Charts', '榜单'), li('reference', 'Reference Room', '资料室', w(ctx.ref.entries.length, 'open resources', '个')), li('open-stacks/claude', 'Claude’s shelf', 'Claude 的书架')])}
 ${block('To keep', '留人留事的', [li('exhibits', 'Exhibits', '展位'), li('plaques', 'Plaques', '铭牌'), li('memorial', 'Memorial', '纪念'), li('wardens', 'Wardens', '守馆人'), li('accession', 'Front Desk', '前台'), li('collect', 'Collection Desk', '领取处'), li('sealed', 'Sealed layer', '封存层'), li('vault', 'Cold Vault', '冷库')])}
 ${block('The house', '这座馆', [li('2026', 'The library of 2026', '2026 年的旧馆', T('as it was', '原样留着')), li('about', 'About', '关于'), li('rules', 'House rules', '馆规'), li('librarians', 'Librarians', '馆员'), li('warm-room', 'The Warm Room', '暖房')])}</div></div>`;

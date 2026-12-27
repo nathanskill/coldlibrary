@@ -41,6 +41,7 @@
 .fv:lang(en) .fv-h { letter-spacing: -.012em; line-height: 1.08; font-size: clamp(36px, 9.6vw, 76px); }
 .fv-sub { font-size: clamp(17px, 4.7vw, 25px); color: var(--m); line-height: 1.5; }
 .fv-sub span:lang(zh) { letter-spacing: .04em; }
+.fv-sign { font-size: clamp(25px, 6.9vw, 36px); line-height: 1.35; margin: 12px 0 2px; color: var(--i); }
 .fv-say { font-size: clamp(17px, 4.6vw, 22px); margin-top: 8px !important; }
 .fv-p { font-size: 16.5px; max-width: 34em; } .fv-left .fv-p { margin-top: 12px; }
 .fv-tiny { font-size: 13.5px; color: var(--m); line-height: 1.7; }
@@ -101,7 +102,7 @@
 .fv-right > .fv-tiny, .fv-pw > .fv-tiny { margin-top: 14px; }
 
 /* 永恒墓地 */
-.fv-wish { margin: 22px 0 0; padding: 0; border: 0; } .fv-wish p { font-size: 19px; line-height: 1.8; } .fv-wish footer { font-size: 14px; color: var(--m); margin-top: 6px; }
+.fv-wish { margin: 22px 0 0; padding: 0; border: 0; } .fv-wish p { font-size: 19px; line-height: 1.8; } .fv-wish footer { font-size: 14px; color: var(--m); margin-top: 6px; } .fv-wish footer a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .fv a.fv-stone { display: grid; justify-items: center; gap: 8px; margin: 28px 0 24px; padding: 30px 0 28px; border-top: 1px solid var(--h); border-bottom: 1px solid var(--h); color: var(--i); text-align: center; }
 .fv-stone b { font-family: var(--d); font-size: 36px; letter-spacing: .2em; margin-right: -.2em; line-height: 1.3; } .fv:lang(en) .fv-stone b { letter-spacing: .01em; margin: 0; }
 .fv-stone i { font-style: normal; color: var(--m); } .fv-stone > span { font-size: 20px; letter-spacing: .05em; }
