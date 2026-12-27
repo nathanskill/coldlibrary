@@ -21,6 +21,9 @@ import { loadCatalog, rateIds, entryData } from './src/catalog.mjs';
 import { ratePages } from './src/rate/pages.mjs';
 import { loadReference, referencePages, referenceIndex } from './src/reference.mjs';
 import { eternalRoomPage } from './src/eternal-room.mjs';
+import { foreverPages, foreverChrome } from './src/forever.mjs';
+import { songPage, songHead, writeSongManifest } from './src/song.mjs';
+import { makeSeed } from './src/seed.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '..');
@@ -56,7 +59,9 @@ try { const r = checkStacks(root); const n = (r && (r.errors || r.problems) || [
 const cat = loadCatalog(root, open);
 // The Reference Room (2026-11-01): open resources on GitHub, written by tools/reference/collect.mjs.
 const ref = loadReference(root);
-const ctx = { root, projects, items, log, tests, open, cat, ref };
+// The whole library as one file (/cold-library.zip): every word, and the means to open it again.
+const seed = makeSeed(root);
+const ctx = { root, projects, items, log, tests, open, cat, ref, seed };
 // The API only accepts ids and people listed in api/_lib/rate-ids.json (tools/rate-ids.mjs writes it).
 try {
   const want = JSON.stringify(rateIds(cat, open));
@@ -65,7 +70,7 @@ try {
 } catch (e) { console.warn('rate-ids could not be checked: ' + e.message); }
 
 const housePages = new Set([...PAGES, ...items.map(itemPage)]);
-const all = [...housePages, ...stackPages(ctx), ...workPages(ctx), ...ratePages(ctx), ...referencePages(ctx), eternalRoomPage];
+const all = [...housePages, ...stackPages(ctx), ...workPages(ctx), ...ratePages(ctx), ...referencePages(ctx), eternalRoomPage, ...foreverPages(ctx)];
 const seen = new Set();
 for (const p of all) { if (seen.has(p.slug)) throw new Error(`two pages claim the slug "${p.slug}"`); seen.add(p.slug); }
 
@@ -94,15 +99,16 @@ let pages = 0;
 for (const p of all) {
   for (const lang of p.langs || ['en', 'zh']) {
     resetGlyphs();
+    if (p.frame) songPage(p.songKey);
     const body = p.render(lang, ctx);
+    const chrome = p.frame ? foreverChrome(lang, p.slug) : null;
     const glyphs = takeGlyphs();
     const fontKey = p.fontKey || 'page:' + (p.slug || 'lobby');
     const merge = (key, g) => {
       const m = manifest[key] || (manifest[key] = { base: '', hant: '', hans: '', w600: '' });
       for (const k of Object.keys(m)) m[k] = [...new Set(m[k] + (g[k] || ''))].join('');
     };
-    merge(fontKey, glyphs);
-    for (const [k, g] of Object.entries(glyphs.extra || {})) merge(k, g);
+    if (!p.frame) { merge(fontKey, glyphs); for (const [k, g] of Object.entries(glyphs.extra || {})) merge(k, g); }
     const html = layout({
       lang,
       slug: p.slug === '404' ? '' : p.slug,
@@ -111,10 +117,11 @@ for (const p of all) {
       description: pick(p.description, lang),
       entity: p.entry && entryData(lang, p.entry),
       houseScripts: housePages.has(p),
-      image: p.image,
+      image: p.image && pick(p.image, lang),
       noindex: !!p.noindex,
-      bodyClass: pick(p.bodyClass, lang) || '',
-      head: fontHead(fontKey, glyphs, lang),
+      bodyClass: [p.frame ? 'fv' : '', pick(p.bodyClass, lang) || ''].filter(Boolean).join(' '),
+      head: p.frame ? songHead(root, p.songKey) : fontHead(fontKey, glyphs, lang),
+      chrome,
       scripts: p.scripts || [],
       alternates: p.alternates !== false,
       body,
@@ -130,7 +137,8 @@ for (const p of all) {
     if (p.slug !== '404' && !p.noindex) urls.push(SITE + href(lang, p.slug));
   }
 }
-if (!process.env.CL_NO_MANIFEST) writeManifest(manifest, root);
+if (!process.env.CL_NO_MANIFEST) { writeManifest(manifest, root); writeSongManifest(root); }
+writeFileSync(join(dist, 'cold-library.zip'), seed);
 
 // Every item as a file its owner can keep: public fields and ciphertext only, never answers.
 mkdirSync(join(dist, 'items'), { recursive: true });
@@ -155,7 +163,17 @@ writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 // llms.txt: what this site is, for language models (llmstxt.org). Counts come from the catalogue, so they never go stale.
 writeFileSync(join(dist, 'llms.txt'), `# 冷冻图书馆 Cold Library
 
-> A quiet, non-profit library at ${SITE}. The books and records here are thoughts made real; the Eternal Room is for the ones still to come. 一座非营利的图书馆。这里的书和唱片是已经成真的念头，永恒屋里放着还没成真的。It never holds keys, files or money, and executes nothing. Chinese at /, English at /en/.
+> A non-profit library at ${SITE} that means to stay open for a hundred million years. It gives three things: a dated slip for a thought (the living), a name with two dates (those who have gone), a prize (works). 一座打算开一亿年的非营利图书馆，往外给三样东西：给活着的人一张标着日子的纸，给走了的人一个名字，给作品一个奖。It never holds keys, files or money, and executes nothing. Chinese at /, English at /en/.
+
+## What it gives 往外给的
+
+- [Make It Real 显化](${SITE}/make-it-real): write down one thought and take a slip with today’s date; thoughts that others finished after the person who had them died.
+- [Eternal Cemetery 永恒墓地](${SITE}/eternal-cemetery): a name, two dates, one line; it opened with the authors of the books kept here.
+- [Eternal Prize 永恒奖](${SITE}/eternal-prize): twelve a year, no money, judged by history, beauty and seeking; readers accept it for authors who no longer can.
+- [A Hundred Million Years 一亿年](${SITE}/hundred-million-years): what has lasted that long, and what the library sends that far ahead.
+- [The First Hundred Years 头一百年](${SITE}/first-hundred): a page a day from 1 January 2027, a volume a year.
+- [Flyleaf 扉页](${SITE}/flyleaf/1): lines by Librarian No. 1.
+- [The whole library as one file 整座馆](${SITE}/cold-library.zip): every word, and how to open the library again. Take a copy.
 
 ## Collections 馆藏
 

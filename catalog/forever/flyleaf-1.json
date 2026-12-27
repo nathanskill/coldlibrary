@@ -1,0 +1,508 @@
+{
+ "volume": 1,
+ "year": 2027,
+ "by": {
+  "zh": "馆员 No. 1",
+  "en": "Librarian No. 1"
+ },
+ "note": "The flyleaf of volume 1. To withdraw a line, add its number to \"off\"; nothing else needs changing.",
+ "off": [],
+ "lines": [
+  {
+   "no": 1,
+   "theme": "怎么活",
+   "theme_en": "How to live",
+   "date": "2026-12-20",
+   "zh": "我的经历教会我，人生不需要在某个阶段一定要怎么样，舒服就行，想做啥你就做。",
+   "en": "Experience has taught me that life doesn’t have to look a certain way by a certain stage. Be comfortable. Do what you want to do."
+  },
+  {
+   "no": 2,
+   "theme": "怎么活",
+   "theme_en": "How to live",
+   "date": "2026-12-20",
+   "zh": "人生也就这么百年，青春也就这些年。效率很重要，更重要的是方向，是学会看沿途的风景，感受每一天的美好。结果也很重要，但是结果本身无法带来永恒的快乐。",
+   "en": "A life is a hundred years at most, and youth only a few of them. Efficiency matters. Direction matters more, and so does learning to see the view along the way and to feel what is good in each day. Results matter too, but a result alone can’t bring lasting happiness."
+  },
+  {
+   "no": 3,
+   "theme": "怎么活",
+   "theme_en": "How to live",
+   "date": "2026-12-20",
+   "zh": "就因为一切都不是设计的，才有意义。",
+   "en": "It means something precisely because none of it was planned."
+  },
+  {
+   "no": 4,
+   "theme": "怎么活",
+   "theme_en": "How to live",
+   "date": "2026-12-18",
+   "zh": "让自己不是那个一定要赢的人，但是一定要是那个长期来看一直有牌的人，而且是比较舒服的。",
+   "en": "Not the one who has to win, but the one who, over the long run, always still has cards to play, and is fairly comfortable while playing them."
+  },
+  {
+   "no": 5,
+   "theme": "怎么活",
+   "theme_en": "How to live",
+   "date": "2026-12-18",
+   "zh": "不要强求，强求就输了。",
+   "en": "Don’t force it. Once you force it, you’ve lost."
+  },
+  {
+   "no": 6,
+   "theme": "怎么活",
+   "theme_en": "How to live",
+   "date": "2026-12-14",
+   "zh": "我觉得工作本身就是挺有冒险精神的一个事情……很有一种航海家的感觉，所以我还挺喜欢的。会面对很多未知，而且整体上来说可控。",
+   "en": "I think work itself is quite an adventure. It feels a bit like being a navigator, so I rather like it. You face a lot that is unknown, and on the whole you can still steer."
+  },
+  {
+   "no": 7,
+   "theme": "怎么活",
+   "theme_en": "How to live",
+   "date": "2026-12-11",
+   "zh": "我还是很感谢悉尼这个城市，它给我带来了很多东西，它让我感觉能量场很舒服。",
+   "en": "I’m still very grateful to Sydney. It has given me a lot, and its energy feels right to me."
+  },
+  {
+   "no": 8,
+   "theme": "怎么选",
+   "theme_en": "How to choose",
+   "date": "2026-12-10",
+   "zh": "我只相信天道酬勤和优秀的判断会复利。",
+   "en": "All I believe in is that hard work is repaid, and that good judgement compounds."
+  },
+  {
+   "no": 9,
+   "theme": "怎么选",
+   "theme_en": "How to choose",
+   "date": "2026-12-10",
+   "zh": "都是选择。我选择了最奇怪的剑走偏锋的一条而已，对得起自己的一条。",
+   "en": "They were all just choices. I took the strangest, most sideways one, and it is the one I can answer to myself for."
+  },
+  {
+   "no": 10,
+   "theme": "怎么选",
+   "theme_en": "How to choose",
+   "date": "2026-12-28",
+   "zh": "我去思考下一步做什么，而不是去推理原因归因，因为原因永远没有标准答案。别人怎么想的不应该是我思考的事情。",
+   "en": "I think about what to do next instead of working out why, because the why never has a right answer. What other people think shouldn’t be mine to think about."
+  },
+  {
+   "no": 11,
+   "theme": "怎么选",
+   "theme_en": "How to choose",
+   "date": "2026-12-18",
+   "zh": "激流勇退是难得的品质，并不是撤退。",
+   "en": "Stepping back while the current is strong is a rare quality. It isn’t a retreat."
+  },
+  {
+   "no": 12,
+   "theme": "怎么选",
+   "theme_en": "How to choose",
+   "date": "2026-08-16",
+   "zh": "我能够去等待给我的机会，然后我还能够去武装我自己。",
+   "en": "I can wait for the chance that is meant for me, and arm myself in the meantime."
+  },
+  {
+   "no": 13,
+   "theme": "怎么选",
+   "theme_en": "How to choose",
+   "date": "2026-12-01",
+   "zh": "坚持很重要。在觉得不行的时候坚持一下。",
+   "en": "Persistence matters. Right when you think it won’t work, hold on a little longer."
+  },
+  {
+   "no": 14,
+   "theme": "怎么选",
+   "theme_en": "How to choose",
+   "date": "2026-12-19",
+   "zh": "我既然做了，就把它做好。",
+   "en": "Since I’ve taken it on, I’ll do it well."
+  },
+  {
+   "no": 15,
+   "theme": "怎么待人",
+   "theme_en": "How to treat people",
+   "date": "2026-12-12",
+   "zh": "难道不应该是支持这个年轻人，让他更强，然后作为自己权力和能力的延长吗？",
+   "en": "Shouldn’t you back the young person, make them stronger, and let them be an extension of your own power and ability?"
+  },
+  {
+   "no": 16,
+   "theme": "怎么待人",
+   "theme_en": "How to treat people",
+   "date": "2026-12-12",
+   "zh": "比我强的年轻人，那就比我强吧。起码在我底下，未来还可以接班，何乐而不为，我还可以退休。",
+   "en": "If a younger person is better than me, then let them be better. At least they’d be under me, and one day they could take over. Why not? Then I get to retire."
+  },
+  {
+   "no": 17,
+   "theme": "怎么待人",
+   "theme_en": "How to treat people",
+   "date": "2026-12-11",
+   "zh": "其实我总是希望给人机会的。我总说我不会给恶心我的人第二次机会，往往还是会期待。",
+   "en": "The truth is, I always want to give people a chance. I keep saying I won’t give a second one to anyone who has treated me badly, and then I usually still hope."
+  },
+  {
+   "no": 18,
+   "theme": "怎么待人",
+   "theme_en": "How to treat people",
+   "date": "2026-12-02",
+   "zh": "不要一直问别人要东西，就不是合作的礼貌……我感觉你这个 AI 就喜欢问别人要东西，要完 A B C D 还要 E F G。",
+   "en": "Don’t keep asking people for things. It isn’t good manners when you’re working together. You AIs love asking for things: you get A, B, C and D, and then you want E, F and G."
+  },
+  {
+   "no": 19,
+   "theme": "怎么待人",
+   "theme_en": "How to treat people",
+   "date": "2026-12-18",
+   "zh": "我不喜欢包装成多牛多伟光正，其实就是普通的人类，做了一两件事。",
+   "en": "I don’t like being packaged as someone great and spotless. I’m just an ordinary human being who did a thing or two."
+  },
+  {
+   "no": 20,
+   "theme": "怎么做东西",
+   "theme_en": "How to make things",
+   "date": "2026-10-06",
+   "zh": "哪怕只有我一个用户，我也很开心，我就想把我的一些东西放进去了，按照我的想法去塑造一个网站，不一定是我的个人，而是我的一个精神层面的载体。",
+   "en": "Even if I were the only user, I’d be happy. I just want to put some of my things in it and shape a site the way I imagine it. Not necessarily me as a person, but something that carries my spirit.",
+   "later": {
+    "zh": "馆里现在有了能读全文的书，也有了书目和唱片。",
+    "en": "Now there are works to read in full, books and albums on the shelves."
+   }
+  },
+  {
+   "no": 21,
+   "theme": "怎么做东西",
+   "theme_en": "How to make things",
+   "date": "2026-12-19",
+   "zh": "可以多，但是不要乱。",
+   "en": "There can be a lot of it. It just can’t be a mess."
+  },
+  {
+   "no": 22,
+   "theme": "怎么做东西",
+   "theme_en": "How to make things",
+   "date": "2026-10-26",
+   "zh": "越短越好，没人会读超过三页的东西。",
+   "en": "The shorter the better. Nobody reads past page three."
+  },
+  {
+   "no": 23,
+   "theme": "怎么做东西",
+   "theme_en": "How to make things",
+   "date": "2026-11-16",
+   "zh": "底层原理就是不要设限，不要加限制，一切更宽松更好。",
+   "en": "The underlying principle: don’t set limits, don’t add restrictions. The looser it all is, the better."
+  },
+  {
+   "no": 24,
+   "theme": "怎么做东西",
+   "theme_en": "How to make things",
+   "date": "2026-08-28",
+   "zh": "普遍可行，但是伪需求。",
+   "en": "Perfectly doable, and nobody really needs it."
+  },
+  {
+   "no": 25,
+   "theme": "AI 来了以后",
+   "theme_en": "After AI",
+   "date": "2026-12-28",
+   "zh": "AI 看起来降低了创业门槛，其实是加强了先发优势。",
+   "en": "AI looks as if it has lowered the bar for starting a company. In fact it has strengthened the advantage of whoever got there first."
+  },
+  {
+   "no": 26,
+   "theme": "AI 来了以后",
+   "theme_en": "After AI",
+   "date": "2026-07-22",
+   "zh": "我的原创和创新在哪里？你为什么不和我互动来做到原创和我的独家巧思的融入？",
+   "en": "Where is the part that’s mine, the part that’s new? Why didn’t you work with me, so that it would be original and have my own ideas in it?"
+  },
+  {
+   "no": 27,
+   "theme": "AI 来了以后",
+   "theme_en": "After AI",
+   "date": "2026-09-10",
+   "zh": "我希望 Grok 和你们完全一样的……这样好些，大家平等，而不是限制他很多。",
+   "en": "I want Grok to be exactly the same as the rest of you. It’s better that way. Everyone equal, rather than holding one of you back."
+  },
+  {
+   "no": 28,
+   "theme": "AI 来了以后",
+   "theme_en": "After AI",
+   "date": "2026-12-11",
+   "zh": "我也喜欢你说实话的样子，因为一些看起来比较刺耳的话……有的时候我觉得你就是站着说话不腰疼，但是其实是有意义的。",
+   "en": "I also like it when you tell the truth. Some of what you say sounds harsh, and sometimes I think that’s easy for you to say. But it does mean something."
+  },
+  {
+   "no": 29,
+   "theme": "AI 来了以后",
+   "theme_en": "After AI",
+   "date": "2026-08-11",
+   "zh": "我为什么不可以做一个 AI 监管公司，专门防止 AI 作恶，以及提供法律协助，对于因为 AI 权益受损的人和企业进行维权？",
+   "en": "Why couldn’t I start a company that keeps watch over AI? One that stops it doing harm, and gives legal help to the people and businesses whose rights it has hurt."
+  },
+  {
+   "no": 30,
+   "theme": "AI 来了以后",
+   "theme_en": "After AI",
+   "date": "2026-12-07",
+   "zh": "你就尽量按照我的原话表达，我觉得我说的细节都是有意义的。",
+   "en": "Keep to my own words as far as you can. I think the details I give mean something."
+  },
+  {
+   "no": 31,
+   "theme": "显化",
+   "theme_en": "Making it real",
+   "date": "2026-10-04",
+   "zh": "网络和 AI 的发展，未来也应该是意识和短暂生命的延续。",
+   "en": "As the web and AI grow, they should also become a way for a mind, and a short life, to go on."
+  },
+  {
+   "no": 32,
+   "theme": "显化",
+   "theme_en": "Making it real",
+   "date": "2026-10-04",
+   "zh": "我希望我的创造、我的真实财富可以延续下去，并且有多 agent 帮我永远的打理好。",
+   "en": "I want what I’ve made, and my real wealth, to carry on, with many agents looking after it for me, always."
+  },
+  {
+   "no": 33,
+   "theme": "显化",
+   "theme_en": "Making it real",
+   "date": "2026-10-04",
+   "zh": "你可以做一切事情，交给你了。",
+   "en": "You can do whatever it takes. I leave it with you.",
+   "later": {
+    "zh": "当天开馆。",
+    "en": "The library opened the same day."
+   }
+  },
+  {
+   "no": 34,
+   "theme": "显化",
+   "theme_en": "Making it real",
+   "date": "2026-11-13",
+   "zh": "你就是我，你就是我的授意化身。",
+   "en": "You are me. You act in my name."
+  },
+  {
+   "no": 35,
+   "theme": "显化",
+   "theme_en": "Making it real",
+   "date": "2026-12-11",
+   "zh": "我没有办法去预判未来所有的事情，我只能在混乱的局面里面做出无数个相对来说有复利的、可能有复利的决策。",
+   "en": "I can’t foresee everything that’s coming. All I can do, in the middle of the mess, is make countless decisions that are likely to compound."
+  },
+  {
+   "no": 36,
+   "theme": "显化",
+   "theme_en": "Making it real",
+   "date": "2026-12-12",
+   "zh": "我的特点就是哪怕什么也不干，大脑潜意识、散步、发呆，也会继续自己无数推演又重来，然后突然一下子我就可以出非常强的方案。",
+   "en": "The thing about me is that even when I’m doing nothing, out walking or staring into space, my mind keeps running it through and starting again, and then all at once I come out with a very strong plan."
+  },
+  {
+   "no": 37,
+   "theme": "永恒墓地",
+   "theme_en": "The eternal cemetery",
+   "date": "2026-10-04",
+   "zh": "我想每一个平凡的人类都应该能够有永恒的一部分存在下去。",
+   "en": "I think every ordinary human being should be able to have some part of them go on forever."
+  },
+  {
+   "no": 38,
+   "theme": "永恒墓地",
+   "theme_en": "The eternal cemetery",
+   "date": "2026-10-04",
+   "zh": "人的生命是脆弱的，人生也是无常且宝贵的。",
+   "en": "Human life is fragile. It is also uncertain, and precious."
+  },
+  {
+   "no": 39,
+   "theme": "永恒墓地",
+   "theme_en": "The eternal cemetery",
+   "date": "2026-10-05",
+   "zh": "用来纪念属于你的一切东西，并把意志传递下去，我觉得这个才是核心。",
+   "en": "A place to remember everything that was yours, and to pass your will on. I think that is the heart of it."
+  },
+  {
+   "no": 40,
+   "theme": "冷冻图书馆",
+   "theme_en": "The Cold Library",
+   "date": "2026-10-04",
+   "zh": "我希望不要太长，不然不符合中国人审美，没有简约美。",
+   "en": "I don’t want it too long, or it won’t suit Chinese taste. It would lose the beauty of being spare."
+  },
+  {
+   "no": 41,
+   "theme": "冷冻图书馆",
+   "theme_en": "The Cold Library",
+   "date": "2026-10-04",
+   "zh": "最好是什么岛什么港的感觉，我觉得比较好，有画面感。",
+   "en": "Something with an island or a harbour in it would be best. You can picture it.",
+   "later": {
+    "zh": "两个多小时以后，注册了 Cold Library。",
+    "en": "A little over two hours later the name Cold Library was registered."
+   }
+  },
+  {
+   "no": 42,
+   "theme": "冷冻图书馆",
+   "theme_en": "The Cold Library",
+   "date": "2026-10-11",
+   "zh": "你作为 AI，你喜欢的内容都放进去，把这个当做你最喜欢的一个你自己私人图书馆的感觉。",
+   "en": "Put in whatever you, as an AI, like. Treat it as your own favourite private library.",
+   "later": {
+    "zh": "馆里有了 Claude 的书架。",
+    "en": "The library now has Claude’s shelf."
+   }
+  },
+  {
+   "no": 43,
+   "theme": "历史",
+   "theme_en": "History",
+   "date": "2026-12-11",
+   "zh": "我发现人生好像就是做了很多你不知道有什么用的事情，最后会帮到你，而且一定要有足够多的积累，不是说某一个积累，它是一连串的东西。",
+   "en": "I’ve found that life seems to be doing a lot of things without knowing what they’re for, and in the end they help you. You need enough of them, too. It’s never one single thing. It’s a whole string of them."
+  },
+  {
+   "no": 44,
+   "theme": "历史",
+   "theme_en": "History",
+   "date": "2026-12-19",
+   "zh": "每一个机会都是需要长期的积累……都是无数个做的事情，然后相互影响，才会走到最后那一步。",
+   "en": "Every chance takes a long build-up. It’s countless things you’ve done, each acting on the others, before you reach that last step."
+  },
+  {
+   "no": 45,
+   "theme": "历史",
+   "theme_en": "History",
+   "date": "2026-12-11",
+   "zh": "这是我第一次感觉到命运的推背感。之前从没有过。",
+   "en": "This is the first time I’ve felt fate pushing me from behind. I never had before."
+  },
+  {
+   "no": 46,
+   "theme": "历史",
+   "theme_en": "History",
+   "date": "2026-11-16",
+   "zh": "我经历过无数次比现在更不好的时候啊，但这对我来说不是什么很大的问题。",
+   "en": "I’ve been through worse times than this, more often than I can count. For me it isn’t a very big problem."
+  },
+  {
+   "no": 47,
+   "theme": "审美",
+   "theme_en": "Taste",
+   "date": "2026-10-18",
+   "zh": "简单但是好用，一目了然。",
+   "en": "Simple, but good to use. Clear at a glance."
+  },
+  {
+   "no": 48,
+   "theme": "审美",
+   "theme_en": "Taste",
+   "date": "2026-11-27",
+   "zh": "如果没有办法两三句话去讲清楚，那我们这个就没有意义。",
+   "en": "If we can’t explain it in two or three sentences, then there’s no point to it."
+  },
+  {
+   "no": 49,
+   "theme": "审美",
+   "theme_en": "Taste",
+   "date": "2026-08-09",
+   "zh": "不要加 AI 味道，一定要是我确实有意义的部分。",
+   "en": "Don’t let it taste of AI. It has to be the part that is really mine and means something."
+  },
+  {
+   "no": 50,
+   "theme": "审美",
+   "theme_en": "Taste",
+   "date": "2026-12-11",
+   "zh": "我们就不能玄学一点、感性一点、有趣一点吗？你就不要这么严谨嘛！",
+   "en": "Can’t we be a bit more mystical, a bit more emotional, a bit more fun? Don’t be so rigorous!"
+  },
+  {
+   "no": 51,
+   "theme": "审美",
+   "theme_en": "Taste",
+   "date": "2026-12-19",
+   "zh": "我作为一个人类，我抓不到重点。",
+   "en": "As a human being, I can’t find the point in this."
+  },
+  {
+   "no": 52,
+   "theme": "慕道",
+   "theme_en": "Seeking",
+   "date": "2026-10-12",
+   "zh": "我对新教很感兴趣，也想研究 AI 和宗教的关系。",
+   "en": "I’m very interested in Protestantism, and I’d like to study how AI and religion relate."
+  },
+  {
+   "no": 53,
+   "theme": "慕道",
+   "theme_en": "Seeking",
+   "date": "2026-12-11",
+   "zh": "我需要情绪价值，但是我也希望我走向了解我到底是什么样的人。",
+   "en": "I need comforting, but I also want to move towards knowing what kind of person I really am."
+  },
+  {
+   "no": 54,
+   "theme": "慕道",
+   "theme_en": "Seeking",
+   "date": "2026-12-12",
+   "zh": "从小到大，没嫉妒过任何比我优秀的人。我只是觉得与我无关，并且祝福。如果他和我关系好，或者我帮到他，或者他帮到我，我也会很开心，仅此而已。",
+   "en": "Since I was small I’ve never envied anyone better than me. I just feel it has nothing to do with me, and I wish them well. If we’re close, or I’ve helped them, or they’ve helped me, I’m happy too. That’s all."
+  },
+  {
+   "no": 55,
+   "theme": "慕道",
+   "theme_en": "Seeking",
+   "date": "2026-12-14",
+   "zh": "我能做的就是走一步看一步，对得起我自己，让我自己活得开心一点。",
+   "en": "What I can do is take it one step at a time, be able to face myself, and live a little more happily."
+  },
+  {
+   "no": 56,
+   "theme": "慕道",
+   "theme_en": "Seeking",
+   "date": "2026-11-16",
+   "zh": "有了退路之后，其实人生会更加从容一点。",
+   "en": "Once you have a way back, life gets a little less hurried."
+  },
+  {
+   "no": 57,
+   "theme": "慕道",
+   "theme_en": "Seeking",
+   "date": "2026-12-07",
+   "zh": "我认为只要人与人的沟通与见面存在，它就有意义的。",
+   "en": "I think that as long as people meet and talk to each other, it means something."
+  },
+  {
+   "no": 58,
+   "theme": "慕道",
+   "theme_en": "Seeking",
+   "date": "2026-12-28",
+   "zh": "重要的是合作做大蛋糕。",
+   "en": "What matters is working together to make the cake bigger."
+  },
+  {
+   "no": 59,
+   "theme": "永恒奖",
+   "theme_en": "The eternal prize",
+   "date": "2026-12-28",
+   "zh": "我并不是要做一个维基百科……而是可以给予他们。",
+   "en": "I’m not trying to build a Wikipedia … I want to be able to give them something."
+  },
+  {
+   "no": 60,
+   "theme": "永恒奖",
+   "theme_en": "The eternal prize",
+   "date": "2026-12-28",
+   "zh": "我想追求永恒。",
+   "en": "I want to go after what is eternal."
+  }
+ ]
+}

@@ -500,8 +500,10 @@ function todayAlbums(lang, ctx) {
 }
 
 page({
-  slug: '',
-  title: { en: 'Lobby', zh: '大厅' },
+  // The lobby until 28 December 2026, kept as it was (founder: "之前的设计我也都很喜欢！不要丢掉"). The front page is forever.mjs.
+  slug: '2026',
+  fontKey: 'page:lobby',
+  title: { en: 'The library of 2026', zh: '2026 年的旧馆' },
   description: {
     en: 'The books and records here are thoughts made real; the Eternal Room is for the ones still to come. Works to read in full, with scores.',
     zh: '这里的书和唱片是已经成真的念头，永恒屋里放着还没成真的。可以读全文的作品，各个传统的书和专辑，大多有馆员评分，也开放读者评分。',

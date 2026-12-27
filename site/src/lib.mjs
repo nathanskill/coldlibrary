@@ -76,7 +76,7 @@ export const FLOORS = [
   { code: '1A', slug: 'reference', en: 'Reference Room', zh: '资料室', what_en: 'Open texts, data, typefaces and tools on GitHub.', what_zh: 'GitHub 上的开放文本、数据、字体和工具。' },
   { code: '1', slug: 'open-stacks', en: 'Open Stacks', zh: '开架书库', what_en: 'Real works anyone may read, copy and keep.', what_zh: '谁都能读、能抄、能带走的真实作品。' },
   { code: 'M', slug: 'charts', en: 'Charts', zh: '榜单', what_en: 'Everything ranked within its kind.', what_zh: '一切都按其类排了名。' },
-  { code: 'L', slug: '', en: 'Lobby', zh: '大厅', what_en: 'Where everyone comes in from the cold.', what_zh: '从外面的冷里走进来的地方。' },
+  { code: 'L', slug: '2026', en: 'Lobby', zh: '大厅', what_en: 'Where everyone comes in from the cold.', what_zh: '从外面的冷里走进来的地方。' },
   { code: 'B1', slug: 'sealed', en: 'Sealed layer', zh: '封存层', what_en: 'Things kept for later, sealed offline.', what_zh: '留给以后的东西，离线封存。' },
   { code: 'B2', slug: 'vault', en: 'Cold Vault', zh: '冷库', what_en: 'Crypto assets in your own contract. Testnet only.', what_zh: '加密资产放在你自己的合约里。目前只在测试网。' },
   { code: 'B3', slug: 'eternal-room', en: 'Eternal Room', zh: '永恒屋', what_en: 'Write one wish down, seal it, come back later.', what_zh: '写一句想要的，封起来，以后再看。' },
@@ -115,7 +115,7 @@ export function header(lang, slug) {
   const theme = (cls) => `<button class="tool icon theme-toggle ${cls}" type="button" data-toggle-theme aria-label="${T('Dark theme', '深色主题')}">${ICON_THEME}</button>`;
   return `<header class="site-head">
   <div class="wrap head-row">
-    <a class="brand" href="${href(lang, '')}" aria-label="${T('Cold Library, lobby', '冷冻图书馆，大厅')}">${LOGO}<span>${T('Cold Library', '冷冻图书馆')}</span></a>
+    <a class="brand" href="${href(lang, '')}" aria-label="${T('Cold Library, front page', '冷冻图书馆，首页')}">${LOGO}<span>${T('Cold Library', '冷冻图书馆')}</span></a>
     <nav class="nav" aria-label="${T('Main', '主导航')}">${NAV.map(link).join('')}</nav>
     <span class="spacer"></span>
     <div class="tools">
@@ -174,8 +174,8 @@ function jsonLd(data) {
 
 function siteData(lang) {
   const T = t(lang);
-  const description = T('A non-profit library. The books and records here are thoughts made real; the Eternal Room is for the ones still to come. Public-domain works to read in full, books and albums with scores, perpetual exhibits and plaques. It never holds keys, files or money.',
-    '一座非营利的图书馆。这里的书和唱片是已经成真的念头，永恒屋里放着还没成真的。可读全文的公版作品、带评分的书和专辑、永续展位和铭牌。从不保管钥匙、文件和钱。');
+  const description = T('A non-profit library that means to stay open for a hundred million years. Write down one thought, leave a name for someone who has gone, accept a prize for a poet who cannot come. Public-domain works to read in full, books and albums, exhibits and plaques. It never holds keys, files or money.',
+    '一座打算开一亿年的非营利图书馆。写下一个念头，给走了的人留一个名字，替古人领一个奖。可读全文的公版作品、书目和专辑、展位和铭牌。从不保管钥匙、文件和钱。');
   return jsonLd({ '@graph': [
     { '@type': 'WebSite', '@id': SITE + '/#website', name: '冷冻图书馆 Cold Library', alternateName: ['Cold Library', '冷冻图书馆'], url: SITE + '/', description, inLanguage: ['zh-CN', 'en'], publisher: { '@id': SITE + '/#organization' },
       potentialAction: { '@type': 'SearchAction', target: SITE + href(lang, 'open-stacks/search') + '?q={search_term_string}', 'query-input': 'required name=search_term_string' } },
@@ -183,13 +183,13 @@ function siteData(lang) {
   ] });
 }
 
-export function layout({ lang, slug, title, description, body, image = '/assets/img/lake-library.jpg', bodyClass = '', noindex = false, head = '', scripts = [], alternates = true, notFound = false, entity, houseScripts = true }) {
+export function layout({ lang, slug, title, description, body, image = '/assets/img/lake-library.jpg', bodyClass = '', noindex = false, head = '', scripts = [], alternates = true, notFound = false, entity, houseScripts = true, chrome = null }) {
   const T = t(lang);
   const canonical = SITE + href(lang, slug);
   // the 404 page keeps the lobby's links (slug '') but its own title, and is never indexed
   if (notFound) noindex = true;
   const structured = noindex ? '' : entity ? jsonLd({ ...entity, description, mainEntityOfPage: canonical }) : !slug ? siteData(lang) : '';
-  const fullTitle = slug || notFound ? `${title} — ${T('Cold Library', '冷冻图书馆')}` : T('Cold Library — Everything here was once only a thought', '冷冻图书馆 Cold Library — 显化我们的世界');
+  const fullTitle = slug || notFound ? `${title} — ${T('Cold Library', '冷冻图书馆')}` : T('Cold Library — Ever closer to forever', '冷冻图书馆 Cold Library — 无限趋近于永恒');
   return `<!doctype html>
 <html lang="${htmlLang(lang)}">
 <head>
@@ -220,12 +220,12 @@ ${scripts.map((s) => `<script src="/assets/js/${s}.js" defer></script>`).join('\
 </head>
 <body class="${esc(bodyClass)}" data-lang="${lang}" data-slug="${esc(slug)}">
 <a class="skip" href="#main">${T('Skip to content', '跳到正文')}</a>
-${header(lang, slug)}
-${directoryBoard(lang, slug)}
+${chrome ? chrome.header : `${header(lang, slug)}
+${directoryBoard(lang, slug)}`}
 <main id="main" tabindex="-1">
 ${body}
 </main>
-${footer(lang)}
+${chrome ? chrome.footer : footer(lang)}
 </body>
 </html>
 `;

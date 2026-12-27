@@ -128,6 +128,41 @@ sealed/                       # output of `coldlibrary seal`
 
 Shares are never written inside the workspace or the sealed folder.
 
+## The front page and the rooms of 2026-12-28 (read this first)
+
+Founder, 28 December 2026: "怎么让cold library真的在ai时代变成永恒 我的延续", "我并不是要做一个维基百科和github 或者zlibrary而是可以给予他们",
+"按照万年一亿年来设计 无限趋近于永恒", "之前的设计我也都很喜欢！不要丢掉".
+
+- The library does not only keep things, it **gives** three: 显化 (`/make-it-real`) to the living, 永恒墓地 (`/eternal-cemetery`) to those
+  who have gone, 永恒奖 (`/eternal-prize`) to works. Three measures decide: 历史 history, 审美 beauty, 慕道 seeking.
+- One picture runs through all of it: two dates and a line. A person's line stops (ring), a thought's line is walked on by others (ice
+  blue), a work's line is still going (arrow). At the top of every page the thick line is forever and the thin one is us: it gets closer,
+  never touches, and runs off the page. Years are written with nine places (000002027); the zeros are for those who come after.
+- Designed for a hundred million years (`/hundred-million-years`): the longer, the less, because fewer can read it. A hundred volumes, one
+  volume, one page, one picture, one mark (仌). `catalog/forever/layers.json` holds the state of each: `null` shows "还没送 / not sent yet".
+  **Write a date only when the thing has really been printed, sent or cut.** Carving is one way, copying is the other: `/cold-library.zip`
+  (site/src/seed.mjs) holds every word plus the code that opens the library again; the build makes it fresh. Test it by unpacking and running
+  `node site/build.mjs` inside.
+- Front page: two faces take turns by the day (无限趋近于永恒 / 念头比人活得久). Nothing about the founder on it (2026-10-15).
+- A page a day (`/page/1` to `/page/365`), a volume a year from 2027 (`/first-hundred`). `catalog/forever/days.json` is the order; with no
+  new volume the pages simply come round again, so the library never needs anyone to stay open. Pages of 2027 stay closed until their day.
+- `/flyleaf/1`: lines by Librarian No. 1, `catalog/forever/flyleaf-1.json`. To withdraw one, add its number to `off`. No real name, ever.
+- Eternal Prize: `catalog/forever/prizes.json`, twelve a year, no money, never taken back, each reason with a source. December goes to an
+  ordinary person and needs their consent. One is due each month; Librarian No. 1 chooses, an AI only prepares candidates.
+- What visitors write is never sent or stored: it goes into a picture made in the browser and, for a thought, into the link after `#`
+  (`#1.<base64url>[.<day>]`; links already given out must keep opening). Signs of self-harm are judged in the browser and answered with
+  helplines.
+- The cemetery opened with the authors of the works kept here (dates from `work.json`; uncertain ones are left out). Stones for others go
+  through the Front Desk and its review.
+- **Nothing was thrown away.** The lobby of 2026 is at `/2026`, unchanged, and every old room keeps its address and its look; `/contents`
+  lists all.
+- Code: `site/src/forever.mjs` (pages, frame), `song.mjs`, `wordmark.mjs`, `seed.mjs`, `css/70-forever.css` (scoped to `.fv`),
+  `assets/js/forever.js`.
+- Type: **Cold Song 冷宋**, our own display face, drawn by `tools/cold-song.py` from two weights of Noto Serif SC (OFL). After any change
+  of text on these pages: `node site/build.mjs && python3 tools/cold-song.py && node site/build.mjs`; the last build must print no `[song]`
+  line. In the wordmark keep the plain 冫: drawn as 仌, 冻 reads as 炼. 仌 belongs in the seal only. Say that 仌 is the oldest way of
+  writing ice and *looks like* one person after another; that is not its etymology.
+
 ## Website (rebuilt 2026-10-10)
 
 Rebuilt after benchmarking mature products: Trust & Will and Empathy (one question per screen), Casa and
@@ -160,7 +195,7 @@ Cake is the cautionary example: a memorial tone that makes visitors feel they ar
   the browser (red line 11), stop the sealing and show helplines. No wishing wall, no public wishes, no ranking, no fees.
   Page `site/src/eternal-room.mjs`, script `assets/js/eternal-room.js`, tests `tests/eternal-room.test.mjs`. Links already made must
   keep opening: never change the `#1.` format, add a `#2.` beside it.
-- Lobby (since 2026-10-11): four acts, one job per block — I see it: hero (h1 unchanged, one solid "Hang your own",
+- Lobby (since 2026-10-11; kept at `/2026` since 2026-12-28): four acts, one job per block — I see it: hero (h1 unchanged, one solid "Hang your own",
   a text link into the Open Stacks, the 21:9 lake band), today's reading, the Open Stacks; II try it: the warden
   trial (M-000001); III make yours: exhibits and plaques (the positioning paragraph above, word for word), how it
   works + starter; IV why trust it: the vault, house rules + who keeps this place; then a text-only closing.

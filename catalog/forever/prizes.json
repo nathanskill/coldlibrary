@@ -1,0 +1,13 @@
+{
+ "note": "The Eternal Prize: one a month, twelve a year, no money, never taken back. Every reason needs a source. December goes to an ordinary person, and only with their consent.",
+ "prizes": [
+  { "year": 2027, "month": 1, "work": "S-001001",
+    "lines": { "zh": ["千山鸟飞绝，万径人踪灭。", "孤舟蓑笠翁，独钓寒江雪。"], "en": ["A thousand hills, and not a bird in flight;", "ten thousand paths, and not a footprint left.", "One boat, one old man in a straw cape and hat,", "fishing alone in the cold river snow."] },
+    "written": { "zh": "805 到 815 年间写成", "en": "Written between 805 and 815" },
+    "why": {
+     "history": { "zh": "贬到永州时写的，到今天还有人背。", "en": "Written in exile in Yongzhou, and still learned by heart." },
+     "beauty": { "zh": "二十个字，没有一个多余。", "en": "Twenty characters, and not one to spare." },
+     "seeking": { "zh": "他说自己从小好佛，求了三十年。", "en": "He said he had loved the Buddha’s way since childhood and had sought it for thirty years.", "source": "https://zh.wikisource.org/wiki/送巽上人赴中丞叔父召序" }
+    } }
+ ]
+}
