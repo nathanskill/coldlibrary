@@ -85,7 +85,8 @@ function renderPlate(lang, stacks, p) {
   if (orig && origLang !== 'ja' && origLang !== 'ko') addGlyphs(orig);
   addGlyphs(title);
   const artist = p.artist || {};
-  const artistLine = [esc(plateArtist(lang, p)) + (artist.orig && artist.orig !== plateArtist(lang, p) && artist.orig !== artist.en ? ` <span${plateOrigLang(p) ? ` lang="${esc(plateOrigLang(p))}"` : ''}>${esc(artist.orig)}</span>` : ''), artist.dates ? `<span class="tabular">${esc(artist.dates)}</span>` : ''].filter(Boolean).join(sep);
+  const dates = (lang === 'zh' && artist.dates_zh) || artist.dates;
+  const artistLine = [esc(plateArtist(lang, p)) + (artist.orig && artist.orig !== plateArtist(lang, p) && artist.orig !== artist.en ? ` <span${plateOrigLang(p) ? ` lang="${esc(plateOrigLang(p))}"` : ''}>${esc(artist.orig)}</span>` : ''), dates ? `<span class="tabular">${esc(dates)}</span>` : ''].filter(Boolean).join(sep);
   const facts = [esc(plateYear(lang, p)), p.medium ? esc(p.medium[lang] || p.medium.en) : ''].filter(Boolean).join(sep);
   const inst = p.institution || {};
   const rightsBasis = p.rights && p.rights.basis ? esc(p.rights.basis[lang] || p.rights.basis.en) : '';

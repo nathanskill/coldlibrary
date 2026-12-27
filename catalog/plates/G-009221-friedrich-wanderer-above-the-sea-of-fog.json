@@ -1,0 +1,65 @@
+{
+  "id": "G-009221",
+  "slug": "friedrich-wanderer-above-the-sea-of-fog",
+  "kind": "artwork",
+  "title": {
+    "orig": "Der Wanderer über dem Nebelmeer",
+    "lang": "de",
+    "en": "Wanderer above the Sea of Fog",
+    "zh": "雾海上的旅人"
+  },
+  "artist": {
+    "orig": "Caspar David Friedrich",
+    "lang": "de",
+    "en": "Caspar David Friedrich",
+    "zh": "卡斯帕·大卫·弗里德里希",
+    "dates": "1774–1840"
+  },
+  "year": 1817,
+  "year_display": {
+    "en": "c. 1817",
+    "zh": "约 1817 年"
+  },
+  "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+  },
+  "institution": {
+    "name": "Hamburger Kunsthalle",
+    "object_url": "https://online-sammlung.hamburger-kunsthalle.de/de/objekt/HK-5161",
+    "accession": "HK-5161",
+    "credit_line": "Hamburger Kunsthalle, on permanent loan from the Stiftung Hamburger Kunstsammlungen; photograph from Wikimedia Commons"
+  },
+  "image": {
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg",
+    "width": 1249,
+    "height": 1600,
+    "retrieved": "2026-12-28",
+    "edit": "Resized only."
+  },
+  "tone": "dusk",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: catalogued as the work of an artist who died in 1840. Wikimedia Commons marks this photograph of it as public domain (PD-Art).",
+      "zh": "公有领域：登记的作者卒于 1840 年。维基共享资源将这张翻拍照片标为公有领域（PD-Art）。"
+    },
+    "license": "Public domain (PD-Art, Wikimedia Commons)",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg"
+  },
+  "alt": {
+    "en": "Seen from behind, a red-haired man in a dark green coat stands with a stick on a black rock; below him white fog fills the valleys, with rocks and trees rising out of it, and pale mountains lie behind.",
+    "zh": "一个红头发、穿深绿外套的男人背对着我们，拄着手杖站在黑色的岩石上；他脚下的山谷全是白雾，雾里露出一块块石头和几棵树，远处是淡淡的山。"
+  },
+  "note": {
+    "en": "We see only his back, so whatever he sees, we see too. Nobody can say where the picture was before 1938, and in December 2026 reporters asked in public whether Friedrich painted it at all. The museum in Hamburg still has it under his name.",
+    "zh": "只看得见他的背，他看见什么，我们也看见什么。1938 年以前这幅画在哪里，没人说得清；2026 年 12 月，又有人公开怀疑它是不是弗里德里希画的。汉堡的美术馆仍然写着他的名字。"
+  },
+  "pick": null,
+  "tags": [
+    "mountains",
+    "mist",
+    "solitude",
+    "travel"
+  ]
+}

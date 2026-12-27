@@ -155,9 +155,11 @@ Founder, 28 December 2026: "怎么让cold library真的在ai时代变成永恒 �
   not photographs of Broome, Laetoli or Muna, and must not be captioned as such.
 - `/museum` hangs every plate in `catalog/plates` in one of seven rooms (`MUSEUM`). To add a work: add the plate the usual way (rights checked, see
   below), then its number to a room and, if it suits a page, to `PICS`.
-- **Nineteen famous works came in on 28 December 2026** (founder: "都添加吧"), G-009201 to G-009219, every file from the museum's own open-access server.
-  Not taken: Girl with a Pearl Earring (the Mauritshuis allows non-commercial use only). Fan Kuan's Travellers and Friedrich's Wanderer are still
-  missing: the museums put a human check in front of the download, and nobody but a person may pass one.
+- **Twenty-one famous works came in on 28 December 2026** (founder: "都添加吧"), G-009201 to G-009221. Nineteen files are from the museums' own open-access
+  servers. Fan Kuan's Travelers and Friedrich's Wanderer are from Wikimedia Commons, with the founder's word ("维基可以的"): their museums put a human
+  check in front of the download, and nobody but a person may pass one. Not taken: Girl with a Pearl Earring (non-commercial use only).
+- The Wanderer's authorship is in dispute (December 2026) and its whereabouts before 1938 are unknown; its note says so. Do not make it a door or a
+  share picture while that is open.
 - **The door changes every day**: four pictures take turns (`door()` in `forever.mjs`; `prefs.js` sets `data-door` before paint, counted from 1 January
   2027). The other one of the pair closes the page. To add a pair, add two entries to the list and change the 4 in `prefs.js` and the two CSS rules.
 - `tall` in `PICS` is a cut of the same work for phones, made from the museum's file. The Eternal Prize names its picture in `prizes.json` (`pic`).

@@ -1,0 +1,66 @@
+{
+  "id": "G-009220",
+  "slug": "fan-kuan-travelers-among-mountains-and-streams",
+  "kind": "artwork",
+  "title": {
+    "orig": "谿山行旅圖",
+    "lang": "zh-Hant",
+    "en": "Travelers Among Mountains and Streams",
+    "zh": "溪山行旅图"
+  },
+  "artist": {
+    "orig": "范寬",
+    "lang": "zh-Hant",
+    "en": "Fan Kuan",
+    "zh": "范宽",
+    "dates": "active early 11th century",
+    "dates_zh": "活跃于 11 世纪初"
+  },
+  "year": 1000,
+  "year_display": {
+    "en": "c. 1000",
+    "zh": "约 1000 年"
+  },
+  "medium": {
+    "en": "Hanging scroll; ink and light colour on silk",
+    "zh": "立轴，绢本水墨淡设色"
+  },
+  "institution": {
+    "name": "National Palace Museum, Taipei",
+    "object_url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1195?dep=P",
+    "accession": "故畫000826",
+    "credit_line": "National Palace Museum, Taipei; photograph from Google Arts & Culture through Wikimedia Commons"
+  },
+  "image": {
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg",
+    "width": 798,
+    "height": 1600,
+    "retrieved": "2026-12-28",
+    "edit": "Resized only."
+  },
+  "tone": "ink",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the painting is about a thousand years old. Wikimedia Commons marks this photograph of it as public domain (PD-Art).",
+      "zh": "公有领域：画作距今约一千年。维基共享资源将这张翻拍照片标为公有领域（PD-Art）。"
+    },
+    "license": "Public domain (PD-Art, Wikimedia Commons)",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg"
+  },
+  "alt": {
+    "en": "One enormous dark mountain fills the upper two thirds of a tall silk scroll, a thread of waterfall in the cleft at its right; mist cuts it off from the ground, where a small line of laden donkeys passes under the trees at the bottom right.",
+    "zh": "一座巨大的黑色山峰占满了画的上面三分之二，右边的山缝里垂下一线瀑布；山脚被雾隔断，最下面右边的树底下，一小队驮着货的驴正走过。"
+  },
+  "note": {
+    "en": "The mountain takes most of the picture; the people are one small line of donkeys at the bottom. Fan Kuan hid his name among the leaves at the lower right, where you will hardly find it unless somebody tells you. He said that it is better to learn from nature than from people.",
+    "zh": "山占了画的大半，人只有最下面一小队，赶着驴。范宽把自己的名字藏在右下角的树叶里，没人告诉你，很难找得到。他说过：「与其师人，不若师诸造化。」跟人学，不如跟山水学。"
+  },
+  "pick": null,
+  "tags": [
+    "mountains",
+    "travel",
+    "trees",
+    "river"
+  ]
+}
