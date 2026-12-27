@@ -135,15 +135,17 @@ Founder, 28 December 2026: "怎么让cold library真的在ai时代变成永恒 �
 
 - The library does not only keep things, it **gives** three: 显化 (`/make-it-real`) to the living, 永恒墓地 (`/eternal-cemetery`) to those
   who have gone, 永恒奖 (`/eternal-prize`) to works. Three measures decide: 历史 history, 审美 beauty, 慕道 seeking.
-- One picture runs through all of it: two dates and a line. A person's line stops (ring), a thought's line is walked on by others (ice
-  blue), a work's line is still going (arrow). At the top of every page the thick line is forever and the thin one is us: it gets closer,
-  never touches, and runs off the page. Years are written with nine places (000002027); the zeros are for those who come after.
+- **Nothing on the front page may need explaining** (founder, 28 December 2026, on a chart of an endless curve, a double rule in the head and
+  the sentence under it: "不好看 没有设计感 不舒服 意义不明"). All three are gone: no diagrams, legends or decorative rules there. A picture, a
+  title and one line that opens a door. Years are written with nine places (000002027); the zeros are for those who come after.
 - Designed for a hundred million years (`/hundred-million-years`): the longer, the less, because fewer can read it. A hundred volumes, one
   volume, one page, one picture, one mark (仌). `catalog/forever/layers.json` holds the state of each: `null` shows "还没送 / not sent yet".
   **Write a date only when the thing has really been printed, sent or cut.** Carving is one way, copying is the other: `/cold-library.zip`
   (site/src/seed.mjs) holds every word plus the code that opens the library again; the build makes it fresh. Test it by unpacking and running
   `node site/build.mjs` inside.
-- Front page: two faces take turns by the day (无限趋近于永恒 / 念头比人活得久). Nothing about the founder on it (2026-10-15).
+- Front page: two faces take turns by the day, each a full picture from the library's own set: 无限趋近于永恒 is the ice corridor whose end is out of
+  sight (it moves in, slower and slower, and never arrives), 念头比人活得久 is the desk in the snow with the lamp still on. The other one closes the
+  page. Phone crops are cut from the originals in `.art/`; generated pictures say so. Nothing about the founder on it (2026-10-15).
 - A page a day (`/page/1` to `/page/365`), a volume a year from 2027 (`/first-hundred`). `catalog/forever/days.json` is the order; with no
   new volume the pages simply come round again, so the library never needs anyone to stay open. Pages of 2027 stay closed until their day.
 - `/flyleaf/1`: lines by Librarian No. 1, `catalog/forever/flyleaf-1.json`. To withdraw one, add its number to `off`.

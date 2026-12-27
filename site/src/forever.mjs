@@ -5,7 +5,7 @@
 // Data: catalog/forever/. Type: song.mjs (Cold Song). Script: assets/js/forever.js. Styles: css/70-forever.css.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { esc, t, href, REPO, htmlLang } from './lib.mjs';
+import { esc, t, href, REPO, htmlLang, picture } from './lib.mjs';
 import { D, S } from './song.mjs';
 import { WORDMARK } from './wordmark.mjs';
 import { workHref, plateHref, isChineseText } from './stacks.mjs';
@@ -33,7 +33,7 @@ const top = (lang, slug) => {
   <a class="fv-brand" href="${href(lang, '')}" aria-label="${T('Cold Library, front page', '冷冻图书馆，首页')}">${SEAL}${WORDMARK}<span class="fv-lat">Cold Library</span></a>
   <nav class="fv-nav" aria-label="${T('Rooms', '各间')}">${ROOMS.map(([s, en, zh]) => `<a href="${href(lang, s)}"${at(s)}>${lang === 'zh' ? S(zh) : en}</a>`).join('')}</nav>
   <span class="fv-tools"><a href="${href(lang, 'contents')}"${at('contents')}>${lang === 'zh' ? S('目录') : 'Contents'}</a><a href="${href(other, slug)}" hreflang="${htmlLang(other)}" lang="${htmlLang(other)}" data-switch-lang="${other}">${lang === 'zh' ? 'EN' : S('中文')}</a></span>
-</div><div class="fv-ww" aria-hidden="true"></div></div></header>`;
+</div></div></header>`;
 };
 const foot = (lang) => {
   const T = (en, zh) => (lang === 'zh' ? S(zh) : esc(en));
@@ -70,26 +70,6 @@ ${born != null ? `<div class="fv-k"><b>${who}</b><i>${yrs(circa, n)}</i></div>${
 <div class="fv-k"><b>${what}</b><i>${yrs(circaWork, age, ` data-since="${year}"`)}${lang === 'zh' ? S('，还在走') : ', still going'}</i></div>${bar(`<rect class="c" x="${pct((span(from, year) / all) * 100)}" y="5" width="${pct(100 - (span(from, year) / all) * 100)}" height="4"/>${arrow}`, ' fv-go')}</div>`;
 }
 
-// ---------- the curve on the front page ----------
-// The thick line is forever; the curve gets closer and never touches. Each step along the bottom is a hundred times the last.
-function curve(lang, w, o) {
-  const { top: y0, h, th, fs, lw, r, bleed, cls } = o;
-  const T = (en, zh) => (lang === 'zh' ? S(zh) : esc(en)), TD = (en, zh) => (lang === 'zh' ? D(zh) : esc(en));
-  const X = (k) => (w * k) / 8.62, Yf = (x) => y0 + th + 4.5 + h * Math.exp(-x / (w * 0.272));
-  const path = (a, b) => { let s = ''; for (let i = 0; i <= 60; i++) { const x = a + ((b - a) * i) / 60; s += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + Yf(x).toFixed(1); } return s; };
-  const base = y0 + th + 4.5 + h + fs * 0.9, H = base + fs * 3.1, a = X(2), b = X(3.32), f = (n) => +n.toFixed(1);
-  const ticks = [[0, ['Today', '今天'], ['page 1', '第 1 页']], [2, ['100 years', '一百年'], ['100 vols', '一百册']], [4, ['10,000 years', '一万年'], ['1 page', '一页']],
-    [6, ['1 million', '一百万年'], ['1 picture', '一幅画']], [8, ['100 million', '一亿年'], ['1 mark', '一个记号']]];
-  return `<svg class="fv-curve ${cls}" viewBox="0 0 ${w} ${f(H)}" aria-hidden="true" focusable="false">
-<rect class="k" x="0" y="${y0}" width="${w + bleed}" height="${th}"/><text class="d" x="${w}" y="${f(y0 - fs * 0.55)}" text-anchor="end" font-size="${f(fs * 1.12)}">${TD('Forever', '永恒')}</text>
-<path class="h" d="M0 ${f(base)}H${w + bleed}"/>${ticks.slice(1).map(([k]) => `<path class="m" d="M${f(X(k))} ${f(base - fs * 0.5)}V${f(base)}"/>`).join('')}
-<path class="ice" d="${path(r, b)}" stroke-width="${lw}"/><path class="ice" d="${path(b, w + bleed)}" stroke-width="${f(lw * 0.72)}" stroke-dasharray="${f(lw * 1.9)} ${f(lw * 1.5)}"/>
-<circle class="o" cx="${f(a)}" cy="${f(Yf(a))}" r="${r}" stroke-width="${f(lw * 0.9)}"/><text x="${f(a + r * 1.9)}" y="${f(Yf(a) + fs * 1.3)}" font-size="${fs}">${T('A person goes a hundred years', '一个人，走一百年')}</text>
-<circle class="c" cx="${f(b)}" cy="${f(Yf(b))}" r="${f(r * 0.92)}"/><text x="${f(b + r * 1.9)}" y="${f(Yf(b) + fs * 1.35)}" font-size="${fs}">${T('The Shiji: 2,100 years so far', '《史记》，走了两千一百年')}</text>
-<rect class="s" x="0" y="${f(Yf(r) - r)}" width="${r * 2}" height="${r * 2}"/>
-${ticks.map(([k, p, q]) => { const an = k ? 'middle' : 'start'; return `<text class="mu" x="${f(X(k))}" y="${f(base + fs * 1.35)}" text-anchor="${an}" font-size="${f(fs * 0.93)}">${T(...p)}</text><text class="st" x="${f(X(k))}" y="${f(base + fs * 2.75)}" text-anchor="${an}" font-size="${f(fs * 1.02)}">${T(...q)}</text>`; }).join('')}</svg>`;
-}
-
 const y9 = (y = FIRST) => { const s = String(y).padStart(9, '0'), n = s.search(/[1-9]/); return `<span class="y9" data-y9><u>${s.slice(0, n)}</u>${s.slice(n)}</span>`; };
 const arrowR = '<span aria-hidden="true"> →</span>';
 
@@ -100,26 +80,29 @@ export function foreverPages(ctx) {
   const mb = (ctx.seed.length / 1e6).toFixed(1) + ' MB';
   const recOf = (id) => open.byId.get(id) || open.plateById.get(id);
   const out = [];
-  const page = (p) => out.push({ frame: 'forever', scripts: ['forever'], image: both('/assets/img/forever-en.png', '/assets/img/forever-zh.png'), ...p, songKey: p.songKey || p.slug || 'front' });
+  const page = (p) => out.push({ frame: 'forever', scripts: ['forever'], image: both('/assets/img/forever-en.jpg', '/assets/img/forever-zh.jpg'), ...p, songKey: p.songKey || p.slug || 'front' });
   const P = (lang) => ({ T: (en, zh) => (lang === 'zh' ? S(zh) : esc(en)), H: (en, zh) => (lang === 'zh' ? D(zh) : esc(en)), to: (s) => href(lang, s), other: (en, zh) => (lang === 'zh' ? `<span lang="en">${esc(en)}</span>` : `<span lang="zh-CN">${S(zh)}</span>`) });
   // title with its counterpart in the other language underneath
   const h1 = (lang, en, zh, tag = 'h1') => { const { H, other } = P(lang); return `<${tag} class="fv-h">${H(en, zh)}</${tag}><p class="fv-sub">${other(en, zh)}</p>`; };
 
   /* ------------------------------------------------------------------ front page */
   page({
-    slug: '',
+    slug: '', bodyClass: 'fv-home fv-over',
     title: both('Cold Library', '冷冻图书馆'),
     description: both('A library that means to stay open for a hundred million years. Write down one thought, leave a name for someone who has gone, accept a prize for a poet who cannot come. ' + open.works.length + ' works to read in full.',
       '一座打算开一亿年的图书馆。写下一个念头，给走了的人留一个名字，替古人领一个奖。还有 ' + open.works.length + ' 部书可以读全文。'),
     render: (lang) => {
       const { T, H, to } = P(lang);
       const gift = (s, en, zh, fen, fzh, pen, pzh, gen, gzh) => `<a class="fv-gift" href="${to(s)}"><span class="g1"><b>${H(en, zh)}</b><small>${T(fen, fzh)}</small></span><span class="g2">${T(pen, pzh)}</span><span class="g3">${T(gen, gzh)}${arrowR}</span></a>`;
-      const faceA = `<section class="fv-face" data-face="1"><div class="fv-wrap">${h1(lang, 'Ever closer to forever', '无限趋近于永恒')}<p class="fv-say">${T('A library that means to stay open for a hundred million years.', '一座打算开一亿年的图书馆。')}</p>
-<a class="fv-fig" href="${to('hundred-million-years')}" aria-label="${lang === 'zh' ? '看看一亿年：今天第 1 页，一百年一百册，一万年一页，一百万年一幅画，一亿年一个记号' : 'A hundred million years: page 1 today, a hundred volumes in 100 years, one page in 10,000, one picture in a million, one mark in 100 million'}">${curve(lang, 338, { top: 22, h: 112, th: 5, fs: lang === 'zh' ? 14 : 12.5, lw: 3, r: 6, bleed: 60, cls: 'small' })}${curve(lang, 1080, { top: 30, h: 150, th: 8, fs: 18, lw: 4.6, r: 9, bleed: 900, cls: 'wide' })}</a>
-<p class="fv-cap">${T('A person stops. The thought goes on, closer and closer, and never quite there.', '人会停，念头接着走。越走越近，永远差一点。')} <a class="fv-more" href="${to('hundred-million-years')}">${T('See the hundred million years', '看看一亿年')}${arrowR}</a></p></div></section>`;
-      const faceB = `<section class="fv-face" data-face="2"><div class="fv-wrap">${h1(lang, 'Some thoughts take more than one life', '念头比人活得久', 'h2')}
-${twoLines(lang, { who: `${H('Sima Qian', '司马迁')}`, born: -145, died: -86, circa: true, what: H('His Records of the Grand Historian', '他写的《史记》'), year: -91, circaWork: true })}
-<p class="fv-more-row"><a class="fv-more" href="${to('make-it-real')}">${T('Other thoughts that others finished', '还有哪些念头，是别人替他走完的')}${arrowR}</a></p></div></section>`;
+      // A picture, a title and one line that opens the door. Nothing here has to be worked out (founder, 2026-12-28).
+      const face = (n, o) => `<section class="fv-face fv-hero" data-face="${n}" data-pic="${o.pic}">${picture({ name: o.name, portrait: o.portrait, alt: lang === 'zh' ? o.alt_zh : o.alt_en, eager: n === 1 })}
+<div class="fv-hero-tx">${h1(lang, o.en, o.zh, n === 1 ? 'h1' : 'h2')}<p class="fv-hero-go"><a href="${to(o.to)}">${T(o.line_en, o.line_zh)}${arrowR}</a></p></div><small class="fv-hero-cr">${T('Generated image', '生成图像')}</small></section>`;
+      const faceA = face(1, { pic: 'corridor', name: 'ice-corridor', portrait: 'ice-corridor-portrait', en: 'Ever closer to forever', zh: '无限趋近于永恒', to: 'hundred-million-years',
+        line_en: 'A library that means to stay open for a hundred million years', line_zh: '一座打算开一亿年的图书馆',
+        alt_en: 'A corridor cut into blue ice, frosted card-catalogue cabinets on both sides, running on until it is out of sight', alt_zh: '冰里凿出的长廊，两边是结了霜的卡片柜，一直排到看不见的地方' });
+      const faceB = face(2, { pic: 'desk', name: 'snow-desk', portrait: 'desk-portrait', en: 'Some thoughts take more than one life', zh: '念头比人活得久', to: 'make-it-real',
+        line_en: 'The lamp is still on. Write down yours', line_zh: '灯还亮着，写下你的',
+        alt_en: 'An empty desk on a snowfield at night, the lamp still on over an open notebook, northern lights above', alt_zh: '夜里的雪原上一张空着的书桌，灯还亮着，照着摊开的本子，天上是极光' });
       const first = open.byId.get(days.days[0]);
       const today = `<section class="fv-today"><div class="fv-wrap"><a href="${to('first-hundred')}" data-today><span class="d1">${y9()}<span data-date>${T(' 1 January', ' 年 1 月 1 日')}</span></span><span class="d2" data-today-go>${T('Page 1 opens on 1 January', '1 月 1 日翻开第 1 页')}${arrowR}</span></a><p class="fv-tiny">${T('The year has nine places, enough for a hundred million years.', '年份留了九位，够写到一亿年以后。')}</p></div></section>`;
       return `<div class="fv-front">${faceA}<section class="fv-gifts"><div class="fv-wrap"><h2 class="fv-gh">${T('Three things to give', '往外给三样东西')}</h2><div class="gs">
@@ -218,7 +201,7 @@ ${bar(tick(0, 'c') + `<rect class="c" x="0" y="5" width="100%" height="4"/>${arr
     100000000: MARK,
   };
   page({
-    slug: 'hundred-million-years',
+    slug: 'hundred-million-years', bodyClass: 'fv-over',
     title: both('A hundred million years', '一亿年'),
     description: both('What has lasted from a hundred million years ago, and what this library sends a hundred million years ahead: volumes, a page, a picture, one mark. And one file you can take with you.', '往回看一亿年，留到今天的是什么；往前走一亿年，带得走的又是什么。一百册，一页，一幅画，一个记号。还有一个文件，你可以整座带走。'),
     render: (lang) => {

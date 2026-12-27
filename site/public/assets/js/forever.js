@@ -91,9 +91,7 @@
     g.fillStyle = '#F4F6F4'; g.fillRect(0, 0, W, H); g.textBaseline = 'alphabetic'; g.fillStyle = INK;
     paths(g, $('.fv-word'), X, 78, 216);
     g.font = '400 32px ' + TEXT; g.fillStyle = MU; g.textAlign = 'left'; g.fillText('Cold Library', X + 236, 116); g.textAlign = 'right'; g.fillText(right, W - X, 116);
-    g.fillStyle = INK; g.fillRect(X, 148, W - X, 11); g.beginPath();
-    for (var x = X; x <= W; x += 8) { var yy = 163 + 25 * Math.exp(-(x - X) / 270); if (x === X) g.moveTo(x, yy); else g.lineTo(x, yy); }
-    g.strokeStyle = INK; g.lineWidth = 2.6; g.stroke();
+    g.fillStyle = INK; g.fillRect(X, 152, W - 2 * X, 2);
     return [c, g];
   }
   function title(g, zh, en, y) { g.textAlign = 'center'; g.fillStyle = INK; g.font = WT + '58px ' + DISP; if ('letterSpacing' in g) g.letterSpacing = ZH ? '16px' : '0px'; g.fillText(T(en, zh), W / 2 + (ZH ? 8 : 0), y); if ('letterSpacing' in g) g.letterSpacing = '0px'; }
