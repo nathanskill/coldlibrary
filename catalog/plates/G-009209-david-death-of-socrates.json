@@ -1,0 +1,65 @@
+{
+  "id": "G-009209",
+  "slug": "david-death-of-socrates",
+  "kind": "artwork",
+  "title": {
+    "orig": "La Mort de Socrate",
+    "lang": "fr",
+    "en": "The Death of Socrates",
+    "zh": "苏格拉底之死"
+  },
+  "artist": {
+    "orig": "Jacques Louis David",
+    "lang": "fr",
+    "en": "Jacques Louis David",
+    "zh": "雅克-路易·大卫",
+    "dates": "1748–1825"
+  },
+  "year": 1787,
+  "year_display": {
+    "en": "1787",
+    "zh": "1787 年"
+  },
+  "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+  },
+  "institution": {
+    "name": "The Metropolitan Museum of Art",
+    "object_url": "https://www.metmuseum.org/art/collection/search/436105",
+    "accession": "31.45",
+    "credit_line": "Catharine Lorillard Wolfe Collection, Wolfe Fund, 1931"
+  },
+  "image": {
+    "source_url": "https://images.metmuseum.org/CRDImages/ep/original/DP-13139-001.jpg",
+    "width": 1600,
+    "height": 1062,
+    "retrieved": "2026-12-28",
+    "edit": "Cropped to the painting; resized."
+  },
+  "tone": "ink",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1825. The Metropolitan Museum of Art releases this image under CC0 through its Open Access programme.",
+      "zh": "公有领域：作者卒于 1825 年。大都会艺术博物馆通过开放获取计划以 CC0 发布此图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "In a stone cell an old man in white sits upright on a bed, one hand pointing up, the other reaching for a cup; his friends turn away in grief, and one very old man sits silent at the foot of the bed.",
+    "zh": "石头牢房里，一个白衣老人笔直坐在床上，一只手指着上方，另一只手伸向杯子；朋友们背过脸去，床脚坐着一个低头不语的老人。"
+  },
+  "note": {
+    "en": "The cup is already there and he has not stopped talking: he is explaining to his friends that the soul does not die. The old man at the foot of the bed is Plato. He was not in the room that day, and he was young; but he wrote it down, and that is how we know.",
+    "zh": "杯子已经递到手边，他还在讲，讲的是灵魂不灭。床脚低头坐着的老人是柏拉图。那天他其实不在场，人也还年轻；可是他把这件事写了下来，我们才知道。"
+  },
+  "pick": null,
+  "tags": [
+    "soul",
+    "philosophy",
+    "friendship",
+    "history"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "G-009208",
+  "slug": "leonardo-ginevra-de-benci",
+  "kind": "artwork",
+  "title": {
+    "orig": "Ginevra de’ Benci",
+    "lang": "it",
+    "en": "Ginevra de’ Benci",
+    "zh": "吉内薇拉·德·本奇"
+  },
+  "artist": {
+    "orig": "Leonardo da Vinci",
+    "lang": "it",
+    "en": "Leonardo da Vinci",
+    "zh": "列奥纳多·达·芬奇",
+    "dates": "1452–1519"
+  },
+  "year": 1474,
+  "year_display": {
+    "en": "c. 1474–78",
+    "zh": "约 1474–78 年"
+  },
+  "medium": {
+    "en": "Oil on panel",
+    "zh": "木板油画"
+  },
+  "institution": {
+    "name": "National Gallery of Art, Washington",
+    "object_url": "https://www.nga.gov/artworks/50724-ginevra-de-benci-obverse",
+    "accession": "1967.6.1.a",
+    "credit_line": "Ailsa Mellon Bruce Fund"
+  },
+  "image": {
+    "source_url": "https://api.nga.gov/iiif/8f29e3c9-a289-4d53-abf0-31a66e9e98fa/full/!2000,2000/0/default.jpg",
+    "width": 1551,
+    "height": 1600,
+    "retrieved": "2026-12-28",
+    "edit": "Resized only."
+  },
+  "tone": "green",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1519. The National Gallery of Art, Washington, releases this image under CC0 through its Open Access programme.",
+      "zh": "公有领域：作者卒于 1519 年。华盛顿国家美术馆通过开放获取计划以 CC0 发布此图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "A pale young woman with tight golden curls looks past us without smiling; behind her head is a dark juniper bush, and beyond it a lake, trees and two small spires in blue haze.",
+    "zh": "一个脸色很白的年轻女子，额边是细密的金色鬈发，目光越过我们，没有笑；她身后是一丛深色的刺柏，再远是湖、树和蓝雾里两个小小的尖塔。"
+  },
+  "note": {
+    "en": "The only painting by Leonardo in the Americas. She was sixteen. The dark bush behind her is juniper, ginepro in Italian, a play on her name. He sometimes smoothed the paint with his fingers, and one of his fingerprints is still in it.",
+    "zh": "美洲只有这一幅达·芬奇。她那年十六岁，身后那丛黑的是刺柏，意大利文和她的名字谐音。他有时用手指把颜料抹匀，有一枚指纹到今天还留在画上。"
+  },
+  "pick": null,
+  "tags": [
+    "portrait",
+    "trees",
+    "lake",
+    "hand"
+  ]
+}

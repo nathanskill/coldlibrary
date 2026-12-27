@@ -153,8 +153,16 @@ Founder, 28 December 2026: "怎么让cold library真的在ai时代变成永恒 �
   a picture says it was made by AI** ("ai画的上面不要写ai画的"); the House Rules page says once which pictures are real and which are generated.
 - The three marks in stone on `/hundred-million-years` (`trace-*.jpg`) are drawings, rendered once from a height map with one low light; they are
   not photographs of Broome, Laetoli or Muna, and must not be captioned as such.
-- `/museum` hangs every plate in `catalog/plates` in one of six rooms (`MUSEUM`). To add a work: add the plate the usual way (rights checked, see
+- `/museum` hangs every plate in `catalog/plates` in one of seven rooms (`MUSEUM`). To add a work: add the plate the usual way (rights checked, see
   below), then its number to a room and, if it suits a page, to `PICS`.
+- **Nineteen famous works came in on 28 December 2026** (founder: "都添加吧"), G-009201 to G-009219, every file from the museum's own open-access server.
+  Not taken: Girl with a Pearl Earring (the Mauritshuis allows non-commercial use only). Fan Kuan's Travellers and Friedrich's Wanderer are still
+  missing: the museums put a human check in front of the download, and nobody but a person may pass one.
+- **The door changes every day**: four pictures take turns (`door()` in `forever.mjs`; `prefs.js` sets `data-door` before paint, counted from 1 January
+  2027). The other one of the pair closes the page. To add a pair, add two entries to the list and change the 4 in `prefs.js` and the two CSS rules.
+- `tall` in `PICS` is a cut of the same work for phones, made from the museum's file. The Eternal Prize names its picture in `prizes.json` (`pic`).
+- Streams and Mountains without End is shown whole as a handscroll (`longScroll`): it opens at its right end. The line under it on
+  `/hundred-million-years` is a colophon written on the scroll itself in 1380, taken from the Cleveland Museum's transcription.
 - A page a day (`/page/1` to `/page/365`), a volume a year from 2027 (`/first-hundred`). `catalog/forever/days.json` is the order; with no
   new volume the pages simply come round again, so the library never needs anyone to stay open. Pages of 2027 stay closed until their day.
 - `/flyleaf/1`: lines by Librarian No. 1, `catalog/forever/flyleaf-1.json`. To withdraw one, add its number to `off`.

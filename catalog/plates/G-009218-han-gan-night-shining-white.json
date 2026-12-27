@@ -1,0 +1,66 @@
+{
+  "id": "G-009218",
+  "slug": "han-gan-night-shining-white",
+  "kind": "artwork",
+  "title": {
+    "orig": "照夜白圖",
+    "lang": "zh-Hant",
+    "en": "Night-Shining White",
+    "zh": "照夜白图"
+  },
+  "artist": {
+    "orig": "（傳）韓幹",
+    "lang": "zh-Hant",
+    "en": "Attributed to Han Gan",
+    "zh": "传 韩幹",
+    "dates": "active c. 742–756",
+    "dates_zh": "活跃于约 742–756 年"
+  },
+  "year": 750,
+  "year_display": {
+    "en": "c. 750",
+    "zh": "约 750 年"
+  },
+  "medium": {
+    "en": "Handscroll; ink on paper",
+    "zh": "手卷，纸本水墨"
+  },
+  "institution": {
+    "name": "The Metropolitan Museum of Art",
+    "object_url": "https://www.metmuseum.org/art/collection/search/39901",
+    "accession": "1977.78",
+    "credit_line": "Purchase, The Dillon Fund Gift, 1977"
+  },
+  "image": {
+    "source_url": "https://images.metmuseum.org/CRDImages/as/original/DP153705.jpg",
+    "width": 1600,
+    "height": 1201,
+    "retrieved": "2026-12-28",
+    "edit": "Resized only."
+  },
+  "tone": "warm",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the work is centuries old. The Metropolitan Museum of Art releases this image under CC0 through its Open Access programme.",
+      "zh": "公有领域：作品已有数百年历史。大都会艺术博物馆通过开放获取计划以 CC0 发布此图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "A round, short-legged white horse tied to a post throws back its head, eye wide and nostrils open, hooves off the ground; dozens of red seals and lines of writing crowd the paper around it.",
+    "zh": "一匹滚圆的白马拴在柱子上，仰着头，睁着眼，鼻孔张开，蹄子离了地；四周的纸上挤满了几十方红印和一行行题字。"
+  },
+  "note": {
+    "en": "The name means a white bright enough to light the night. He was a favourite horse of the emperor Xuanzong, and he does not want to be tied. The red seals around him belong to the people who have kept the picture since, one after another, for more than a thousand years.",
+    "zh": "名字的意思是白得能照亮夜里。它是唐玄宗喜欢的马，被拴在柱子上，还在挣。四周这些红印，是一千多年里一个接一个收藏它的人盖下的。"
+  },
+  "pick": null,
+  "tags": [
+    "animals",
+    "night",
+    "time",
+    "history"
+  ]
+}

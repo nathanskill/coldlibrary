@@ -1,0 +1,67 @@
+{
+  "id": "G-009216",
+  "slug": "streams-and-mountains-without-end",
+  "kind": "artwork",
+  "title": {
+    "orig": "溪山無盡圖",
+    "lang": "zh-Hant",
+    "en": "Streams and Mountains without End",
+    "zh": "溪山无尽图"
+  },
+  "artist": {
+    "orig": "佚名",
+    "lang": "zh",
+    "en": "Unidentified artist",
+    "zh": "佚名",
+    "dates": "active first half of the 12th century",
+    "dates_zh": "活跃于 12 世纪上半叶"
+  },
+  "year": 1100,
+  "year_display": {
+    "en": "c. 1100–1150",
+    "zh": "约 1100–1150 年"
+  },
+  "medium": {
+    "en": "Handscroll; ink and slight colour on silk",
+    "zh": "手卷，绢本水墨淡设色"
+  },
+  "institution": {
+    "name": "The Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1953.126",
+    "accession": "1953.126",
+    "credit_line": "Gift of the Hanna Fund"
+  },
+  "image": {
+    "source_url": "https://openaccess-cdn.clevelandart.org/1953.126/1953.126_print.jpg",
+    "width": 1600,
+    "height": 257,
+    "retrieved": "2026-12-28",
+    "edit": "Cropped to the painting; resized.",
+    "full": "/assets/img/streams-scroll.jpg"
+  },
+  "tone": "ink",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the work is centuries old. The Cleveland Museum of Art releases this image under CC0 through its Open Access programme.",
+      "zh": "公有领域：作品已有数百年历史。克利夫兰艺术博物馆通过开放获取计划以 CC0 发布此图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "A very long, narrow painting on brown silk: groups of steep mountains rise and fall from right to left between stretches of mist and water, with temples, bridges, travellers and a ferry boat hidden among them.",
+    "zh": "一幅极长极窄的绢本画：一组组陡峭的山从右到左起起落落，中间是雾和水，山里藏着寺院、桥、赶路的人和一条渡船。"
+  },
+  "note": {
+    "en": "Nobody knows who painted it. Nine writings and forty-eight seals follow the picture, the earliest dated 1205. In 1380 an old man of eighty, Yang Mao, wrote: it has been through change after change and it is still here; this is a thing with a long life. The words “without end” in the title were added in the twentieth century by the painter Zhang Daqian.",
+    "zh": "没人知道是谁画的。画后有九段题跋、四十八方印，最早的一段写于 1205 年。1380 年，八十岁的杨懋写道：「物经累变而尚存，是物之有寿者也。」题名里的「无尽」两个字，是二十世纪张大千加上去的。"
+  },
+  "pick": null,
+  "tags": [
+    "mountains",
+    "river",
+    "mist",
+    "time"
+  ]
+}

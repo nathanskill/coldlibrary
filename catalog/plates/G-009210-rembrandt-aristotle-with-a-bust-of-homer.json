@@ -1,0 +1,65 @@
+{
+  "id": "G-009210",
+  "slug": "rembrandt-aristotle-with-a-bust-of-homer",
+  "kind": "artwork",
+  "title": {
+    "orig": "Aristotle with a Bust of Homer",
+    "lang": "en",
+    "en": "Aristotle with a Bust of Homer",
+    "zh": "亚里士多德与荷马半身像"
+  },
+  "artist": {
+    "orig": "Rembrandt van Rijn",
+    "lang": "nl",
+    "en": "Rembrandt van Rijn",
+    "zh": "伦勃朗",
+    "dates": "1606–1669"
+  },
+  "year": 1653,
+  "year_display": {
+    "en": "1653",
+    "zh": "1653 年"
+  },
+  "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+  },
+  "institution": {
+    "name": "The Metropolitan Museum of Art",
+    "object_url": "https://www.metmuseum.org/art/collection/search/437394",
+    "accession": "61.198",
+    "credit_line": "Purchase, special contributions and funds given or bequeathed by friends of the Museum, 1961"
+  },
+  "image": {
+    "source_url": "https://images.metmuseum.org/CRDImages/ep/original/DP-30758-001.jpg",
+    "width": 1517,
+    "height": 1600,
+    "retrieved": "2026-12-28",
+    "edit": "Resized only."
+  },
+  "tone": "warm",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1669. The Metropolitan Museum of Art releases this image under CC0 through its Open Access programme.",
+      "zh": "公有领域：作者卒于 1669 年。大都会艺术博物馆通过开放获取计划以 CC0 发布此图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "A bearded man in a dark hat and wide white sleeves stands in deep shadow and rests his right hand on the marble head of a blind poet; a heavy gold chain crosses his chest.",
+    "zh": "一个留胡子的人戴着深色帽子，穿着宽大的白袖衣服，站在很深的暗处，右手放在一尊盲诗人的石像头上；一条沉甸甸的金链斜挂在他胸前。"
+  },
+  "note": {
+    "en": "A philosopher rests his hand on the head of a poet who lived centuries before him. On the gold chain hangs a small portrait of his pupil, Alexander. The buyer, in Sicily, had asked only for a philosopher; Rembrandt chose the rest.",
+    "zh": "一个哲学家把手放在诗人头上，诗人比他早了几百年。金链子上挂的小像，是他的学生亚历山大。西西里的买主只说要一个哲学家，画谁、怎么画，是伦勃朗自己定的。"
+  },
+  "pick": null,
+  "tags": [
+    "philosophy",
+    "poets",
+    "light",
+    "hand"
+  ]
+}

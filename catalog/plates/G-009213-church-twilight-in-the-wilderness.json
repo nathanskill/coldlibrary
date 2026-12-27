@@ -1,0 +1,65 @@
+{
+  "id": "G-009213",
+  "slug": "church-twilight-in-the-wilderness",
+  "kind": "artwork",
+  "title": {
+    "orig": "Twilight in the Wilderness",
+    "lang": "en",
+    "en": "Twilight in the Wilderness",
+    "zh": "荒野暮色"
+  },
+  "artist": {
+    "orig": "Frederic Edwin Church",
+    "lang": "en",
+    "en": "Frederic Edwin Church",
+    "zh": "弗雷德里克·埃德温·丘奇",
+    "dates": "1826–1900"
+  },
+  "year": 1860,
+  "year_display": {
+    "en": "1860",
+    "zh": "1860 年"
+  },
+  "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+  },
+  "institution": {
+    "name": "The Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1965.233",
+    "accession": "1965.233",
+    "credit_line": "Mr. and Mrs. William H. Marlatt Fund"
+  },
+  "image": {
+    "source_url": "https://openaccess-cdn.clevelandart.org/1965.233/1965.233_print.jpg",
+    "width": 1600,
+    "height": 999,
+    "retrieved": "2026-12-28",
+    "edit": "Resized only."
+  },
+  "tone": "dusk",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1900. The Cleveland Museum of Art releases this image under CC0 through its Open Access programme.",
+      "zh": "公有领域：作者卒于 1900 年。克利夫兰艺术博物馆通过开放获取计划以 CC0 发布此图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "Crimson clouds burn across the whole sky over dark hills and a still river that carries the last yellow light; there is not a person or a house anywhere.",
+    "zh": "满天深红的云在烧，下面是黑下来的山和一条平静的河，河面上映着最后一点黄光；到处没有一个人、一间屋。"
+  },
+  "note": {
+    "en": "No people, no road, no smoke. Church had sketched the country near Mount Katahdin in Maine almost two years before, and painted this sunset in his studio in New York. In 1860 he put it on show alone, one picture, for seven weeks.",
+    "zh": "没有人，没有路，也没有炊烟。丘奇将近两年前去缅因州的卡塔丁山一带画过速写，回到纽约画室里画出这片晚霞。1860 年他只拿这一幅办展，展了七个星期。"
+  },
+  "pick": null,
+  "tags": [
+    "evening",
+    "wilderness",
+    "river",
+    "mountains"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "G-009203",
+  "slug": "vermeer-milkmaid",
+  "kind": "artwork",
+  "title": {
+    "orig": "Het melkmeisje",
+    "lang": "nl",
+    "en": "The Milkmaid",
+    "zh": "倒牛奶的女仆"
+  },
+  "artist": {
+    "orig": "Johannes Vermeer",
+    "lang": "nl",
+    "en": "Johannes Vermeer",
+    "zh": "约翰内斯·维米尔",
+    "dates": "1632–1675"
+  },
+  "year": 1660,
+  "year_display": {
+    "en": "c. 1660",
+    "zh": "约 1660 年"
+  },
+  "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+  },
+  "institution": {
+    "name": "Rijksmuseum, Amsterdam",
+    "object_url": "https://id.rijksmuseum.nl/200108369",
+    "accession": "SK-A-2344",
+    "credit_line": "Purchased with the support of the Vereniging Rembrandt"
+  },
+  "image": {
+    "source_url": "https://iiif.micr.io/QkOGy/full/2400,/0/default.jpg",
+    "width": 1437,
+    "height": 1600,
+    "retrieved": "2026-12-28",
+    "edit": "Resized only."
+  },
+  "tone": "warm",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1675. The Rijksmuseum marks this image as public domain (Public Domain Mark 1.0).",
+      "zh": "公有领域：作者卒于 1675 年。荷兰国立博物馆将此图像标为公有领域（公有领域标记 1.0）。"
+    },
+    "license": "PDM-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "alt": {
+    "en": "A woman in a yellow bodice and blue apron stands at a table by a window and pours a thin stream of milk from a jug into a bowl; bread and a basket lie in front of her in the clear side light.",
+    "zh": "一个穿黄上衣、围蓝围裙的女人站在窗边的桌旁，把一线牛奶从罐里倒进碗中；她面前是面包和篮子，光从左边的窗子照进来。"
+  },
+  "note": {
+    "en": "She pours, and nothing else in the room moves. Look at the bread: Vermeer made the light on it out of hundreds of small dots of paint. Only about three dozen paintings by him are known.",
+    "zh": "她在倒牛奶，屋里别的都不动。看那块面包，上面的光是几百个小色点点出来的。维米尔留下来的画，一共只有三十几幅。"
+  },
+  "pick": null,
+  "tags": [
+    "light",
+    "interior",
+    "window",
+    "quiet"
+  ]
+}

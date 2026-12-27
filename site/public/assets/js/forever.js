@@ -30,15 +30,6 @@
   });
   // Works and thoughts that are still going gain a year every year.
   $$('[data-since]').forEach((x) => { var s = +x.getAttribute('data-since'), n = Math.max(Y, FIRST) - s - (s < 0 ? 1 : 0); x.textContent = ZH ? n : n.toLocaleString('en'); });
-  // The front page has two faces. They take turns, a day each (1 January 2027 is the first face's).
-  var faces = $$('.fv-front > .fv-face');
-  if (faces.length === 2 && Math.abs(Math.round((utc(now) - Date.UTC(FIRST, 0, 1)) / 864e5)) % 2 === 1) {
-    var front = faces[0].parentNode, a = faces[0], z = faces[1];
-    front.insertBefore(z, a); front.appendChild(a);
-    // one h1, always the first face
-    [[z, 'h1'], [a, 'h2']].forEach((p) => { var h = $('.fv-h', p[0]), n = d.createElement(p[1]); n.className = h.className; n.innerHTML = h.innerHTML; h.replaceWith(n); });
-  }
-
   /* ---------- paintings or AI pictures: one switch for all, kept on this device ---------- */
   var root = d.documentElement;
   function art() { var ai = root.getAttribute('data-art') === 'ai'; $$('[data-art-switch]').forEach((x) => { x.setAttribute('aria-pressed', ai ? 'true' : 'false'); }); }

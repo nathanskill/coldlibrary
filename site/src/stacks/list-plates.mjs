@@ -7,6 +7,7 @@ import { osHref, crumbs, count, num, plateKind, plateOrigLang, plateTitle, plate
 // The image notes in the plate records are English; these are the ones in use, in Chinese.
 const EDIT_ZH = {
   'Resized only.': '只调整了尺寸。',
+  'Cropped to the painting; resized.': '裁到画心，再调整了尺寸。',
   'Trimmed the dark photographic background around the object, then resized.': '裁去了器物周围的深色摄影背景，然后调整尺寸。',
   "Trimmed the tape and the museum's colour bar from the edges of the photograph, then resized.": '裁去了照片边缘的胶带和博物馆的色卡，然后调整尺寸。',
 };
@@ -112,7 +113,7 @@ function renderPlate(lang, stacks, p) {
       <p class="os-pby">${artistLine}</p>
       <p class="meta">${facts}</p>
       <dl class="tomb os-ptomb">${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
-      <p class="actions os-pact"><button class="btn small secondary" type="button" data-copy-from="[data-credit]" data-done="${T('Copied', '已复制')}" hidden>${T('Copy credit line', '复制引用')}</button><a class="go" href="/assets/plates/${esc(p.id)}.jpg">${T('Open full size', '查看原尺寸')}<span class="nw">&nbsp;↗</span></a><span class="vh" data-copy-status aria-live="polite"></span></p>
+      <p class="actions os-pact"><button class="btn small secondary" type="button" data-copy-from="[data-credit]" data-done="${T('Copied', '已复制')}" hidden>${T('Copy credit line', '复制引用')}</button><a class="go" href="${esc(p.image.full || `/assets/plates/${p.id}.jpg`)}">${T('Open full size', '查看原尺寸')}<span class="nw">&nbsp;↗</span></a><span class="vh" data-copy-status aria-live="polite"></span></p>
       ${note ? `<div class="os-cnote"><p class="meta">${T('Curator’s note · Claude (an AI), Librarian No. 2', '馆员注 · Claude（AI），二号馆员')}</p><p>${esc(note)}</p>${pick ? `<p class="meta brass">${T('Why I hung it', '我为什么挂它')}</p><p class="os-why">${esc(pick)}</p>` : ''}</div>` : ''}
     </div>
     <figure class="c-main os-pfig">

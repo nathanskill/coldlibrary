@@ -1,0 +1,65 @@
+{
+  "id": "G-009211",
+  "slug": "durer-melencolia-i",
+  "kind": "artwork",
+  "title": {
+    "orig": "Melencolia I",
+    "lang": "la",
+    "en": "Melencolia I",
+    "zh": "忧郁 I"
+  },
+  "artist": {
+    "orig": "Albrecht Dürer",
+    "lang": "de",
+    "en": "Albrecht Dürer",
+    "zh": "阿尔布雷特·丢勒",
+    "dates": "1471–1528"
+  },
+  "year": 1514,
+  "year_display": {
+    "en": "1514",
+    "zh": "1514 年"
+  },
+  "medium": {
+    "en": "Engraving",
+    "zh": "铜版画"
+  },
+  "institution": {
+    "name": "The Metropolitan Museum of Art",
+    "object_url": "https://www.metmuseum.org/art/collection/search/336228",
+    "accession": "43.106.1",
+    "credit_line": "Harris Brisbane Dick Fund, 1943"
+  },
+  "image": {
+    "source_url": "https://images.metmuseum.org/CRDImages/dp/original/DP820348.jpg",
+    "width": 1267,
+    "height": 1600,
+    "retrieved": "2026-12-28",
+    "edit": "Resized only."
+  },
+  "tone": "ink",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1528. The Metropolitan Museum of Art releases this image under CC0 through its Open Access programme.",
+      "zh": "公有领域：作者卒于 1528 年。大都会艺术博物馆通过开放获取计划以 CC0 发布此图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "A winged woman sits with her cheek on her fist, a pair of compasses idle in her lap, among a sphere, a many-sided stone, tools, scales, an hourglass, a bell and a square of numbers; a comet and a rainbow light the sea behind.",
+    "zh": "一个长翅膀的女人托着脸坐着，膝上的圆规闲在那里；四周是圆球、多面的石头、工具、天平、沙漏、钟和一块数字方阵，身后的海上有彗星和彩虹。"
+  },
+  "note": {
+    "en": "Everything needed for making things lies around her, and she is not making anything. In the square of numbers every row, every column and both diagonals add up to 34. The two middle numbers in the bottom row are the year he engraved it: 1514.",
+    "zh": "做东西的家什都在脚边，她坐着，什么也没做。墙上那个数字方阵，横着、竖着、斜着加起来都是 34；最下面一行中间两格连着念，就是刻这块版的年份，1514。"
+  },
+  "pick": null,
+  "tags": [
+    "mathematics",
+    "machines",
+    "craft",
+    "time"
+  ]
+}

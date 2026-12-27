@@ -1,0 +1,66 @@
+{
+  "id": "G-009217",
+  "slug": "ma-yuan-solitary-angler",
+  "kind": "artwork",
+  "title": {
+    "orig": "寒江独釣図",
+    "lang": "ja",
+    "en": "Solitary Angler on a Wintry River",
+    "zh": "寒江独钓图"
+  },
+  "artist": {
+    "orig": "伝馬遠",
+    "lang": "ja",
+    "en": "Attributed to Ma Yuan",
+    "zh": "传 马远",
+    "dates": "active c. 1190–1225",
+    "dates_zh": "活跃于约 1190–1225 年"
+  },
+  "year": 1200,
+  "year_display": {
+    "en": "13th century",
+    "zh": "13 世纪"
+  },
+  "medium": {
+    "en": "Ink and light colour on silk",
+    "zh": "绢本水墨淡设色"
+  },
+  "institution": {
+    "name": "Tokyo National Museum",
+    "object_url": "https://colbase.nich.go.jp/collection_items/tnm/TA-140?locale=en",
+    "accession": "TA-140",
+    "credit_line": "Source: ColBase (https://colbase.nich.go.jp/)"
+  },
+  "image": {
+    "source_url": "https://colbase.nich.go.jp/media/tnm/TA-140/zip/tnm_TA-140.zip",
+    "width": 1600,
+    "height": 842,
+    "retrieved": "2026-12-28",
+    "edit": "Cropped to the painting; resized."
+  },
+  "tone": "warm",
+  "rights": {
+    "status": "open-license",
+    "basis": {
+      "en": "The painting is some eight hundred years old. The photograph comes from ColBase, whose terms allow any use, commercial use included, as long as the source is named. Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/TA-140), cropped to the painting.",
+      "zh": "画作距今约八百年。照片来自 ColBase（日本国立文化财机构藏品检索系统），其条款允许任何用途，包括商业用途，需注明出处。出处：ColBase（https://colbase.nich.go.jp/collection_items/tnm/TA-140），裁至画心。"
+    },
+    "license": "ColBase terms of use, compatible with CC BY 4.0 (credit ColBase)",
+    "license_url": "https://colbase.nich.go.jp/pages/term?locale=en"
+  },
+  "alt": {
+    "en": "On a wide sheet of bare brown silk, one small boat tilts in the water; an old man crouches at the stern with a fishing line, and a few thin strokes are the only waves.",
+    "zh": "一大片空着的褐色绢上，一条小船微微翘在水里；一个老人缩在船尾钓鱼，几道细细的笔痕就是全部的水波。"
+  },
+  "note": {
+    "en": "One boat, one man, a few lines for the water, and the rest left empty. For centuries people have praised that emptiness. The museum now thinks it was once a much larger painting, and that somebody, very skilfully, cut it down to this.",
+    "zh": "一条船，一个人，几笔水，剩下的全空着。几百年来，大家夸的就是这片空。馆方现在推测，它原本是一幅大画，被谁很巧妙地裁成了这样。"
+  },
+  "pick": null,
+  "tags": [
+    "river",
+    "solitude",
+    "boats",
+    "winter"
+  ]
+}

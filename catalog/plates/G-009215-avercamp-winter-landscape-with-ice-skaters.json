@@ -1,0 +1,65 @@
+{
+  "id": "G-009215",
+  "slug": "avercamp-winter-landscape-with-ice-skaters",
+  "kind": "artwork",
+  "title": {
+    "orig": "Winterlandschap met ijsvermaak",
+    "lang": "nl",
+    "en": "Winter Landscape with Ice Skaters",
+    "zh": "有人溜冰的冬景"
+  },
+  "artist": {
+    "orig": "Hendrick Avercamp",
+    "lang": "nl",
+    "en": "Hendrick Avercamp",
+    "zh": "亨德里克·阿弗坎普",
+    "dates": "1585–1634"
+  },
+  "year": 1608,
+  "year_display": {
+    "en": "c. 1608",
+    "zh": "约 1608 年"
+  },
+  "medium": {
+    "en": "Oil on panel",
+    "zh": "木板油画"
+  },
+  "institution": {
+    "name": "Rijksmuseum, Amsterdam",
+    "object_url": "https://id.rijksmuseum.nl/200108163",
+    "accession": "SK-A-1718",
+    "credit_line": "Purchased with the support of the Vereniging Rembrandt"
+  },
+  "image": {
+    "source_url": "https://iiif.micr.io/aXnzA/full/2600,/0/default.jpg",
+    "width": 1600,
+    "height": 927,
+    "retrieved": "2026-12-28",
+    "edit": "Resized only."
+  },
+  "tone": "snow",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1634. The Rijksmuseum marks this image as public domain (Public Domain Mark 1.0).",
+      "zh": "公有领域：作者卒于 1634 年。荷兰国立博物馆将此图像标为公有领域（公有领域标记 1.0）。"
+    },
+    "license": "PDM-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "alt": {
+    "en": "A frozen river in a Dutch village, seen from above, crowded with hundreds of small figures who skate, fall, play, push sledges and talk; bare trees and a brick brewhouse stand at the left under a pale sky.",
+    "zh": "从高处看一个荷兰村子里结冰的河，几百个小人在冰上溜冰、摔跤、玩球、推雪橇、说话；左边是光秃的树和一座砖房，天色很淡。"
+  },
+  "note": {
+    "en": "Hundreds of people are out on the ice, most of them for pleasure. Look at the edges too: at the left, crows and a dog are at the carcass of a horse that froze to death. Avercamp could not speak; people called him the Mute of Kampen.",
+    "zh": "几百个人在冰上，多半是来玩的。边上也别漏看：左边有乌鸦和一只狗在啃一匹冻死的马。阿弗坎普不会说话，人们叫他「坎彭的哑巴」。"
+  },
+  "pick": null,
+  "tags": [
+    "winter",
+    "ice",
+    "village",
+    "river"
+  ]
+}

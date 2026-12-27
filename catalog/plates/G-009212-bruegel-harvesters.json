@@ -1,0 +1,66 @@
+{
+  "id": "G-009212",
+  "slug": "bruegel-harvesters",
+  "kind": "artwork",
+  "title": {
+    "orig": "The Harvesters",
+    "lang": "en",
+    "en": "The Harvesters",
+    "zh": "收割者"
+  },
+  "artist": {
+    "orig": "Pieter Bruegel the Elder",
+    "lang": "nl",
+    "en": "Pieter Bruegel the Elder",
+    "zh": "老彼得·勃鲁盖尔",
+    "dates": "c. 1525–1569",
+    "dates_zh": "约 1525–1569"
+  },
+  "year": 1565,
+  "year_display": {
+    "en": "1565",
+    "zh": "1565 年"
+  },
+  "medium": {
+    "en": "Oil on wood",
+    "zh": "木板油画"
+  },
+  "institution": {
+    "name": "The Metropolitan Museum of Art",
+    "object_url": "https://www.metmuseum.org/art/collection/search/435809",
+    "accession": "19.164",
+    "credit_line": "Rogers Fund, 1919"
+  },
+  "image": {
+    "source_url": "https://images.metmuseum.org/CRDImages/ep/original/DP119115.jpg",
+    "width": 1600,
+    "height": 1179,
+    "retrieved": "2026-12-28",
+    "edit": "Cropped to the painting; resized."
+  },
+  "tone": "warm",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1569. The Metropolitan Museum of Art releases this image under CC0 through its Open Access programme.",
+      "zh": "公有领域：作者卒于 1569 年。大都会艺术博物馆通过开放获取计划以 CC0 发布此图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "A hillside of ripe wheat, half cut; under a tree at the front a group of peasants eat bread and porridge while one man lies asleep with his legs apart, and far below the land runs out to a bay with ships.",
+    "zh": "一片熟透的麦坡割了一半；前面的树下，一群农人在吃面包和粥，一个人叉着腿睡熟了；坡下的田野一直铺到停着船的海湾。"
+  },
+  "note": {
+    "en": "Some are cutting, some are eating, one is fast asleep, and ships are leaving the bay. It was one of six pictures of the seasons painted for a merchant in Antwerp. Five of them have come down to us.",
+    "zh": "有人在割麦，有人在吃饭，有一个睡熟了，远处的船正出港。安特卫普一个商人订了六幅，画一年的时节，传到今天的有五幅。"
+  },
+  "pick": null,
+  "tags": [
+    "fields",
+    "summer",
+    "village",
+    "time"
+  ]
+}

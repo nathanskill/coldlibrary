@@ -1,0 +1,65 @@
+{
+  "id": "G-009206",
+  "slug": "seurat-la-grande-jatte",
+  "kind": "artwork",
+  "title": {
+    "orig": "Un dimanche après-midi à l’Île de la Grande Jatte",
+    "lang": "fr",
+    "en": "A Sunday on La Grande Jatte — 1884",
+    "zh": "大碗岛的星期天下午"
+  },
+  "artist": {
+    "orig": "Georges Seurat",
+    "lang": "fr",
+    "en": "Georges Seurat",
+    "zh": "乔治·修拉",
+    "dates": "1859–1891"
+  },
+  "year": 1884,
+  "year_display": {
+    "en": "1884–86, painted border added 1888–89",
+    "zh": "1884–86 年，边框 1888–89 年加"
+  },
+  "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+  },
+  "institution": {
+    "name": "The Art Institute of Chicago",
+    "object_url": "https://www.artic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884",
+    "accession": "1926.224",
+    "credit_line": "Helen Birch Bartlett Memorial Collection"
+  },
+  "image": {
+    "source_url": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1686,/0/default.jpg",
+    "width": 1600,
+    "height": 1072,
+    "retrieved": "2026-12-28",
+    "edit": "Resized only."
+  },
+  "tone": "green",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1891. The Art Institute of Chicago marks this work as public domain and releases the image under CC0.",
+      "zh": "公有领域：作者卒于 1891 年。芝加哥艺术博物馆将此作品标为公有领域，并以 CC0 发布此图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "People in their Sunday clothes sit, stand and stroll on a green river bank, stiff and quiet as statues; at the right a woman with a parasol holds a monkey on a leash. Everything is built of small dots of colour.",
+    "zh": "穿着礼拜天衣服的人在绿色的河岸上或坐或站，安静得像雕像；右边一个打伞的女人牵着一只猴子。整幅画都是小色点拼成的。"
+  },
+  "note": {
+    "en": "Come close and it is all dots; step back and it is Sunday again. Seurat was twenty-four when he began. He worked on it for two years, and a few years later came back and painted a border of dots around the whole picture.",
+    "zh": "走近看全是小点，退开几步又是星期天。修拉动笔时二十四岁，画了两年，过了几年又回来，用小点在四周加了一圈边。"
+  },
+  "pick": null,
+  "tags": [
+    "river",
+    "summer",
+    "city",
+    "garden"
+  ]
+}

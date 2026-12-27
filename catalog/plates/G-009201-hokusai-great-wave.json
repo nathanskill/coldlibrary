@@ -1,0 +1,65 @@
+{
+  "id": "G-009201",
+  "slug": "hokusai-great-wave",
+  "kind": "artwork",
+  "title": {
+    "orig": "冨嶽三十六景 神奈川沖浪裏",
+    "lang": "ja",
+    "en": "Under the Wave off Kanagawa (The Great Wave)",
+    "zh": "神奈川冲浪里"
+  },
+  "artist": {
+    "orig": "葛飾北斎",
+    "lang": "ja",
+    "en": "Katsushika Hokusai",
+    "zh": "葛饰北斋",
+    "dates": "1760–1849"
+  },
+  "year": 1830,
+  "year_display": {
+    "en": "c. 1830–32",
+    "zh": "约 1830–32 年"
+  },
+  "medium": {
+    "en": "Woodblock print; ink and colour on paper",
+    "zh": "木版画，纸本设色"
+  },
+  "institution": {
+    "name": "The Metropolitan Museum of Art",
+    "object_url": "https://www.metmuseum.org/art/collection/search/45434",
+    "accession": "JP1847",
+    "credit_line": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929"
+  },
+  "image": {
+    "source_url": "https://images.metmuseum.org/CRDImages/as/original/DP130155.jpg",
+    "width": 1600,
+    "height": 1076,
+    "retrieved": "2026-12-28",
+    "edit": "Resized only."
+  },
+  "tone": "sea",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1849. The Metropolitan Museum of Art releases this image under CC0 through its Open Access programme.",
+      "zh": "公有领域：作者卒于 1849 年。大都会艺术博物馆通过开放获取计划以 CC0 发布此图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "A huge blue wave rears up at the left, its foam breaking into claws; three long boats lie under it, the rowers bent flat, and Mount Fuji stands small and white in the hollow behind.",
+    "zh": "左边一道巨大的蓝色海浪高高立起，浪头碎成一只只爪子；浪下有三条长船，桨手伏低身子；浪窝深处，富士山小小的、白白的。"
+  },
+  "note": {
+    "en": "The mountain is the small one, sitting in the hollow of the wave. Hokusai was about seventy when he drew it. A few years later he wrote that nothing he had done before seventy was worth much, and that at a hundred and ten every dot and every line would be alive. He went on drawing until he died at eighty-eight.",
+    "zh": "富士山是浪窝里那座小的。北斋画它时七十岁上下。过了几年他写道：七十岁以前画的都不值一提，到一百一十岁，一点一画都会活过来。他一直画到八十八岁去世。"
+  },
+  "pick": null,
+  "tags": [
+    "sea",
+    "mountains",
+    "boats",
+    "spring"
+  ]
+}

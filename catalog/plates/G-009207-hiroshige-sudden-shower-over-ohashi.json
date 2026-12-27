@@ -1,0 +1,65 @@
+{
+  "id": "G-009207",
+  "slug": "hiroshige-sudden-shower-over-ohashi",
+  "kind": "artwork",
+  "title": {
+    "orig": "名所江戸百景 大はしあたけの夕立",
+    "lang": "ja",
+    "en": "Sudden Shower over Shin-Ōhashi Bridge and Atake",
+    "zh": "名所江户百景 大桥安宅骤雨"
+  },
+  "artist": {
+    "orig": "歌川広重",
+    "lang": "ja",
+    "en": "Utagawa Hiroshige",
+    "zh": "歌川广重",
+    "dates": "1797–1858"
+  },
+  "year": 1857,
+  "year_display": {
+    "en": "1857",
+    "zh": "1857 年"
+  },
+  "medium": {
+    "en": "Woodblock print; ink and colour on paper",
+    "zh": "木版画，纸本设色"
+  },
+  "institution": {
+    "name": "The Art Institute of Chicago",
+    "object_url": "https://www.artic.edu/artworks/26545",
+    "accession": "1925.3742",
+    "credit_line": "Clarence Buckingham Collection"
+  },
+  "image": {
+    "source_url": "https://www.artic.edu/iiif/2/cf4a7aa2-6f16-efcf-8702-3bdd663a63ba/full/1686,/0/default.jpg",
+    "width": 1065,
+    "height": 1600,
+    "retrieved": "2026-12-28",
+    "edit": "Resized only."
+  },
+  "tone": "sea",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1858. The Art Institute of Chicago marks this work as public domain and releases the image under CC0.",
+      "zh": "公有领域：作者卒于 1858 年。芝加哥艺术博物馆将此作品标为公有领域，并以 CC0 发布此图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "Thin black lines of rain fall from a dark cloud onto a wooden bridge; people under hats and umbrellas hurry across, and one man poles a log raft down the grey-blue river.",
+    "zh": "乌云下，细密的黑色雨丝打在一座木桥上；桥上的人顶着斗笠、撑着伞匆匆过去，灰蓝的河面上，一个人正撑着木排。"
+  },
+  "note": {
+    "en": "The rain has only just started; everybody on the bridge is hurrying, and one man goes on poling his raft down the river. It was published in 1857, the year before Hiroshige died. Thirty years later, in Paris, Van Gogh copied the whole print in oil.",
+    "zh": "雨说下就下，桥上的人都缩着身子跑，河心还有一个人在撑木排。1857 年印的，第二年广重去世。三十年后，梵高在巴黎用油彩把它整幅临了一遍。"
+  },
+  "pick": null,
+  "tags": [
+    "rain",
+    "river",
+    "city",
+    "boats"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "G-009205",
+  "slug": "monet-water-lilies",
+  "kind": "artwork",
+  "title": {
+    "orig": "Nymphéas",
+    "lang": "fr",
+    "en": "Water Lilies",
+    "zh": "睡莲"
+  },
+  "artist": {
+    "orig": "Claude Monet",
+    "lang": "fr",
+    "en": "Claude Monet",
+    "zh": "克劳德·莫奈",
+    "dates": "1840–1926"
+  },
+  "year": 1906,
+  "year_display": {
+    "en": "1906",
+    "zh": "1906 年"
+  },
+  "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+  },
+  "institution": {
+    "name": "The Art Institute of Chicago",
+    "object_url": "https://www.artic.edu/artworks/16568/water-lilies",
+    "accession": "1933.1157",
+    "credit_line": "Mr. and Mrs. Martin A. Ryerson Collection"
+  },
+  "image": {
+    "source_url": "https://www.artic.edu/iiif/2/3c27b499-af56-f0d5-93b5-a7f2f1ad5813/full/1686,/0/default.jpg",
+    "width": 1600,
+    "height": 1536,
+    "retrieved": "2026-12-28",
+    "edit": "Resized only."
+  },
+  "tone": "lake",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1926. The Art Institute of Chicago marks this work as public domain and releases the image under CC0.",
+      "zh": "公有领域：作者卒于 1926 年。芝加哥艺术博物馆将此作品标为公有领域，并以 CC0 发布此图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "The surface of a pond fills the whole picture: clusters of white and pink water lilies float on blue and violet water that holds the reflections of trees and clouds.",
+    "zh": "整幅画都是池塘的水面：一丛丛白的、粉的睡莲浮在蓝紫色的水上，水里映着树和云。"
+  },
+  "note": {
+    "en": "No bank and no horizon, only the water, with the clouds lying in it. The pond was his own; he had it made three years after he bought the house at Giverny, and over the next two and a half decades he painted it about 250 times.",
+    "zh": "没有岸，也没有天边，只有水面，云躺在水里。池子是他自己家的，买下吉维尼的房子三年后修的。后来二十多年，他画了大约 250 幅。"
+  },
+  "pick": null,
+  "tags": [
+    "water",
+    "lake",
+    "flowers",
+    "garden"
+  ]
+}

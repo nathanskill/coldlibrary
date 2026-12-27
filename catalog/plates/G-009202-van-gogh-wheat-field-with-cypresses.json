@@ -1,0 +1,65 @@
+{
+  "id": "G-009202",
+  "slug": "van-gogh-wheat-field-with-cypresses",
+  "kind": "artwork",
+  "title": {
+    "orig": "Wheat Field with Cypresses",
+    "lang": "en",
+    "en": "Wheat Field with Cypresses",
+    "zh": "麦田与柏树"
+  },
+  "artist": {
+    "orig": "Vincent van Gogh",
+    "lang": "nl",
+    "en": "Vincent van Gogh",
+    "zh": "文森特·梵高",
+    "dates": "1853–1890"
+  },
+  "year": 1889,
+  "year_display": {
+    "en": "1889",
+    "zh": "1889 年"
+  },
+  "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+  },
+  "institution": {
+    "name": "The Metropolitan Museum of Art",
+    "object_url": "https://www.metmuseum.org/art/collection/search/436535",
+    "accession": "1993.132",
+    "credit_line": "Purchase, The Annenberg Foundation Gift, 1993"
+  },
+  "image": {
+    "source_url": "https://images.metmuseum.org/CRDImages/ep/original/DP-42549-001.jpg",
+    "width": 1600,
+    "height": 1253,
+    "retrieved": "2026-12-28",
+    "edit": "Cropped to the painting; resized."
+  },
+  "tone": "green",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1890. The Metropolitan Museum of Art releases this image under CC0 through its Open Access programme.",
+      "zh": "公有领域：作者卒于 1890 年。大都会艺术博物馆通过开放获取计划以 CC0 发布此图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "A field of yellow wheat bends in the wind under a sky of rolling blue, white and green strokes; two dark cypresses stand like flames at the right.",
+    "zh": "一片黄色的麦田在风里倒向一边，天空是翻滚的蓝、白、绿色笔触；右边两棵深色的柏树像火苗一样直立着。"
+  },
+  "note": {
+    "en": "Painted in the summer of 1889 near Saint-Rémy, during the year he spent in the asylum there. On 2 July he described it to his brother: cypresses, a few ears of wheat, poppies, and a blue sky like a multicoloured Scotch plaid. He counted it among his best summer landscapes, and went back to the same view three times, once with a reed pen and twice in oil.",
+    "zh": "1889 年夏天画的，那一年他住在圣雷米的精神病院。7 月 2 日他写信给弟弟：有柏树，有几穗麦子，几朵罂粟，蓝天像一块多色的苏格兰格子布。他把它算作自己最好的夏天风景之一，后来照着同一片景又画了三遍，一遍用苇管笔，两遍用油彩。"
+  },
+  "pick": null,
+  "tags": [
+    "fields",
+    "wind",
+    "summer",
+    "trees"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "G-009204",
+  "slug": "rembrandt-night-watch",
+  "kind": "artwork",
+  "title": {
+    "orig": "De Nachtwacht",
+    "lang": "nl",
+    "en": "The Night Watch",
+    "zh": "夜巡"
+  },
+  "artist": {
+    "orig": "Rembrandt van Rijn",
+    "lang": "nl",
+    "en": "Rembrandt van Rijn",
+    "zh": "伦勃朗",
+    "dates": "1606–1669"
+  },
+  "year": 1642,
+  "year_display": {
+    "en": "1642",
+    "zh": "1642 年"
+  },
+  "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+  },
+  "institution": {
+    "name": "Rijksmuseum, Amsterdam",
+    "object_url": "https://id.rijksmuseum.nl/200107928",
+    "accession": "SK-C-5",
+    "credit_line": "On loan from the City of Amsterdam"
+  },
+  "image": {
+    "source_url": "https://iiif.micr.io/PJEZO/full/2600,/0/default.jpg",
+    "width": 1600,
+    "height": 1328,
+    "retrieved": "2026-12-28",
+    "edit": "Resized only."
+  },
+  "tone": "night",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1669. The Rijksmuseum marks this image as public domain (Public Domain Mark 1.0).",
+      "zh": "公有领域：作者卒于 1669 年。荷兰国立博物馆将此图像标为公有领域（公有领域标记 1.0）。"
+    },
+    "license": "PDM-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "alt": {
+    "en": "A crowd of guardsmen with pikes, muskets, a drum and a flag comes out of a dark archway; at the front a captain in black with a red sash gives an order to his lieutenant in pale yellow, and a small girl in gold shines between the men.",
+    "zh": "一群民兵带着长矛、火枪、鼓和旗子，从昏暗的拱门里走出来；最前面，披红绶带的黑衣队长正对浅黄色衣服的副手下令，一个金色衣裙的小女孩在人群里发着光。"
+  },
+  "note": {
+    "en": "It is not night. The varnish darkened with time, and the nickname stayed. The captain has just told his men to march: nobody before had painted a group portrait in which the people were doing something. When it was moved to the town hall in 1715 a strip was cut off every side to make it fit; a small copy painted earlier shows what is missing.",
+    "zh": "画的不是夜里。清漆一年年发黑，大家才叫它《夜巡》。队长刚下令出发，在这以前，没人把集体像画成大家正在做事的样子。1715 年搬进市政厅，墙放不下，四边各被裁掉一条；好在裁之前有人临过一幅小的，后人才知道少了什么。"
+  },
+  "pick": null,
+  "tags": [
+    "night",
+    "people",
+    "light",
+    "city"
+  ]
+}

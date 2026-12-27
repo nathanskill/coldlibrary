@@ -1,0 +1,65 @@
+{
+  "id": "G-009214",
+  "slug": "friedrich-monk-by-the-sea",
+  "kind": "artwork",
+  "title": {
+    "orig": "Mönch am Meer",
+    "lang": "de",
+    "en": "The Monk by the Sea",
+    "zh": "海边的修士"
+  },
+  "artist": {
+    "orig": "Caspar David Friedrich",
+    "lang": "de",
+    "en": "Caspar David Friedrich",
+    "zh": "卡斯帕·大卫·弗里德里希",
+    "dates": "1774–1840"
+  },
+  "year": 1808,
+  "year_display": {
+    "en": "1808–10",
+    "zh": "1808–10 年"
+  },
+  "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+  },
+  "institution": {
+    "name": "Alte Nationalgalerie, Staatliche Museen zu Berlin",
+    "object_url": "https://id.smb.museum/object/965511",
+    "accession": "NG 9/85",
+    "credit_line": "Staatliche Museen zu Berlin, Nationalgalerie"
+  },
+  "image": {
+    "source_url": "https://search.smb.museum/media/images/originals/113/005/5113295.965511_ANG_NG9-85_002nR.jpg",
+    "width": 1600,
+    "height": 1029,
+    "retrieved": "2026-12-28",
+    "edit": "Resized only."
+  },
+  "tone": "sea",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1840. The Staatliche Museen zu Berlin mark this image as public domain (Public Domain Mark 1.0). Photograph: Andres Kilger.",
+      "zh": "公有领域：作者卒于 1840 年。柏林国家博物馆将此图像标为公有领域（公有领域标记 1.0）。摄影：Andres Kilger。"
+    },
+    "license": "PDM-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "alt": {
+    "en": "A tiny figure in a dark robe stands bareheaded on a strip of pale sand in front of a black sea; above him, four fifths of the picture, there is nothing but sky, dark at the water and slowly clearing to blue.",
+    "zh": "一个很小的黑衣人光着头，站在一条浅色的沙滩上，面前是黑色的海；他头上五分之四的画面全是天，靠近水面是暗的，越往上越亮，慢慢露出蓝色。"
+  },
+  "note": {
+    "en": "One man, and everything else. Friedrich worked on it for two years, changing it and painting things over until there was hardly anything left. He wrote of it: think from morning to evening, and from evening until midnight sinks, and you will still not think your way through to the other side.",
+    "zh": "一个人，剩下的全是天和海。弗里德里希画了两年，改了又盖，盖到几乎什么都不剩。他自己写道：哪怕你从早想到晚，从晚上想到沉沉的半夜，还是想不透那一边。"
+  },
+  "pick": null,
+  "tags": [
+    "sea",
+    "sky",
+    "solitude",
+    "faith"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "G-009219",
+  "slug": "juran-buddhist-retreat-by-stream-and-mountains",
+  "kind": "artwork",
+  "title": {
+    "orig": "溪山蘭若圖",
+    "lang": "zh-Hant",
+    "en": "Buddhist Retreat by Stream and Mountains",
+    "zh": "溪山兰若图"
+  },
+  "artist": {
+    "orig": "巨然",
+    "lang": "zh",
+    "en": "Juran",
+    "zh": "巨然",
+    "dates": "active c. 960–985",
+    "dates_zh": "活跃于约 960–985 年"
+  },
+  "year": 960,
+  "year_display": {
+    "en": "c. 960–85",
+    "zh": "约 960–985 年"
+  },
+  "medium": {
+    "en": "Hanging scroll; ink on silk",
+    "zh": "立轴，绢本水墨"
+  },
+  "institution": {
+    "name": "The Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1959.348",
+    "accession": "1959.348",
+    "credit_line": "Gift of Katharine Holden Thayer"
+  },
+  "image": {
+    "source_url": "https://openaccess-cdn.clevelandart.org/1959.348/1959.348_print.jpg",
+    "width": 460,
+    "height": 1600,
+    "retrieved": "2026-12-28",
+    "edit": "Resized only."
+  },
+  "tone": "ink",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the work is centuries old. The Cleveland Museum of Art releases this image under CC0 through its Open Access programme.",
+      "zh": "公有领域：作品已有数百年历史。克利夫兰艺术博物馆通过开放获取计划以 CC0 发布此图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "A tall narrow painting on dark silk: one great mountain climbs to the top of the picture, its slopes covered with soft lines and rounded boulders, and at its foot a few temple roofs stand among trees beside the water.",
+    "zh": "一幅又高又窄的绢本画：一座大山一直升到画顶，山坡上是柔软的线条和圆圆的石头；山脚下，几间寺院的屋顶藏在水边的树里。"
+  },
+  "note": {
+    "en": "The painter was a monk. Lanruo is a quiet place to live and practise, and the retreat is the few roofs at the foot of the mountain; you have to look for it. After the Southern Tang surrendered to the Song he moved north to Kaifeng, and this was probably painted there.",
+    "zh": "画画的人是个和尚。「兰若」就是清静的修行处，指的是山脚下那几间屋顶，要找一找才看得见。南唐降了宋，他也跟着北上开封，这幅大概是到了那边以后画的。"
+  },
+  "pick": null,
+  "tags": [
+    "mountains",
+    "temple",
+    "trees",
+    "faith"
+  ]
+}

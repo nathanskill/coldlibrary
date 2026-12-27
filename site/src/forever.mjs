@@ -21,6 +21,9 @@ const both = (en, zh) => ({ en, zh });
 const PICS = {
   near: { id: 'G-009023', ai: 'ice-corridor', aiTall: 'ice-corridor-portrait', alt: both('A corridor cut into blue ice, frosted card-catalogue cabinets on both sides, running on until it is out of sight', '冰里凿出的长廊，两边是结了霜的卡片柜，一直排到看不见的地方') },
   reader: { id: 'G-009039', ai: 'snow-desk', aiTall: 'desk-portrait', alt: both('An empty desk on a snowfield at night, the lamp still on over an open notebook, northern lights above', '夜里的雪原上一张空着的书桌，灯还亮着，照着摊开的本子，天上是极光') },
+  sea: { id: 'G-009214', tall: 'monk-tall', ai: 'hero-glacier', alt: both('A very large library built into a glacier, its windows lit, northern lights above; one small person with a lantern stands on the ice in front of it', '一座嵌在冰川里的巨大图书馆，窗子都亮着，天上是极光；冰面上站着一个提灯的小人') },
+  homer: { id: 'G-009210', tall: 'homer-tall', ai: 'maintainer-desk', alt: both('A desk by a tall window at dusk, the lamp on over an open notebook, a frozen lake outside', '黄昏时高窗边的一张书桌，灯亮着，照着摊开的本子，窗外是结冰的湖') },
+  angler: { id: 'G-009217', tall: 'angler-tall', ai: 'plaque-hall', alt: both('A stone wall of brass plaques under small lamps, a tall window onto a snowy lake at sunset', '石墙上一排铜牌，每块上方一盏小灯，高窗外是日落时的雪湖') },
   thought: { id: 'G-009029', ai: 'ice-letter', alt: both('A letter with a red wax seal, frozen in a block of clear ice', '一封盖着红色火漆的信，冻在一整块透明的冰里') },
   graves: { id: 'G-009047', ai: 'forest-rows', alt: both('Rows of young firs under snow, a low sun behind them', '一排排落满雪的小杉树，后面是贴着地平线的太阳') },
   boat: { id: 'G-009032', ai: 'plaque-hall', alt: both('A stone wall of brass plaques under small lamps, a tall window onto a snowy lake at sunset', '石墙上一排铜牌，每块上方一盏小灯，高窗外是日落时的雪湖') },
@@ -28,16 +31,18 @@ const PICS = {
   shelf: { id: 'G-009033', ai: 'lake-reading', alt: both('A reading hall with lamps on long tables, a window wall onto a frozen lake and snow mountains', '阅览厅里长桌上亮着台灯，整面窗外是冰湖和雪山') },
   moon: { id: 'G-009022' },
 };
+// `tall` is a cut of the same work for phones, made from the museum's own file.
 // The museum's rooms. Every plate in catalog/plates hangs in exactly one; a new one that is not listed goes to the last room.
 const MUSEUM = [
+  ['Old friends', '老朋友', '09201 09202 09203 09205 09206 09218 09208 09204 09207 09210 09212 09211 09209'],
   ['Moonlight', '月光', '09023 09022 09024 09038 09049 09045 09034 09025 09015 09017 09019 09042'],
-  ['Snow', '雪', '09047 09001 09002 09006 09046 09003 09004 09005 09009 09011 09010 09012 09013 09014 09016 09036 09043 09044 09048 09050 09051'],
+  ['Snow', '雪', '09047 09215 09001 09002 09006 09046 09003 09004 09005 09009 09011 09010 09012 09013 09014 09016 09036 09043 09044 09048 09050 09051'],
   ['Light indoors', '屋里的光', '09027 09026 09029 09041 09030 09028 09037 09039 09040 09031 09020 09033'],
-  ['Mountains and water', '山水', '09032 09007 09008 09021 09052 09018 09053 09054 09035'],
+  ['Mountains and water', '山水', '09216 09217 09214 09219 09213 09032 09007 09008 09021 09052 09018 09053 09054 09035'],
   ['People who made things', '做东西的人', '09105 09104 09101 09102 09103 09106 08007'],
   ['Things that left the Earth', '离开地球的东西', '08001 08002 08009 08005 08008 08006'],
 ].map(([en, zh, ids]) => ({ en, zh, ids: ids.split(' ').map((x) => 'G-0' + x) }));
-const STRIP = ['G-009022', 'G-009001', 'G-009037', 'G-009045', 'G-009015', 'G-009027', 'G-009048', 'G-009034', 'G-009053', 'G-009008'];
+const STRIP = ['G-009201', 'G-009202', 'G-009218', 'G-009203', 'G-009022', 'G-009205', 'G-009208', 'G-009001', 'G-009213', 'G-009015'];
 
 // ---------- marks ----------
 const REN = (x, y, k) => `<g transform="translate(${x} ${y}) scale(${k})"><path d="M-3 0L7 0L4.6 10C-3 26-17 38-38 45L-40 41.5C-22 33-8.5 19-3 0Z"/><path d="M4 12.5C11 26 23 35 43 38.5L43 42.5C34 43 29.5 46 26 51C13.5 43 5.6 31 1.4 17.5Z"/></g>`;
@@ -110,17 +115,21 @@ export function foreverPages(ctx) {
   // On a picture: surname, title, year. The full label is one tap away, on the work's own page.
   const brief = (r, lang) => {
     const c = /约|c\./.test(`${(r.year_display && (r.year_display.zh || '') + (r.year_display.en || '')) || ''}`);
-    if (lang === 'zh') return S(`${String(r.artist.zh || r.artist.en).replace(/（.*?）/g, '').split('，')[0].split('·').pop()}《${r.title.zh.replace(/[《》]/g, '').replace(/[（(：].*$/, '')}》，${/^(约 ?)?\d{3,4}(?!\d)/.test((r.year_display && r.year_display.zh) || `${r.year}`) ? `${c ? '约 ' : ''}${r.year} 年` : r.year_display.zh}`);
-    return `${esc(surname(String(r.artist.en).replace(/\s*\([^)]*\)/g, '').split(',')[0]))}, <em>${esc(r.title.en.replace(/[:(].*$/, '').trim())}</em>, ${/\d{4}/.test((r.year_display && r.year_display.en) || `${r.year}`) ? `${c ? 'c. ' : ''}${r.year}` : esc(r.year_display.en)}`;
+    if (lang === 'zh') return S(`${String(r.artist.zh || r.artist.en).replace(/（.*?）/g, '').split('，')[0].split('·').pop()}《${r.title.zh.replace(/[《》]/g, '').replace(/[（(：].*$/, '')}》，`) + `<span class="nw">${S(/^(约 ?)?\d{3,4}(?!\d)/.test((r.year_display && r.year_display.zh) || `${r.year}`) ? `${c ? '约 ' : ''}${r.year} 年` : r.year_display.zh)}</span>`;
+    return `${esc((/^(zh|ja|ko)/.test(r.artist.lang || '') ? String : surname)(String(r.artist.en).replace(/\s*\([^)]*\)/g, '').split(',')[0]))}, <em>${esc(r.title.en.replace(/[:(].*$/, '').trim())}</em>, ${/\d{4}/.test((r.year_display && r.year_display.en) || `${r.year}`) ? `${c ? 'c. ' : ''}${r.year}` : esc(r.year_display.en)}`;
   };
   const hero = (lang, key, o) => {
     const { T, to } = P(lang), p = PICS[key], r = open.plateById.get(p.id), eager = o.eager !== false, photo = r.kind === 'photograph';
-    return `<section class="fv-hero${o.cls ? ' ' + o.cls : ''}" data-pic="${key}"${o.face ? ` data-face="${o.face}"` : ''}><picture class="old">${plateImg(lang, r, '(max-width: 599px) 230vw, 100vw', eager ? ' fetchpriority="high" decoding="async"' : ' loading="lazy" decoding="async"')}</picture>${p.ai ? picture({ name: p.ai, portrait: p.aiTall || null, alt: p.alt[lang], cls: 'ai' }) : ''}
+    return `<section class="fv-hero${o.cls ? ' ' + o.cls : ''}" data-pic="${key}"${o.day === undefined ? '' : ` data-day="${o.day}"`}><picture class="old">${p.tall ? `<source media="(max-width: 599px)" srcset="/assets/img/${p.tall}.jpg">` : ''}${plateImg(lang, r, '(max-width: 599px) 230vw, 100vw', eager ? ' fetchpriority="high" decoding="async"' : ' loading="lazy" decoding="async"')}</picture>${p.ai ? picture({ name: p.ai, portrait: p.aiTall || null, alt: p.alt[lang], cls: 'ai' }) : ''}
 <div class="fv-hero-tx">${o.tx || h1(lang, o.en, o.zh, o.tag || 'h1')}${o.go ? `<p class="fv-hero-go">${o.go[0] ? `<a href="${to(o.go[0])}">${o.go[3] ? `<span class="old">${T(o.go[1], o.go[2])}</span><span class="ai">${T(o.go[3], o.go[4])}</span>` : T(o.go[1], o.go[2])}${arrowR}</a>` : T(o.go[1], o.go[2])}</p>` : ''}</div>
 <div class="fv-hero-bar"><span class="old"><a href="${plateHref(lang, r)}">${brief(r, lang)}</a></span>${p.ai ? `<button class="fv-art" type="button" data-art-switch aria-label="${lang === 'zh' ? '换一种画面：名画或馆景' : 'Switch between paintings and scenes of the library'}"><i class="o">${photo ? T('Photograph', '照片') : T('Painting', '名画')}</i><i class="a">${T('The library', '馆景')}</i></button>` : ''}</div></section>`;
   };
+  const label = (lang, id) => { const r = open.plateById.get(id); return `<a class="fv-w" href="${plateHref(lang, r)}"><span><b>${nameOf(r, lang)}</b><small>${byOf(r, lang)}${lang === 'zh' ? S('，' + yearOf(r, lang)) : ', ' + yearOf(r, lang)}</small></span></a>`; };
   // One work on the museum's wall.
   const hung = (lang, id, h) => { const r = open.plateById.get(id); return `<a class="fv-w" href="${plateHref(lang, r)}">${plateImg(lang, r, h ? `${Math.round((h * r.image.width) / r.image.height)}px` : '(min-width: 900px) 1024px, 100vw', ' loading="lazy" decoding="async"')}<span><b>${nameOf(r, lang)}</b><small>${byOf(r, lang)}${lang === 'zh' ? S('，' + yearOf(r, lang)) : ', ' + yearOf(r, lang)}</small></span></a>`; };
+
+  // Streams and Mountains without End, whole: it starts at its right end and unrolls to the left, the way a handscroll is read.
+  const longScroll = (lang) => { const { T } = P(lang), r = open.plateById.get('G-009216'); return `<div class="fv-long" tabindex="0" role="region" aria-label="${T('Streams and Mountains without End: scroll to the left', '溪山无尽图，往左看')}"><img src="/assets/img/streams-scroll.jpg" width="3086" height="496" alt="${esc(r.alt[lang])}" loading="lazy" decoding="async"></div>`; };
 
   /* ------------------------------------------------------------------ front page */
   page({
@@ -132,15 +141,16 @@ export function foreverPages(ctx) {
       const { T, H, to } = P(lang);
       const gift = (s, en, zh, fen, fzh, pen, pzh, gen, gzh) => `<a class="fv-gift" href="${to(s)}"><span class="g1"><b>${H(en, zh)}</b><small>${T(fen, fzh)}</small></span><span class="g2">${T(pen, pzh)}</span><span class="g3">${T(gen, gzh)}${arrowR}</span></a>`;
       // A picture, a title and one line that opens the door. Nothing here has to be worked out (founder, 2026-12-28).
-      const faceA = hero(lang, 'near', { cls: 'fv-face', face: 1, en: 'Ever closer to forever', zh: '无限趋近于永恒', go: ['hundred-million-years', 'A library that means to stay open for a hundred million years', '一座打算开一亿年的图书馆'] });
-      const faceB = hero(lang, 'reader', { cls: 'fv-face', face: 2, tag: 'h2', eager: false, en: 'Some thoughts take more than one life', zh: '念头比人活得久', go: ['make-it-real', 'Write down yours', '写下你的念头', 'The lamp is still on. Write down yours', '灯还亮着，写下你的念头'] });
+      // Four pictures take turns at the door, a day each (prefs.js counts from 1 January 2027); the other one of the pair closes the page.
+      const door = (key, day) => (day % 2 === 0 ? hero(lang, key, { cls: 'fv-face', day, tag: 'h2', eager: false, en: 'Ever closer to forever', zh: '无限趋近于永恒', go: ['hundred-million-years', 'A library that means to stay open for a hundred million years', '一座打算开一亿年的图书馆'] })
+        : hero(lang, key, { cls: 'fv-face', day, tag: 'h2', eager: false, en: 'Some thoughts take more than one life', zh: '念头比人活得久', go: ['make-it-real', 'Write down yours', '写下你的念头', 'The lamp is still on. Write down yours', '灯还亮着，写下你的念头'] }));
       const wall = `<section class="fv-mus"><div class="fv-wrap"><a class="fv-mus-h" href="${to('museum')}"><b>${H('Museum', '博物馆')}</b><span>${T(`${open.plates.length} works`, `${open.plates.length} 幅，进去看`)}${arrowR}</span></a></div><div class="fv-strip">${STRIP.map((id) => hung(lang, id, 230)).join('')}</div></section>`;
       const first = open.byId.get(days.days[0]);
       const today = `<section class="fv-today"><div class="fv-wrap"><a href="${to('first-hundred')}" data-today><span class="d1">${y9()}<span data-date>${T(' 1 January', ' 年 1 月 1 日')}</span></span><span class="d2" data-today-go>${T('Page 1 opens on 1 January', '1 月 1 日翻开第 1 页')}${arrowR}</span></a></div></section>`;
-      return `<div class="fv-front">${faceA}<section class="fv-gifts"><div class="fv-wrap"><h2 class="fv-gh">${T('Three things to give', '往外给三样东西')}</h2><div class="gs">
+      return `<div class="fv-front"><h1 class="fv-gh">${T('Cold Library', '冷冻图书馆')}</h1>${['sea', 'reader', 'near', 'homer'].map(door).join('')}<section class="fv-gifts"><div class="fv-wrap"><h2 class="fv-gh">${T('Three things to give', '往外给三样东西')}</h2><div class="gs">
 ${gift('make-it-real', 'Make It Real', '显化', 'for the living', '给活着的人', 'Write down one thought. Take a slip with today’s date on it.', '写下一个念头，领一张标着今天的纸。', 'Write it down', '写下来')}
 ${gift('eternal-cemetery', 'Eternal Cemetery', '永恒墓地', 'for those who have gone', '给走了的人', 'A name, two dates, one line.', '一个名字，两个日子，一句话。', 'Go in', '进去看看')}
-${gift('eternal-prize', 'Eternal Prize', '永恒奖', 'for the works', '给作品', 'Most of the authors can no longer come. Accept it for them.', '作者多半领不到了，你替他领。', 'Accept it', '去领')}</div></div></section>${today}${wall}${faceB}</div>`;
+${gift('eternal-prize', 'Eternal Prize', '永恒奖', 'for the works', '给作品', 'Most of the authors can no longer come. Accept it for them.', '作者多半领不到了，你替他领。', 'Accept it', '去领')}</div></div></section>${today}${wall}</div>`;
     },
   });
 
@@ -206,7 +216,7 @@ ${wish ? `<blockquote class="fv-wish"><p>${T(wish.en, wish.zh)}</p><footer><a hr
       const { T, H, to } = P(lang);
       const cells = Array.from({ length: 12 }, (_, i) => { const p = prizes.find((x) => x.year === now.year && x.month === i + 1); return p ? `<li class="on" title="${lang === 'zh' ? open.byId.get(p.work).title.zh : esc(open.byId.get(p.work).title.en)}">${SEAL}</li>` : `<li${i === 11 ? ' class="last"' : ''}>${i + 1}</li>`; }).join('');
       const why = (k, en, zh) => `<div><dt>${H(en, zh)}</dt><dd>${T(now.why[k].en, now.why[k].zh)}${now.why[k].source ? ` <a href="${esc(now.why[k].source)}" rel="noopener">${T('source', '出处')}</a>` : ''}</dd></div>`;
-      return `${hero(lang, 'boat', { cls: 'low', tx: `<p class="fv-hero-k">${H('Eternal Prize', '永恒奖')} <span>${y9(now.year)}${T(' ' + MONTHS[now.month - 1], ' 年 ' + now.month + ' 月')}</span></p><h1 class="fv-work">${D(won.title.zh)}</h1><p class="fv-sub">${lang === 'zh' ? `${S(won.author.zh)}　<span lang="en">${esc(won.title.en)}</span>` : `${esc(won.author.en)}, <em>${esc(won.title.en)}</em>`}</p>` })}<div class="fv-wrap fv-prize"><div class="fv-pz"><p class="fv-poem">${lang === 'zh' ? now.lines.zh.map((x) => S(x)).join('<br>') : now.lines.en.map(esc).join('<br>')}</p>
+      return `${hero(lang, now.pic || 'boat', { cls: 'low', tx: `<p class="fv-hero-k">${H('Eternal Prize', '永恒奖')} <span>${y9(now.year)}${T(' ' + MONTHS[now.month - 1], ' 年 ' + now.month + ' 月')}</span></p><h1 class="fv-work">${D(won.title.zh)}</h1><p class="fv-sub">${lang === 'zh' ? `${S(won.author.zh)}　<span lang="en">${esc(won.title.en)}</span>` : `${esc(won.author.en)}, <em>${esc(won.title.en)}</em>`}</p>` })}<div class="fv-wrap fv-prize"><div class="fv-pz"><p class="fv-poem">${lang === 'zh' ? now.lines.zh.map((x) => S(x)).join('<br>') : now.lines.en.map(esc).join('<br>')}</p>
 <p class="fv-when">${T(now.written.en, now.written.zh)}${T('. Twelve hundred years now', '，一千两百年了')}</p></div>
 <div class="fv-pw"><dl class="fv-why">${why('history', 'History', '历史')}${why('beauty', 'Beauty', '审美')}${why('seeking', 'Seeking', '慕道')}</dl>
 <form class="fv-form" data-accept data-work="${esc(won.title.zh)}" data-work-en="${esc(won.title.en)}" data-by="${esc(won.author.zh)}" data-by-en="${esc(won.author.en)}" data-life="${esc(won.author.dates)}" data-month="${now.month}" data-year="${now.year}" novalidate>
@@ -251,6 +261,7 @@ ${wish ? `<blockquote class="fv-wish"><p>${T(wish.en, wish.zh)}</p><footer><a hr
 ${band('p3', H('3.66 million years ago', '三百六十六万年前'), T('One walked in another’s footprints', '一个踩着另一个的脚印走'), `${T('The footprints are still there. ', '脚印还在。')}${ref('https://elifesciences.org/articles/19568', 'Australopithecus, Laetoli, Tanzania', '南方古猿，坦桑尼亚，莱托里')}`, ICON.feet)}
 ${band('p2', H('67,800 years ago', '六万七千八百年前'), T('A hand was held against a rock wall', '一只手按在岩壁上'), `${T('At least that long ago. ', '至少这么久了。')}${ref('https://www.nature.com/articles/s41586-025-09968-y', 'Muna Island, Indonesia', '印尼，穆纳岛')}`, ICON.hand)}
 ${band('p1', H('2,100 years ago', '两千一百年前'), T('One book, the Records of the Grand Historian', '一部《史记》'), T('The first copy is long gone. People kept copying it.', '原稿早没了，靠人一代代抄下来。'), ICON.book)}
+<section class="fv-nine"><div class="fv-wrap"><h3>${H('900 years ago', '九百年前')}</h3><p>${T('One long painting. Whoever made it left no name.', '一卷山水，画的人没留名字')}</p></div>${longScroll(lang)}<div class="fv-wrap"><blockquote>${lang === 'zh' ? `${S('物经累变而尚存，')}<br>${S('是物之有寿者也。')}` : 'It has been through change after change, and it is still here. This is a thing with a long life.'}</blockquote><small>${T('Yang Mao, aged eighty, written after the painting in 1380. ', '杨懋，八十岁，1380 年写在画后。')}<a href="${plateHref(lang, open.plateById.get('G-009216'))}">${T('Streams and Mountains without End', '《溪山无尽图》')}</a></small></div></section>
 <section class="fv-now"><div class="fv-wrap">${SEAL}<div><b>${H('Today', '今天')}</b><span>${y9(FIRST, true)}<span data-date>${T(' 1 January', ' 年 1 月 1 日')}</span></span><small>${T('The year has nine places, enough for a hundred million years.', '年份留了九位，够写到一亿年以后。')}</small></div><p>${T('Looking ahead: the further on, the fewer can read it, so the less we send.', '往前走：越往后，看得懂的越少，带的就越少。')}</p></div></section>
 ${ahead}
 <section class="fv-inf"><div class="fv-wrap"><div><h2>${H('Carving is one way. Copying is the other.', '刻是一条路，抄是另一条')}</h2><p>${T('Every word in this library fits in one file, about the size of a photo on your phone. Take a copy, and it has one more life. Inside it says how to open the library again.', '整座馆的字压成一个文件，跟一张手机照片差不多大。你带走一份，它就多活一份。里面写了怎么重新开馆。')}</p><p class="fv-acts"><a class="fv-btn" href="/cold-library.zip" download>${T('Take the whole library', '带走整座馆')}　${mb}</a></p></div><svg class="i-inf" viewBox="0 0 96 50" aria-hidden="true"><path d="M48 25C39 11 29 4 19 4C9 4 3 13 3 25C3 37 9 46 19 46C29 46 39 39 48 25C57 11 67 4 77 4C87 4 93 13 93 25C93 37 87 46 77 46C67 46 57 39 48 25Z"/></svg></div></section></div>`;
@@ -334,7 +345,7 @@ ${ahead}
     description: both(`${open.plates.length} paintings, prints and photographs, all free to use: moonlight, snow, light indoors, mountains and water. Each says who made it, when, and where it is kept.`, `${open.plates.length} 幅能自由使用的画、版画和照片：月光、雪、屋里的光、山水。每幅都写着是谁、哪年、现在收在哪。`),
     render: (lang) => {
       const { T, H } = P(lang);
-      return `${hero(lang, 'moon', { cls: 'low', en: 'Museum', zh: '博物馆', go: ['', `${open.plates.length} works, all free to use. Each says where it comes from.`, `${open.plates.length} 幅，都能拿去用，每幅写着出处。`] })}${MUSEUM.map((m) => `<section class="fv-room"><div class="fv-wrap"><h2>${H(m.en, m.zh)} <small>${lang === 'zh' ? `<span lang="en">${esc(m.en)}</span>` : ''}</small></h2><div class="fv-lead1">${hung(lang, m.ids[0], 0)}</div></div><div class="fv-strip hang">${m.ids.slice(1).map((id) => hung(lang, id, 230)).join('')}</div></section>`).join('')}`;
+      return `${hero(lang, 'moon', { cls: 'low', en: 'Museum', zh: '博物馆', go: ['', `${open.plates.length} works, all free to use. Each says where it comes from.`, `${open.plates.length} 幅，都能拿去用，每幅写着出处。`] })}${MUSEUM.map((m) => `<section class="fv-room"><div class="fv-wrap"><h2>${H(m.en, m.zh)} <small>${lang === 'zh' ? `<span lang="en">${esc(m.en)}</span>` : ''}</small></h2>${m.ids[0] === 'G-009216' ? '' : `<div class="fv-lead1">${hung(lang, m.ids[0], 0)}</div>`}</div>${m.ids[0] === 'G-009216' ? `${longScroll(lang)}<div class="fv-wrap fv-lead1">${label(lang, m.ids[0])}</div>` : ''}<div class="fv-strip hang">${m.ids.slice(1).map((id) => hung(lang, id, 230)).join('')}</div></section>`).join('')}`;
     },
   });
 
