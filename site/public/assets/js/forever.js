@@ -10,9 +10,9 @@
   function $$(s, e) { return [].slice.call((e || d).querySelectorAll(s)); }
   function base(p) { return (ZH ? '' : '/en') + (p ? '/' + p : ZH ? '/' : ''); }
 
-  /* ---------- the date, in nine places, and today's page ---------- */
+  /* ---------- the date and today's page; nine places only on the hundred-million-year page ---------- */
   function nine(y) { var s = String(y).padStart(9, '0'), n = s.search(/[1-9]/); return [s.slice(0, n), s.slice(n)]; }
-  function setNine(el, y) { var p = nine(y); el.textContent = ''; var u = d.createElement('u'); u.textContent = p[0]; el.append(u, p[1]); }
+  function setNine(el, y) { if (!el.closest('.fv-now')) { el.textContent = y; return; } var p = nine(y); el.textContent = ''; var u = d.createElement('u'); u.textContent = p[0]; el.append(u, p[1]); }
   function utc(x) { return Date.UTC(x.getFullYear(), x.getMonth(), x.getDate()); }
   // Page 1 is 1 January. 29 February has no page of its own: that day keeps the page before it.
   function pageOf(x) {
@@ -97,7 +97,7 @@
   function title(g, zh, en, y) { g.textAlign = 'center'; g.fillStyle = INK; g.font = WT + '58px ' + DISP; if ('letterSpacing' in g) g.letterSpacing = ZH ? '16px' : '0px'; g.fillText(T(en, zh), W / 2 + (ZH ? 8 : 0), y); if ('letterSpacing' in g) g.letterSpacing = '0px'; }
   function seal(g) { var s = $('.fv-seal'), z = 128, x = W - X - z, y = H - 92 - z; g.fillStyle = SEAL; g.fillRect(x, y, z, z); g.fillStyle = '#EEF2F1'; paths(g, s, x, y, z); }
   function dateOn(g, x, y, s, pre) { // s: YYYYMMDD
-    var y4 = nine(s.slice(0, 4)), rest = ZH ? ' 年 ' + (+s.slice(4, 6)) + ' 月 ' + (+s.slice(6)) + ' 日' : ', ' + (+s.slice(6)) + ' ' + MONTHS[+s.slice(4, 6) - 1];
+    var y4 = ['', s.slice(0, 4)], rest = ZH ? ' 年 ' + (+s.slice(4, 6)) + ' 月 ' + (+s.slice(6)) + ' 日' : ', ' + (+s.slice(6)) + ' ' + MONTHS[+s.slice(4, 6) - 1];
     g.textAlign = 'left'; g.font = '400 31px ' + TEXT; g.fillStyle = MU; if (pre) { g.fillText(pre, x, y); x += g.measureText(pre).width + 8; }
     g.globalAlpha = .38; g.fillText(y4[0], x, y); g.globalAlpha = 1; x += g.measureText(y4[0]).width; g.fillStyle = INK; g.fillText(y4[1], x, y); x += g.measureText(y4[1]).width; g.fillStyle = MU; g.fillText(rest, x, y);
   }

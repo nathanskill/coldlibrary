@@ -137,7 +137,8 @@ Founder, 28 December 2026: "怎么让cold library真的在ai时代变成永恒 �
   who have gone, 永恒奖 (`/eternal-prize`) to works. Three measures decide: 历史 history, 审美 beauty, 慕道 seeking.
 - **Nothing on the front page may need explaining** (founder, 28 December 2026, on a chart of an endless curve, a double rule in the head and
   the sentence under it: "不好看 没有设计感 不舒服 意义不明"). All three are gone: no diagrams, legends or decorative rules there. A picture, a
-  title and one line that opens a door. Years are written with nine places (000002027); the zeros are for those who come after.
+  title and one line that opens a door. Years are plain; only
+  `/hundred-million-years` writes them with nine places (000002026), where that is the subject.
 - Designed for a hundred million years (`/hundred-million-years`): the longer, the less, because fewer can read it. A hundred volumes, one
   volume, one page, one picture, one mark (仌). `catalog/forever/layers.json` holds the state of each: `null` shows "还没送 / not sent yet".
   **Write a date only when the thing has really been printed, sent or cut.** Carving is one way, copying is the other: `/cold-library.zip`

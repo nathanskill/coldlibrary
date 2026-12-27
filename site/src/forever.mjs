@@ -1,7 +1,7 @@
 // The rooms of 2026-12-28 (founder: "按照万年一亿年来设计 无限趋近于永恒"). The library does not only keep things, it gives:
 // 显化 to the living, 永恒墓地 to those who have gone, 永恒奖 to works; judged by history, beauty and seeking.
-// One picture runs through all of it: two dates and a line. A person's line stops, a thought's line is walked on by
-// others, a work's line is still going. Pages here use their own frame (header, footer, type, colours): `.fv`.
+// Nothing on these pages may need a legend: pictures from the library's own set, plain sentences, no diagrams.
+// Pages here use their own frame (header, footer, type, colours): `.fv`.
 // Data: catalog/forever/. Type: song.mjs (Cold Song). Script: assets/js/forever.js. Styles: css/70-forever.css.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -31,7 +31,7 @@ const top = (lang, slug) => {
   const at = (s) => (slug === s ? ' aria-current="page"' : '');
   return `<header class="fv-head"><div class="fv-wrap"><div class="fv-top">
   <a class="fv-brand" href="${href(lang, '')}" aria-label="${T('Cold Library, front page', '冷冻图书馆，首页')}">${SEAL}${WORDMARK}<span class="fv-lat">Cold Library</span></a>
-  <nav class="fv-nav" aria-label="${T('Rooms', '各间')}">${ROOMS.map(([s, en, zh]) => `<a href="${href(lang, s)}"${at(s)}>${lang === 'zh' ? S(zh) : en}</a>`).join('')}</nav>
+  <nav class="fv-nav" aria-label="${T('Rooms', '各间')}">${ROOMS.map(([s, en, zh]) => `<a href="${href(lang, s)}"${at(s)}>${lang === 'zh' ? S(zh) : en.replace('A Hundred Million', '100 Million')}</a>`).join('')}</nav>
   <span class="fv-tools"><a href="${href(lang, 'contents')}"${at('contents')}>${lang === 'zh' ? S('目录') : 'Contents'}</a><a href="${href(other, slug)}" hreflang="${htmlLang(other)}" lang="${htmlLang(other)}" data-switch-lang="${other}">${lang === 'zh' ? 'EN' : S('中文')}</a></span>
 </div></div></header>`;
 };
@@ -42,7 +42,7 @@ const foot = (lang) => {
 };
 export const foreverChrome = (lang, slug) => ({ header: top(lang, slug), footer: foot(lang) });
 
-// ---------- the two lines ----------
+// ---------- years ----------
 // A person's years from the catalogue's own date string, or null when they are not known well enough to draw.
 export function life(dates) {
   const s = String(dates || '').trim();
@@ -53,24 +53,15 @@ export function life(dates) {
   return { b: bc1 ? -m[2] : +m[2], d: bc2 ? -m[5] : +m[5], circa: !!(m[1] || m[4]), after: /after/.test(m[4] || '') };
 }
 const span = (a, b) => b - a - (a < 0 && b > 0 ? 1 : 0);
-const pct = (x) => `${Math.max(0, Math.min(100, x)).toFixed(1)}%`;
-const bar = (inner, cls = '') => `<svg class="fv-l${cls}" width="100%" height="14" aria-hidden="true" focusable="false">${inner}</svg>`;
-const ink = (x, w) => `<rect class="k" x="${pct(x)}" y="5.5" width="${pct(w)}" height="3"/>`;
-const ice = (x, w) => `<rect class="c" x="${pct(x)}" y="5" width="${pct(w)}" height="4"/>`;
-const tick = (x, cls = 'k', dx = 0) => `<rect class="${cls}" x="${pct(x)}" y="1" width="2" height="12"${dx ? ` transform="translate(${dx})"` : ''}/>`;
-const ring = (x, dx = 0) => `<circle class="o" cx="${pct(x)}" cy="7" r="4.8"${dx ? ` transform="translate(${dx})"` : ''}/>`;
-const arrow = `<svg x="100%" y="0" width="13" height="14" overflow="visible"><path class="c" d="M-1 0L12 7L-1 14Z"/></svg>`;
-// A line on which the work or thought is still going: a person's line above, the work's below, on one scale.
-function twoLines(lang, { who, wl, born, died, circa, what, year, circaWork }) {
-  const T = t(lang), Y = FIRST, from = born ?? year, all = span(from, Y);
-  const n = born != null ? span(born, died) : 0, age = span(year, Y);
-  const yrs = (c, k, cls = '') => (lang === 'zh' ? `${c ? S('约') + ' ' : ''}<span${cls}>${k}</span> ${S('年')}` : `${c ? 'about ' : ''}<span${cls}>${k.toLocaleString('en')}</span> years`);
-  return `<div class="fv-two">
-${born != null ? `<div class="fv-k"><b>${who}</b><i>${yrs(circa, n)}</i></div>${bar(ink(0, Math.max(1.4, (n / all) * 100)) + ring(Math.max(1.4, (n / all) * 100), 2))}` : ''}
-<div class="fv-k"><b>${what}</b><i>${yrs(circaWork, age, ` data-since="${year}"`)}${lang === 'zh' ? S('，还在走') : ', still going'}</i></div>${bar(`<rect class="c" x="${pct((span(from, year) / all) * 100)}" y="5" width="${pct(100 - (span(from, year) / all) * 100)}" height="4"/>${arrow}`, ' fv-go')}</div>`;
+// A person's years and the work's, in one sentence. The script adds a year to the work every year.
+function lived(lang, { who, life: l, thing, year, circa }) {
+  const zh = lang === 'zh', age = span(year, FIRST), k = (n, c, since) => (zh ? `${c ? S('约') : ''} <b${since ? ` data-since="${since}"` : ''}>${n}</b> ${S('年')}` : `${c ? 'about ' : ''}<b${since ? ` data-since="${since}"` : ''}>${n.toLocaleString('en')}</b>`);
+  if (zh) return `${l ? `${who}${S('活了')}${k(span(l.b, l.d), l.circa)}${S('，')}` : ''}${S(thing[1])}${S('活了')}${k(age, circa, year)}${S('。')}`;
+  return `${l ? `${who} lived ${k(span(l.b, l.d), l.circa)} years. ` : ''}${thing[0]} has lived ${k(age, circa, year)}${l ? '' : ' years'}.`;
 }
 
-const y9 = (y = FIRST) => { const s = String(y).padStart(9, '0'), n = s.search(/[1-9]/); return `<span class="y9" data-y9><u>${s.slice(0, n)}</u>${s.slice(n)}</span>`; };
+// Nine places only where a hundred million years is the subject; anywhere else the zeros look like a mistake.
+const y9 = (y = FIRST, nine = false) => { const s = String(y).padStart(9, '0'), n = s.search(/[1-9]/); return `<span class="y9" data-y9>${nine ? `<u>${s.slice(0, n)}</u>` : ''}${s.slice(n)}</span>`; };
 const arrowR = '<span aria-hidden="true"> →</span>';
 
 export function foreverPages(ctx) {
@@ -85,6 +76,10 @@ export function foreverPages(ctx) {
   // title with its counterpart in the other language underneath
   const h1 = (lang, en, zh, tag = 'h1') => { const { H, other } = P(lang); return `<${tag} class="fv-h">${H(en, zh)}</${tag}><p class="fv-sub">${other(en, zh)}</p>`; };
 
+  // A picture with the title on it; `go` is the one line that opens a door.
+  const hero = (lang, o) => { const { T, to } = P(lang); return `<section class="fv-hero${o.cls ? ' ' + o.cls : ''}" data-pic="${o.pic}"${o.face ? ` data-face="${o.face}"` : ''}>${picture({ name: o.name, portrait: o.portrait || null, alt: lang === 'zh' ? o.alt_zh : o.alt_en, eager: o.eager !== false })}
+<div class="fv-hero-tx">${h1(lang, o.en, o.zh, o.tag || 'h1')}${o.go ? `<p class="fv-hero-go"><a href="${to(o.go[0])}">${T(o.go[1], o.go[2])}${arrowR}</a></p>` : ''}</div><small class="fv-hero-cr">${T('Generated image', '生成图像')}</small></section>`; };
+
   /* ------------------------------------------------------------------ front page */
   page({
     slug: '', bodyClass: 'fv-home fv-over',
@@ -95,16 +90,14 @@ export function foreverPages(ctx) {
       const { T, H, to } = P(lang);
       const gift = (s, en, zh, fen, fzh, pen, pzh, gen, gzh) => `<a class="fv-gift" href="${to(s)}"><span class="g1"><b>${H(en, zh)}</b><small>${T(fen, fzh)}</small></span><span class="g2">${T(pen, pzh)}</span><span class="g3">${T(gen, gzh)}${arrowR}</span></a>`;
       // A picture, a title and one line that opens the door. Nothing here has to be worked out (founder, 2026-12-28).
-      const face = (n, o) => `<section class="fv-face fv-hero" data-face="${n}" data-pic="${o.pic}">${picture({ name: o.name, portrait: o.portrait, alt: lang === 'zh' ? o.alt_zh : o.alt_en, eager: n === 1 })}
-<div class="fv-hero-tx">${h1(lang, o.en, o.zh, n === 1 ? 'h1' : 'h2')}<p class="fv-hero-go"><a href="${to(o.to)}">${T(o.line_en, o.line_zh)}${arrowR}</a></p></div><small class="fv-hero-cr">${T('Generated image', '生成图像')}</small></section>`;
-      const faceA = face(1, { pic: 'corridor', name: 'ice-corridor', portrait: 'ice-corridor-portrait', en: 'Ever closer to forever', zh: '无限趋近于永恒', to: 'hundred-million-years',
-        line_en: 'A library that means to stay open for a hundred million years', line_zh: '一座打算开一亿年的图书馆',
+      const faceA = hero(lang, { cls: 'fv-face', face: 1, pic: 'corridor', name: 'ice-corridor', portrait: 'ice-corridor-portrait', en: 'Ever closer to forever', zh: '无限趋近于永恒',
+        go: ['hundred-million-years', 'A library that means to stay open for a hundred million years', '一座打算开一亿年的图书馆'],
         alt_en: 'A corridor cut into blue ice, frosted card-catalogue cabinets on both sides, running on until it is out of sight', alt_zh: '冰里凿出的长廊，两边是结了霜的卡片柜，一直排到看不见的地方' });
-      const faceB = face(2, { pic: 'desk', name: 'snow-desk', portrait: 'desk-portrait', en: 'Some thoughts take more than one life', zh: '念头比人活得久', to: 'make-it-real',
-        line_en: 'The lamp is still on. Write down yours', line_zh: '灯还亮着，写下你的',
+      const faceB = hero(lang, { cls: 'fv-face', face: 2, tag: 'h2', eager: false, pic: 'desk', name: 'snow-desk', portrait: 'desk-portrait', en: 'Some thoughts take more than one life', zh: '念头比人活得久',
+        go: ['make-it-real', 'The lamp is still on. Write down yours', '灯还亮着，写下你的念头'],
         alt_en: 'An empty desk on a snowfield at night, the lamp still on over an open notebook, northern lights above', alt_zh: '夜里的雪原上一张空着的书桌，灯还亮着，照着摊开的本子，天上是极光' });
       const first = open.byId.get(days.days[0]);
-      const today = `<section class="fv-today"><div class="fv-wrap"><a href="${to('first-hundred')}" data-today><span class="d1">${y9()}<span data-date>${T(' 1 January', ' 年 1 月 1 日')}</span></span><span class="d2" data-today-go>${T('Page 1 opens on 1 January', '1 月 1 日翻开第 1 页')}${arrowR}</span></a><p class="fv-tiny">${T('The year has nine places, enough for a hundred million years.', '年份留了九位，够写到一亿年以后。')}</p></div></section>`;
+      const today = `<section class="fv-today"><div class="fv-wrap"><a href="${to('first-hundred')}" data-today><span class="d1">${y9()}<span data-date>${T(' 1 January', ' 年 1 月 1 日')}</span></span><span class="d2" data-today-go>${T('Page 1 opens on 1 January', '1 月 1 日翻开第 1 页')}${arrowR}</span></a></div></section>`;
       return `<div class="fv-front">${faceA}<section class="fv-gifts"><div class="fv-wrap"><h2 class="fv-gh">${T('Three things to give', '往外给三样东西')}</h2><div class="gs">
 ${gift('make-it-real', 'Make It Real', '显化', 'for the living', '给活着的人', 'Write down one thought. Take a slip with today’s date on it.', '写下一个念头，领一张标着今天的纸。', 'Write it down', '写下来')}
 ${gift('eternal-cemetery', 'Eternal Cemetery', '永恒墓地', 'for those who have gone', '给走了的人', 'A name, two dates, one line.', '一个名字，两个日子，一句话。', 'Go in', '进去看看')}
@@ -114,29 +107,30 @@ ${gift('eternal-prize', 'Eternal Prize', '永恒奖', 'for the works', '给作�
 
   /* ------------------------------------------------------------------ 显化 */
   const THOUGHTS = [
-    { en: 'Fermat’s Last Theorem', zh: '费马大定理', n: 358, circa: 1, at: 28 / 358, a: ['c. 1637, written in a margin', '约 1637 写在书边上'], b: ['1995, proved by others', '1995 别人证出来，发表'] },
-    { en: 'Gravitational waves', zh: '引力波', n: 99, at: 39 / 99, a: ['1916, worked out on paper', '1916 算出来'], b: ['2015, measured', '2015 真的测到了'] },
-    { en: 'Halley’s Comet', zh: '哈雷彗星', n: 53, at: 37 / 53, a: ['1705, he said it would return', '1705 算出它会回来'], b: ['1758, others saw it return', '1758 别人看见它回来'] },
-    { en: 'Records of the Grand Historian', zh: '史记', n: 19, circa: 1, at: 0, a: ['110 BCE, a father’s dying charge', '前 110 父亲临终托付'], b: ['c. 91 BCE, his son finished it', '约前 91 儿子写成'] },
-    { en: 'Compendium of Materia Medica', zh: '本草纲目', n: 44, at: 41 / 44, a: ['1552, begun', '1552 动笔'], b: ['1596, printed by others', '1596 别人替他印出来'] },
+    { en: 'Fermat’s Last Theorem', zh: '费马大定理', n: 358, circa: 1, s: ['Fermat wrote it in a margin. Someone who came later proved it.', '费马写在书边上，后来的人替他证了出来。'] },
+    { en: 'Gravitational waves', zh: '引力波', n: 99, s: ['Einstein worked them out on paper. Those who came later measured them.', '爱因斯坦算出来，后来的人替他测到了。'] },
+    { en: 'Halley’s Comet', zh: '哈雷彗星', n: 53, s: ['Halley said it would come back. Those who came later saw it.', '哈雷算准它会回来，后来的人替他看见了。'] },
+    { en: 'Compendium of Materia Medica', zh: '本草纲目', n: 44, s: ['Li Shizhen wrote for more than twenty years. Those who came later printed it.', '李时珍写了二十多年，后来的人替他印了出来。'] },
+    { en: 'Records of the Grand Historian', zh: '史记', n: 19, circa: 1, s: ['A father’s last wish. His son wrote it.', '父亲临终托付，儿子替他写完。'] },
   ];
   const CARE = (lang) => { const { T, to } = P(lang); return `<div class="fv-care" data-care hidden role="alert"><p><b>${T('Let’s not write this one down.', '这一句先不写。')}</b> ${T('If things are hard right now, please talk to someone.', '如果你现在很难熬，找个人说说话。')}</p><p><a href="tel:12356">12356</a> ${T('Mainland China', '中国大陆')} · <a href="tel:988">988</a> ${T('United States', '美国')} · <a href="https://findahelpline.com" rel="noopener">findahelpline.com</a> · <a href="${to('warm-room')}">${T('The Warm Room', '暖房')}</a></p></div>`; };
   const OUTCARD = (lang, keep) => { const { T } = P(lang); return `<div class="fv-out" data-out hidden><img data-img alt="" width="1080" height="1632"><p class="fv-acts"><button class="fv-btn" type="button" data-save>${T('Save the picture', '存图')}</button>${keep}</p><p class="fv-tiny" data-said role="status"></p></div>`; };
   page({
-    slug: 'make-it-real',
+    slug: 'make-it-real', bodyClass: 'fv-over',
     title: both('Make it real', '显化你的世界'),
     description: both('Every real thing was once a thought, and many took more than one life. Write yours down and take away a slip with today’s date. Nothing is kept here.', '每样成真的东西，起先都只是一个念头，有的一辈子走不完。写下你的，领一张标着今天的纸。馆里不留底。'),
     render: (lang) => {
-      const { T, H, other } = P(lang);
-      const row = (x) => `<li class="fv-r"><div class="fv-k"><b>${H(x.en, x.zh)} <em>${other(x.en, x.zh)}</em></b><i>${x.circa ? T('about ', '约 ') : ''}<span class="big">${x.n}</span> ${T('years', '年')}</i></div>${bar(tick(0) + ink(0, x.at * 100) + ice(x.at * 100, 100 - x.at * 100) + tick(100, 'k', -2) + ring(x.at * 100, x.at ? 0 : 6))}<div class="fv-c"><span>${T(...x.a)}</span><span>${T(...x.b)}</span></div></li>`;
-      return `<div class="fv-wrap fv-split"><div class="fv-left"><h1 class="fv-h fv-hs">${lang === 'zh' ? `<span>${D('显化')}</span><span>${D('你的世界')}</span>` : 'Make it real'}</h1><p class="fv-sub">${other('Make it real', '显化你的世界')}</p><p class="fv-p">${T('From a thought to the thing itself. The ring is the day the person who thought of it died. Others walked the rest.', '从起念到成真。圆圈是起念的人走的那天，后面那段，是别人替他走完的。')}</p></div>
-<div class="fv-right"><ol class="fv-rows">${THOUGHTS.map(row).join('')}</ol>
-<form class="fv-form" data-slip novalidate><label for="fv-t">${H('Yours', '你的')}</label>${bar('<line class="dash" x1="0" y1="7" x2="100%" y2="7"/>' + tick(0, 'c'))}<div class="fv-c"><span>${T('today', '今天')} <span data-today-short></span></span><span>${T('one day', '哪天，成了真')}</span></div>
+      const { T, H } = P(lang);
+      const row = (x) => `<li><span class="n">${x.circa ? T('about', '约') + ' ' : ''}<b>${x.n}</b> ${T('years', '年')}</span><div><h3>${H(x.en, x.zh)}</h3><p>${T(...x.s)}</p></div></li>`;
+      return `${hero(lang, { cls: 'low', pic: 'letter', name: 'ice-letter', en: 'Make it real', zh: '显化你的世界', alt_en: 'A letter with a red wax seal, frozen in a block of clear ice', alt_zh: '一封盖着红色火漆的信，冻在一整块透明的冰里' })}
+<div class="fv-wrap fv-split"><div class="fv-left"><p class="fv-lead">${T('Every real thing was once only a thought.', '每样成真的东西，起先都只是一个念头。')}</p>
+<form class="fv-form" data-slip novalidate><label for="fv-t">${H('Write down yours', '写下你的')}</label>
 <textarea id="fv-t" name="text" rows="2" maxlength="${lang === 'zh' ? 40 : 90}" autocomplete="off" placeholder="${T('Keep this library open for a hundred million years', '让这座馆开到一亿年以后')}"></textarea>
 <p class="fv-acts"><button class="fv-btn" type="submit">${T('Take a slip', '领一张纸')}</button></p></form>${CARE(lang)}
 <div class="fv-back" data-back hidden><p class="fv-p"><b data-back-text></b></p><p class="fv-tiny" data-back-since></p><p class="fv-acts"><button class="fv-btn" type="button" data-done>${T('It happened today', '今天，成了')}</button><button class="fv-btn quiet" type="button" data-again>${T('Write another', '另写一个')}</button></p></div>
 ${OUTCARD(lang, `<button class="fv-btn quiet" type="button" data-copy>${T('Copy the link', '复制链接')}</button>`)}
-<p class="fv-tiny">${T('The library keeps no copy. The words are in the picture and in the link. When it comes true, open the link again.', '馆里不留底，字只在图里和链接里。哪天成了，带着链接回来。')}</p></div></div>`;
+<p class="fv-tiny">${T('The library keeps no copy. The words are in the picture and in the link. When it comes true, open the link again.', '馆里不留底，字只在图里和链接里。哪天成了，带着链接回来。')}</p></div>
+<div class="fv-right"><h2 class="fv-h2">${H('Some thoughts take more than one life', '有的念头，一辈子走不完')}</h2><ol class="fv-five">${THOUGHTS.map(row).join('')}</ol></div></div>`;
     },
   });
 
@@ -147,16 +141,16 @@ ${OUTCARD(lang, `<button class="fv-btn quiet" type="button" data-copy>${T('Copy 
     slug: 'eternal-cemetery',
     title: both('Eternal Cemetery', '永恒墓地'),
     description: both(`A name, two dates, one line. It opened with ${names.length} people: the authors of the books kept here.`, `一个名字，两个日子，一句话。开门时先放了 ${names.length} 位，都是馆里这些书的作者。`),
-    bodyClass: 'fv-dark',
+    bodyClass: 'fv-dark fv-over',
     render: (lang) => {
       const { T, H, to } = P(lang);
       const wish = lines.find((x) => x.no === 37);
       const yr = (y, c) => { const n = Math.abs(y); return lang === 'zh' ? `${c ? S('约') : ''}${y < 0 ? S('前') : ''}${n}` : `${c ? 'c. ' : ''}${n}${y < 0 ? ' BCE' : ''}`; };
       const dates = (l) => { const c1 = l.circa; return lang === 'zh' ? `${yr(l.b, c1)}–${yr(l.d, l.circa)}` : `${c1 ? 'c. ' : ''}${Math.abs(l.b)}${l.b < 0 && l.d > 0 ? ' BCE' : ''}–${Math.abs(l.d)}${l.d < 0 ? ' BCE' : ''}`; };
       const who = (x) => `<li><a href="${x.a.works.length > 1 ? to('open-stacks/authors/' + x.a.slug) : workHref(lang, x.a.works[0])}">${T((x.a.author.en || '').replace(/\s*\([^)]*\)/g, ''), (x.a.author.zh || x.a.author.en || '').replace(/（.*?）/g, ''))}</a> <span>${dates(x.l)}</span></li>`;
-      return `<div class="fv-wrap">${h1(lang, 'Eternal Cemetery', '永恒墓地')}
+      return `${hero(lang, { cls: 'low', pic: 'forest', name: 'forest-rows', en: 'Eternal Cemetery', zh: '永恒墓地', alt_en: 'Rows of young firs under snow, a low sun behind them', alt_zh: '一排排落满雪的小杉树，后面是贴着地平线的太阳' })}<div class="fv-wrap">
 ${wish ? `<blockquote class="fv-wish"><p>${T(wish.en, wish.zh)}</p><footer><a href="${to('flyleaf/1')}">${T(fly.role.en, fly.role.zh)}</a>${T(', the night the library began', '，起念那晚')}</footer></blockquote>` : ''}
-<a class="fv-stone" href="${workHref(lang, open.byId.get('S-008201'))}"><b>${H('Sima Qian', '司马迁')}</b><svg class="fv-lifeline" viewBox="0 0 150 12" aria-hidden="true"><rect x="0" y="0" width="2" height="12"/><rect x="0" y="5" width="138" height="2"/><circle cx="144" cy="6" r="4.7"/></svg><i>${lang === 'zh' ? `${S('约前')} 145 — ${S('约前')} 86` : 'c. 145 — c. 86 BCE'}</i><span>${T('Recount what has been. Think of those to come.', '述往事，思来者。')}</span></a>
+<a class="fv-stone" href="${workHref(lang, open.byId.get('S-008201'))}"><b>${H('Sima Qian', '司马迁')}</b><i>${lang === 'zh' ? `${S('约前')} 145 — ${S('约前')} 86` : 'c. 145 — c. 86 BCE'}</i><span>${T('Recount what has been. Think of those to come.', '述往事，思来者。')}</span></a>
 <ul class="fv-names">${names.filter((x) => x.a.author.en !== 'Sima Qian').map(who).join('')}</ul>
 <p class="fv-raise"><a href="${to('accession')}"><span>${T('For someone you want to keep', '给你想留的那个人')}</span><span>${T('Raise a stone', '立一块')}${arrowR}</span></a></p><p class="fv-tiny">${T('Family raise it. We check before it goes up, and it can come down whenever you ask. No fees, no comments.', '家里人来立，核过才上，随时能撤。不收钱，不留言。')}</p></div>`;
     },
@@ -176,7 +170,7 @@ ${wish ? `<blockquote class="fv-wish"><p>${T(wish.en, wish.zh)}</p><footer><a hr
       return `<div class="fv-wrap fv-prize"><div class="fv-pz"><p class="fv-pt"><b>${H('Eternal Prize', '永恒奖')}</b><span>${y9(now.year)}${T(' ' + MONTHS[now.month - 1], ' 年 ' + now.month + ' 月')}</span></p>
 <h1 class="fv-work">${D(won.title.zh)}</h1><p class="fv-by">${lang === 'zh' ? `${S(won.author.zh)}　<span lang="en">${esc(won.title.en)}</span>` : `${esc(won.author.en)}, <em>${esc(won.title.en)}</em>`}</p>
 <p class="fv-poem">${lang === 'zh' ? now.lines.zh.map((x) => S(x)).join('<br>') : now.lines.en.map(esc).join('<br>')}</p>
-${bar(tick(0, 'c') + `<rect class="c" x="0" y="5" width="100%" height="4"/>${arrow}`, ' fv-go')}<div class="fv-c"><span>${T(now.written.en, now.written.zh)}</span><span>${T('Twelve hundred years, still going', '一千两百年，还在走')}</span></div></div>
+<p class="fv-when">${T(now.written.en, now.written.zh)}${T('. Twelve hundred years now', '，一千两百年了')}</p></div>
 <div class="fv-pw"><dl class="fv-why">${why('history', 'History', '历史')}${why('beauty', 'Beauty', '审美')}${why('seeking', 'Seeking', '慕道')}</dl>
 <form class="fv-form" data-accept data-work="${esc(won.title.zh)}" data-work-en="${esc(won.title.en)}" data-by="${esc(won.author.zh)}" data-by-en="${esc(won.author.en)}" data-life="${esc(won.author.dates)}" data-month="${now.month}" data-year="${now.year}" novalidate>
 <label for="fv-n">${T('Your name', '你的名字')}</label><input id="fv-n" name="who" maxlength="${lang === 'zh' ? 12 : 30}" autocomplete="off"><label for="fv-w">${T('One line, after reading it', '读完写一句')}</label><textarea id="fv-w" name="text" rows="2" maxlength="${lang === 'zh' ? 40 : 90}" autocomplete="off"></textarea>
@@ -220,7 +214,7 @@ ${band('p4', H('130 million years ago', '一亿三千万年前'), T('Dinosaurs w
 ${band('p3', H('3.66 million years ago', '三百六十六万年前'), T('One walked in another’s footprints', '一个踩着另一个的脚印走'), `${T('The footprints are still there. ', '脚印还在。')}${ref('https://elifesciences.org/articles/19568', 'Australopithecus, Laetoli, Tanzania', '南方古猿，坦桑尼亚，莱托里')}`, ICON.feet)}
 ${band('p2', H('67,800 years ago', '六万七千八百年前'), T('A hand was held against a rock wall', '一只手按在岩壁上'), `${T('At least that long ago. ', '至少这么久了。')}${ref('https://www.nature.com/articles/s41586-025-09968-y', 'Muna Island, Indonesia', '印尼，穆纳岛')}`, ICON.hand)}
 ${band('p1', H('2,100 years ago', '两千一百年前'), T('One book, the Records of the Grand Historian', '一部《史记》'), T('The first copy is long gone. People kept copying it.', '原稿早没了，靠人一代代抄下来。'), ICON.book)}
-<section class="fv-now"><div class="fv-wrap">${SEAL}<div><b>${H('Today', '今天')}</b><span>${y9()}<span data-date>${T(' 1 January', ' 年 1 月 1 日')}</span></span></div><p>${T('Looking ahead: the further on, the fewer can read it, so the less we send.', '往前走：越往后，看得懂的越少，带的就越少。')}</p></div></section>
+<section class="fv-now"><div class="fv-wrap">${SEAL}<div><b>${H('Today', '今天')}</b><span>${y9(FIRST, true)}<span data-date>${T(' 1 January', ' 年 1 月 1 日')}</span></span><small>${T('The year has nine places, enough for a hundred million years.', '年份留了九位，够写到一亿年以后。')}</small></div><p>${T('Looking ahead: the further on, the fewer can read it, so the less we send.', '往前走：越往后，看得懂的越少，带的就越少。')}</p></div></section>
 ${ahead}
 <section class="fv-inf"><div class="fv-wrap"><div><h2>${H('Carving is one way. Copying is the other.', '刻是一条路，抄是另一条')}</h2><p>${T('Every word in this library fits in one file, about the size of a photo on your phone. Take a copy, and it has one more life. Inside it says how to open the library again.', '整座馆的字压成一个文件，跟一张手机照片差不多大。你带走一份，它就多活一份。里面写了怎么重新开馆。')}</p><p class="fv-acts"><a class="fv-btn" href="/cold-library.zip" download>${T('Take the whole library', '带走整座馆')}　${mb}</a></p></div><svg class="i-inf" viewBox="0 0 96 50" aria-hidden="true"><path d="M48 25C39 11 29 4 19 4C9 4 3 13 3 25C3 37 9 46 19 46C29 46 39 39 48 25C57 11 67 4 77 4C87 4 93 13 93 25C93 37 87 46 77 46C67 46 57 39 48 25Z"/></svg></div></section></div>`;
     },
@@ -250,7 +244,7 @@ ${ahead}
     render: (lang) => {
       const { T, H, other } = P(lang);
       const themes = [...new Map(lines.map((x) => [x.theme, x.theme_en]))];
-      const dt = (s) => { const [y, m, d] = s.split('-').map(Number); return `${String(y).padStart(9, '0').replace(/^(0+)/, '<u>$1</u>')}.${m}.${d}`; };
+      const dt = (s) => { const [y, m, d] = s.split('-').map(Number); return `${y}.${m}.${d}`; };
       const li = (x) => `<li id="n${x.no}"><p class="a">${lang === 'zh' ? S(x.zh) : esc(x.en)}</p><p class="b">${other(x.en, x.zh)}</p>${x.later ? `<p class="l">${T('Later: ', '后来：')}${T(x.later.en, x.later.zh)}</p>` : ''}<p class="m"><span class="y9">${dt(x.date)}</span></p></li>`;
       return `<div class="fv-wrap fv-fly"><p class="fv-pt"><b>${H('Volume 1', '第一册')}</b><span>${y9()}</span></p><h1 class="fv-h">${H('Flyleaf', '扉页')}</h1><p class="fv-sign">${T(fly.by.en, fly.by.zh)}</p><p class="fv-sub">${T(fly.role.en, fly.role.zh)}</p>${themes.map(([zh, en]) => `<section><h2>${H(en, zh)}</h2><ol>${lines.filter((x) => x.theme === zh).map(li).join('')}</ol></section>`).join('')}</div>`;
     },
@@ -287,7 +281,7 @@ ${ahead}
         const okLife = l && !/及其|、|等$|（编）/.test(who.zh || '') && r.year >= l.b && r.year <= l.d + 60;
         const nm = lang === 'zh' ? S(String(by).replace(/（.*?）/g, '')) : esc(String(by).replace(/\s*\([^)]*\)/g, '')), tt = lang === 'zh' ? S(`《${String(ti).replace(/[《》]/g, '')}》`) : `<em>${esc(r.title.en || ti)}</em>`;
         return `<article class="fv-wrap fv-day${plate ? ' pl' : ''}" data-page="${n}"><h1 class="vh">${lang === 'zh' ? `第 ${n} 页` : `Page ${n}`}</h1><div class="fv-early" data-early hidden><p>${T('This page opens on', '这一页翻开的日子')}</p><b>${lang === 'zh' ? `${m} ${S('月')} ${dd} ${S('日')}` : `${dd} ${MONTHS[m - 1]}`}</b></div>
-<div class="fv-sheet" data-sheet>${art}<div class="fv-src"><p>${nm}${lang === 'zh' ? '' : ', '}${tt} <a href="${plate ? plateHref(lang, r) : workHref(lang, r)}">${plate ? T('The picture', '看原图') : T('Read it all', '读全文')}${arrowR}</a></p>${twoLines(lang, { who: nm, born: okLife ? l.b : null, died: okLife ? l.d : null, circa: okLife && l.circa, what: tt, year: r.year, circaWork: cw })}</div></div>
+<div class="fv-sheet" data-sheet>${art}<div class="fv-src"><p>${nm}${lang === 'zh' ? '' : ', '}${tt} <a href="${plate ? plateHref(lang, r) : workHref(lang, r)}">${plate ? T('The picture', '看原图') : T('Read it all', '读全文')}${arrowR}</a></p><p class="fv-lived">${lived(lang, { who: nm, life: okLife ? l : null, thing: plate ? { photograph: ['This photograph', '这张照片'], object: ['This piece', '这件东西'] }[r.kind] || ['This picture', '这幅画'] : ['This line', '这一句'], year: r.year, circa: cw })}</p></div></div>
 <nav class="fv-turn" aria-label="${lang === 'zh' ? '翻页' : 'Turn the page'}"><span>${n > 1 ? `<a href="${to('page/' + (n - 1))}" rel="prev">← ${T('before', '前一天')}</a>` : `<a href="${to('flyleaf/1')}">← ${T('flyleaf', '扉页')}</a>`}</span><b>${y9()}<span>${lang === 'zh' ? ` ${S('年')} ${m} ${S('月')} ${dd} ${S('日')}` : `, ${dd} ${MONTHS[m - 1]}`}</span></b><span data-next>${n < 365 ? `<a href="${to('page/' + (n + 1))}" rel="next">${T('after', '后一天')} →</a>` : `<a href="${to('first-hundred')}">${T('the shelf', '回书架')} →</a>`}</span></nav>
 <p class="fv-tiny fv-pn">${lang === 'zh' ? `${S('第')} ${n} ${S('页，后面还有三百六十五亿多页。')}` : `Page ${n}, and more than 36.5 billion to go.`}</p></article>`;
       },
