@@ -18,7 +18,7 @@ const IMG = new URL('../public/assets/img/', import.meta.url);
 // Use a newer photograph once it has been generated; until then an approved one from the same set.
 const FALLBACK = { 'lin-radio': 'plaque-hall', 'ferry-pier': 'harbour', 'maintainer-desk': 'lake-reading', 'empty-vitrine': 'exhibit-hall', 'front-desk': 'reading-room', 'vault-key': 'drawers', 'lake-library-far': 'lake-dawn' };
 export const photo = (name) => (existsSync(new URL(name + '.jpg', IMG)) ? name : (FALLBACK[name] || name));
-// Every generated photograph: a short caption (the figcaption adds "generated image") and what it shows (alt).
+// Every generated photograph: a short caption and what it shows (alt). Captions do not say "generated" (founder, 2026-12-28); the House Rules do, once.
 const PHOTOS = {
   'lake-library': ['The library on the lake', '湖上的图书馆', 'A concrete and glass library on the shore of a still mountain lake at dusk, snow peaks and spruce forest behind it, its lit windows reflected in the water', '暮色里，雪山和云杉林下，一座混凝土与玻璃的图书馆立在静静的湖岸边，亮着灯的窗子倒映在水里'],
   'exhibit-hall': ['The exhibition wing', '展厅', 'Glass cases on pale wooden plinths, holding an old book, a laptop, a drawing, a house model and a camera, by a window onto a snowy lake', '浅色木展台上一排玻璃展柜，里面是一本旧书、一台笔记本电脑、一张图纸、一座房子模型和一台相机，窗外是雪湖'],
@@ -86,7 +86,7 @@ function pic({ name, alt = '', portrait = null, sizes: sz = '100vw', eager = fal
   const src = pd ? `<source media="(max-width: 599px)" srcset="/assets/img/${portrait}-sm.jpg 720w, /assets/img/${portrait}.jpg ${pd.w}w" sizes="100vw" width="${pd.w}" height="${pd.h}">` : '';
   return `<picture>${src}<img${imgCls ? ` class="${imgCls}"` : ''} src="/assets/img/${n}.jpg" srcset="/assets/img/${n}-sm.jpg 820w, /assets/img/${n}.jpg ${d ? d.w : 1536}w" sizes="${sz}"${d ? ` width="${d.w}" height="${d.h}"` : ''} alt="${esc(alt)}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></picture>`;
 }
-const genCap = (lang, en, zh) => `<figcaption>${esc(t(lang)(en, zh))} · ${t(lang)('generated image', '生成图像')}</figcaption>`;
+const genCap = (lang, en, zh) => `<figcaption>${esc(t(lang)(en, zh))}</figcaption>`;
 // A T2-photo page header (lib.mjs ph) whose photograph reserves its space: ph() writes no width or height, so they
 // are added here from the file itself (and the large file's real width goes into srcset).
 function phx(opts) {
@@ -524,7 +524,7 @@ page({
     ${metaLine(facts)}
     <div class="actions">${go(href(lang, 'charts'), T('The charts', '看榜单'))}${go(href(lang, 'open-stacks'), T('The Open Stacks', '开架书库'))}${go(href(lang, 'music'), T('The Record Room', '唱片室'))}${go(href(lang, 'reference'), T('The Reference Room', '资料室'))}</div>
   </div></div>
-  <figure class="hero-band photo-dim">${pic({ name: 'lake-library', portrait: 'lake-library-portrait', alt: altOf(lang, 'lake-library'), eager: true, imgCls: 'r-21-9 op-lake' })}<figcaption class="wrap">${T('The library on the lake · generated image', '湖上的图书馆 · 生成图像')}</figcaption></figure>
+  <figure class="hero-band photo-dim">${pic({ name: 'lake-library', portrait: 'lake-library-portrait', alt: altOf(lang, 'lake-library'), eager: true, imgCls: 'r-21-9 op-lake' })}<figcaption class="wrap">${T('The library on the lake', '湖上的图书馆')}</figcaption></figure>
 </section>`;
 
     const albums = todayAlbums(lang, ctx);
@@ -1134,6 +1134,7 @@ page({
         h: T('Holds, and never holds', '存了什么，从不存什么'),
         body: `<dl class="tomb"><dt>${T('Holds', '存了')}</dt><dd>${T('Librarians: email, pen name, number, language, listed or not, dates. Exhibits and plaques: the public layer, the recognised layer as ciphertext nobody here can read, the warden questions, lamps and their notes. Reader ratings and tribute lamps: the work or creator, the rating or lamp record, and a hashed device identifier. A salted hash of your network address for one day, to stop abuse.', '馆员：邮箱、笔名、编号、语言、是否公开、日期。展位和铭牌：公开层、谁都读不了的认可层密文、守馆人的问题、灯和留言。读者评分和纪念点灯会记下对应的作品或创作者、所给的分数或点灯记录，以及设备标识的散列值。另外，为了防滥用，把你的网络地址加盐散列后保存一天。')}</dd>
   <dt>${T('Never holds', '从不保存')}</dt><dd>${T('Warden answers, keys, shares, sealed files, funds, cookies, or visitor traffic analytics.', '守馆人问题的答案、钥匙、份额、封存的文件、资金、Cookie、网站访问行为统计。')}</dd>
+  <dt>${T('Pictures', '画面')}</dt><dd>${T('The paintings, prints and photographs in the museum are real; each says who made it, when, and where it is kept. Scenes of the library itself are generated.', '博物馆里的画、版画和照片都是真的，每一幅写着是谁、哪年、现在收在哪。这座馆自己的场景是电脑生成的。')}</dd>
   <dt>${T('What librarians can see', '馆员能看到什么')}</dt><dd>${T('The public layer of an application, once, to check it is yours to share and harms nobody.', '申请的公开层，看一遍，确认是你有权公开的、不伤害任何人。')}</dd></dl>`,
       }) + sec({
         id: 'audit', side: true,

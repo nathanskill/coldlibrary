@@ -140,13 +140,21 @@ Founder, 28 December 2026: "怎么让cold library真的在ai时代变成永恒 �
   title and one line that opens a door. Years are plain; only
   `/hundred-million-years` writes them with nine places (000002026), where that is the subject.
 - Designed for a hundred million years (`/hundred-million-years`): the longer, the less, because fewer can read it. A hundred volumes, one
-  volume, one page, one picture, one mark (仌). `catalog/forever/layers.json` holds the state of each: `null` shows "还没送 / not sent yet".
+  volume, one page, one hand, one mark (仌). `catalog/forever/layers.json` holds the state of each: `null` shows "还没送 / not sent yet".
   **Write a date only when the thing has really been printed, sent or cut.** Carving is one way, copying is the other: `/cold-library.zip`
   (site/src/seed.mjs) holds every word plus the code that opens the library again; the build makes it fresh. Test it by unpacking and running
   `node site/build.mjs` inside.
 - Front page: two faces take turns by the day, each a full picture from the library's own set: 无限趋近于永恒 is the ice corridor whose end is out of
   sight (it moves in, slower and slower, and never arrives), 念头比人活得久 is the desk in the snow with the lamp still on. The other one closes the
-  page. Phone crops are cut from the originals in `.art/`; generated pictures say so. Nothing about the founder on it (2026-10-15).
+  page. Phone crops are cut from the originals in `.art/`. Nothing about the founder on it (2026-10-15).
+- **Paintings and scenes live side by side** (founder, 28 December 2026: "可以搞一个museum分区 很多公开的历史画作都可以作为配图插入各个地方 巧妙融入", "不一定要ai作画
+  当然也可以 可以共存切换"). `PICS` in `site/src/forever.mjs` pairs a real work from the museum (shown first) with a generated scene of the library; the
+  switch 名画｜馆景 changes every page and is kept as `cl-art` on the device. The caption on a painting links to its own page. **Nothing on or under
+  a picture says it was made by AI** ("ai画的上面不要写ai画的"); the House Rules page says once which pictures are real and which are generated.
+- The three marks in stone on `/hundred-million-years` (`trace-*.jpg`) are drawings, rendered once from a height map with one low light; they are
+  not photographs of Broome, Laetoli or Muna, and must not be captioned as such.
+- `/museum` hangs every plate in `catalog/plates` in one of six rooms (`MUSEUM`). To add a work: add the plate the usual way (rights checked, see
+  below), then its number to a room and, if it suits a page, to `PICS`.
 - A page a day (`/page/1` to `/page/365`), a volume a year from 2027 (`/first-hundred`). `catalog/forever/days.json` is the order; with no
   new volume the pages simply come round again, so the library never needs anyone to stay open. Pages of 2027 stay closed until their day.
 - `/flyleaf/1`: lines by Librarian No. 1, `catalog/forever/flyleaf-1.json`. To withdraw one, add its number to `off`.

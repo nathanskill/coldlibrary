@@ -39,6 +39,15 @@
     [[z, 'h1'], [a, 'h2']].forEach((p) => { var h = $('.fv-h', p[0]), n = d.createElement(p[1]); n.className = h.className; n.innerHTML = h.innerHTML; h.replaceWith(n); });
   }
 
+  /* ---------- paintings or AI pictures: one switch for all, kept on this device ---------- */
+  var root = d.documentElement;
+  function art() { var ai = root.getAttribute('data-art') === 'ai'; $$('[data-art-switch]').forEach((x) => { x.setAttribute('aria-pressed', ai ? 'true' : 'false'); }); }
+  $$('[data-art-switch]').forEach((x) => { x.addEventListener('click', () => {
+    var ai = root.getAttribute('data-art') !== 'ai'; if (ai) root.setAttribute('data-art', 'ai'); else root.removeAttribute('data-art');
+    try { if (ai) localStorage.setItem('cl-art', 'ai'); else localStorage.removeItem('cl-art'); } catch (e) { /* blocked: the choice lasts for this page */ }
+    art();
+  }); }); art();
+
   /* ---------- the shelf and the daily page ---------- */
   $$('.fv-cal a').forEach((c) => { var n = +c.getAttribute('data-n'); if (Y > FIRST || n < today) c.classList.add('open'); if (n === today) { c.classList.remove('open'); c.classList.add('now'); } if (!c.classList.length) c.setAttribute('tabindex', '-1'); });
   var note = $('[data-cal-note]'); if (note) note.textContent = before ? T('Page 1 opens on 1 January ' + FIRST + ', in ' + wait + (wait === 1 ? ' day.' : ' days.'), '第 1 页，' + FIRST + ' 年 1 月 1 日翻开，还有 ' + wait + ' 天。') : T('Today is page ' + today + '.', '今天是第 ' + today + ' 页。');

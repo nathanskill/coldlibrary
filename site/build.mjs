@@ -172,6 +172,7 @@ writeFileSync(join(dist, 'llms.txt'), `# 冷冻图书馆 Cold Library
 - [Eternal Prize 永恒奖](${SITE}/eternal-prize): twelve a year, no money, judged by history, beauty and seeking; readers accept it for authors who no longer can.
 - [A Hundred Million Years 一亿年](${SITE}/hundred-million-years): what has lasted that long, and what the library sends that far ahead.
 - [The First Hundred Years 头一百年](${SITE}/first-hundred): a page a day from 1 January 2027, a volume a year.
+- [Museum 博物馆](${SITE}/museum): ${open.plates.length} paintings, prints and photographs that are free to use (public domain; two NASA/JPL pictures with credit), hung by moonlight, snow, light indoors, mountains and water, makers, and things that left the Earth.
 - [Flyleaf 扉页](${SITE}/flyleaf/1): lines by ${JSON.parse(readFileSync(join(root, 'catalog/forever/flyleaf-1.json'), 'utf8')).by.en}, Librarian No. 1.
 - [The whole library as one file 整座馆](${SITE}/cold-library.zip): every word, and how to open the library again. Take a copy.
 

@@ -251,7 +251,7 @@ export function sec({ id = '', h, intro = '', label = '', body = '', foot = '', 
 export function ph({ lang, crumbs = '', h1, sub = '', lede = '', facts = '', actions = '', advisory = '', photo = null, plate = null, tone = '', cls = '' }) {
   const text = `${tone ? `<span class="tone-edge tone-${tone}" aria-hidden="true"></span>` : ''}${crumbs ? `<div class="crumbs meta">${crumbs}</div>` : ''}<h1>${h1}</h1>${sub ? `<p class="sub">${sub}</p>` : ''}${lede ? `<p class="lede">${lede}</p>` : ''}${facts ? `<p class="meta facts">${facts}</p>` : ''}${advisory ? `<p class="advisory" role="note">${advisory}</p>` : ''}${actions ? `<div class="actions">${actions}</div>` : ''}`;
   if (photo) {
-    return `<header class="ph split${cls ? ' ' + cls : ''}"><div class="wrap grid"><div class="c-half ph-text">${text}</div><figure class="c-half ph-fig photo photo-dim">${picture({ name: photo.name, alt: photo.alt, sizes: '(min-width: 900px) 50vw, 100vw', eager: true })}<figcaption>${photo.caption ? photo.caption + ' · ' : ''}${t(lang)('generated image', '生成图像')}</figcaption></figure></div></header>`;
+    return `<header class="ph split${cls ? ' ' + cls : ''}"><div class="wrap grid"><div class="c-half ph-text">${text}</div><figure class="c-half ph-fig photo photo-dim">${picture({ name: photo.name, alt: photo.alt, sizes: '(min-width: 900px) 50vw, 100vw', eager: true })}${photo.caption ? `<figcaption>${photo.caption}</figcaption>` : ''}</figure></div></header>`;
   }
   if (plate) {
     return `<header class="ph split${cls ? ' ' + cls : ''}"><div class="wrap grid"><div class="c-half ph-text">${text}</div><figure class="c-half ph-fig plate"><div class="mat">${plate.img}</div>${plate.caption ? `<figcaption>${plate.caption}</figcaption>` : ''}</figure></div></header>`;
