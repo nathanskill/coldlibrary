@@ -10,7 +10,7 @@
   function say(k) { return box.getAttribute('data-' + k) || ''; }
   function fill(s, o) { return s.replace(/\{(\w)\}/g, (m, k) => (o[k] === undefined ? '' : o[k])); }
   function step(a, b, x) { x = Math.min(1, Math.max(0, (x - a) / (b - a))); return x * x * (3 - 2 * x); }
-  var sky = $('[data-sky]'), sc = $('canvas', sky), star = $('[data-star]'), land = $('[data-land]'), pool = $('[data-pool]'), lan = $('[data-lantern]'), paper = $('img', lan), lc = $('canvas', lan);
+  var sky = $('[data-sky]'), sc = $('canvas', sky), star = $('[data-star]'), land = $('[data-land]'), lit = [].slice.call(box.querySelectorAll('[data-lit]')), glint = $('canvas[data-lit]'), lan = $('[data-lantern]'), paper = $('img', lan), lc = $('canvas', lan);
   var open = $('[data-open]'), gone = $('[data-gone]'), form = $('form', open), field = form.elements.text, care = d.querySelector('[data-care]'), pic = $('[data-pic]');
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'], C = 299792.458, MAX = 120, YEAR = 31557600;
   var U = say('units').split('|'), W = 0, H = 0, P = 0, milky = null, th = null, fly = null, back = false;
@@ -50,61 +50,80 @@
   }
 
   /* ---------- the words on the paper ---------- */
-  var OWN = '"Source Serif 4","Songti SC","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif', HOUSE = '"Source Serif 4","Cold Song","Songti SC","Noto Serif CJK SC",serif', TURN = { '「': '﹁', '」': '﹂', '『': '﹃', '』': '﹄', '《': '︽', '》': '︾', '（': '︵', '）': '︶', '(': '︵', ')': '︶', '“': '﹁', '”': '﹂', '—': '︱', '–': '︱', '-': '︱', '…': '︙', '～': '︴', '~': '︴' };
-  function marks(s) { return typeof Intl === 'object' && Intl.Segmenter ? Array.from(new Intl.Segmenter(undefined, { granularity: 'grapheme' }).segment(s), (x) => x.segment) : Array.from(s); }
+  var OWN = '"Source Serif 4","Cold Song Wish","Songti SC","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif', HOUSE = '"Source Serif 4","Cold Song","Songti SC","Noto Serif CJK SC",serif', TURN = { '「': '﹁', '」': '﹂', '『': '﹃', '』': '﹄', '《': '︽', '》': '︾', '（': '︵', '）': '︶', '(': '︵', ')': '︶', '“': '﹁', '”': '﹂', '—': '︱', '–': '︱', '-': '︱', '…': '︙' };
+  var HAN = /[\u2e80-\u9fff\uf900-\ufaff\u3040-\u30ff\uac00-\ud7af]/, NUM = '0-9〇零一二三四五六七八九十百千万亿两几半';
+  // The face for visitors' words (tools/wish-font.py) comes in small files; only those the words need are fetched, when they are written.
+  var face = null; function type(s) {
+    if (!HAN.test(s) || !d.fonts || !d.fonts.load) return Promise.resolve();
+    if (!face) face = new Promise((ok) => { var l = d.createElement('link'); l.rel = 'stylesheet'; l.href = say('face'); l.onload = l.onerror = ok; d.head.appendChild(l); });
+    return face.then(() => d.fonts.load('40px "Cold Song Wish"', s)).catch(() => 0);
+  }
+  function pieces(s, by) { return typeof Intl === 'object' && Intl.Segmenter ? Array.from(new Intl.Segmenter('zh', { granularity: by }).segment(s), (x) => x.segment) : Array.from(s); }
+  // Words that stay together: a number keeps its measure, a particle stays with what it follows.
+  function wordsOf(s) {
+    var o = [], num = new RegExp('[' + NUM + ']$'), one = new RegExp('^[' + NUM + ']+$'), keep = /^[的了着过们吗呢吧啊地得呀哦]$/;
+    pieces(s, 'word').forEach((x) => { var l = o[o.length - 1]; if (l && (keep.test(x) || (num.test(l) && (x.length === 1 || one.test(x))))) o[o.length - 1] = l + x; else o.push(x); });
+    return o.map((x) => /^[A-Za-z0-9%+&@#$€£¥'’/_.-]+$/.test(x) && x.length > 2 ? [{ t: x, w: true }] : /^[A-Za-z0-9]+$/.test(x) ? [{ t: x }] : pieces(x, 'grapheme').map((c) => ({ t: TURN[c] || c })));
+  }
   // Characters in columns, right to left, a new column at each comma, as on a real one; western words lie on their side.
-  function columns(s) {
-    return s.split(/[，。！？；：、,.!?;:\s]+/).filter(Boolean).map((p) => { var o = []; (p.match(/[A-Za-z0-9%+&@#$€£¥'’/_.]+|[^A-Za-z0-9%+&@#$€£¥'’/_.]+/g) || []).forEach((t) => { if (/^[A-Za-z0-9%+]/.test(t)) o.push({ t: t, w: t.length > 2 }); else marks(t).forEach((c) => { o.push({ t: TURN[c] || c }); }); }); return o; });
+  function clausesOf(s) { return s.split(/[，。！？；：、,!?;:\s]+/).filter(Boolean).map(wordsOf); }
+  function high(q) { return q.w ? .56 * q.t.length + .3 : 1; }
+  function tallOf(c) { return c.reduce((m, q) => m + high(q), 0); }
+  function columnsOf(words, n) { // at most n characters high, as even as the words allow
+    var fillUp = (m) => { var o = [], c = [], h = 0; words.forEach((w) => { var x = tallOf(w); if (x > m) { w.forEach((q) => { if (h + high(q) > m && c.length) { o.push(c); c = []; h = 0; } c.push(q); h += high(q); }); return; } if (h + x > m && c.length) { o.push(c); c = []; h = 0; } c = c.concat(w); h += x; }); if (c.length) o.push(c); return o; };
+    var few = fillUp(n), m; for (m = Math.ceil(words.reduce((a, w) => a + tallOf(w), 0) / few.length); m < n; m++) { var got = fillUp(m); if (got.length <= few.length) return got; } return few;
   }
   function write(g, s, x0, y0, w, own) { // w: width of the lantern; x0, y0: its upper left corner
-    var h = w * 982 / 760, tw = w * .62, hh = h * .56, R = w * .52, cy = y0 + h * .485, cx = x0 + w / 2, face = own ? OWN : HOUSE, wt = own ? (ZH ? '700 ' : '640 ') : (ZH ? '900 ' : '640 ');
-    g.fillStyle = 'rgba(66,20,5,.9)'; g.textBaseline = 'middle'; g.textAlign = 'center';
-    if (/[\u2e80-\u9fff\uf900-\ufaff\u3040-\u30ff\uac00-\ud7af]/.test(s)) {
-      var parts = columns(s), best = null, n; if (!parts.length) return;
-      var size = (c) => c.reduce((m, q) => m + (q.w ? .56 * q.t.length + .3 : 1), 0);
-      for (n = 1; n <= 16; n++) {
-        var cols = []; parts.forEach((c) => { var k = Math.ceil(c.length / n), m = Math.ceil(c.length / k); for (var i = 0; i < c.length; i += m) cols.push(c.slice(i, i + m)); });
-        var f = Math.min(hh / (Math.max.apply(null, cols.map(size)) * 1.13), tw / (cols.length * 1.3), w * (s.length === 1 ? .46 : .2)); if (!best || f > best.f * 1.02) best = { f: f, cols: cols };
+    var h = w * 982 / 760, tw = w * .6, hh = h * .52, R = w * .52, cy = y0 + h * .455, cx = x0 + w / 2, fam = own ? OWN : HOUSE, wt = own ? (HAN.test(s) ? '700 ' : '640 ') : (ZH ? '900 ' : '640 ');
+    g.save(); g.fillStyle = 'rgba(78,25,6,.92)'; g.textBaseline = 'middle'; g.textAlign = 'center'; g.shadowColor = 'rgba(122,48,12,.6)'; g.shadowBlur = w * .008;
+    if (HAN.test(s)) {
+      var parts = clausesOf(s), best = null, n; if (!parts.length) { g.restore(); return; }
+      for (n = 1; n <= 14; n++) {
+        var cols = []; parts.forEach((c) => { cols = cols.concat(columnsOf(c, n)); });
+        var f = Math.min(hh / (Math.max.apply(null, cols.map(tallOf)) * 1.13), tw / (cols.length * 1.32), w * (s.length === 1 ? .46 : .19)); if (!best || f > best.f * 1.02) best = { f: f, cols: cols };
       }
-      var fs = best.f, L = best.cols.length, pitch = fs * 1.13, tall = Math.max.apply(null, best.cols.map(size)) * pitch; g.font = wt + fs + 'px ' + face;
+      var fs = best.f, L = best.cols.length, pitch = fs * 1.13, tall = Math.max.apply(null, best.cols.map(tallOf)) * pitch; g.font = wt + fs + 'px ' + fam;
       best.cols.forEach((c, i) => {
-        var u = ((L - 1) / 2 - i) * fs * 1.3, a = u / R, x = cx + R * Math.sin(a), y = cy - tall / 2 - h * .02 * (Math.cos(a) - .9) * 6;
-        c.forEach((q) => { var st = (q.w ? .56 * q.t.length + .3 : 1) * pitch; g.save(); g.translate(x, y + st / 2); g.scale(Math.cos(a), 1); if (q.w) g.rotate(Math.PI / 2); g.fillText(q.t, 0, 0); g.restore(); y += st; });
+        var a = ((L - 1) / 2 - i) * fs * 1.32 / R, x = cx + R * Math.sin(a), y = cy - tall / 2 - h * .04 * (Math.cos(a) - .92);
+        c.forEach((q) => { var st = high(q) * pitch; g.save(); g.translate(x, y + st / 2); g.scale(Math.cos(a), 1); if (q.w) g.rotate(Math.PI / 2); g.fillText(q.t, 0, 0); g.restore(); y += st; });
       });
     } else {
-      var z = w * (s.length < 9 ? .2 : .15), ls; do { g.font = wt + z + 'px ' + face; ls = K.wrap(g, s, tw); z *= .95; } while ((ls.length * z * 1.24 > hh || ls.some((l) => g.measureText(l).width > tw)) && z > 6);
+      var z = w * (s.length < 9 ? .2 : .15), ls; do { g.font = wt + z + 'px ' + fam; ls = K.wrap(g, s, tw); z *= .95; } while ((ls.length * z * 1.24 > hh || ls.some((l) => g.measureText(l).width > tw)) && z > 6);
       z /= .95; ls.forEach((l, i) => { g.fillText(l, cx, cy + (i - (ls.length - 1) / 2) * z * 1.24); });
     }
+    g.restore();
   }
   function letter() {
     var r = Math.min(3, window.devicePixelRatio || 1), w = lan.clientWidth, h = lan.clientHeight; if (!w) return;
-    lc.width = Math.round(w * r); lc.height = Math.round(h * r); var g = lc.getContext('2d'); g.scale(r, r); var s = th ? th.text : field.value.replace(/\s+/g, ' ').trim(); write(g, s || say('yuan'), 0, 0, w, !!s);
+    lc.width = Math.round(w * r); lc.height = Math.round(h * r); var g = lc.getContext('2d'); g.scale(r, r); var s = th ? th.text : field.value.replace(/\s+/g, ' ').trim(); write(g, s || say('yuan'), 0, 0, w, !!s); box.classList.toggle('typed', !!s);
   }
+  function inked() { var s = th ? th.text : field.value; letter(); type(s).then(letter); }
 
   /* ---------- how far the light has got ---------- */
-  var stops = [].slice.call(d.querySelectorAll('[data-road] [data-s]')).map((li) => ({ s: +li.getAttribute('data-s'), n: li.getAttribute('data-n'), el: li, st: li.querySelector('[data-state]') }));
+  var stops = [].slice.call(d.querySelectorAll('[data-road] [data-s]')).map((li) => ({ s: +li.getAttribute('data-s'), s0: +li.getAttribute('data-s'), grow: +li.getAttribute('data-grow') || 0, n: li.getAttribute('data-n'), el: li, st: li.querySelector('[data-state]') }));
   function day(x) { return ZH ? x.getFullYear() + ' 年 ' + (x.getMonth() + 1) + ' 月 ' + x.getDate() + ' 日' : x.getDate() + ' ' + MONTHS[x.getMonth()] + ' ' + x.getFullYear(); }
   function far(km) {
     if (!ZH) return Math.floor(km).toLocaleString('en') + ' km';
     if (km < 1e8) return Math.floor(km / 1e4).toLocaleString('en') + ' 万公里';
     return Math.floor(km / 1e8).toLocaleString('en') + ' 亿 ' + ('000' + Math.floor(km % 1e8 / 1e4)).slice(-4) + ' 万公里';
   }
-  function gap(s) { // seconds from now, or a date
+  function gap(s, wait) { // seconds from now, or a date
     var z = Math.ceil(s), sp = ' ', y;
     if (z < 60) return fill(say('in'), { x: z + sp + U[4] });
     if (z < 3600) return fill(say('in'), { x: Math.floor(z / 60) + sp + U[3] + sp + (z % 60) + sp + U[4] });
     if (z < 172800) return fill(say('in'), { x: Math.floor(z / 3600) + sp + U[2] + sp + Math.floor(z % 3600 / 60) + sp + U[3] });
     if (z > 3000 * YEAR) return fill(say('in'), { x: ZH ? Math.round(z / YEAR / 1e4) + ' 万' + U[5] : (z / YEAR / 1e6).toFixed(1) + ' million years' });
-    y = new Date(Date.now() + s * 1000);
-    if (z < 12 * YEAR) return ZH ? y.getFullYear() + ' 年 ' + (y.getMonth() + 1) + ' 月' : 'in ' + MONTHS[y.getMonth()] + ' ' + y.getFullYear();
-    y = Math.round(y.getFullYear() + y.getMonth() / 12); y = z > 200 * YEAR ? Math.round(y / 10) * 10 : y; return ZH ? y + ' ' + U[6] : U[6] + y;
+    y = new Date(Date.now() + s * 1000); wait = wait ? say('wait') : '';
+    if (z < 12 * YEAR) return wait + (ZH ? y.getFullYear() + ' 年 ' + (y.getMonth() + 1) + ' 月' : 'in ' + MONTHS[y.getMonth()] + ' ' + y.getFullYear());
+    y = Math.round(y.getFullYear() + y.getMonth() / 12); y = z > 200 * YEAR ? Math.round(y / 10) * 10 : y; return wait + (ZH ? y + ' ' + U[6] : U[6] + y);
   }
   var kmEl = $('[data-km]'), nextEl = $('[data-next]'), lastSec = -1;
   function count() {
     var el = Math.max(0, Date.now() / 1000 - th.at); kmEl.textContent = far(el * C);
     var sec = Math.floor(el * 2); if (sec === lastSec) return; lastSec = sec;
+    stops.forEach((x) => { if (x.grow) x.s = x.s0 + x.grow * Math.max(0, (th.at - 1794996967) / YEAR); }); // Voyager 1 keeps going too
     var i = stops.findIndex((x) => x.s > el), b = stops[i], a = stops[i - 1];
-    nextEl.textContent = b ? fill(say(a ? 'past' : 'first'), { a: a && a.n, b: b.n, c: gap(b.s - el) }) : '';
+    nextEl.textContent = b ? fill(say(a ? 'past' : 'first'), { a: a && a.n, b: b.n, B: b.n[0].toUpperCase() + b.n.slice(1), c: gap(b.s - el, true) }) : '';
     stops.forEach((x, j) => { var p = x.s <= el; x.el.classList.toggle('past', p); x.el.classList.toggle('next', j === i); x.st.textContent = p ? say('gone') : gap(x.s - el); });
   }
 
@@ -131,7 +150,21 @@
     var w = box.clientWidth, h = box.clientHeight; if (w === W && h === H) return; if (w === W && Math.abs(h - H) < 130 && fly) return;
     W = w; H = h; P = Math.round(H * .75); var k = H / SPAN, r = Math.min(window.devicePixelRatio || 1, 2, Math.sqrt(8e6 / (W * (H + P))));
     sky.style.top = -P + 'px'; sky.style.height = H + P + 'px'; sc.width = Math.round(W * r); sc.height = Math.round((H + P) * r); var g = sc.getContext('2d'); g.scale(r, r); paintSky(g, W, H + P, TOP, k, 1);
-    letter(); if (th && !fly) rest();
+    letter(); ice(); if (th && !fly) rest();
+  }
+  function shine(o) { lit.forEach((x) => { x.style.opacity = o; }); }
+  // The lamp on the ice: no mirror, a path of broken light, wider the nearer it comes.
+  function ripples(g, cx, top, h, w) {
+    var seed = 77, rnd = () => { seed = (seed * 48271) % 2147483647; return seed / 2147483647; }, i, v, l, x, y, q;
+    g.save(); g.translate(cx, top + h * 1.04); g.scale(1, h / (w * .62)); q = g.createRadialGradient(0, 0, 0, 0, 0, w * .62); q.addColorStop(0, 'rgba(255,176,92,.4)'); q.addColorStop(.45, 'rgba(255,160,76,.17)'); q.addColorStop(1, 'rgba(255,150,64,0)'); g.fillStyle = q; g.fillRect(-w, -w, 2 * w, 2 * w); g.restore();
+    for (i = 0; i < 520; i++) {
+      v = Math.pow(rnd(), .6); y = top + v * h; l = w * (.02 + .13 * rnd() * rnd()) * (.4 + 1.1 * v); x = cx + (rnd() + rnd() + rnd() + rnd() - 2) * w * (.1 + .3 * v);
+      g.fillStyle = 'rgba(255,' + (190 + 46 * rnd() | 0) + ',' + (112 + 70 * rnd() | 0) + ',' + ((.05 + .36 * rnd() * rnd()) * v * v).toFixed(3) + ')'; g.beginPath(); g.ellipse(x, y, l, .3 + .75 * v * rnd(), 0, 0, 6.2832); g.fill();
+    }
+  }
+  function ice() {
+    var im = $('img', land), h = Math.round(im.clientHeight * .438), r = Math.min(2, window.devicePixelRatio || 1); if (!h) return;
+    glint.style.height = h + 'px'; glint.width = Math.round(W * r); glint.height = Math.round(h * r); var g = glint.getContext('2d'); g.scale(r, r); ripples(g, W / 2, 0, h, lan.clientWidth);
   }
   function cam(p) { sky.style.transform = 'translate3d(0,' + p.toFixed(1) + 'px,0)'; land.style.transform = 'translate3d(0,' + (p * 1.04).toFixed(1) + 'px,0)'; }
   function hang() { var q = place(); star.style.left = q[0] + 'px'; star.style.top = q[1] + 'px'; return q; }
@@ -149,7 +182,7 @@
     var x = fly.x + (fly.to[0] - fly.x) * q + Math.sin(t * .95) * 15 * s * step(.4, 2, t), y = fly.y + (fly.to[1] - fly.y) * Math.pow(q, .8);
     s = s * out + .012 * (1 - out); cam(P * step(.9, FLY - 1.2, t));
     lan.style.transform = 'translate3d(' + (x - fly.x).toFixed(2) + 'px,' + (y - fly.y).toFixed(2) + 'px,0) rotate(' + (Math.sin(t * 1.25 + .4) * 2.4 * s * step(.4, 1.6, t)).toFixed(2) + 'deg) scale(' + s.toFixed(4) + ')';
-    pool.style.opacity = Math.pow(s, 1.5); star.style.opacity = step(FLY - 1.9, FLY - .5, t); lan.style.opacity = step(FLY - .3, FLY - 1.2, t);
+    shine(Math.pow(s, 1.5)); star.style.opacity = step(FLY - 1.9, FLY - .5, t); lan.style.opacity = step(FLY - .3, FLY - 1.2, t);
     if (t > FLY - 1.6) box.classList.add('there');
     if (t >= FLY) { fly = null; rest(); return; } requestAnimationFrame(frame);
   }
@@ -159,19 +192,21 @@
     var r = lan.getBoundingClientRect(), b = box.getBoundingClientRect(); hang(); star.style.opacity = 0; fly = { t0: performance.now(), x: r.left - b.left + r.width / 2, y: r.top - b.top + r.height / 2, to: place() }; requestAnimationFrame(frame);
   }
   var run = 0, seen = true; function tick() { cancelAnimationFrame(run); if (!th || !seen) return; count(); run = requestAnimationFrame(tick); }
-  function home() { fly = null; box.classList.remove('sent', 'there'); gone.hidden = true; lan.style.cssText = ''; pool.style.opacity = ''; star.style.opacity = 0; cam(0); stops.forEach((x) => { x.el.classList.remove('past', 'next'); x.st.textContent = ''; }); letter(); }
+  function home() { fly = null; box.classList.remove('sent', 'there'); gone.hidden = true; lan.style.cssText = ''; shine(''); star.style.opacity = 0; cam(0); stops.forEach((x) => { x.el.classList.remove('past', 'next'); x.st.textContent = ''; }); letter(); }
   function route() {
     th = dec(location.hash); care.hidden = true; back = !!th; if (!th) { home(); return; }
     if (K.harm(th.text)) { th = null; care.hidden = false; home(); return; }
-    box.classList.add('still'); letter(); gone.hidden = false; words(); lastSec = -1; rest(); tick(); setTimeout(() => { box.classList.remove('still'); }, 60);
+    box.classList.add('still'); inked(); gone.hidden = false; words(); lastSec = -1; rest(); tick(); setTimeout(() => { box.classList.remove('still'); }, 60);
   }
+  $('[data-down]').addEventListener('click', () => { d.querySelector('.lm-road').scrollIntoView({ behavior: calm ? 'auto' : 'smooth' }); });
   function said(s) { var x = $('[data-tiny]'); x.textContent = s; }
 
-  field.addEventListener('input', letter);
+  field.addEventListener('input', inked); field.addEventListener('focus', () => { type('愿'); }, { once: true });
+  open.addEventListener('click', (e) => { if (!e.target.closest('form, a, button')) field.focus(); });
   form.addEventListener('submit', (e) => {
     e.preventDefault(); var s = field.value.replace(/\s+/g, ' ').trim(); if (!s) { field.focus(); return; }
     if (K.harm(s)) { care.hidden = false; field.blur(); care.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' }); return; }
-    care.hidden = true; field.blur(); back = false; th = { at: Math.floor(Date.now() / 1000), text: s, done: '' }; history.replaceState(null, '', location.pathname + enc(th)); window.scrollTo(0, 0); letter(); send();
+    care.hidden = true; field.blur(); back = false; th = { at: Math.floor(Date.now() / 1000), text: s, done: '' }; history.replaceState(null, '', location.pathname + enc(th)); window.scrollTo(0, 0); inked(); send();
   });
   $('[data-again]').addEventListener('click', () => { history.replaceState(null, '', location.pathname); form.reset(); th = null; home(); });
   $('[data-done]').addEventListener('click', () => { th.done = stamp(new Date()); history.replaceState(null, '', location.pathname + enc(th)); words(); });
@@ -179,20 +214,44 @@
   addEventListener('hashchange', route);
   [].forEach.call(d.querySelectorAll('[data-switch-lang]'), (a) => { a.addEventListener('click', () => { a.href = a.href.split('#')[0] + location.hash; }); });
 
+  /* ---------- a QR code (ISO 18004, byte mode, level L), so the picture leads back to its lamp ---------- */
+  function qr(s) {
+    var EC = [0, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28], NB = [0, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8], data = new TextEncoder().encode(s), v, raw, cap, i, j, k, x, y;
+    for (v = 1; v <= 20; v++) { raw = (16 * v + 128) * v + 64; if (v > 1) { k = Math.floor(v / 7) + 2; raw -= (25 * k - 10) * k - 55; if (v > 6) raw -= 36; } raw = Math.floor(raw / 8); cap = raw - EC[v] * NB[v]; if (12 + (v > 9 ? 8 : 0) + data.length * 8 <= cap * 8) break; } if (v > 20) return null;
+    var bits = [], add = (n, l) => { for (var b = l - 1; b >= 0; b--) bits.push((n >>> b) & 1); }; add(4, 4); add(data.length, v > 9 ? 16 : 8); data.forEach((b) => add(b, 8)); add(0, Math.min(4, cap * 8 - bits.length)); add(0, (8 - bits.length % 8) % 8); for (i = 0; bits.length < cap * 8; i++) add(i % 2 ? 17 : 236, 8);
+    var cw = []; for (i = 0; i < bits.length; i += 8) cw.push(parseInt(bits.slice(i, i + 8).join(''), 2));
+    var mul = (a, b) => { var z = 0; for (var q = 7; q >= 0; q--) { z = (z << 1) ^ ((z >>> 7) * 285); z ^= ((b >>> q) & 1) * a; } return z; }, gen = [], root = 1, e = EC[v]; for (i = 0; i < e; i++) gen.push(i === e - 1 ? 1 : 0); for (i = 0; i < e; i++) { for (j = 0; j < e; j++) { gen[j] = mul(gen[j], root); if (j + 1 < e) gen[j] ^= gen[j + 1]; } root = mul(root, 2); }
+    var nb = NB[v], short = nb - raw % nb, len = Math.floor(raw / nb), blocks = [], at = 0; for (i = 0; i < nb; i++) { var part = cw.slice(at, at + len - e + (i < short ? 0 : 1)), rem = gen.map(() => 0); at += part.length; part.forEach((b) => { var f = b ^ rem.shift(); rem.push(0); gen.forEach((c, n) => { rem[n] ^= mul(c, f); }); }); if (i < short) part.push(-1); blocks.push(part.concat(rem)); }
+    var all = []; for (i = 0; i < blocks[0].length; i++) blocks.forEach((b) => { if (b[i] >= 0) all.push(b[i]); });
+    var n = v * 4 + 17, m = [], fn = []; for (i = 0; i < n; i++) { m.push(new Array(n).fill(0)); fn.push(new Array(n).fill(0)); } var set = (a, b, c) => { if (a >= 0 && b >= 0 && a < n && b < n) { m[b][a] = c ? 1 : 0; fn[b][a] = 1; } };
+    for (i = 0; i < n; i++) { set(6, i, i % 2 === 0); set(i, 6, i % 2 === 0); }
+    [[3, 3], [n - 4, 3], [3, n - 4]].forEach((c) => { for (y = -4; y <= 4; y++) for (x = -4; x <= 4; x++) { k = Math.max(Math.abs(x), Math.abs(y)); set(c[0] + x, c[1] + y, k !== 2 && k !== 4); } });
+    var pos = []; if (v > 1) { k = Math.floor(v / 7) + 2; var st = Math.ceil((n - 13) / (2 * k - 2)) * 2; pos = [6]; for (i = n - 7; pos.length < k; i -= st) pos.splice(1, 0, i); } pos.forEach((a, p1) => { pos.forEach((b, p2) => { if ((p1 === 0 && p2 === 0) || (p1 === 0 && p2 === pos.length - 1) || (p1 === pos.length - 1 && p2 === 0)) return; for (y = -2; y <= 2; y++) for (x = -2; x <= 2; x++) set(a + x, b + y, Math.max(Math.abs(x), Math.abs(y)) !== 1); }); });
+    var format = (mask) => { var d5 = 8 | mask, q = d5; for (var z = 0; z < 10; z++) q = (q << 1) ^ ((q >>> 9) * 1335); var f = ((d5 << 10) | q) ^ 21522, b = (z2) => (f >>> z2) & 1; for (z = 0; z <= 5; z++) set(8, z, b(z)); set(8, 7, b(6)); set(8, 8, b(7)); set(7, 8, b(8)); for (z = 9; z < 15; z++) set(14 - z, 8, b(z)); for (z = 0; z < 8; z++) set(n - 1 - z, 8, b(z)); for (z = 8; z < 15; z++) set(8, n - 15 + z, b(z)); set(8, n - 8, 1); }; format(0);
+    if (v > 6) { var q = v; for (i = 0; i < 12; i++) q = (q << 1) ^ ((q >>> 11) * 7973); q = (v << 12) | q; for (i = 0; i < 18; i++) { set(n - 11 + i % 3, Math.floor(i / 3), (q >>> i) & 1); set(Math.floor(i / 3), n - 11 + i % 3, (q >>> i) & 1); } }
+    i = 0; for (var right = n - 1; right >= 1; right -= 2) { if (right === 6) right = 5; for (var vert = 0; vert < n; vert++) for (j = 0; j < 2; j++) { x = right - j; y = ((right + 1) & 2) === 0 ? n - 1 - vert : vert; if (!fn[y][x] && i < all.length * 8) { m[y][x] = (all[i >>> 3] >>> (7 - (i & 7))) & 1; i++; } } }
+    var MASK = [(a, b) => (a + b) % 2, (a, b) => b % 2, (a) => a % 3, (a, b) => (a + b) % 3, (a, b) => (Math.floor(a / 3) + Math.floor(b / 2)) % 2, (a, b) => a * b % 2 + a * b % 3, (a, b) => (a * b % 2 + a * b % 3) % 2, (a, b) => ((a + b) % 2 + a * b % 3) % 2];
+    var flip = (z) => { for (y = 0; y < n; y++) for (x = 0; x < n; x++) if (!fn[y][x] && MASK[z](x, y) === 0) m[y][x] ^= 1; };
+    var cost = () => { var c = 0, a, b; for (a = 0; a < n; a++) [0, 1].forEach((w) => { var run = 0, last = -1; for (b = 0; b < n; b++) { var z = w ? m[b][a] : m[a][b]; if (z === last) { run++; if (run === 5) c += 3; else if (run > 5) c++; } else { last = z; run = 1; } } }); for (a = 0; a < n - 1; a++) for (b = 0; b < n - 1; b++) if (m[a][b] === m[a][b + 1] && m[a][b] === m[a + 1][b] && m[a][b] === m[a + 1][b + 1]) c += 3; return c; };
+    var best = 0, low = 1e9; for (i = 0; i < 8; i++) { flip(i); format(i); k = cost(); if (k < low) { low = k; best = i; } flip(i); } flip(best); format(best); return m;
+  }
+
   /* ---------- the picture: 1080 × 1920, a phone's own size ---------- */
   var blob = null, url = '';
-  function ready() { return d.fonts && d.fonts.load ? Promise.all(['900 40px "Cold Song"', '400 32px "Cold Song Text"', '400 32px "Source Serif 4"'].map((f) => d.fonts.load(f, ZH ? '愿光还在走年月日放出去的灯成了天' : 'Aa').catch(() => 0))) : Promise.resolve(); }
+  function ready() { return Promise.all([type(th.text)].concat(d.fonts && d.fonts.load ? ['400 32px "Cold Song Text"', '400 32px "Source Serif 4"'].map((f) => d.fonts.load(f, ZH ? '光还在走扫一下就能看它到哪了年月日放出去的灯，成天。' : 'Aa').catch(() => 0)) : [])); }
   function picture() {
-    var c = d.createElement('canvas'), g = c.getContext('2d'), w = 432, h = 768; c.width = 1080; c.height = 1920; g.scale(2.5, 2.5); paintSky(g, w, h, 6, h / SPAN, 1.5);
-    var lk = $('img', land), s = h * .00066, lw = 1774 * s, lh = 625 * s, x = w / 2 - lw * .586; g.drawImage(lk, x, h - lh, lw, lh);
-    var pw = 250, px = w / 2 - pw / 2, py = 128, ph = pw * 982 / 760, q;
+    var c = d.createElement('canvas'), g = c.getContext('2d'), w = 432, h = 768; c.width = 1080; c.height = 1920; g.scale(2.5, 2.5); paintSky(g, w, h, 10, h / SPAN, 1.5);
+    var lk = $('img', land), s = h * .00066, lw = 1774 * s, lh = 625 * s, x = w / 2 - lw * .586, pw = 226, px = w / 2 - pw / 2, py = 142, ph = pw * 982 / 760, q, i; 
+    // the land, its snow warmed by the lamp
+    var ld = d.createElement('canvas'), e = ld.getContext('2d'); ld.width = 1080; ld.height = Math.round(lh * 2.5); e.scale(2.5, 2.5); e.drawImage(lk, x, 0, lw, lh); e.globalCompositeOperation = 'overlay'; e.save(); e.translate(w / 2, 0); q = e.createRadialGradient(0, 0, 10, 0, 0, 270); q.addColorStop(0, 'rgba(255,156,70,.95)'); q.addColorStop(.5, 'rgba(255,146,62,.44)'); q.addColorStop(1, 'rgba(255,130,50,0)'); e.fillStyle = q; e.fillRect(-w, 0, 2 * w, lh); e.restore(); e.globalCompositeOperation = 'destination-in'; e.drawImage(lk, x, 0, lw, lh); g.drawImage(ld, 0, h - lh, w, lh);
     g.globalCompositeOperation = 'screen'; q = g.createRadialGradient(w / 2, py + ph * .7, 0, w / 2, py + ph * .7, 330); q.addColorStop(0, 'rgba(255,150,60,.42)'); q.addColorStop(.4, 'rgba(214,100,34,.16)'); q.addColorStop(1, 'rgba(120,50,10,0)'); g.fillStyle = q; g.fillRect(0, 0, w, h);
-    g.save(); g.translate(w / 2, h - lh * .30); g.scale(1, .30); q = g.createRadialGradient(0, 0, 0, 0, 0, 190); q.addColorStop(0, 'rgba(255,164,74,.44)'); q.addColorStop(1, 'rgba(255,130,40,0)'); g.fillStyle = q; g.fillRect(-190, -190, 380, 380); g.restore(); g.globalCompositeOperation = 'source-over';
-    g.drawImage(paper, px, py, pw, ph); write(g, th.text, px, py, pw, true);
-    var T = '"Source Serif 4","Cold Song Text","Songti SC","Noto Serif CJK SC",serif'; g.fillStyle = 'rgba(238,243,248,.94)'; g.textAlign = 'left'; g.textBaseline = 'alphabetic';
-    K.paths(g, d.querySelector('.fv-word'), 30, 34, 92); g.font = '400 13.5px ' + T; g.fillStyle = 'rgba(214,224,236,.8)'; g.textAlign = 'right'; g.fillText('Cold Library', w - 30, 50);
-    g.textAlign = 'left'; g.font = '400 15px ' + T; g.fillStyle = 'rgba(238,243,248,.92)'; g.fillText($('[data-when]').textContent, 30, h - 56); g.fillStyle = 'rgba(206,218,232,.78)'; g.fillText(say('still'), 30, h - 32);
-    g.fillStyle = '#A33B2C'; g.fillRect(w - 30 - 44, h - 32 - 40, 44, 44); g.fillStyle = '#EEF2F1'; K.paths(g, d.querySelector('.fv-seal'), w - 74, h - 72, 44);
+    ripples(g, w / 2, h - lh * .43, lh * .43, pw); g.globalCompositeOperation = 'source-over';
+    g.drawImage(paper, px, py, pw, ph); g.globalCompositeOperation = 'multiply'; write(g, th.text, px, py, pw, true); g.globalCompositeOperation = 'source-over';
+    // the way back
+    var code = qr(location.href), u = code.length > 45 ? 1.8 : 2, z = (code.length + 6) * u, X = w - 26 - z, Y = h - 26 - z; g.fillStyle = '#F3E6CD'; g.fillRect(X, Y, z, z); g.fillStyle = '#1A1008'; code.forEach((row, b) => { row.forEach((on, a) => { if (on) g.fillRect(X + (a + 3) * u, Y + (b + 3) * u, u + .02, u + .02); }); });
+    var T = '"Source Serif 4","Cold Song Text","Songti SC","Noto Serif CJK SC",serif'; g.textBaseline = 'alphabetic'; g.shadowColor = 'rgba(3,7,18,.9)'; g.shadowBlur = 22;
+    g.fillStyle = '#A33B2C'; g.fillRect(26, 28, 25, 25); g.shadowBlur = 0; g.fillStyle = '#EEF2F1'; K.paths(g, d.querySelector('.fv-seal'), 26, 28, 25); g.fillStyle = 'rgba(240,245,250,.95)'; K.paths(g, d.querySelector('.fv-word'), 59, 31, 92);
+    g.shadowBlur = 22; g.textAlign = 'left'; g.font = '400 15.5px ' + T; g.fillStyle = 'rgba(243,247,251,.96)'; g.fillText($('[data-when]').textContent, 26, h - 54); g.fillStyle = 'rgba(214,225,237,.9)'; g.font = '400 14px ' + T; g.fillText(say('still'), 26, h - 31); g.shadowBlur = 0;
     return c;
   }
   $('[data-save]').addEventListener('click', () => { ready().then(() => { var cv = picture(); cv.toBlob((b) => { blob = b; if (url) URL.revokeObjectURL(url); url = URL.createObjectURL(b); var i = $('[data-img]'); i.src = /MicroMessenger/i.test(navigator.userAgent) ? cv.toDataURL('image/jpeg', .9) : url; // WeChat saves only what is in the page itself

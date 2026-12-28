@@ -161,11 +161,11 @@ ${gift('eternal-prize', 'Eternal Prize', '永恒奖', 'for the works', '给作�
 
   /* ------------------------------------------------------------------ 显化 */
   const THOUGHTS = [
-    { en: 'Fermat’s Last Theorem', zh: '费马大定理', n: 358, circa: 1, s: ['Fermat wrote it in a margin. Someone who came later proved it.', '费马写在书边上，后来的人替他证了出来。'] },
-    { en: 'Gravitational waves', zh: '引力波', n: 99, s: ['Einstein worked them out on paper. Those who came later measured them.', '爱因斯坦算出来，后来的人替他测到了。'] },
-    { en: 'Halley’s Comet', zh: '哈雷彗星', n: 53, s: ['Halley said it would come back. Those who came later saw it.', '哈雷算准它会回来，后来的人替他看见了。'] },
-    { en: 'Compendium of Materia Medica', zh: '本草纲目', n: 44, s: ['Li Shizhen wrote for more than twenty years. Those who came later printed it.', '李时珍写了二十多年，后来的人替他印了出来。'] },
-    { en: 'Records of the Grand Historian', zh: '史记', n: 19, circa: 1, s: ['A father’s last wish. His son wrote it.', '父亲临终托付，儿子替他写完。'] },
+    { en: 'Fermat’s Last Theorem', zh: '费马大定理', n: 358, circa: 1, s: ['Fermat wrote it in the margin of a book. It was proved three and a half centuries later.', '费马写在书页边上，三百多年后才有人证出来。'] },
+    { en: 'Gravitational waves', zh: '引力波', n: 99, s: ['Einstein worked them out on paper. A century later they were measured.', '爱因斯坦在纸上算出来，将近一百年后测到了。'] },
+    { en: 'Halley’s Comet', zh: '哈雷彗星', n: 53, s: ['Halley said when it would come back, and did not live to see it. Others looked up for him.', '哈雷算准它会回来，没能等到。后来的人替他抬头看见了。'] },
+    { en: 'Compendium of Materia Medica', zh: '本草纲目', n: 44, s: ['Li Shizhen wrote for more than twenty years. It was printed after his death.', '李时珍写了二十多年，身后才印成书。'] },
+    { en: 'Records of the Grand Historian', zh: '史记', n: 19, circa: 1, s: ['A father’s last wish. His son wrote for nearly twenty years.', '父亲临终托付，儿子又写了将近二十年。'] },
   ];
   const CARE = (lang) => { const { T, to } = P(lang); return `<div class="fv-care" data-care hidden role="alert"><p><b>${T('Let’s not write this one down.', '这一句先不写。')}</b> ${T('If things are hard right now, please talk to someone.', '如果你现在很难熬，找个人说说话。')}</p><p><a href="tel:12356">12356</a> ${T('Mainland China', '中国大陆')} · <a href="tel:988">988</a> ${T('United States', '美国')} · <a href="https://findahelpline.com" rel="noopener">findahelpline.com</a> · <a href="${to('warm-room')}">${T('The Warm Room', '暖房')}</a></p></div>`; };
   const OUTCARD = (lang, keep) => { const { T } = P(lang); return `<div class="fv-out" data-out hidden><img data-img alt="" width="1080" height="1632"><p class="fv-acts"><button class="fv-btn" type="button" data-save>${T('Save the picture', '存图')}</button>${keep}</p><p class="fv-tiny" data-said role="status"></p></div>`; };
