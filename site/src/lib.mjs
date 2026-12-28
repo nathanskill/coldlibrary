@@ -174,8 +174,8 @@ function jsonLd(data) {
 
 function siteData(lang) {
   const T = t(lang);
-  const description = T('A non-profit library that means to stay open for a hundred million years. Write down one thought, leave a name for someone who has gone, accept a prize for a poet who cannot come. Public-domain works to read in full, books and albums, exhibits and plaques. It never holds keys, files or money.',
-    '一座打算开一亿年的非营利图书馆。写下一个念头，给走了的人留一个名字，替古人领一个奖。可读全文的公版作品、书目和专辑、展位和铭牌。从不保管钥匙、文件和钱。');
+  const description = T('A non-profit library that means to stay open for a hundred million years. Make a wish to the universe, leave a name for someone who has gone, accept a prize for a poet who cannot come. Public-domain works to read in full, books and albums, exhibits and plaques. It never holds keys, files or money.',
+    '一座打算开一亿年的非营利图书馆。向宇宙许个愿，给走了的人留一个名字，替古人领一个奖。可读全文的公版作品、书目和专辑、展位和铭牌。从不保管钥匙、文件和钱。');
   return jsonLd({ '@graph': [
     { '@type': 'WebSite', '@id': SITE + '/#website', name: '冷冻图书馆 Cold Library', alternateName: ['Cold Library', '冷冻图书馆'], url: SITE + '/', description, inLanguage: ['zh-CN', 'en'], publisher: { '@id': SITE + '/#organization' },
       potentialAction: { '@type': 'SearchAction', target: SITE + href(lang, 'open-stacks/search') + '?q={search_term_string}', 'query-input': 'required name=search_term_string' } },

@@ -10,6 +10,7 @@ import { D, S } from './song.mjs';
 import { WORDMARK } from './wordmark.mjs';
 import { workHref, plateHref, isChineseText } from './stacks.mjs';
 import { matchaPage } from './matcha.mjs';
+import { lampPage } from './lamp.mjs';
 
 const json = (root, f) => JSON.parse(readFileSync(join(root, 'catalog/forever', f), 'utf8'));
 const FIRST = 2027;                                  // volume 1
@@ -137,22 +138,22 @@ export function foreverPages(ctx) {
   page({
     slug: '', bodyClass: 'fv-home fv-over',
     title: both('Cold Library', '冷冻图书馆'),
-    description: both('A library that means to stay open for a hundred million years. Write down one thought, leave a name for someone who has gone, accept a prize for a poet who cannot come. ' + open.works.length + ' works to read in full.',
-      '一座打算开一亿年的图书馆。写下一个念头，给走了的人留一个名字，替古人领一个奖。还有 ' + open.works.length + ' 部书可以读全文。'),
+    description: both('A library that means to stay open for a hundred million years. Make a wish to the universe, leave a name for someone who has gone, accept a prize for a poet who cannot come. ' + open.works.length + ' works to read in full.',
+      '一座打算开一亿年的图书馆。向宇宙许个愿，给走了的人留一个名字，替古人领一个奖。还有 ' + open.works.length + ' 部书可以读全文。'),
     render: (lang) => {
       const { T, H, to } = P(lang);
-      const gift = (s, en, zh, fen, fzh, pen, pzh, gen, gzh) => `<a class="fv-gift" href="${to(s)}"><span class="g1"><b>${H(en, zh)}</b><small>${T(fen, fzh)}</small></span><span class="g2">${T(pen, pzh)}</span><span class="g3">${T(gen, gzh)}${arrowR}</span></a>`;
+      const gift = (s, en, zh, fen, fzh, pen, pzh, gen, gzh) => `<a class="fv-gift" href="${to(s)}">${s === 'make-it-real' ? '<img class="fv-rise" src="/assets/img/lamp-paper.webp" width="760" height="982" alt="" loading="lazy" decoding="async">' : ''}<span class="g1"><b>${H(en, zh)}</b><small>${T(fen, fzh)}</small></span><span class="g2">${T(pen, pzh)}</span><span class="g3">${T(gen, gzh)}${arrowR}</span></a>`;
       // A picture, a title and one line that opens the door. Nothing here has to be worked out (founder, 2026-12-28).
       // Four pictures take turns at the door, a day each (prefs.js counts from 1 January 2027); the other one of the pair closes the page.
       const door = (key, day) => (day % 2 === 0 ? hero(lang, key, { cls: 'fv-face', day, tag: 'h2', eager: false, en: 'Ever closer to forever', zh: '无限趋近于永恒', go: ['hundred-million-years', 'A library that means to stay open for a hundred million years', '一座打算开一亿年的图书馆'] })
-        : hero(lang, key, { cls: 'fv-face', day, tag: 'h2', eager: false, en: 'Some thoughts take more than one life', zh: '念头比人活得久', go: ['make-it-real', 'Write down yours', '写下你的念头', 'The lamp is still on. Write down yours', '灯还亮着，写下你的念头'] }));
+        : hero(lang, key, { cls: 'fv-face', day, tag: 'h2', eager: false, en: 'Some thoughts take more than one life', zh: '念头比人活得久', go: ['make-it-real', 'Let a lamp go', '放一盏灯', 'The lamp is still on. Let one go', '灯还亮着，放一盏'] }));
       // The second picture on the wall opens the matcha page.
       const bowl = open.plateById.get('G-009223'), tea = `<a class="fv-w" href="${to('matcha')}">${plateImg(lang, bowl, `${Math.round((230 * bowl.image.width) / bowl.image.height)}px`, ' loading="lazy" decoding="async"')}<span><b>${T('Matcha', '抹茶')}</b><small>${T('how to whisk a bowl', '怎么打一碗')}</small></span></a>`;
       const wall = `<section class="fv-mus"><div class="fv-wrap"><a class="fv-mus-h" href="${to('museum')}"><b>${H('Museum', '博物馆')}</b><span>${T(`${open.plates.length} works`, `${open.plates.length} 件，进去看`)}${arrowR}</span></a></div><div class="fv-strip">${STRIP.map((id, i) => (i === 1 ? tea : '') + hung(lang, id, 230)).join('')}</div></section>`;
       const first = open.byId.get(days.days[0]);
       const today = `<section class="fv-today"><div class="fv-wrap"><a href="${to('first-hundred')}" data-today><span class="d1">${y9()}<span data-date>${T(' 1 January', ' 年 1 月 1 日')}</span></span><span class="d2" data-today-go>${T('Page 1 opens on 1 January', '1 月 1 日翻开第 1 页')}${arrowR}</span></a></div></section>`;
       return `<div class="fv-front"><h1 class="fv-gh">${T('Cold Library', '冷冻图书馆')}</h1>${['sea', 'reader', 'near', 'homer'].map(door).join('')}<section class="fv-gifts"><div class="fv-wrap"><h2 class="fv-gh">${T('Three things to give', '往外给三样东西')}</h2><div class="gs">
-${gift('make-it-real', 'Make It Real', '显化', 'for the living', '给活着的人', 'Write down one thought. Take a slip with today’s date on it.', '写下一个念头，领一张标着今天的纸。', 'Write it down', '写下来')}
+${gift('make-it-real', 'Make It Real', '显化', 'for the living', '给活着的人', 'Make a wish to the universe and let a lamp go.', '向宇宙许个愿，放一盏灯。', 'Let one go', '放一盏')}
 ${gift('eternal-cemetery', 'Eternal Cemetery', '永恒墓地', 'for those who have gone', '给走了的人', 'A name, two dates, one line.', '一个名字，两个日子，一句话。', 'Go in', '进去看看')}
 ${gift('eternal-prize', 'Eternal Prize', '永恒奖', 'for the works', '给作品', 'Most of the authors can no longer come. Accept it for them.', '作者多半领不到了，你替他领。', 'Accept it', '去领')}</div></div></section>${today}${wall}</div>`;
     },
@@ -168,24 +169,7 @@ ${gift('eternal-prize', 'Eternal Prize', '永恒奖', 'for the works', '给作�
   ];
   const CARE = (lang) => { const { T, to } = P(lang); return `<div class="fv-care" data-care hidden role="alert"><p><b>${T('Let’s not write this one down.', '这一句先不写。')}</b> ${T('If things are hard right now, please talk to someone.', '如果你现在很难熬，找个人说说话。')}</p><p><a href="tel:12356">12356</a> ${T('Mainland China', '中国大陆')} · <a href="tel:988">988</a> ${T('United States', '美国')} · <a href="https://findahelpline.com" rel="noopener">findahelpline.com</a> · <a href="${to('warm-room')}">${T('The Warm Room', '暖房')}</a></p></div>`; };
   const OUTCARD = (lang, keep) => { const { T } = P(lang); return `<div class="fv-out" data-out hidden><img data-img alt="" width="1080" height="1632"><p class="fv-acts"><button class="fv-btn" type="button" data-save>${T('Save the picture', '存图')}</button>${keep}</p><p class="fv-tiny" data-said role="status"></p></div>`; };
-  page({
-    slug: 'make-it-real', bodyClass: 'fv-over',
-    title: both('Make it real', '显化你的世界'),
-    description: both('Every real thing was once a thought, and many took more than one life. Write yours down and take away a slip with today’s date. Nothing is kept here.', '每样成真的东西，起先都只是一个念头，有的一辈子走不完。写下你的，领一张标着今天的纸。馆里不留底。'),
-    render: (lang) => {
-      const { T, H } = P(lang);
-      const row = (x) => `<li><span class="n">${x.circa ? T('about', '约') + ' ' : ''}<b>${x.n}</b> ${T('years', '年')}</span><div><h3>${H(x.en, x.zh)}</h3><p>${T(...x.s)}</p></div></li>`;
-      return `${hero(lang, 'thought', { cls: 'low', en: 'Make it real', zh: '显化你的世界' })}
-<div class="fv-wrap fv-split"><div class="fv-left"><p class="fv-lead">${T('Every real thing was once only a thought.', '每样成真的东西，起先都只是一个念头。')}</p>
-<form class="fv-form" data-slip novalidate><label for="fv-t">${H('Write down yours', '写下你的')}</label>
-<textarea id="fv-t" name="text" rows="2" maxlength="${lang === 'zh' ? 40 : 90}" autocomplete="off" placeholder="${T('Keep this library open for a hundred million years', '让这座馆开到一亿年以后')}"></textarea>
-<p class="fv-acts"><button class="fv-btn" type="submit">${T('Take a slip', '领一张纸')}</button></p></form>${CARE(lang)}
-<div class="fv-back" data-back hidden><p class="fv-p"><b data-back-text></b></p><p class="fv-tiny" data-back-since></p><p class="fv-acts"><button class="fv-btn" type="button" data-done>${T('It happened today', '今天，成了')}</button><button class="fv-btn quiet" type="button" data-again>${T('Write another', '另写一个')}</button></p></div>
-${OUTCARD(lang, `<button class="fv-btn quiet" type="button" data-copy>${T('Copy the link', '复制链接')}</button>`)}
-<p class="fv-tiny">${T('The library keeps no copy. The words are in the picture and in the link. When it comes true, open the link again.', '馆里不留底，字只在图里和链接里。哪天成了，带着链接回来。')}</p></div>
-<div class="fv-right"><h2 class="fv-h2">${H('Some thoughts take more than one life', '有的念头，一辈子走不完')}</h2><ol class="fv-five">${THOUGHTS.map(row).join('')}</ol></div></div>`;
-    },
-  });
+  page(lampPage(open, P, { thoughts: THOUGHTS, care: CARE, plateImg, brief }));
 
   /* ------------------------------------------------------------------ 永恒墓地 */
   const names = open.authors.map((a) => ({ a, l: life(a.author.dates) })).filter((x) => x.l && x.l.d <= 1965 && !/及其|及众|（传）|（编）|、|等$/.test(x.a.author.zh || ''))

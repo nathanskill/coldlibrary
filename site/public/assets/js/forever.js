@@ -1,6 +1,5 @@
 /* Cold Library — the rooms of 2026-12-28 (site/src/forever.mjs): today's date and page, the two faces of the front
-   page, the slip for a thought, the certificate for the prize. No request of any kind; what a visitor writes goes into
-   a picture, and for a thought into the link after "#", which browsers never send. Nothing is stored. */
+   page, the certificate for the prize. No request of any kind; what a visitor writes goes into a picture. Nothing is stored. */
 (() => {
   'use strict';
   var d = document, b = d.body, ZH = b.getAttribute('data-lang') === 'zh', now = new Date(), Y = now.getFullYear(), FIRST = 2027;
@@ -102,7 +101,6 @@
     g.globalAlpha = .38; g.fillText(y4[0], x, y); g.globalAlpha = 1; x += g.measureText(y4[0]).width; g.fillStyle = INK; g.fillText(y4[1], x, y); x += g.measureText(y4[1]).width; g.fillStyle = MU; g.fillText(rest, x, y);
   }
   function small(g, l, y) { g.textAlign = 'left'; g.font = '400 31px ' + TEXT; g.fillStyle = MU; l.forEach((s, i) => { g.fillText(s, X, y + i * 52); }); }
-  function daysBetween(p, q) { var f = (s) => Date.UTC(+s.slice(0, 4), +s.slice(4, 6) - 1, +s.slice(6)); return Math.round((f(q) - f(p)) / 864e5); }
   var blob = null, url = '', file = 'cold-library.png';
   function ready() { return d.fonts && d.fonts.load ? Promise.all(['900 40px "Cold Song"', '400 32px "Cold Song Text"', '400 32px "Source Serif 4"'].map((f) => d.fonts.load(f, ZH ? '显化永恒奖代领书馆里不存底哪天成了带着它回来' : 'Aa').catch(() => 0))) : Promise.resolve(); }
   function show(c, name) {
@@ -121,51 +119,8 @@
   });
   function stamp(x) { return '' + x.getFullYear() + ('0' + (x.getMonth() + 1)).slice(-2) + ('0' + x.getDate()).slice(-2); }
 
-  /* ---------- a thought: #1.<base64url of [day, text]>[.<day it happened>] ---------- */
-  var form = $('[data-slip]'), back = $('[data-back]'), MAX = 120, th = null;
-  function enc(t) { var u = new TextEncoder().encode(JSON.stringify([t.on, t.text])), s = ''; u.forEach((x) => { s += String.fromCharCode(x); }); return '#1.' + btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '') + (t.done ? '.' + t.done : ''); }
-  function dec(h) {
-    try {
-      var m = /^#1\.([\w-]+)(?:\.(\d{8}))?$/.exec(h); if (!m) return null;
-      var s = atob(m[1].replace(/-/g, '+').replace(/_/g, '/')), a = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(Uint8Array.from(s, (c) => c.charCodeAt(0))));
-      return Array.isArray(a) && a.length === 2 && /^\d{8}$/.test(a[0]) && typeof a[1] === 'string' && a[1] && a[1].length <= MAX ? { on: a[0], text: a[1], done: m[2] || '' } : null;
-    } catch (e) { return null; }
-  }
-  function slip() {
-    ready().then(() => {
-      var p = paper(th.done ? T('come true', '成真') : T('a thought', '起念')), g = p[1], L = X, R = W - X, y = 1130;
-      title(g, '显化', 'Make It Real', 330);
-      var bl = block(g, th.text, ZH ? '700 ' : '640 ', OWN, 92, 46, 1.55, W - 2 * X, 5);
-      center(g, bl, 400 + (620 - bl.h) / 2, INK);
-      g.fillStyle = ICE; g.fillRect(L, y - 20, 5, 40); g.strokeStyle = ICE; g.lineWidth = 7;
-      if (th.done) { g.beginPath(); g.moveTo(L, y); g.lineTo(R, y); g.stroke(); g.fillRect(R - 5, y - 20, 5, 40); } else { g.setLineDash([16, 13]); g.beginPath(); g.moveTo(L + 8, y); g.lineTo(R, y); g.stroke(); g.setLineDash([]); }
-      dateOn(g, L, y + 74, th.on, T('From', '起念'));
-      if (th.done) { dateOn(g, L, y + 128, th.done, T('Real', '成真')); g.textAlign = 'right'; g.fillStyle = INK; g.font = WT + '40px ' + DISP; var n = daysBetween(th.on, th.done); g.fillText(T(n.toLocaleString('en') + (n === 1 ? ' day' : ' days'), '走了 ' + n + ' 天'), R, y + 128); }
-      else { g.textAlign = 'right'; g.fillStyle = MU; g.fillText(T('Real ________', '成真 ＿＿＿＿'), R, y + 74); }
-      small(g, th.done ? T(['It was only a thought once.'], ['起先只是一个念头。']) : T(['The library keeps no copy.', 'When it comes true, bring it back.'], ['馆里不存底。', '哪天成了，带着它回来。']), H - 92 - (th.done ? 6 : 58)); seal(g);
-      show(p[0], 'cold-library-' + (th.done || th.on) + '.png');
-    });
-  }
-  function route() {
-    th = form ? dec(location.hash) : null; if (!form) return;
-    form.hidden = !!th; back.hidden = !th || !!th.done; care.hidden = true; if (!th) { out.hidden = true; return; }
-    if (harm(th.text)) { form.hidden = false; back.hidden = true; th = null; care.hidden = false; return; }
-    $('[data-back-text]').textContent = th.text; var n = daysBetween(th.on, stamp(now));
-    $('[data-back-since]').textContent = T('Written down ' + (n === 0 ? 'today' : n + (n === 1 ? ' day ago' : ' days ago')) + '.', n === 0 ? '今天写下的。' : '写下 ' + n + ' 天了。'); slip();
-  }
-  if (form) {
-    form.addEventListener('submit', (e) => {
-      e.preventDefault(); var s = form.elements.text.value.replace(/\s+/g, ' ').trim(); if (!s) { form.elements.text.focus(); return; }
-      if (harm(s)) { care.hidden = false; out.hidden = true; care.scrollIntoView({ block: 'nearest' }); return; }
-      care.hidden = true; th = { on: stamp(new Date()), text: s, done: '' }; history.replaceState(null, '', location.pathname + enc(th)); slip();
-    });
-    $('[data-done]').addEventListener('click', () => { th.done = stamp(new Date()); history.replaceState(null, '', location.pathname + enc(th)); back.hidden = true; slip(); });
-    $('[data-again]').addEventListener('click', () => { history.replaceState(null, '', location.pathname); route(); form.reset(); form.elements.text.focus(); });
-    $('[data-copy]').addEventListener('click', () => { if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(() => { said(T('Copied. Keep it somewhere you will find it.', '复制好了，存到你找得到的地方。')); }, () => { said(location.href); }); else said(location.href); });
-    addEventListener('hashchange', route); route();
-    // The other language opens the same slip.
-    $$('[data-switch-lang]').forEach((a) => { a.addEventListener('click', () => { a.href = a.href.split('#')[0] + location.hash; }); });
-  }
+  // 显化 (lamp.js) uses these three.
+  window.CLRooms = { harm: harm, wrap: wrap, paths: paths };
 
   /* ---------- accepting the prize for someone who cannot come ---------- */
   var acc = $('[data-accept]');
