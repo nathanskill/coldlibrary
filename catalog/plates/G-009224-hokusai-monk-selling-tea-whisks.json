@@ -1,0 +1,65 @@
+{
+  "id": "G-009224",
+  "slug": "hokusai-monk-selling-tea-whisks",
+  "kind": "artwork",
+  "title": {
+    "orig": "Monk Selling Ceremonial Tea Whisks",
+    "lang": "en",
+    "en": "Monk Selling Ceremonial Tea Whisks",
+    "zh": "卖茶筅的和尚"
+  },
+  "artist": {
+    "orig": "葛飾北斎",
+    "lang": "ja",
+    "en": "Katsushika Hokusai",
+    "zh": "葛饰北斋",
+    "dates": "1760–1849"
+  },
+  "year": 1802,
+  "year_display": {
+    "en": "c. 1802",
+    "zh": "约 1802 年"
+  },
+  "medium": {
+    "en": "Hanging scroll; ink and light colour on paper",
+    "zh": "立轴，纸本水墨淡设色"
+  },
+  "institution": {
+    "name": "The Art Institute of Chicago",
+    "object_url": "https://www.artic.edu/artworks/23983",
+    "accession": "1965.692",
+    "credit_line": "Bequest from Everett D. Graff estate"
+  },
+  "image": {
+    "source_url": "https://www.artic.edu/iiif/2/3a019062-00ff-4efa-d433-5b93257fc31a/full/2235,/0/default.jpg",
+    "width": 1161,
+    "height": 1600,
+    "retrieved": "2026-12-28",
+    "edit": "Cropped to the picture; resized."
+  },
+  "tone": "warm",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1849. The Art Institute of Chicago marks this work as public domain and releases the image under CC0.",
+      "zh": "公有领域：作者卒于 1849 年。芝加哥艺术博物馆将此作品标为公有领域，并以 CC0 发布图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "An old monk in a white hood sits on the ground, laughing; beside him lies a bamboo pole with a bundle of straw at the end, stuck full of tea whisks. A poem is written above.",
+    "zh": "一个戴白头巾的老和尚坐在地上，正笑着；身边搁着一根竹竿，竿头扎着一捆草，插满茶筅。上方题着一首诗。"
+  },
+  "note": {
+    "en": "When the year came to its end, monks of the Kūya-dō in Kyoto went through the streets selling whisks they had made themselves, stuck in a bundle of straw on a bamboo pole. This one has put his pole down for a rest.",
+    "zh": "从前一到年底，京都空也堂的和尚就扛着竹竿上街，竿头扎一捆草，插满自己做的茶筅。这一位把竿子搁在地上，歇一歇脚。"
+  },
+  "pick": null,
+  "tags": [
+    "tea",
+    "people",
+    "winter",
+    "japan"
+  ]
+}

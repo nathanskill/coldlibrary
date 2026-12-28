@@ -1,0 +1,66 @@
+{
+  "id": "G-009222",
+  "slug": "hokusai-tea-plantation-of-katakura",
+  "kind": "artwork",
+  "title": {
+    "orig": "冨嶽三十六景 駿州片倉茶園ノ不二",
+    "lang": "ja",
+    "en": "The Tea Plantation of Katakura in Suruga Province",
+    "zh": "骏州片仓茶园之不二"
+  },
+  "artist": {
+    "orig": "葛飾北斎",
+    "lang": "ja",
+    "en": "Katsushika Hokusai",
+    "zh": "葛饰北斋",
+    "dates": "1760–1849"
+  },
+  "year": 1830,
+  "year_display": {
+    "en": "c. 1830–33",
+    "zh": "约 1830–33 年"
+  },
+  "medium": {
+    "en": "Woodblock print; ink and colour on paper",
+    "zh": "木版画，纸本设色"
+  },
+  "institution": {
+    "name": "The Art Institute of Chicago",
+    "object_url": "https://www.artic.edu/artworks/86985",
+    "accession": "1925.3231",
+    "credit_line": "Clarence Buckingham Collection"
+  },
+  "image": {
+    "source_url": "https://www.artic.edu/iiif/2/4c778fe4-64ac-ff00-20f8-9bc456507da4/full/3000,/0/default.jpg",
+    "width": 1600,
+    "height": 1073,
+    "retrieved": "2026-12-28",
+    "edit": "Cropped to the picture; resized."
+  },
+  "tone": "lake",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1849. The Art Institute of Chicago marks this work as public domain and releases the image under CC0.",
+      "zh": "公有领域：作者卒于 1849 年。芝加哥艺术博物馆将此作品标为公有领域，并以 CC0 发布图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "Below Mount Fuji, white with snow, rows of people in round straw hats pick tea in yellow-green fields; in front, men carry baskets on poles and lead a laden horse over a plank bridge towards a thatched house.",
+    "zh": "戴雪的富士山下，一排排戴圆斗笠的人在黄绿色的茶田边采茶；前面有人挑着筐，有人牵着驮货的马走过木桥，去往茅草屋。"
+  },
+  "note": {
+    "en": "Everyone here has something to do. Some pick, some carry, some lead the horses, and one squats down to see to a horse’s foot. Only the mountain does nothing.",
+    "zh": "画里人人有事做：有的采，有的挑，有的牵马，还有一个蹲着弄马蹄。只有山闲着。"
+  },
+  "pick": null,
+  "tags": [
+    "tea",
+    "mountains",
+    "spring",
+    "fields",
+    "japan"
+  ]
+}

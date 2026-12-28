@@ -9,6 +9,7 @@ import { esc, t, href, REPO, htmlLang, picture } from './lib.mjs';
 import { D, S } from './song.mjs';
 import { WORDMARK } from './wordmark.mjs';
 import { workHref, plateHref, isChineseText } from './stacks.mjs';
+import { matchaPage } from './matcha.mjs';
 
 const json = (root, f) => JSON.parse(readFileSync(join(root, 'catalog/forever', f), 'utf8'));
 const FIRST = 2027;                                  // volume 1
@@ -41,7 +42,8 @@ const MUSEUM = [
   ['Mountains and water', '山水', '09216 09220 09217 09214 09219 09213 09032 09007 09008 09021 09052 09018 09053 09054 09035'],
   ['People who made things', '做东西的人', '09105 09104 09101 09102 09103 09106 08007'],
   ['Things that left the Earth', '离开地球的东西', '08001 08002 08009 08005 08008 08006'],
-].map(([en, zh, ids]) => ({ en, zh, ids: ids.split(' ').map((x) => 'G-0' + x) }));
+  ['Tea', '茶', '09223 09222 09224 09225 09226 09227 09228 09229', 'tea'],
+].map(([en, zh, ids, at]) => ({ en, zh, at, ids: ids.split(' ').map((x) => 'G-0' + x) }));
 const STRIP = ['G-009201', 'G-009202', 'G-009220', 'G-009221', 'G-009218', 'G-009203', 'G-009022', 'G-009205', 'G-009208', 'G-009001', 'G-009213', 'G-009015'];
 
 // ---------- marks ----------
@@ -144,7 +146,9 @@ export function foreverPages(ctx) {
       // Four pictures take turns at the door, a day each (prefs.js counts from 1 January 2027); the other one of the pair closes the page.
       const door = (key, day) => (day % 2 === 0 ? hero(lang, key, { cls: 'fv-face', day, tag: 'h2', eager: false, en: 'Ever closer to forever', zh: '无限趋近于永恒', go: ['hundred-million-years', 'A library that means to stay open for a hundred million years', '一座打算开一亿年的图书馆'] })
         : hero(lang, key, { cls: 'fv-face', day, tag: 'h2', eager: false, en: 'Some thoughts take more than one life', zh: '念头比人活得久', go: ['make-it-real', 'Write down yours', '写下你的念头', 'The lamp is still on. Write down yours', '灯还亮着，写下你的念头'] }));
-      const wall = `<section class="fv-mus"><div class="fv-wrap"><a class="fv-mus-h" href="${to('museum')}"><b>${H('Museum', '博物馆')}</b><span>${T(`${open.plates.length} works`, `${open.plates.length} 幅，进去看`)}${arrowR}</span></a></div><div class="fv-strip">${STRIP.map((id) => hung(lang, id, 230)).join('')}</div></section>`;
+      // The second picture on the wall opens the matcha page.
+      const bowl = open.plateById.get('G-009223'), tea = `<a class="fv-w" href="${to('matcha')}">${plateImg(lang, bowl, `${Math.round((230 * bowl.image.width) / bowl.image.height)}px`, ' loading="lazy" decoding="async"')}<span><b>${T('Matcha', '抹茶')}</b><small>${T('how to whisk a bowl', '怎么打一碗')}</small></span></a>`;
+      const wall = `<section class="fv-mus"><div class="fv-wrap"><a class="fv-mus-h" href="${to('museum')}"><b>${H('Museum', '博物馆')}</b><span>${T(`${open.plates.length} works`, `${open.plates.length} 件，进去看`)}${arrowR}</span></a></div><div class="fv-strip">${STRIP.map((id, i) => (i === 1 ? tea : '') + hung(lang, id, 230)).join('')}</div></section>`;
       const first = open.byId.get(days.days[0]);
       const today = `<section class="fv-today"><div class="fv-wrap"><a href="${to('first-hundred')}" data-today><span class="d1">${y9()}<span data-date>${T(' 1 January', ' 年 1 月 1 日')}</span></span><span class="d2" data-today-go>${T('Page 1 opens on 1 January', '1 月 1 日翻开第 1 页')}${arrowR}</span></a></div></section>`;
       return `<div class="fv-front"><h1 class="fv-gh">${T('Cold Library', '冷冻图书馆')}</h1>${['sea', 'reader', 'near', 'homer'].map(door).join('')}<section class="fv-gifts"><div class="fv-wrap"><h2 class="fv-gh">${T('Three things to give', '往外给三样东西')}</h2><div class="gs">
@@ -342,12 +346,15 @@ ${ahead}
   page({
     slug: 'museum', bodyClass: 'fv-dark fv-over fv-museum',
     title: both('Museum', '博物馆'),
-    description: both(`${open.plates.length} paintings, prints and photographs, all free to use: moonlight, snow, light indoors, mountains and water. Each says who made it, when, and where it is kept.`, `${open.plates.length} 幅能自由使用的画、版画和照片：月光、雪、屋里的光、山水。每幅都写着是谁、哪年、现在收在哪。`),
+    description: both(`${open.plates.length} paintings, prints, photographs and objects, all free to use: moonlight, snow, light indoors, mountains and water, tea. Each says who made it, when, and where it is kept.`, `${open.plates.length} 件能自由使用的画、版画、照片和器物：月光、雪、屋里的光、山水、茶。每件都写着是谁、哪年、现在收在哪。`),
     render: (lang) => {
-      const { T, H } = P(lang);
-      return `${hero(lang, 'moon', { cls: 'low', en: 'Museum', zh: '博物馆', go: ['', `${open.plates.length} works, all free to use. Each says where it comes from.`, `${open.plates.length} 幅，都能拿去用，每幅写着出处。`] })}${MUSEUM.map((m) => `<section class="fv-room"><div class="fv-wrap"><h2>${H(m.en, m.zh)} <small>${lang === 'zh' ? `<span lang="en">${esc(m.en)}</span>` : ''}</small></h2>${m.ids[0] === 'G-009216' ? '' : `<div class="fv-lead1">${hung(lang, m.ids[0], 0)}</div>`}</div>${m.ids[0] === 'G-009216' ? `${longScroll(lang)}<div class="fv-wrap fv-lead1">${label(lang, m.ids[0])}</div>` : ''}<div class="fv-strip hang">${m.ids.slice(1).map((id) => hung(lang, id, 230)).join('')}</div></section>`).join('')}`;
+      const { T, H, to } = P(lang);
+      return `${hero(lang, 'moon', { cls: 'low', en: 'Museum', zh: '博物馆', go: ['', `${open.plates.length} works, all free to use. Each says where it comes from.`, `${open.plates.length} 件，都能拿去用，每件写着出处。`] })}${MUSEUM.map((m) => `<section class="fv-room"${m.at ? ` id="${m.at}"` : ''}><div class="fv-wrap"><h2>${H(m.en, m.zh)} <small>${lang === 'zh' ? `<span lang="en">${esc(m.en)}</span>` : ''}</small></h2>${m.at === 'tea' ? `<p class="fv-room-go"><a href="${to('matcha')}">${T('How to whisk a bowl of matcha', '抹茶怎么打')}${arrowR}</a></p>` : ''}${m.ids[0] === 'G-009216' ? '' : `<div class="fv-lead1">${hung(lang, m.ids[0], 0)}</div>`}</div>${m.ids[0] === 'G-009216' ? `${longScroll(lang)}<div class="fv-wrap fv-lead1">${label(lang, m.ids[0])}</div>` : ''}<div class="fv-strip hang">${m.ids.slice(1).map((id) => hung(lang, id, 230)).join('')}</div></section>`).join('')}`;
     },
   });
+
+  /* ------------------------------------------------------------------ 抹茶 */
+  page(matchaPage(open, P));
 
   /* ------------------------------------------------------------------ 目录 */
   page({
@@ -362,7 +369,7 @@ ${ahead}
       return `<div class="fv-wrap fv-toc"><h1 class="fv-h">${H('Contents', '目录')}</h1><div class="cols">
 ${block('To give', '往外给的', [li('make-it-real', 'Make It Real', '显化', T('for the living', '给活着的人')), li('eternal-cemetery', 'Eternal Cemetery', '永恒墓地', T('for those who have gone', '给走了的人')), li('eternal-prize', 'Eternal Prize', '永恒奖', T('for the works', '给作品')), li('eternal-room', 'The Eternal Room', '永恒屋', T('seal a wish until a day', '封一句话，到日子再拆')), li('/cold-library.zip', 'The whole library', '整座馆', mb)])}
 ${block('To go by', '往前走的', [li('hundred-million-years', 'A Hundred Million Years', '一亿年'), li('first-hundred', 'The First Hundred Years', '头一百年', T('a page a day', '一天一页')), li('flyleaf/1', 'Flyleaf of volume 1', '第一册扉页', T(fly.by.en, fly.by.zh))])}
-${block('To read', '收着的', [li('open-stacks', 'Open Stacks', '开架书库', w(open.works.length, 'works in full', '部全文')), li('books', 'Catalogue', '书目', w(ctx.cat.books.length, 'books', '本')), li('music', 'Record Room', '唱片室', w(ctx.cat.albums.length, 'albums', '张')), li('museum', 'Museum', '博物馆', w(open.plates.length, 'works', '幅')), li('charts', 'Charts', '榜单'), li('reference', 'Reference Room', '资料室', w(ctx.ref.entries.length, 'open resources', '个')), li('open-stacks/claude', 'Claude’s shelf', 'Claude 的书架')])}
+${block('To read', '收着的', [li('open-stacks', 'Open Stacks', '开架书库', w(open.works.length, 'works in full', '部全文')), li('books', 'Catalogue', '书目', w(ctx.cat.books.length, 'books', '本')), li('music', 'Record Room', '唱片室', w(ctx.cat.albums.length, 'albums', '张')), li('museum', 'Museum', '博物馆', w(open.plates.length, 'works', '件')), li('matcha', 'Matcha', '抹茶', T('how to whisk a bowl', '怎么打一碗')), li('charts', 'Charts', '榜单'), li('reference', 'Reference Room', '资料室', w(ctx.ref.entries.length, 'open resources', '个')), li('open-stacks/claude', 'Claude’s shelf', 'Claude 的书架')])}
 ${block('To keep', '留人留事的', [li('exhibits', 'Exhibits', '展位'), li('plaques', 'Plaques', '铭牌'), li('memorial', 'Memorial', '纪念'), li('wardens', 'Wardens', '守馆人'), li('accession', 'Front Desk', '前台'), li('collect', 'Collection Desk', '领取处'), li('sealed', 'Sealed layer', '封存层'), li('vault', 'Cold Vault', '冷库')])}
 ${block('The house', '这座馆', [li('2026', 'The library of 2026', '2026 年的旧馆', T('as it was', '原样留着')), li('about', 'About', '关于'), li('rules', 'House rules', '馆规'), li('librarians', 'Librarians', '馆员'), li('warm-room', 'The Warm Room', '暖房')])}</div></div>`;
     },

@@ -21,7 +21,7 @@ export function platePages(ctx) {
   const index = {
     slug: 'open-stacks/plates',
     title: { en: 'Plates · The Open Stacks', zh: '图版 · 开架书库' },
-    description: (lang) => t(lang)(`${plates.length} public-domain paintings, prints and photographs in the Open Stacks, uncropped, each with its institution and rights.`, `开架书库的 ${plates.length} 幅公有领域绘画、版画和照片，不裁切，每一幅都写明收藏机构和权利。`),
+    description: (lang) => t(lang)(`${plates.length} public-domain paintings, prints, photographs and objects in the Open Stacks, each with its institution and rights.`, `开架书库的 ${plates.length} 件公有领域的绘画、版画、照片和器物，每一件都写明收藏机构和权利。`),
     bodyClass: () => 'stacks os-page-plates',
     scripts: ['shelf', 'search'],
     render: (lang) => renderIndex(lang, stacks),

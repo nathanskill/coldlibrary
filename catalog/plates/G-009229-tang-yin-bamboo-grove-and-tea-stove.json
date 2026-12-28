@@ -1,0 +1,65 @@
+{
+  "id": "G-009229",
+  "slug": "tang-yin-bamboo-grove-and-tea-stove",
+  "kind": "artwork",
+  "title": {
+    "orig": "竹爐圖",
+    "lang": "zh-Hant",
+    "en": "Bamboo Grove and Tea Stove",
+    "zh": "竹炉图"
+  },
+  "artist": {
+    "orig": "唐寅",
+    "lang": "zh-Hant",
+    "en": "Tang Yin",
+    "zh": "唐寅",
+    "dates": "1470–1523"
+  },
+  "year": 1509,
+  "year_display": {
+    "en": "1509",
+    "zh": "1509 年"
+  },
+  "medium": {
+    "en": "Handscroll; ink and slight colour on paper",
+    "zh": "手卷，纸本水墨淡设色"
+  },
+  "institution": {
+    "name": "The Art Institute of Chicago",
+    "object_url": "https://www.artic.edu/artworks/40558",
+    "accession": "1941.13",
+    "credit_line": "Kate S. Buckingham Endowment Fund"
+  },
+  "image": {
+    "source_url": "https://www.artic.edu/iiif/2/d1e735ec-0dd2-1035-0486-7dba99e7e74e/full/3000,/0/default.jpg",
+    "width": 1600,
+    "height": 649,
+    "retrieved": "2026-12-28",
+    "edit": "Cropped to the picture; resized."
+  },
+  "tone": "warm",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1523. The Art Institute of Chicago marks this work as public domain and releases the image under CC0.",
+      "zh": "公有领域：作者卒于 1523 年。芝加哥艺术博物馆将此作品标为公有领域，并以 CC0 发布图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "Under tall trees a man in loose white robes sits on a low platform with a cup in his hand and a teapot beside him; a monk drinks facing him, and a boy tends a stove behind a tree.",
+    "zh": "高树底下，一个穿宽松白衣的人坐在矮榻上，端着茶碗，手边一把茶壶；对面坐着喝茶的僧人，树后的小童正看着炉子。"
+  },
+  "note": {
+    "en": "The man with the cup is Wu Kuan. He had been dead five years when Tang Yin painted this and sat him under the trees again, with a monk to drink with, a boy to mind the stove, and the teapot at his side.",
+    "zh": "端着茶碗的是吴宽。画这幅画的时候，他去世已经五年。唐寅让老朋友又坐回树下，有僧人陪他喝，有小童看着炉子，茶壶就在手边。"
+  },
+  "pick": null,
+  "tags": [
+    "tea",
+    "friendship",
+    "trees",
+    "memory"
+  ]
+}

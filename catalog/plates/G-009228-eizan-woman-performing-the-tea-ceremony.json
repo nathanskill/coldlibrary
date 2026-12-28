@@ -1,0 +1,65 @@
+{
+  "id": "G-009228",
+  "slug": "eizan-woman-performing-the-tea-ceremony",
+  "kind": "artwork",
+  "title": {
+    "orig": "Woman Performing the Tea Ceremony",
+    "lang": "en",
+    "en": "Woman Performing the Tea Ceremony",
+    "zh": "点茶的女子"
+  },
+  "artist": {
+    "orig": "菊川英山",
+    "lang": "ja",
+    "en": "Kikukawa Eizan",
+    "zh": "菊川英山",
+    "dates": "1787–1867"
+  },
+  "year": 1820,
+  "year_display": {
+    "en": "c. 1820",
+    "zh": "约 1820 年"
+  },
+  "medium": {
+    "en": "Woodblock print; ink and colour on paper",
+    "zh": "木版画，纸本设色"
+  },
+  "institution": {
+    "name": "The Cleveland Museum of Art",
+    "object_url": "https://www.clevelandart.org/art/1921.321",
+    "accession": "1921.321",
+    "credit_line": "Gift from J. H. Wade"
+  },
+  "image": {
+    "source_url": "https://openaccess-cdn.clevelandart.org/1921.321/1921.321_print.jpg",
+    "width": 1407,
+    "height": 1600,
+    "retrieved": "2026-12-28",
+    "edit": "Cropped to the picture; resized."
+  },
+  "tone": "warm",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the artist died in 1867. The Cleveland Museum of Art releases this image under CC0 through its Open Access programme.",
+      "zh": "公有领域：作者卒于 1867 年。克利夫兰艺术博物馆通过开放获取计划以 CC0 发布此图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "A woman in a flowered kimono kneels by a sunken hearth with a ladle in her hand; beside her are a pink bowl, a bamboo whisk, a black caddy with a scoop laid across it and a black water pail. A willow branch and a white camellia hang above.",
+    "zh": "穿花和服的女子跪坐在地炉边，手里拿着水勺；身旁有粉色茶碗、竹茶筅、搁着茶杓的黑茶罐和黑水桶。上方垂着柳枝，还有一朵白山茶。"
+  },
+  "note": {
+    "en": "Everything one bowl of tea needs is on the floor around her: the bowl, the whisk, the caddy, and the scoop laid across the caddy.",
+    "zh": "打一碗茶要用的东西都在她身边：碗，茶筅，茶罐，茶杓就搁在茶罐上。"
+  },
+  "pick": null,
+  "tags": [
+    "tea",
+    "people",
+    "interior",
+    "japan"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "G-009226",
+  "slug": "negoro-tea-caddy",
+  "kind": "object",
+  "title": {
+    "orig": "Tea Caddy (Chaire)",
+    "lang": "en",
+    "en": "Tea Caddy",
+    "zh": "根来漆茶罐"
+  },
+  "artist": {
+    "orig": "作者不詳",
+    "lang": "ja",
+    "en": "Unidentified maker (Negoro lacquer)",
+    "zh": "佚名（根来漆）",
+    "dates": "Japan, Muromachi period (1392–1573)",
+    "dates_zh": "日本，室町时代（1392–1573）"
+  },
+  "year": 1550,
+  "year_display": {
+    "en": "16th century",
+    "zh": "16 世纪"
+  },
+  "medium": {
+    "en": "Negoro lacquer on wood; diam. 11 cm",
+    "zh": "木胎根来漆；直径 11 厘米"
+  },
+  "institution": {
+    "name": "The Cleveland Museum of Art",
+    "object_url": "https://www.clevelandart.org/art/1988.56",
+    "accession": "1988.56",
+    "credit_line": "Purchase from the J. H. Wade Fund"
+  },
+  "image": {
+    "source_url": "https://openaccess-cdn.clevelandart.org/1988.56/1988.56_print.jpg",
+    "width": 1600,
+    "height": 1539,
+    "retrieved": "2026-12-28",
+    "edit": "Resized only."
+  },
+  "tone": "warm",
+  "rights": {
+    "status": "public-domain",
+    "basis": {
+      "en": "Public domain: the work is centuries old. The Cleveland Museum of Art releases this image under CC0 through its Open Access programme.",
+      "zh": "公有领域：作品已有数百年历史。克利夫兰艺术博物馆通过开放获取计划以 CC0 发布此图像。"
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "alt": {
+    "en": "A round red lacquer jar shaped like a ribbed melon, in two halves, with a flat black lid; the red has worn dark along the ribs.",
+    "zh": "一只红漆圆罐，像一只有棱的瓜，分上下两半，顶上是平平的黑盖；棱上的红色已经磨暗了。"
+  },
+  "note": {
+    "en": "Red lacquer over black. Hands have been wearing the red away for hundreds of years, and the black shows through. People came to like it better that way.",
+    "zh": "黑漆打底，外面一层层涂红漆。摸了几百年，红的磨掉一些，底下的黑露了出来，大家反倒觉得这样更好看。"
+  },
+  "pick": null,
+  "tags": [
+    "tea",
+    "red",
+    "hand",
+    "japan"
+  ]
+}
