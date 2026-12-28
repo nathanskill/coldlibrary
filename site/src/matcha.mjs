@@ -25,8 +25,8 @@ export function matchaPage(open, P) {
       '怎么打一碗抹茶：碗、茶筅、茶杓、茶罐；茶粉 2 克，80 度热水 60 毫升，打十五秒。九百年前宋徽宗写过打茶的手法，今天照着打还管用。'),
     render: (lang) => {
       const { T, H, to } = P(lang), zh = lang === 'zh';
-      // Lines of display type break at a comma, never one character short of the end.
-      const clauses = (z) => z.split(/(?<=，)/).map((c) => `<span>${D(c)}</span>`).join('');
+      // Lines of display type break at a comma, or at a bar where there is none, never one character short of the end.
+      const clauses = (z) => z.split(/(?<=，)|\|/).map((c) => `<span>${D(c)}</span>`).join('');
       const say = (en, z) => `<q class="tc-q">${zh ? clauses(`「${z}」`) : `“${esc(en)}”`}</q>`;
       const from = (id, en, z) => `<a class="tc-from" href="${plateHref(lang, plate(id))}">${T(en, z)}</a>`;
       const alt = (id) => esc(plate(id).alt[lang]);
@@ -56,10 +56,10 @@ ${thing('caddy', `<img ${wide('226')} sizes="(min-width: 900px) 56vw, 100vw" alt
 <section class="tc-do"><h2>${H('Whisk a bowl', '打一碗')}</h2><ol>
 ${step('Warm', '烫', T('Pour hot water into the bowl and let the whisk soften in it. Pour it out and wipe the bowl dry.', '碗里倒上热水，茶筅放进去泡软。水倒掉，把碗擦干。'), say('Only in a hot bowl does the tea rise, and stay.', '盏惟热，则茶发立耐久。'))}
 ${step('Sift', '筛', T('2 grams of powder, once through a sieve. Without that it clumps.', '茶粉 2 克，过一遍筛。不筛会结疙瘩。'), say('Sift lightly and level, and never mind how many times.', '罗必轻而平，不厌数。'))}
-${step('Pour', '注', T('60 millilitres of water at 80 °C. Boiling water poured from cup to cup twice is about right.', '热水 60 毫升，80 度。开水换两回杯子，差不多就是。'), say('The best water is clear, light, sweet and clean.', '水以清轻甘洁为美。'))}
+${step('Pour', '注', T('60 millilitres of water at 80 °C. Boiling water poured from cup to cup twice is about right.', '热水 60 毫升，80 度。开水换两回杯子，差不多就是。'), say('The best water is clear, light, sweet and clean.', '水以清轻|甘洁为美。'))}
 ${step('Whisk', '打', T('Hold the bowl with one hand. Keep the whisk upright and flick the wrist back and forth, fast, as if writing the letter M. Fifteen seconds.', '一手扶碗，茶筅立直，手腕来回快打，像在写字母 M。十五秒。'), say('A light hand, a heavy whisk; the fingers circle, the wrist turns.', '手轻筅重，指绕腕旋。'))}</ol>
 <div class="tc-bowl" data-bowl data-fast="${T('Back and forth, fast. Do not press on the bottom.', '手腕来回，快一点，别压着碗底。')}" data-slow="${T('Slower now. Break the big bubbles.', '慢下来，把大的泡抹碎。')}" data-lift="${T('Lift it out from the middle.', '从中间提起来。')}" data-left="${H('% s', '还有 % 秒')}" data-again="${H('Once more', '再打一碗')}" hidden><canvas role="img" aria-label="${T('A bowl of tea seen from above; as it is whisked, a fine green froth comes up', '从上往下看的一碗茶，越打，细细的绿沫越厚')}"></canvas><div class="tc-words"><p class="tc-say" data-say aria-live="polite">${T('Put the phone by your bowl and whisk along.', '手机放在碗边，跟着一起打。')}</p><p class="tc-end" data-end aria-hidden="true">${zh ? `<span>${D('疏星皎月')}</span><span>${D('灿然而生')}</span>` : '<span>Scattered stars, a bright moon,</span><span>shining into being.</span>'}</p></div><button class="tc-btn" type="button" data-whisk>${H('Fifteen seconds', '打十五秒')}</button></div>
-<ol>${step('Drink', '喝', T('When fine froth covers the top, slow down and lift the whisk out from the middle. Drink it straight away; the powder sinks if it waits.', '细沫盖满了就慢下来，茶筅从中间提起。端起来就喝，放久了粉会沉底。'), say('Drink the light, clear part that floats together on top.', '宜匀其轻清浮合者饮之。'))}
+<ol>${step('Drink', '喝', T('When fine froth covers the top, slow down and lift the whisk out from the middle. Drink it straight away; the powder sinks if it waits.', '细沫盖满了就慢下来，茶筅从中间提起。端起来就喝，放久了粉会沉底。'), say('Drink the light, clear part that floats together on top.', '宜匀其轻清|浮合者饮之。'))}
 ${step('Rinse', '洗', T('Rinse the whisk in water, no soap, and let it dry standing up. Wipe the scoop with paper and keep it out of water.', '茶筅只用清水冲，不用洗洁精，立着晾干。茶杓不沾水，拿纸擦一擦就好。'))}</ol></section>
 
 <section class="tc-since"><picture><source media="(max-width: 899px)" srcset="/assets/img/tea-stove-tall.jpg" width="1300" height="1010"><img ${wide('229')} sizes="100vw" alt="${alt('229')}" loading="lazy" decoding="async"></picture>
