@@ -6,10 +6,10 @@
   var cv = box.querySelector('canvas'), g = cv.getContext && cv.getContext('2d'); if (!g) return;
   var btn = box.querySelector('[data-whisk]'), say = box.querySelector('[data-say]'), end = box.querySelector('[data-end]');
   /* every sentence comes from the page, so its characters are in the page's own type */
-  var word = (k) => box.getAttribute('data-' + k) || '', FIRST = btn.textContent;
+  var word = (k) => box.getAttribute('data-' + k) || '', FIRST = btn.textContent, READY = say.textContent;
   var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var LEN = 15, SLOW = 11.5, S = 0, k = 1, C = 0, R = 0, P = 0, wall = null, foam = null, fg = null, raf = 0;
-  var st = { t0: 0, on: false, done: 0, x: 0, y: 0, px: 0, py: 0, lift: 0, show: 0, hold: false, amount: 0, said: '' };
+  var st = { t0: 0, on: false, done: 0, x: 0, y: 0, px: 0, py: 0, hx: 0, hy: 0, lift: 0, hold: false, amount: 0, said: '' };
   var seed = 7; function rnd() { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }
   function layer(n) { var c = d.createElement('canvas'); c.width = c.height = Math.max(1, Math.round(n * k)); var x = c.getContext('2d'); x.scale(k, k); return [c, x]; }
   function disc(x, a, b, r) { x.beginPath(); x.arc(a, b, r, 0, 6.2832); }
@@ -63,36 +63,48 @@
   }
   function edge() { var i, a, r; for (i = 0; i < 90; i++) { a = Math.random() * 6.2832; r = P * (0.9 + Math.random() * 0.085); bubble(P + Math.cos(a) * r, P + Math.sin(a) * r, S * (0.0014 + Math.random() * 0.0052), 0.3, Math.random() > 0.4); } }
 
-  function whisk(x, y, a, grow) {
-    var r = P * 0.31 * grow, i, t;
-    g.save(); g.globalAlpha = a; g.translate(x, y);
-    var sh = g.createRadialGradient(r * 0.16, r * 0.2, r * 0.3, r * 0.16, r * 0.2, r * 1.25); sh.addColorStop(0, 'rgba(14,20,6,.5)'); sh.addColorStop(1, 'rgba(14,20,6,0)'); g.fillStyle = sh; disc(g, r * 0.16, r * 0.2, r * 1.25); g.fill();
-    for (i = 0; i < 84; i++) { t = i / 84 * 6.2832 + (i % 2 ? 0.02 : 0); g.strokeStyle = i % 3 ? 'rgba(226,207,154,.72)' : 'rgba(146,116,66,.75)'; g.lineWidth = Math.max(0.6, r * 0.022); g.beginPath(); g.moveTo(Math.cos(t) * r * 0.32, Math.sin(t) * r * 0.32); g.quadraticCurveTo(Math.cos(t + 0.05) * r * 0.78, Math.sin(t + 0.05) * r * 0.78, Math.cos(t + 0.02) * r, Math.sin(t + 0.02) * r); g.stroke(); }
-    var c = g.createRadialGradient(-r * 0.1, -r * 0.12, 0, 0, 0, r * 0.36); c.addColorStop(0, '#F0E0B4'); c.addColorStop(0.75, '#CDB079'); c.addColorStop(1, '#8D6F3E'); disc(g, 0, 0, r * 0.35); g.fillStyle = c; g.fill();
-    g.lineWidth = Math.max(0.8, r * 0.03); g.strokeStyle = 'rgba(70,48,20,.65)'; disc(g, 0, 0, r * 0.35); g.stroke(); disc(g, 0, 0, r * 0.2); g.fillStyle = '#5C4524'; g.fill(); disc(g, r * 0.02, r * 0.03, r * 0.165); g.fillStyle = '#2E210F'; g.fill();
+  /* the whisk, held at a slant: handle, binding, tines. The hand above moves slowly while the tines go back and forth. */
+  function tines(x, y, a, bx, by) {
+    var n = 96, i, q, c, s, m = P * 0.33, b = P * 0.125;
+    g.save(); g.globalAlpha = a; g.lineCap = 'round';
+    for (i = 0; i < n; i++) {
+      q = i / n * 6.2832 + 0.9; c = Math.cos(q); s = Math.sin(q);
+      g.strokeStyle = i % 4 === 0 ? 'rgba(122,94,48,.85)' : i % 2 ? 'rgba(232,214,164,.92)' : 'rgba(205,180,122,.9)'; g.lineWidth = Math.max(0.7, P * 0.0085);
+      g.beginPath(); g.moveTo(bx + c * b, by + s * b); g.quadraticCurveTo((bx + x) / 2 + c * m * 0.98, (by + y) / 2 + s * m * 0.98, x + c * m, y + s * m); g.stroke();
+    }
+    g.restore();
+  }
+  function whisk(a, up) {
+    var x = st.x + up * P * 0.3, y = st.y + up * P * 0.38, hx = st.hx + up * P * 0.42, hy = st.hy + up * P * 0.52, dx = hx - x, dy = hy - y, L = Math.hypot(dx, dy) || 1, ux = dx / L, uy = dy / L, nx = -uy, ny = ux;
+    var bx = x + dx * 0.44, by = y + dy * 0.44, w0 = P * 0.125, w1 = P * 0.142, i, k2, gr;
+    g.save(); g.globalAlpha = a * (1 - up * 0.7);
+    gr = g.createRadialGradient(x + P * 0.1, y + P * 0.13, P * 0.06, x + P * 0.1, y + P * 0.13, P * 0.6); gr.addColorStop(0, 'rgba(12,18,5,.6)'); gr.addColorStop(1, 'rgba(12,18,5,0)'); g.fillStyle = gr; disc(g, x + P * 0.1, y + P * 0.13, P * 0.6); g.fill(); g.restore();
+    if (!up && st.on) for (i = 1; i < 3; i++) { k2 = i / 3; tines(st.px + (st.x - st.px) * k2, st.py + (st.y - st.py) * k2, a * 0.22, bx, by); }
+    gr = g.createRadialGradient(x, y, 0, x, y, P * 0.33); gr.addColorStop(0, 'rgba(66,54,24,' + 0.55 * a + ')'); gr.addColorStop(1, 'rgba(66,54,24,' + 0.1 * a + ')'); g.fillStyle = gr; disc(g, x, y, P * 0.32); g.fill();
+    tines(x, y, a, bx, by);
+    g.save(); g.globalAlpha = a;
+    /* handle */
+    gr = g.createLinearGradient(bx + nx * w1, by + ny * w1, bx - nx * w1, by - ny * w1); gr.addColorStop(0, '#7E6135'); gr.addColorStop(0.3, '#D9C189'); gr.addColorStop(0.52, '#F0E2B6'); gr.addColorStop(0.78, '#CBAE74'); gr.addColorStop(1, '#6F5329');
+    g.beginPath(); g.moveTo(bx + nx * w0, by + ny * w0); g.lineTo(hx + nx * w1, hy + ny * w1); g.lineTo(hx - nx * w1, hy - ny * w1); g.lineTo(bx - nx * w0, by - ny * w0); g.closePath(); g.fillStyle = gr; g.fill();
+    /* thread around the neck */
+    for (i = 0; i < 4; i++) { var q = i * 0.026 * P, ex = bx + ux * q, ey = by + uy * q; g.lineWidth = Math.max(1, P * 0.014); g.strokeStyle = i % 2 ? '#3A2A18' : '#16100A'; g.beginPath(); g.ellipse(ex, ey, w0 * 1.03, w0 * 0.5, Math.atan2(uy, ux) - 1.5708, 0, 3.1416, true); g.stroke(); }
+    /* the cut end of the bamboo */
+    gr = g.createRadialGradient(hx - w1 * 0.3, hy - w1 * 0.35, 0, hx, hy, w1 * 1.05); gr.addColorStop(0, '#FBF1CF'); gr.addColorStop(0.7, '#E3CD97'); gr.addColorStop(1, '#B4955A');
+    g.beginPath(); g.ellipse(hx, hy, w1 * 1.01, w1 * 0.86, Math.atan2(uy, ux) - 1.5708, 0, 6.2832); g.fillStyle = gr; g.fill(); g.lineWidth = Math.max(0.8, P * 0.008); g.strokeStyle = 'rgba(96,70,32,.7)'; g.stroke();
+    g.beginPath(); g.ellipse(hx, hy, w1 * 0.7, w1 * 0.58, Math.atan2(uy, ux) - 1.5708, 0, 6.2832); g.strokeStyle = 'rgba(150,118,66,.55)'; g.stroke();
     g.restore();
   }
 
-  var stars = [];
-  function sky() { var i, a, r; stars = []; for (i = 0; i < 34; i++) { a = Math.random() * 6.2832; r = P * (0.3 + 0.62 * Math.sqrt(Math.random())); stars.push([C + Math.cos(a) * r, C + Math.sin(a) * r, S * (0.0016 + Math.random() * 0.0036), Math.random() * 6]); } }
   function paint(now) {
     g.setTransform(k, 0, 0, k, 0, 0); g.clearRect(0, 0, S, S); g.drawImage(wall, 0, 0, S, S);
     g.save(); disc(g, C, C, P * 0.996); g.clip(); g.drawImage(foam, C - P, C - P, P * 2, P * 2);
-    if (st.show > 0) {
-      var m = g.createRadialGradient(C, C, 0, C, C, P * 0.3), s = st.show; m.addColorStop(0, 'rgba(240,246,206,' + 0.92 * s + ')'); m.addColorStop(0.62, 'rgba(228,238,180,' + 0.62 * s + ')'); m.addColorStop(0.8, 'rgba(212,226,150,' + 0.2 * s + ')'); m.addColorStop(1, 'rgba(212,226,150,0)');
-      g.fillStyle = m; disc(g, C, C, P * 0.3); g.fill();
-      stars.forEach((q) => { var tw = calm ? 0.8 : 0.55 + 0.45 * Math.sin(now / 620 + q[3]); g.fillStyle = 'rgba(250,253,232,' + tw * s + ')'; disc(g, q[0], q[1], q[2]); g.fill(); });
-    }
     var v = g.createRadialGradient(C, C, P * 0.7, C, C, P); v.addColorStop(0, 'rgba(18,26,6,0)'); v.addColorStop(1, 'rgba(18,26,6,.46)'); g.fillStyle = v; disc(g, C, C, P); g.fill();
     g.restore();
-    if ((st.on || st.hold || st.lift > 0) && !calm) {
-      var up = 1 + st.lift * 0.7, al = Math.max(0, 1 - st.lift);
-      if (!st.lift) { whisk(st.px + (st.x - st.px) * 0.33, st.py + (st.y - st.py) * 0.33, 0.22, 1); whisk(st.px + (st.x - st.px) * 0.66, st.py + (st.y - st.py) * 0.66, 0.3, 1); }
-      whisk(st.x, st.y, 0.94 * al, up);
-    }
+    if (!calm && (st.on || st.hold || (st.done && st.lift < 1))) whisk(1 - st.lift, st.lift);
   }
 
   function tell(s) { if (s !== st.said) { st.said = s; say.textContent = s; } }
+  function rest() { return [C + (st.x - C) * 0.42 + P * 0.56, C + (st.y - C) * 0.3 + P * 0.7]; }
   function move(x, y) { st.px = st.x; st.py = st.y; st.x = x; st.y = y; }
   function frame(now) {
     raf = 0; var more = false;
@@ -104,31 +116,31 @@
         var steps = calm ? 1 : 3, i; for (i = 1; i <= steps; i++) froth(st.px + (st.x - st.px) * i / steps - C + P, st.py + (st.y - st.py) * i / steps - C + P, (1 - slow * 0.6) / (calm ? 0.8 : 1.5));
         btn.textContent = word('left').replace('%', left);
         tell(word(t < SLOW ? 'fast' : 'slow'));
-      } else { st.on = false; st.done = now; st.lift = 0.001; sky(); tell(word('lift')); btn.textContent = word('again'); btn.disabled = false; }
+      } else { st.on = false; st.done = now; st.lift = 0.001; tell(word('lift')); btn.textContent = word('again'); btn.disabled = false; }
     }
     st.last = now;
     if (st.done) {
       var q = (now - st.done) / 1000; more = true; if (!st.hold) move(st.x + (C - st.x) * 0.2, st.y + (C - st.y) * 0.2);
-      st.lift = Math.min(1, q / 0.9); st.show = Math.max(0, Math.min(1, (q - 0.5) / 1.6)); if (st.show > 0.35) end.classList.add('on');
-      if (st.lift >= 1) st.lift = st.hold ? 0 : 1; if (calm && st.show >= 1) more = false; if (q > 40) more = false;
+      st.lift = Math.max(0.001, Math.min(1, (q - 0.35) / 1.1)); if (q > 4.6) { end.classList.add('on'); more = false; }
     }
     if (st.hold) more = true;
+    var h = rest(); st.hx += (h[0] - st.hx) * 0.12; st.hy += (h[1] - st.hy) * 0.12;
     paint(now); if (more) go();
   }
   function go() { if (!raf) raf = requestAnimationFrame(frame); }
 
-  function fresh() { var l = layer(P * 2); foam = l[0]; fg = l[1]; st.amount = 0; st.show = 0; st.lift = 0; st.done = 0; end.classList.remove('on'); edge(); }
+  function fresh() { var l = layer(P * 2); foam = l[0]; fg = l[1]; st.amount = 0; st.lift = 0; st.done = 0; end.classList.remove('on'); edge(); }
   function size() {
     var w = Math.round(cv.clientWidth); if (!w || w === S) return; k = Math.min(2, window.devicePixelRatio || 1); S = w; C = S / 2; R = S * 0.492; P = S * 0.345;
-    cv.width = cv.height = Math.round(S * k); drawWall(); if (st.on) st.on = false; fresh(); st.x = st.px = C; st.y = st.py = C; paint(0); if (!st.on) { btn.disabled = false; btn.textContent = FIRST; }
+    cv.width = cv.height = Math.round(S * k); drawWall(); if (st.on) st.on = false; fresh(); st.x = st.px = C; st.y = st.py = C; var h = rest(); st.hx = h[0]; st.hy = h[1]; paint(0); if (!st.on) { btn.disabled = false; btn.textContent = FIRST; }
   }
   btn.addEventListener('click', () => { if (st.on) return; fresh(); st.on = true; st.ph = 0; st.last = 0; st.t0 = performance.now(); st.x = st.px = C; st.y = st.py = C; btn.disabled = true; go(); });
 
   /* a finger or the mouse can hold the whisk as well; a vertical swipe still scrolls the page */
   function at(e) { var b = cv.getBoundingClientRect(), x = e.clientX - b.left - C, y = e.clientY - b.top - C, r = Math.hypot(x, y), m = P * 0.74; if (r > m) { x *= m / r; y *= m / r; } return [C + x, C + y, r]; }
-  cv.addEventListener('pointerdown', (e) => { var p = at(e); if (p[2] > P * 1.05) return; st.hold = true; st.show = 0; st.lift = 0; if (st.done) { st.done = 0; end.classList.remove('on'); } st.x = st.px = p[0]; st.y = st.py = p[1]; go(); });
+  cv.addEventListener('pointerdown', (e) => { var p = at(e); if (p[2] > P * 1.05) return; st.hold = true; st.lift = 0; st.done = 0; end.classList.remove('on'); st.x = st.px = p[0]; st.y = st.py = p[1]; var h = rest(); st.hx = h[0]; st.hy = h[1]; if (!st.on) tell(word('fast')); go(); });
   cv.addEventListener('pointermove', (e) => { if (!st.hold) return; var p = at(e), v = Math.hypot(p[0] - st.x, p[1] - st.y); move(p[0], p[1]); var i, n = Math.min(5, 1 + (v / (P * 0.12) | 0)); for (i = 1; i <= n; i++) froth(st.px + (st.x - st.px) * i / n - C + P, st.py + (st.y - st.py) * i / n - C + P, Math.min(1, v / (P * 0.16)) * 0.8); });
-  ['pointerup', 'pointercancel', 'pointerleave'].forEach((n) => cv.addEventListener(n, () => { if (!st.hold) return; st.hold = false; st.px = st.x; st.py = st.y; go(); }));
+  ['pointerup', 'pointercancel', 'pointerleave'].forEach((n) => cv.addEventListener(n, () => { if (!st.hold) return; st.hold = false; st.px = st.x; st.py = st.y; if (!st.on) { if (st.amount > 0.45) { st.done = performance.now(); st.lift = 0.001; tell(word('lift')); } else tell(READY); } go(); }));
 
   box.hidden = false; size(); window.addEventListener('resize', size);
 })();
