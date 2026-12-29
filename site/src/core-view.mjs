@@ -15,13 +15,13 @@ export const sortName = (s, lang) => { const x = SORTS.find((q) => q[0] === s); 
 // Every sentence the pages and their script can show, once, in both languages. The script reads them from data-t on the page.
 export const UI = {
   light: ['Light a lamp', '点一盏灯'], lit: ['Your lamp is on', '你的灯亮着'], one: ['1 lamp', '1 盏灯'], many: ['{n} lamps', '{n} 盏灯'], none: ['No lamp yet', '还没有人点灯'],
-  more: ['Freeze another layer', '再冻一层'], offer: ['Add a layer', '添一层'], take: ['Take the whole of it away', '整份带走'], share: ['Send it to someone', '发给一个人'], copied: ['Copied.', '复制好了。'],
+  more: ['Freeze another layer', '再冻一层'], offer: ['Add a layer', '添一层'], take: ['Take the whole of it away', '整份带走'], share: ['Send it on', '发给一个人'], copied: ['Copied.', '复制好了。'],
   days: ['Days somebody came', '有人来过的日子'], carry: ['Carry it on', '接着做'], carryLead: ['It was left unfinished. Someone may take it from here.', '它没做完，谁都可以从这里接着往下做。'], carried: ['Someone carried it on:', '有人接着做：'], from: ['Carried on from', '接着做的是'],
   layer: ['Layer {n}', '第 {n} 层'], frozen: ['frozen {d}', '{d}冻上'], by: ['by {w}', '{w} 放的'], readme: ['A line was changed', '改了一句'], guest: ['brought by {w}', '{w} 添的'],
   waiting: ['Waiting for you', '等你点头'], yes: ['Freeze it in', '冻进去'], no: ['Not this one', '这个不要'],
   linkOnly: ['Only people with this link can see it.', '现在只有拿到链接的人看得见。'], ask: ['Hang it on the wall', '放到墙上'], asked: ['Someone here will read it first, usually within a day.', '馆里先看一眼，一般一天之内。'], open: ['On the wall for everyone.', '在墙上，谁都看得见。'], back: ['Take it off the wall', '从墙上拿下来'],
   key: ['This link is the key', '这条链接就是钥匙'], keyLead: ['Only you have it. The library cannot make a second one. Keep it somewhere you will find it.', '只有你有，馆里配不出第二把。存到你找得到的地方。'], keyCopy: ['Copy the key', '复制钥匙'],
-  came: ['It came true', '成真了'], rest: ['Lay it down', '放下了'], undo: ['Not yet', '还没有'], cameOn: ['Came true on {d}, after {n}', '{d}，成真了，等了 {n}'], restOn: ['Laid down on {d}', '{d}放下了'], wished: ['Wished on {d}', '{d}许下的'],
+  later: ['How did it go?', '后来呢？'], settled: ['It says how it ended.', '后来怎样，已经写上了。'], came: ['It came true', '成真了'], rest: ['Lay it down', '放下了'], undo: ['Take that back', '改回还在等'], cameOn: ['Came true {d}, after {n}', '{d}，成真了，等了 {n}'], cameSame: ['Came true {d}, the same day', '{d}，当天就成真了'], restOn: ['Laid down {d}', '{d}放下了'], wished: ['Wished {d}', '{d}许下的'],
   addsOn: ['Others may offer a layer; you decide.', '别人可以添一层，你点头才冻进去。'], addsOff: ['Nobody else can add to it.', '现在只有你能往上加。'], turnOff: ['Turn it off', '不让添了'], turnOn: ['Let them', '让别人添'],
   edit: ['Change the name, the dates or the line', '改名字、日子和那一句'], editLead: ['The old one stays below. This becomes a new layer.', '旧的留在下面，改过的算新的一层。'], save: ['Freeze the change', '冻上改动'], nameIs: ['Name', '名字'], fromDay: ['From', '从哪天'], toDay: ['To', '到哪天'], lineIs: ['One line', '一句话'],
   drop: ['Take it out of the library', '从馆里取走'], dropSure: ['It will be gone from here for good. Take the whole of it away first if you want to keep it.', '取走以后这里就没有了。想留着，先点「整份带走」。'], dropYes: ['Take it out', '取走'], cancel: ['Keep it', '不取了'], gone: ['It has been taken out. Nothing is left here.', '取走了，这里什么都没有留下。'],
@@ -48,10 +48,10 @@ const yearsOf = (c, lang) => { // the two dates on a stone, as short as they can
   return `${a === null ? '' : q(a, c.circa && c.circa.born)} — ${b === null ? '' : q(b, c.circa && c.circa.died)}`.trim();
 };
 export function spanText(a, b, lang) { // from one day to another, in the largest unit that says it
-  const p = (s) => { const m = /^(-?\d+)(?:-(\d\d))?(?:-(\d\d))?/.exec(String(s || '')); return m ? { y: +m[1], full: !!m[3], t: Date.UTC(+m[1], m[2] ? m[2] - 1 : 0, +(m[3] || 1)) } : null; }, x = p(a), z = p(b);
+  const p = (s) => { const m = /^(-?\d+)(?:-(\d\d))?(?:-(\d\d))?/.exec(String(s || '')); return m ? { y: +m[1], full: !!m[3], t: Date.UTC(+m[1], m[2] ? +m[2] - 1 : 0, +(m[3] || 1)) } : null; }, x = p(a), z = p(b);
   if (!x || !z || z.y < x.y) return '';
   const zh = lang === 'zh', days = Math.round((z.t - x.t) / 864e5), yrs = z.y - x.y;
-  if (x.full && z.full && days < 366) return days < 1 ? (zh ? '一天' : 'one day') : zh ? `${days} 天` : `${days} day${days === 1 ? '' : 's'}`;
+  if (x.full && z.full && days < 366) return days < 1 ? '' : zh ? `${days} 天` : `${days} day${days === 1 ? '' : 's'}`;
   return zh ? `${yrs} 年` : `${yrs} year${yrs === 1 ? '' : 's'}`;
 }
 
@@ -65,22 +65,30 @@ function file(core, f, lang) {
   return `<a class="co-txt" href="${url}" target="_blank" rel="noopener"><b>${esc(f.name)}</b><small>${Math.max(1, Math.round((f.size || 0) / 1024))} KB</small></a>`;
 }
 
+// When something was frozen is a moment; which day that was depends on where one stands. The page says it for Beijing (Chinese) or London
+// (English), and core.js says it again for the place it is read in.
+export const dayOf = (iso, lang) => { const t = Date.parse(iso); return /T/.test(String(iso)) && t ? new Date(t + (lang === 'zh' ? 288e5 : 0)).toISOString().slice(0, 10) : String(iso || '').slice(0, 10); };
+const onDay = (day, lang) => (lang === 'zh' ? '' : /-\d\d-\d\d$/.test(day) ? 'on ' : 'in ') + dayText(day, lang); // on 14 September 2015, in May 1995
+export function wishDates(core, lang, day = dayOf) { // [key, words] for the line under a wish
+  const from = core.born || day(core.created, lang), to = core.doneAt ? day(core.doneAt, lang) : ''; if (!core.done) return ['wished', { d: onDay(from, lang) }]; if (core.done === 'rest') return ['restOn', { d: onDay(to, lang) }];
+  const n = spanText(from, to, lang); return n ? ['cameOn', { d: onDay(to, lang), n }] : ['cameSame', { d: onDay(to, lang) }];
+}
+
 // ctx: { S, D, house } — house: one of the library's own cores (no key, no offers, sources shown).
 export function coreView(core, lang, ctx = {}) {
   const S = ctx.S || esc, D = ctx.D || esc, zh = lang === 'zh', U = (k, o) => (zh ? S(ui(k, lang, o)) : esc(ui(k, lang, o))), house = !!ctx.house;
   const name = say(core.name, lang), line = say(core.line, lang), wish = core.kind === 'wish', cw = (s) => (house && zh ? D(s) : esc(s)), n = core.layers.length, unfinished = core.sort === 'work' || core.done === 'rest';
-  const dates = wish
-    ? core.done === 'true' ? U('cameOn', { d: dayText(core.doneAt, lang), n: spanText(core.born || core.layers[n - 1]?.day || String(core.created || '').slice(0, 10), String(core.doneAt || '').slice(0, 10), lang) }) : core.done === 'rest' ? U('restOn', { d: dayText(core.doneAt, lang) }) : U('wished', { d: dayText(core.born || String(core.created || '').slice(0, 10), lang) })
-    : esc(yearsOf(core, lang));
+  const dates = wish ? U(...wishDates(house && !core.born ? { ...core, born: core.layers[n - 1]?.day } : core, lang)) : esc(yearsOf(core, lang));
   const lamps = core.lamps || { total: 0, days: {} }, count = lamps.total ? U(lamps.total === 1 ? 'one' : 'many', { n: lamps.total }) : U('none');
+  const source = (s) => { const own = /^https:\/\/coldlibrary\.com(\/.*)$/.exec(s.url); return `<a href="${own ? (zh ? '' : '/en') + esc(own[1]) : esc(s.url)}"${own ? '' : ' rel="noopener" target="_blank"'}>${esc(say(s.title, lang))}</a>`; };
   const layer = (l, i) => {
     const words = say(l.words, lang), who = l.by ? U(l.guest ? 'guest' : 'by', { w: '\u0001' }).replace('\u0001', `<span class="cw">${esc(l.by)}</span>`) : '';
     return `<li class="co-l d${Math.min(9, Math.round((i / Math.max(1, n - 1)) * 9))}" id="l${l.n}"><div class="co-no"><b>${l.n}</b></div><div class="co-in">
-${l.day ? `<h3>${house && zh ? S(dayText(l.day, lang)) : esc(dayText(l.day, lang))}</h3>` : ''}${l.readme && !words ? `<p class="co-note">${U(l.n === 1 ? (wish ? 'begun' : 'raised') : 'readme')}</p>` : ''}${words ? `<div class="co-w${house ? '' : ' cw'}">${house && zh ? words.split(/\n{2,}/).map((p) => `<p>${S(p)}</p>`).join('') : paras(words)}</div>` : ''}${(l.files || []).map((f) => file(core, f, lang)).join('')}
-<p class="co-m">${who ? `<span>${who}</span>` : ''}${l.sources ? `<span class="co-src">${l.sources.map((s) => `<a href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.title)}</a>`).join('')}</span>` : ''}<span>${l.at ? U('frozen', { d: dayText(String(l.at).slice(0, 10), lang) }) : ''}</span><code title="${esc(l.sha)}">${esc(String(l.sha || '').slice(0, 7))}</code></p></div></li>`;
+${l.day ? `<h3>${house && zh ? S(dayText(l.day, lang)) : esc(dayText(l.day, lang))}</h3>` : ''}${(l.readme || l.n === 1) && !words && !(l.files || []).length ? `<p class="co-note">${U(l.n === 1 ? (wish ? 'begun' : 'raised') : 'readme')}</p>` : ''}${words ? `<div class="co-w${house ? '' : ' cw'}">${house && zh ? words.split(/\n{2,}/).map((p) => `<p>${S(p)}</p>`).join('') : paras(words)}</div>` : ''}${(l.files || []).map((f) => file(core, f, lang)).join('')}
+<p class="co-m">${who ? `<span>${who}</span>` : ''}${l.sources ? `<span class="co-src">${l.sources.map(source).join('')}</span>` : ''}${l.at && (!house || l.n === n) ? `<time data-at="${esc(l.at)}">${U('frozen', { d: dayText(dayOf(l.at, lang), lang) })}</time>` : ''}<code title="${esc(l.sha)}">${esc(String(l.sha || '').slice(0, 7))}</code></p></div></li>`;
   };
   const other = (x) => `<a href="${zh ? '' : '/en'}/c/${esc(x.id)}">${house && zh ? S(say(x.name, lang)) : `<span class="cw">${esc(say(x.name, lang))}</span>`}</a>`;
-  return `<article class="co ${wish ? 'co-wish' : 'co-stone'}${core.done ? ' done-' + core.done : ''}" data-core="${esc(core.id)}" data-kind="${core.kind}"${house ? ' data-house' : ''} data-state="${esc(core.state || 'open')}" data-adds="${core.adds === false ? 'no' : 'yes'}" data-born="${esc(core.born || '')}" data-died="${esc(core.died || '')}" data-days="${esc(JSON.stringify(lamps.days || {}))}" data-total="${lamps.total || 0}">
+  return `<article class="co ${wish ? 'co-wish' : 'co-stone'}${core.done ? ' done-' + core.done : ''}" data-core="${esc(core.id)}" data-kind="${core.kind}"${house ? ' data-house' : ''} data-state="${esc(core.state || 'open')}" data-adds="${core.adds === false ? 'no' : 'yes'}" data-born="${esc(core.born || '')}" data-died="${esc(core.died || '')}" data-created="${esc(core.created || '')}" data-done="${esc(core.done || '')}" data-done-at="${esc(core.doneAt || '')}" data-days="${esc(JSON.stringify(lamps.days || {}))}" data-total="${lamps.total || 0}">
 <header class="co-top"><div class="co-sc" aria-hidden="true"><i class="co-glow"></i></div><div class="co-face"><h1 class="${house ? '' : 'cw'}${big(name)}">${cw(name)}</h1>${dates ? `<p class="co-dates">${dates}</p>` : ''}${line ? `<p class="co-line${house ? '' : ' cw'}">${house && zh ? S(line) : esc(line)}</p>` : ''}</div></header>
 <div class="co-bar"><button class="co-lamp" type="button" data-light><i aria-hidden="true"></i><span data-light-t>${U('light')}</span></button><span class="co-count" data-count>${count}</span><button class="co-t" type="button" data-share>${U('share')}</button></div>
 <p class="co-said" data-said role="status"></p><div data-owner hidden></div>

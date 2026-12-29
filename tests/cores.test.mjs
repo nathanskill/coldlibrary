@@ -139,8 +139,8 @@ test('a key still opens its core with another database address and another peppe
 test('limits of a text, a layer and an inscription', async (t) => {
   const { post, make } = await library(t), ok = async (o, from) => (await post({ op: 'new', kind: 'wish', name: '愿', ...o }, from)).status;
   let i = 0; const next = () => `192.0.2.${++i}`;
-  assert.equal(await ok({ name: '😀'.repeat(40), line: '句'.repeat(140), by: '名'.repeat(24), first: { words: '字'.repeat(4000) } }, next()), 200);
-  for (const o of [{ name: '名'.repeat(41) }, { name: '' }, { name: ' \u0000 ' }, { line: '句'.repeat(141) }, { by: '名'.repeat(25) }, { first: { words: '字'.repeat(4001) } }]) assert.equal(await ok(o, next()), 400, JSON.stringify(o).slice(0, 40));
+  assert.equal(await ok({ name: '😀'.repeat(60), line: '句'.repeat(140), by: '名'.repeat(24), first: { words: '字'.repeat(4000) } }, next()), 200);
+  for (const o of [{ name: '名'.repeat(61) }, { name: '' }, { name: ' \u0000 ' }, { line: '句'.repeat(141) }, { by: '名'.repeat(25) }, { first: { words: '字'.repeat(4001) } }]) assert.equal(await ok(o, next()), 400, JSON.stringify(o).slice(0, 40));
   for (const day of ['1998', '1998-07', '1998-02-28', '2000-02-29', '618', '2027-06-07']) assert.equal(await ok({ first: { words: 'x', day } }, next()), 200, day);
   for (const day of ['98', '1998-7', '1998-13', '1998-02-29', '1900-02-29', '1998-00', '1998/07/02', 'July', '0000', '1998-07-02T00:00:00Z']) assert.equal(await ok({ first: { words: 'x', day } }, next()), 400, day);
   const stone = { kind: 'stone', sort: 'thing', name: 'A chair' };
@@ -259,8 +259,8 @@ test('how often: cores, files, layers and offers', async (t) => {
   assert.equal((await post({ op: 'offer', id, words: 'too many wait' }, '192.0.2.11')).status, 409);
   const { limits } = await h.load('api/_lib/config.js'); h.env.CL_CORES_FILES_PER_DAY = h.env.CL_CORES_OFFERS_WAITING = '';
   const l = limits();
-  assert.deepEqual([l.coreName, l.coreLine, l.coreBy, l.coreWords, l.coreFiles, l.coreFileBytes, l.coreTextBytes, l.coreBytes, l.coreNewDay, l.coreFilesDay, l.coreLayersBurst, l.coreOffersDay, l.coreOffersWaiting, l.coreMaxBytes, l.coreReportsHide],
-    [40, 140, 24, 4000, 9, 1400000, 200000, 25000000, 6, 120, 20, 5, 30, 300000000, 3], 'as in docs/cores.md');
+  assert.deepEqual([l.coreName, l.coreLine, l.coreBy, l.coreWords, l.coreFiles, l.coreFileBytes, l.coreTextBytes, l.coreBytes, l.coreNewDay, l.coreFilesDay, l.coreLayersBurst, l.coreOffersDay, l.coreOffersWaiting, l.coreMaxBytes, l.coreDayBytes, l.coreReportsHide],
+    [60, 140, 24, 4000, 9, 1400000, 200000, 25000000, 6, 120, 20, 5, 30, 300000000, 80000000, 3], 'as in docs/cores.md');
   assert.ok(l.coreObjectBytes < 4500000);
 });
 

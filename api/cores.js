@@ -97,8 +97,8 @@ function aboutOf(c) {
 function over({ T }, kind, about) {
   if (kind === 'stone' && about.died && after(about.died, stamp(Date.now() + 14 * 3600000).slice(0, 10))) throw refuse(400, T('The second day has not come yet. Leave it empty if you are not sure.', '第二个日子还没到，不确定就先空着。'));
 }
-function calm({ T }, ...said) {
-  if (said.some((s) => s && harm(s))) throw refuse(422, T('Nothing was saved. If things are hard right now, please talk to someone.', '这些字没有存下来。如果你现在很难熬，找个人说说话。'), { care: true });
+function calm({ T }, kind, ...said) {
+  if (said.some((s) => s && harm(s, kind === 'stone'))) throw refuse(422, T('Nothing was saved. If things are hard right now, please talk to someone.', '这些字没有存下来。如果你现在很难熬，找个人说说话。'), { care: true });
 }
 function filesAsked({ T, max }, v) {
   if (v == null) return [];
@@ -168,7 +168,7 @@ const OPS = {
     over(c, kind, about);
     // A file needs an id to be sent to, and there is none before this. So files go into the next layer.
     if (filesAsked(c, first.files).length) throw refuse(400, T('Make it first, then put files into the next layer.', '先立起来，东西放进下一层。'));
-    calm(c, about.name, about.line, by, words);
+    calm(c, kind, about.name, about.line, by, words);
     let from = kind === 'wish' && body.from ? body.from : null;
     if (from && !house(from)) from = ID.test(from) && visible(await store.core(from)) ? from : null;
     if (!(await store.allowDay('core-new:' + ip, max.coreNewDay))) throw refuse(429, T(`${max.coreNewDay} a day from one place is the most. Come back tomorrow.`, `一个地方一天最多放 ${max.coreNewDay} 个，明天再来。`));
@@ -187,14 +187,16 @@ const OPS = {
   async layer(c) {
     const words = wordsOf(c, c.body.words), day = dayOf(c, c.body.day), by = byOf(c), asked = filesAsked(c, c.body.files);
     if (!words && !asked.length) throw empty(c.T);
-    calm(c, words, by);
-    return freezeOn(c, async (w) => ({ day, words, by: by || w.row.by, guest: false, readme: false, about: null, files: asked.length ? await filesFound(c, w.row.id, asked) : [] }));
+    return freezeOn(c, async (w) => {
+      calm(c, w.row.kind, words, by);
+      return { day, words, by: by || w.row.by, guest: false, readme: false, about: null, files: asked.length ? await filesFound(c, w.row.id, asked) : [] };
+    });
   },
 
   async line(c) {
     const about = aboutOf(c);
-    calm(c, about.name, about.line);
     return freezeOn(c, async ({ row }) => {
+      calm(c, row.kind, about.name, about.line);
       over(c, row.kind, about);
       return ['name', 'line', 'born', 'died'].every((k) => about[k] === row[k]) ? null : { day: null, words: '', by: row.by, guest: false, readme: true, about, files: [] };
     });
@@ -203,8 +205,8 @@ const OPS = {
   async offer(c) {
     const { T, max, store, ip } = c, words = wordsOf(c, c.body.words), day = dayOf(c, c.body.day), by = byOf(c), asked = filesAsked(c, c.body.files);
     if (!words && !asked.length) throw empty(T);
-    calm(c, words, by);
     const row = await seen(c);
+    calm(c, row.kind, words, by);
     if (!row.adds) throw refuse(403, T('Its owner is not taking layers from others.', '主人没有开放给别人添。'));
     const files = await filesFound(c, row.id, asked);
     if (!(await store.allowDay(`core-offer:${row.id}:${ip}`, max.coreOffersDay))) throw refuse(429, T('You have brought enough here for today. Come back tomorrow.', '今天在这里添得够多了，明天再来。'));

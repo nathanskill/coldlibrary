@@ -14,7 +14,8 @@
     var walls = [].slice.call(d.querySelectorAll('[data-wall="' + kind + '"]')); if (!walls.length) return;
     (function page(p, left) {
       fetch('/api/cores?wall=' + kind + '&page=' + p).then((r) => (r.ok ? r.json() : null)).then((r) => {
-        if (!r || !r.cores) return; var frag = {};
+        if (!r || !r.cores || !r.cores.length) return; var frag = {};
+        if (!d.querySelector('link[href*="/fonts/wish/"]')) { var face = el('link'); face.rel = 'stylesheet'; face.href = '/assets/fonts/wish/wish.css'; d.head.append(face); } // the face visitors' own words are set in
         r.cores.forEach((c) => { var w = walls.find((x) => !x.getAttribute('data-sort') || x.getAttribute('data-sort') === c.sort); if (!w) return; var k = walls.indexOf(w); (frag[k] = frag[k] || []).push(card(c)); });
         Object.keys(frag).forEach((k) => { var w = walls[k], at = w.querySelector('[data-end]'); if (!at) { at = el('span'); at.hidden = true; at.setAttribute('data-end', ''); w.prepend(at); } frag[k].forEach((x) => w.insertBefore(x, at)); var s = w.closest('[data-sec]'); if (s) s.hidden = false; });
         if (r.next && left > 1) page(r.next, left - 1);

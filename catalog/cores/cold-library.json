@@ -2,8 +2,14 @@
   "slug": "cold-library",
   "kind": "wish",
   "sort": null,
-  "name": { "zh": "冷冻图书馆", "en": "Cold Library" },
-  "line": { "zh": "开一亿年", "en": "To stay open for a hundred million years" },
+  "name": {
+    "zh": "冷冻图书馆",
+    "en": "Cold Library"
+  },
+  "line": {
+    "zh": "开一亿年",
+    "en": "To stay open for a hundred million years"
+  },
   "born": "2026-12-28",
   "died": null,
   "circa": null,
@@ -17,7 +23,14 @@
         "en": "At 9:34 in the evening the first files were saved. Seven minutes later it had its Chinese name, the frozen library: seeds kept at minus eighteen degrees can still be sown decades later."
       },
       "sources": [
-        { "title": "Cold Library: About, with the library log", "url": "https://coldlibrary.com/about", "retrieved": "2026-12-30" }
+        {
+          "title": {
+            "zh": "冷冻图书馆：关于，馆务日志",
+            "en": "Cold Library: About, with the library log"
+          },
+          "url": "https://coldlibrary.com/about",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -27,7 +40,14 @@
         "en": "The Open Stacks were ready: six shelves, 314 works. Every one of them can be read to the end, and copied out."
       },
       "sources": [
-        { "title": "Cold Library: Open Stacks", "url": "https://coldlibrary.com/open-stacks", "retrieved": "2026-12-30" }
+        {
+          "title": {
+            "zh": "冷冻图书馆：开架书库",
+            "en": "Cold Library: Open Stacks"
+          },
+          "url": "https://coldlibrary.com/open-stacks",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -37,7 +57,14 @@
         "en": "The Eternal Room was added. You write down something that is not real yet and choose how long to seal it. The words are in a link that only you hold; the library keeps no copy."
       },
       "sources": [
-        { "title": "Cold Library: The Eternal Room", "url": "https://coldlibrary.com/eternal-room", "retrieved": "2026-12-30" }
+        {
+          "title": {
+            "zh": "冷冻图书馆：永恒屋",
+            "en": "Cold Library: The Eternal Room"
+          },
+          "url": "https://coldlibrary.com/eternal-room",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -47,8 +74,22 @@
         "en": "It was settled that the library should stay open for a hundred million years. The whole of it was packed into one file of 5.9 MB, about the size of a photograph, for anyone to take away and open again."
       },
       "sources": [
-        { "title": "Cold Library: About, with the library log", "url": "https://coldlibrary.com/about", "retrieved": "2026-12-30" },
-        { "title": "Cold Library: A Hundred Million Years", "url": "https://coldlibrary.com/hundred-million-years", "retrieved": "2026-12-30" }
+        {
+          "title": {
+            "zh": "冷冻图书馆：关于，馆务日志",
+            "en": "Cold Library: About, with the library log"
+          },
+          "url": "https://coldlibrary.com/about",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": {
+            "zh": "冷冻图书馆：一亿年",
+            "en": "Cold Library: A Hundred Million Years"
+          },
+          "url": "https://coldlibrary.com/hundred-million-years",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -58,7 +99,14 @@
         "en": "Two walls were built, one for wishes and one for stones. The first things put on them all really happened. This one is the library’s own wish."
       },
       "sources": [
-        { "title": "Cold Library: The Eternal Cemetery", "url": "https://coldlibrary.com/eternal-cemetery", "retrieved": "2026-12-30" }
+        {
+          "title": {
+            "zh": "冷冻图书馆：永恒墓地",
+            "en": "Cold Library: The Eternal Cemetery"
+          },
+          "url": "https://coldlibrary.com/eternal-cemetery",
+          "retrieved": "2026-12-30"
+        }
       ]
     }
   ],

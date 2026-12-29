@@ -238,6 +238,7 @@ const postgres = {
         select c.id, ${f.id}::text, ${f.type}::text, ${f.size}::int, ${f.w}::int, ${f.h}::int, decode(${data}, 'base64'), ${guest}::boolean from cores c
         where c.id = ${core} and c.state in ('link', 'asked', 'open') and (exists (select 1 from core_blobs where core = ${core} and id = ${f.id})
           or ((select coalesce(sum(size), 0) from core_blobs) + ${f.size}::int <= ${max.coreMaxBytes}::bigint
+            and (select coalesce(sum(size), 0) from core_blobs where created_at > now() - interval '1 day') + ${f.size}::int <= ${max.coreDayBytes}::bigint
             and (select coalesce(sum(size), 0) from core_blobs where core = ${core} and guest = ${guest}::boolean) + ${f.size}::int <= ${max.coreBytes}::bigint))
         on conflict (core, id) do update set guest = core_blobs.guest and excluded.guest, created_at = now()
         returning id`,
@@ -407,7 +408,8 @@ export function memoryStore() {
       if (!visible(cores.get(core))) return 'no';
       if (old) { Object.assign(old, { guest: old.guest && guest, at: Date.now() }); return 'ok'; }
       if (size((b) => b.core === core && b.guest === guest) + f.size > max.coreBytes) return 'core';
-      if (size(() => true) + f.size > max.coreMaxBytes) { await this.sweep(); if (size(() => true) + f.size > max.coreMaxBytes) return 'library'; }
+      const full = () => size(() => true) + f.size > max.coreMaxBytes || size((b) => b.at > Date.now() - 86400000) + f.size > max.coreDayBytes;
+      if (full()) { await this.sweep(); if (full()) return 'library'; }
       blobs.set(key, { ...f, core, guest, kept: false, at: Date.now() });
       return 'ok';
     },

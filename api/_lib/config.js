@@ -29,7 +29,7 @@ export const limits = () => ({
   tributes: limit('CL_TRIBUTES_PER_10_MINUTES', 30),
   lamps: limit('CL_LAMPS_PER_10_MINUTES', 6),
   // Cores (2026-12-30, docs/cores.md): what one text, one layer, one core and the whole library may hold (characters, bytes).
-  coreName: limit('CL_CORES_NAME', 40, 1, 200),
+  coreName: limit('CL_CORES_NAME', 60, 1, 200),
   coreLine: limit('CL_CORES_LINE', 140, 1, 1000),
   coreBy: limit('CL_CORES_BY', 24, 1, 100),
   coreWords: limit('CL_CORES_WORDS', 4000, 1, 8000),
@@ -39,6 +39,7 @@ export const limits = () => ({
   coreTextBytes: limit('CL_CORES_TEXT_BYTES', 200000, 1000, 1000000),
   coreBytes: limit('CL_CORES_CORE_BYTES', 25000000, 1000, 100000000),
   coreMaxBytes: limit('CL_CORES_MAX_BYTES', 300000000, 1000, 10000000000),
+  coreDayBytes: limit('CL_CORES_DAY_BYTES', 80000000, 1000, 10000000000), // so that nobody can fill the whole of it in one night
   // A whole core travels in one answer, as JSON and as a page; the host cuts answers off at 4.5 MB.
   coreLayers: limit('CL_CORES_LAYERS_PER_CORE', 2000, 1, 9999),
   coreObjectBytes: limit('CL_CORES_OBJECT_BYTES', 2500000, 1000, 4000000),

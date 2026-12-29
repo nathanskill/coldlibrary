@@ -1,11 +1,11 @@
 // GET /c/:id — a page of a wish or a stone made by a visitor (docs/cores.md). The library's own are plain files (site/src/cores.mjs);
 // this fills the same page (site/src/core-view.mjs) with what is in the store. A page that is only for people with its link carries
 // noindex and is never kept by a shared cache for long; what is on the wall may be.
-import { readFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import { getCore } from './_lib/cores-store.js';
 import { coreView, coreMeta, shareImage, esc } from '../site/src/core-view.mjs';
 
-const shell = JSON.parse(readFileSync(new URL('./_lib/core-shell.json', import.meta.url), 'utf8'));
+const shell = createRequire(import.meta.url)('./_lib/core-shell.json');
 const ID = /^[a-z0-9]{6,40}$/;
 const fill = (page, o) => page.replace(/%%(\w+)%%/g, (m, k) => (o[k] === undefined ? m : o[k]));
 

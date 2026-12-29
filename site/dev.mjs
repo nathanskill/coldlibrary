@@ -23,6 +23,7 @@ try { import.meta.resolve('@neondatabase/serverless'); } catch { register('data:
 async function cores(req, res, url) { // true when it was one of theirs; the rewrites are those of vercel.json, and plain files win
   const p = url.pathname, plain = join(dist, p), git = /^\/c\/([^/]+)\.git(?:\/(.*))?$/.exec(p), page = /^\/(en\/)?c\/([^/]+)$/.exec(p);
   if (/^\/c\/.+\.(?:git\/.+|zip)$/.test(p) && plain.startsWith(dist) && existsSync(plain)) { res.writeHead(200); res.end(readFileSync(plain)); return true; }
+  if (p === '/api/keeper' && req.method === 'POST') { await (await import('../api/keeper.js')).default(req, res); return true; } // the signed one, tools/keeper.mjs with CL_SITE
   if (p.startsWith('/api/keeper')) {
     const said = [], { desk } = await import('../tools/cores.mjs'), { coresStore } = await import('../api/_lib/cores-store.js');
     try { await desk(coresStore(), p.split('/').slice(3).filter(Boolean), (s) => said.push(s)); } catch (e) { said.push(e.message); }
@@ -36,8 +37,12 @@ async function cores(req, res, url) { // true when it was one of theirs; the rew
   return true;
 }
 
+// The headers of vercel.json, so that what the live site forbids is forbidden here too. Two parts would only get in the way over plain http.
+const rules = JSON.parse(readFileSync(new URL('../vercel.json', import.meta.url), 'utf8')).headers.map((r) => ({ at: new RegExp('^' + r.source.replace(/:\w+\*/g, '.*') + '$'), set: r.headers.filter((h) => h.key !== 'Strict-Transport-Security').map((h) => [h.key, h.value.replace(/;? ?upgrade-insecure-requests/, '')]) }));
+
 createServer(async (req, res) => {
   const url = new URL(req.url, 'http://x');
+  for (const r of rules) if (r.at.test(url.pathname)) for (const [k, v] of r.set) res.setHeader(k, v);
   try { if (await cores(req, res, url)) return; } catch (e) { console.error(e); if (!res.headersSent) json(res, 500, { message: String(e.message) }); return; }
   if (url.pathname.startsWith('/api/')) {
     let raw = ''; req.on('data', (c) => (raw += c)); req.on('end', () => {

@@ -15,7 +15,7 @@
   // The ones this browser has a key for, by name, so whoever made them finds them again on /new.
   function mine(id, name, kind) { var a = []; try { a = JSON.parse(store('cl-mine') || '[]') || []; } catch (e) { a = []; } if (id === undefined) return a.filter((x) => keys(x.i)); a = a.filter((x) => x.i !== id); if (name) a.unshift({ i: id, n: name, k: kind }); store('cl-mine', JSON.stringify(a.slice(0, 60))); return a; }
   function device() { var id = store('cl-device'); if (/^[0-9a-f]{32}$/.test(id || '')) return id; var a = crypto.getRandomValues(new Uint8Array(16)); id = Array.from(a, (x) => ('0' + x.toString(16)).slice(-2)).join(''); store('cl-device', id); return id; }
-  function harm(s) { return !!(R && R.harm && s && R.harm(s)); }
+  function harm(s, stone) { return !!(R && R.harm && s && R.harm(s, stone)); } // on a stone only the first person counts
   async function post(o) {
     var r, j = null; try { r = await fetch('/api/cores', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(Object.assign({ locale: LG }, o)) }); j = await r.json(); } catch (e) { j = null; }
     if (!r || !r.ok) { var x = new Error((j && j.message) || U('fail')); x.care = !!(j && j.care); throw x; } return j;
@@ -85,7 +85,7 @@
     root.addEventListener('submit', async (e) => {
       e.preventDefault(); if (go.disabled) return; said.textContent = '';
       var x = t.value.trim(), dy = isoDay(day.value);
-      if (harm(x)) { care(); return; } if (!o.bare && !x && !list.length) { said.textContent = U('empty'); return; }
+      if (harm(x, o.stone)) { care(); return; } if (!o.bare && !x && !list.length) { said.textContent = U('empty'); return; }
       if (dy && !/^\d{4}(-\d\d){0,2}$/.test(dy)) { said.textContent = U('badDay'); day.focus(); return; }
       go.disabled = true; var was = go.textContent; go.textContent = U('freezing'); root.classList.add('busy');
       try { await o.send({ words: x, day: dy || null, by: who.value.trim() || null, files: list }); } catch (err) { if (err.care) care(); said.textContent = err.message || U('fail'); go.disabled = false; go.textContent = was; root.classList.remove('busy'); }
@@ -105,6 +105,16 @@
   if (box) {
     var id = box.getAttribute('data-core'), house = box.hasAttribute('data-house'), said = $('[data-said]', box), days = JSON.parse(box.getAttribute('data-days') || '{}'), total = +box.getAttribute('data-total') || 0, m = /[#&]k=([\w-]{20,})/.exec(location.hash), key = null;
     if (m) { keys(id, m[1]); history.replaceState(null, '', location.pathname + location.search); } key = keys(id) || null;
+    // Days in the time of whoever reads: the page itself was printed for Beijing or London.
+    var on = ZH ? '' : 'on ', two = (x) => ('0' + x).slice(-2), here = (iso) => { var x = new Date(iso); return isNaN(x) ? '' : x.getFullYear() + '-' + two(x.getMonth() + 1) + '-' + two(x.getDate()); }, long = (s) => { var q = s.split('-').map(Number); return ZH ? q[0] + ' 年 ' + q[1] + ' 月 ' + q[2] + ' 日' : q[2] + ' ' + ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][q[1] - 1] + ' ' + q[0]; };
+    if (!house) {
+      [].forEach.call(box.querySelectorAll('time[data-at]'), (e) => { var x = here(e.getAttribute('data-at')); if (x) e.textContent = U('frozen', { d: long(x) }); });
+      if (box.getAttribute('data-kind') === 'wish') (() => { // the line under a wish: since when, how it ended
+        var a = box.getAttribute('data-born') || here(box.getAttribute('data-created')), z = here(box.getAttribute('data-done-at')), dn = box.getAttribute('data-done'), p = $('.co-dates', box); if (!p || !/^\d{4}-\d\d-\d\d$/.test(a)) return;
+        if (!dn) { p.textContent = U('wished', { d: on + long(a) }); return; } if (dn === 'rest') { p.textContent = U('restOn', { d: on + long(z) }); return; } var n = Math.round((Date.parse(z) - Date.parse(a)) / 864e5), y = z.slice(0, 4) - a.slice(0, 4);
+        p.textContent = n < 1 ? U('cameSame', { d: on + long(z) }) : U('cameOn', { d: on + long(z), n: n < 366 ? (ZH ? n + ' 天' : n + (n === 1 ? ' day' : ' days')) : ZH ? y + ' 年' : y + (y === 1 ? ' year' : ' years') });
+      })();
+    }
     var say = (s) => { said.textContent = s; }, today = new Date().toISOString().slice(0, 10);
     if (house) fetch('/api/cores?lamps=' + id).then((r) => (r.ok ? r.json() : null)).then((r) => { // this page is a plain file: its lamps and what was carried on from it are read here
       if (!r) return; days = Object.assign(r.days || {}, days[today] ? { [today]: Math.max(days[today], (r.days || {})[today] || 0) } : {}); total = Math.max(total, r.total || 0); box.setAttribute('data-total', total); if (total) $('[data-count]', box).textContent = U(total === 1 ? 'one' : 'many', { n: total }); grid();
@@ -140,7 +150,7 @@
     if (!house) {
       var openForm = (quiet) => {
         if (formAt.firstChild) { formAt.hidden = !formAt.hidden; return; }
-        var p = putBox({ button: U(key ? 'freeze' : 'send'), who: !key, lead: key ? '' : U('offerLead'), send: async (x) => {
+        var p = putBox({ stone: box.getAttribute('data-kind') === 'stone', button: U(key ? 'freeze' : 'send'), who: !key, lead: key ? '' : U('offerLead'), send: async (x) => {
           var files = await sendFiles(id, key, x.files), r = await post(Object.assign({ op: key ? 'layer' : 'offer', id: id, words: x.words, files: files, day: x.day, by: x.by }, key ? { key: key } : {}));
           if (key) { formAt.classList.add('froze'); setTimeout(() => { location.assign(at(id, r.core || r, '#l' + (r.core || r).count)); }, calm ? 0 : 1100); } else { formAt.textContent = ''; formAt.append(el('p', 'co-lead', U('offerSent'))); addB.hidden = true; }
         } }); formAt.append(p.root); formAt.hidden = false; if (quiet !== true) p.root.scrollIntoView({ block: 'nearest', behavior: calm ? 'auto' : 'smooth' });
@@ -153,19 +163,19 @@
     }
     async function owner() {
       var r = null, dr = $('[data-owner]', box), state = box.getAttribute('data-state'), kind = box.getAttribute('data-kind'), done = box.classList.contains('done-true') || box.classList.contains('done-rest');
-      try { r = await (await fetch('/api/cores?key-check=' + id, { headers: { 'x-key': key }, cache: 'no-store' })).json(); } catch (e) { r = null; } if (!r || !r.mine) { if (r) { keys(id, null); mine(id, null); key = null; } return; }
+      try { r = await (await fetch('/api/cores?key-check=' + id, { headers: { 'x-key': key }, cache: 'no-store' })).json(); } catch (e) { r = null; } if (!r || !r.mine) { if (r && r.mine === false) { keys(id, null); mine(id, null); key = null; } return; } // an answer that is only an error must not cost the owner the key
       mine(id, $('h1', box).textContent, kind);
-      box.classList.add('mine'); addB.textContent = U(box.querySelectorAll('.co-l').length < 2 ? 'first' : 'more'); dr.hidden = false; if (/[?&]new\b/.test(location.search) && !formAt.firstChild) openForm(true); var row = (lead, btns) => { var p = el('p', 'co-own'); p.append(el('span', '', lead)); btns.forEach((b) => p.append(b)); dr.append(p); return p; }, btn = (k, fn) => { var b = el('button', 'co-t', U(k), { type: 'button' }); b.addEventListener('click', async () => { b.disabled = true; try { await fn(b); } catch (e) { say(e.message); } b.disabled = false; }); return b; }, set = async (o) => { var c = await post(Object.assign({ op: 'set', id: id, key: key }, o)); location.assign(at(id, c.core || c) + '&' + Object.keys(o)[0][0] + '=' + String(o[Object.keys(o)[0]])); };
+      box.classList.add('mine'); addB.textContent = U(box.querySelectorAll('.co-l').length < 2 ? 'first' : 'more'); dr.hidden = false; if (/[?&]new\b/.test(location.search) && !formAt.firstChild) openForm(true); var row = (lead, btns) => { var p = el('p', 'co-own'); if (lead) p.append(el('span', '', lead)); btns.forEach((b) => p.append(b)); dr.append(p); return p; }, btn = (k, fn) => { var b = el('button', 'co-t', U(k), { type: 'button' }); b.addEventListener('click', async () => { b.disabled = true; try { await fn(b); } catch (e) { say(e.message); } b.disabled = false; }); return b; }, set = async (o) => { var c = await post(Object.assign({ op: 'set', id: id, key: key }, o)); location.assign(at(id, c.core || c) + '&' + Object.keys(o)[0][0] + '=' + String(o[Object.keys(o)[0]])); };
       if (/[?&]new\b/.test(location.search) || !store('cl-kept-' + id)) { var k = el('div', 'co-key'); k.append(el('b', '', U('key')), el('p', '', U('keyLead')), btn('keyCopy', async (b) => { var u = location.origin + location.pathname + '#k=' + key; try { await navigator.clipboard.writeText(u); b.textContent = U('copied'); store('cl-kept-' + id, '1'); } catch (e) { say(u); } })); dr.append(k); } else row(U('key'), [btn('keyCopy', async (b) => { await navigator.clipboard.writeText(location.origin + location.pathname + '#k=' + key); b.textContent = U('copied'); })]);
       (r.waiting || []).forEach((w) => { var x = el('div', 'co-wait'); x.append(el('small', '', U('waiting'))); if (w.words) x.append(el('p', 'cw', w.words)); (w.files || []).forEach((f) => { if (/^image/.test(f.type)) { var im = el('img', '', null, { alt: '' }); x.append(im); fetch('/api/blob?c=' + id + '&b=' + f.blob, { headers: { 'x-key': key } }).then((q) => (q.ok ? q.blob() : null)).then((q) => { if (q) im.src = URL.createObjectURL(q); }, () => {}); } else x.append(el('small', '', f.name)); }); if (w.by) x.append(el('small', 'cw', w.by));
         [['yes', true], ['no', false]].forEach((q) => { x.append(btn(q[0], async () => { var c = await post({ op: 'take', id: id, key: key, offer: w.id, yes: q[1] }); if (q[1]) location.assign(at(id, c.core || c)); else x.remove(); })); }); dr.append(x); });
       if (state === 'link') row(U('linkOnly'), [btn('ask', () => set({ state: 'asked' }))]); else if (state === 'asked') row(U('asked'), [btn('back', () => set({ state: 'link' }))]); else row(U('open'), [btn('back', () => set({ state: 'link' }))]);
       var adds = box.getAttribute('data-adds') !== 'no'; row(U(adds ? 'addsOn' : 'addsOff'), [btn(adds ? 'turnOff' : 'turnOn', () => set({ adds: !adds }))]);
-      if (kind === 'wish') row('', done ? [btn('undo', () => set({ done: null }))] : [btn('came', () => set({ done: 'true' })), btn('rest', () => set({ done: 'rest' }))]);
+      if (kind === 'wish') row(U(done ? 'settled' : 'later'), done ? [btn('undo', () => set({ done: null }))] : [btn('came', () => set({ done: 'true' })), btn('rest', () => set({ done: 'rest' }))]);
       row('', [btn('edit', async () => { // a new README on top; the old one stays in its layer
         if ($('.co-line-f', dr)) return; var f = el('form', 'co-put co-line-f'), inp = (k, v, n) => { var l = el('label', 'co-f'), i = el('input', 'cw', null, { type: 'text', maxlength: n }); i.value = v || ''; l.append(el('span', '', U(k)), i); f.append(l); return i; }, b = el('button', 'co-btn', U('save'), { type: 'submit' });
-        f.append(el('p', 'co-lead', U('editLead'))); var nm = inp('nameIs', $('h1', box).textContent, 40), ln = inp('lineIs', ($('.co-line', box) || {}).textContent, 140), bo = kind === 'stone' ? inp('fromDay', box.getAttribute('data-born'), 10) : null, di = kind === 'stone' ? inp('toDay', box.getAttribute('data-died'), 10) : null; f.append(b); dr.append(f); nm.focus();
-        f.addEventListener('submit', async (e) => { e.preventDefault(); if (harm(nm.value) || harm(ln.value)) { care(); return; } b.disabled = true; try { var c = await post({ op: 'line', id: id, key: key, name: nm.value.trim(), line: ln.value.trim(), born: bo ? isoDay(bo.value) : null, died: di ? isoDay(di.value) : null }); location.assign(at(id, c.core || c)); } catch (x) { b.disabled = false; say(x.message); } });
+        f.append(el('p', 'co-lead', U('editLead'))); var nm = inp('nameIs', $('h1', box).textContent, kind === 'stone' ? 40 : 60), ln = inp('lineIs', ($('.co-line', box) || {}).textContent, 140), bo = kind === 'stone' ? inp('fromDay', box.getAttribute('data-born'), 10) : null, di = kind === 'stone' ? inp('toDay', box.getAttribute('data-died'), 10) : null; f.append(b); dr.append(f); nm.focus();
+        f.addEventListener('submit', async (e) => { e.preventDefault(); if (harm(nm.value, kind === 'stone') || harm(ln.value, kind === 'stone')) { care(); return; } b.disabled = true; try { var c = await post({ op: 'line', id: id, key: key, name: nm.value.trim(), line: ln.value.trim(), born: bo ? isoDay(bo.value) : null, died: di ? isoDay(di.value) : null }); location.assign(at(id, c.core || c)); } catch (x) { b.disabled = false; say(x.message); } });
       })]);
       var last = row('', [btn('drop', async () => { if ($('.co-sure', dr)) return; var s = el('div', 'co-sure'); s.append(el('p', '', U('dropSure')), btn('dropYes', async () => { await post({ op: 'drop', id: id, key: key }); keys(id, null); mine(id, null); box.textContent = ''; box.append(el('p', 'co-lead co-bye', U('gone'))); }), btn('cancel', async () => s.remove())); last.after(s); })]);
     }
@@ -175,7 +185,7 @@
   if (make) {
     var f0 = $('form', make), q = new URLSearchParams(location.search), kindNow = '', err = $('[data-err]', make), F = f0.elements, go = $('[data-go]', make), kin = $('[data-kin]', make), sorts = [].slice.call(make.querySelectorAll('input[name=sort]'));
     var fit = (e) => { var n = Array.from(e.value).reduce((a, c) => a + (c.charCodeAt(0) > 255 ? 2 : 1), 0); e.classList.remove('n1', 'n2', 'n3', 'n4'); e.classList.add(n <= 8 ? 'n1' : n <= 16 ? 'n2' : n <= 32 ? 'n3' : 'n4'); if (e.tagName === 'TEXTAREA') { e.style.height = 'auto'; e.style.height = e.scrollHeight + 'px'; } };
-    ['name', 'wish', 'line'].forEach((k) => { F[k].addEventListener('input', () => fit(F[k])); }); [F.name, F.wish, F.line].forEach((e) => e.addEventListener('keydown', (x) => { if (x.key === 'Enter' && !x.isComposing) { x.preventDefault(); if (e === F.name) F.born.focus({ preventScroll: true }); else e.blur(); } }));
+    ['name', 'wish', 'line'].forEach((k) => { F[k].addEventListener('input', () => fit(F[k])); }); ['input', 'change'].forEach((k) => f0.addEventListener(k, () => { err.textContent = ''; })); [F.name, F.wish, F.line].forEach((e) => e.addEventListener('keydown', (x) => { if (x.key === 'Enter' && !x.isComposing) { x.preventDefault(); if (e === F.name) F.born.focus({ preventScroll: true }); else e.blur(); } }));
     var choose = (k, quiet) => {
       kindNow = k; make.setAttribute('data-kind', k); [].forEach.call(make.querySelectorAll('[data-choose]'), (b) => b.setAttribute('aria-pressed', b.getAttribute('data-choose') === k ? 'true' : 'false')); f0.hidden = false; go.textContent = U(k === 'wish' ? 'wishIt' : 'raise'); err.textContent = ''; kin.hidden = k !== 'stone' || !sorts.some((s) => s.checked && s.value === 'person'); fit(F.name); fit(F.wish); fit(F.line);
       if (!quiet) setTimeout(() => { f0.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' }); if (k === 'wish') F.wish.focus({ preventScroll: true }); }, 60);
@@ -188,7 +198,7 @@
     f0.addEventListener('submit', async (e) => {
       e.preventDefault(); if (go.disabled) return; err.textContent = ''; var wish = kindNow === 'wish', nm = wish ? F.wish : F.name, name = nm.value.replace(/\s+/g, ' ').trim(), line = wish ? '' : F.line.value.replace(/\s+/g, ' ').trim(), sort = (sorts.find((s) => s.checked) || {}).value || null, b = wish ? null : isoDay(F.born.value), x = wish ? null : isoDay(F.died.value), no = (k, at) => { err.textContent = U(k); if (at) at.focus(); };
       if (!wish && !sort) { no('needSort', sorts[0]); return; } if (!name) { no('needName', nm); return; } if ([b, x].some((v) => v && !/^\d{4}(-\d\d){0,2}$/.test(v))) { no('badDay', F.born); return; } if (!wish && sort === 'person' && !F.kin.checked) { no('needKin', F.kin); return; }
-      if (harm(name) || harm(line)) { care(); return; }
+      if (harm(name, !wish) || harm(line, !wish)) { care(); return; }
       go.disabled = true; go.textContent = U('freezing');
       try { var r = await post({ op: 'new', kind: kindNow, sort: wish ? null : sort, name: name, line: line, born: b, died: x, kin: F.kin.checked, from: make.getAttribute('data-from') || null }), c = r.core; keys(c.id, r.key); mine(c.id, name, kindNow); f0.classList.add('froze'); setTimeout(() => { location.assign(at(c.id, c, '&new') + '#k=' + r.key); }, calm ? 0 : 1150); } catch (x2) { if (x2.care) care(); err.textContent = x2.message; go.disabled = false; go.textContent = U(wish ? 'wishIt' : 'raise'); }
     });

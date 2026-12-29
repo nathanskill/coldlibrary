@@ -1,0 +1,170 @@
+{
+ "hachiko": {
+  "kind": "stone",
+  "name": {
+   "zh": "八公",
+   "en": "Hachikō"
+  }
+ },
+ "martha": {
+  "kind": "stone",
+  "name": {
+   "zh": "玛莎",
+   "en": "Martha"
+  }
+ },
+ "lonesome-george": {
+  "kind": "stone",
+  "name": {
+   "zh": "孤独的乔治",
+   "en": "Lonesome George"
+  }
+ },
+ "laika": {
+  "kind": "stone",
+  "name": {
+   "zh": "莱卡",
+   "en": "Laika"
+  }
+ },
+ "msn-messenger": {
+  "kind": "stone",
+  "name": {
+   "zh": "MSN",
+   "en": "MSN Messenger"
+  }
+ },
+ "flash-player": {
+  "kind": "stone",
+  "name": {
+   "zh": "Flash",
+   "en": "Flash Player"
+  }
+ },
+ "geocities": {
+  "kind": "stone",
+  "name": {
+   "zh": "GeoCities",
+   "en": "GeoCities"
+  }
+ },
+ "icq": {
+  "kind": "stone",
+  "name": {
+   "zh": "ICQ",
+   "en": "ICQ"
+  }
+ },
+ "google-reader": {
+  "kind": "stone",
+  "name": {
+   "zh": "谷歌阅读器",
+   "en": "Google Reader"
+  }
+ },
+ "internet-explorer": {
+  "kind": "stone",
+  "name": {
+   "zh": "IE 浏览器",
+   "en": "Internet Explorer"
+  }
+ },
+ "xiami-music": {
+  "kind": "stone",
+  "name": {
+   "zh": "虾米音乐",
+   "en": "Xiami Music"
+  }
+ },
+ "opportunity": {
+  "kind": "stone",
+  "name": {
+   "zh": "机遇号",
+   "en": "Opportunity"
+  }
+ },
+ "cassini": {
+  "kind": "stone",
+  "name": {
+   "zh": "卡西尼号",
+   "en": "Cassini"
+  }
+ },
+ "concorde": {
+  "kind": "stone",
+  "name": {
+   "zh": "协和飞机",
+   "en": "Concorde"
+  }
+ },
+ "dream-of-the-red-chamber": {
+  "kind": "stone",
+  "name": {
+   "zh": "红楼梦",
+   "en": "The Red Chamber"
+  }
+ },
+ "analytical-engine": {
+  "kind": "stone",
+  "name": {
+   "zh": "分析机",
+   "en": "Analytical Engine"
+  }
+ },
+ "sagrada-familia": {
+  "kind": "stone",
+  "name": {
+   "zh": "圣家堂",
+   "en": "Sagrada Família"
+  }
+ },
+ "moon-landing": {
+  "kind": "wish",
+  "name": {
+   "zh": "登月",
+   "en": "Going to the Moon"
+  }
+ },
+ "fermats-last-theorem": {
+  "kind": "wish",
+  "name": {
+   "zh": "费马大定理",
+   "en": "Fermat’s Last Theorem"
+  }
+ },
+ "gravitational-waves": {
+  "kind": "wish",
+  "name": {
+   "zh": "引力波",
+   "en": "Gravitational waves"
+  }
+ },
+ "halleys-comet": {
+  "kind": "wish",
+  "name": {
+   "zh": "哈雷彗星",
+   "en": "Halley’s Comet"
+  }
+ },
+ "compendium-of-materia-medica": {
+  "kind": "wish",
+  "name": {
+   "zh": "本草纲目",
+   "en": "Compendium of Materia Medica"
+  }
+ },
+ "records-of-the-grand-historian": {
+  "kind": "wish",
+  "name": {
+   "zh": "史记",
+   "en": "Records of the Grand Historian"
+  }
+ },
+ "cold-library": {
+  "kind": "wish",
+  "name": {
+   "zh": "冷冻图书馆",
+   "en": "Cold Library"
+  }
+ }
+}

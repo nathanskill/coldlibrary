@@ -168,13 +168,14 @@ writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 // llms.txt: what this site is, for language models (llmstxt.org). Counts come from the catalogue, so they never go stale.
 writeFileSync(join(dist, 'llms.txt'), `# 冷冻图书馆 Cold Library
 
-> A non-profit library at ${SITE} that means to stay open for a hundred million years. It gives three things: a dated slip for a thought (the living), a name with two dates (those who have gone), a prize (works). 一座打算开一亿年的非营利图书馆，往外给三样东西：给活着的人一张标着日子的纸，给走了的人一个名字，给作品一个奖。It never holds keys, files or money, and executes nothing. Chinese at /, English at /en/.
+> A non-profit library at ${SITE} that means to stay open for a hundred million years. Anyone can put something in, without an account or a fee: make a wish (what has not happened yet) or raise a stone (what is over), then freeze pictures, voices and words into it one layer at a time. Each is a real git repository: old layers never change, and its owner can take all of it away. 一座打算开一亿年的非营利图书馆。谁都能放东西进来，不用注册，不收钱：许个愿，或者给走了的人、动物、关掉的网站立块碑，照片、录音、文字一层一层冻进去。每一份都是真的 git 仓库，旧的一层改不了，主人随时能整份取走。It never holds keys or money, and executes nothing. Chinese at /, English at /en/.
 
 ## What it gives 往外给的
 
-- [Make It Real 显化](${SITE}/make-it-real): write down one thought and take a slip with today’s date; thoughts that others finished after the person who had them died.
-- [Eternal Cemetery 永恒墓地](${SITE}/eternal-cemetery): a name, two dates, one line; it opened with the authors of the books kept here.
-- [Eternal Prize 永恒奖](${SITE}/eternal-prize): twelve a year, no money, judged by history, beauty and seeking; readers accept it for authors who no longer can.
+- [Put something in 放进来](${SITE}/new): make a wish or raise a stone; the page it makes is at /c/<id>, and \`git clone ${SITE}/c/<id>.git\` gives all of it.
+- [Make It Real 显化](${SITE}/make-it-real): write a wish on a lantern and let it go over a frozen lake; the page counts how far its light has travelled since. A wish can be kept in the library and added to until it comes true.
+- [Eternal Cemetery 永恒墓地](${SITE}/eternal-cemetery): stones for a person, an animal, a thing, a website that closed, work left unfinished, a stretch of time; and the authors of the books kept here.
+${cores.length ? '- The library’s own first ones 馆里先放的：' + cores.map((c) => `[${[...new Set([c.name.en, c.name.zh])].join(' ')}](${SITE}/c/${c.id})`).join(' · ') + '\n' : ''}- [Eternal Prize 永恒奖](${SITE}/eternal-prize): twelve a year, no money, judged by history, beauty and seeking; readers accept it for authors who no longer can.
 - [A Hundred Million Years 一亿年](${SITE}/hundred-million-years): what has lasted that long, and what the library sends that far ahead.
 - [The First Hundred Years 头一百年](${SITE}/first-hundred): a page a day from 1 January 2027, a volume a year.
 - [Museum 博物馆](${SITE}/museum): ${open.plates.length} paintings, prints, photographs and objects that are free to use (public domain; two NASA/JPL pictures and one from the Tokyo National Museum ask for a credit), hung by moonlight, snow, light indoors, mountains and water, makers, things that left the Earth, and tea.

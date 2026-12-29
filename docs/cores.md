@@ -77,10 +77,10 @@ the content-type counts for nothing, `application/octet-stream` is the one every
 
 ## Limits (api/_lib/config.js, all bounded)
 
-name 40, line 140, by 24, words 4000 characters · 9 files a layer · 1.4 MB a file · text files 200 KB, valid UTF-8 without NUL ·
+name 60, line 140, by 24, words 4000 characters · 9 files a layer · 1.4 MB a file · text files 200 KB, valid UTF-8 without NUL ·
 jpeg, png, webp, gif, audio (mp3, m4a/mp4 audio, webm, ogg, wav), text. Nothing else, never SVG, HTML, PDF or archives ·
 25 MB a core · 6 new cores a day, 120 files a day and 20 layers in ten minutes per address · 5 offers per core per address per day, 30 waiting per core ·
-300 MB for the whole library (`CL_CORES_MAX_BYTES`): beyond it no new files, 507, words still welcome · offered and unattached files are swept after 14 days and 1 day ·
+300 MB for the whole library (`CL_CORES_MAX_BYTES`) and 80 MB of it in one day (`CL_CORES_DAY_BYTES`): beyond either no new files, 507, words still welcome · offered and unattached files are swept after 14 days and 1 day ·
 2,000 layers and 2.5 MB of words and lists a core (the host cuts an answer off at 4.5 MB) · pictures 4,096 a side · 30 lamps and 10 zips in ten minutes, 10 reports a day per address.
 
 ## Git
@@ -95,7 +95,8 @@ Author and committer: `<by or 无名 / Anonymous> <core@coldlibrary.com>`, time 
 - Nothing is on a wall until a person here has read it. Before that a core is only for those who have the link, and `noindex`.
 - A stone for a person needs "I am family or a friend, and they have died" (`kin: true` in `new`); never for the living.
 - Pictures are made again in the browser (longest side 1600, no EXIF, no place) before they are sent.
-- Signs of self-harm are judged in the browser and again here (422 with `care: true`); the page shows helplines, nothing is stored.
+- Signs of self-harm are judged in the browser and again here (422 with `care: true`); the page shows helplines, nothing is stored. On a stone people
+  must be able to say how somebody went ("I lost him to suicide", "离开这个世界"), so there only the first person counts, or a sentence with nobody in it.
 - No addresses, no phone numbers, no comments, no ranking, no fees, no trackers. Lamps are counted, never named.
 - Of a key only `sha256('core-key:' + id + ':' + key)` is kept, with no secret mixed in: it is 24 random bytes, and a core must still open for its
   owner after the database has moved or an environment value is lost.

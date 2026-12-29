@@ -60,14 +60,13 @@ async function put(req, res, T) {
   if (!ID.test(id)) throw nothing(T);
   const data = await bytes(req, max.coreFileBytes, () => refuse(413, T(`Too large: ${mb(max.coreFileBytes)} MB at most.`, `太大了，一样最多 ${mb(max.coreFileBytes)} MB。`)));
   if (!data.length) throw refuse(400, T('Nothing arrived. Please send it again.', '什么都没传到，再传一次。'));
-  const kind = sniff(data);
+  const kind = sniff(data); let said = null;
   if (kind.refuse === 'wide') throw refuse(413, T('This picture has too many pixels: 4,096 on a side at most.', '这张图太大了，每边最多 4096 像素。'));
   if (kind.refuse) throw refuse(415, WHY[kind.refuse](T));
   if (kind.type === 'text/plain') {
     if (data.length > max.coreTextBytes) throw refuse(413, T(`A text can be ${max.coreTextBytes / 1000} KB at most.`, `文字文件最多 ${max.coreTextBytes / 1000} KB。`));
     // A note as short as a layer is judged like one. A long text may be a book or a diary, and books speak of everything.
-    const said = data.toString('utf8');
-    if (length(said) <= max.coreWords && harm(said)) throw refuse(422, T('Nothing was saved. If things are hard right now, please talk to someone.', '这些字没有存下来。如果你现在很难熬，找个人说说话。'), { care: true });
+    if (data.length <= max.coreWords * 4) said = data.toString('utf8');
   }
   const store = coresStore(), key = req.headers['x-key'], guest = !key;
   const allowed = async () => {
@@ -77,8 +76,10 @@ async function put(req, res, T) {
     if (!guest && !opens(row, key)) throw refuse(403, T('This key does not fit. Check that the link was copied whole.', '钥匙对不上，看看链接是不是复制全了。'));
     if (row.state === 'hidden') throw refuse(409, T('Someone here is reading it first; until then it cannot be changed. You can still take the whole of it away.', '馆里先收起来看一看，看完之前改不了，可以整份带走。'));
     if (guest && !row.adds) throw refuse(403, T('Its owner is not taking layers from others.', '主人没有开放给别人添。'));
+    return row;
   };
-  await allowed();
+  const { kind: what } = await allowed();
+  if (said !== null && length(said) <= max.coreWords && harm(said, what === 'stone')) throw refuse(422, T('Nothing was saved. If things are hard right now, please talk to someone.', '这些字没有存下来。如果你现在很难熬，找个人说说话。'), { care: true });
   if (!(await store.allowDay('core-file:' + clientKey(req), max.coreFilesDay))) throw refuse(429, T('That is a lot of files for one day. Come back tomorrow.', '今天传的东西够多了，明天再传。'));
   const f = { id: blobId(data), type: kind.type, size: data.length, w: kind.w || null, h: kind.h || null, data }, done = await store.save(id, f, guest);
   if (done === 'no') { await allowed(); throw nothing(T); } // hidden or taken out in this very moment
