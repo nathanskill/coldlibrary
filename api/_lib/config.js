@@ -28,6 +28,30 @@ export const limits = () => ({
   devices: limit('CL_RATING_DEVICES_PER_ADDRESS', 5, 1, 100),
   tributes: limit('CL_TRIBUTES_PER_10_MINUTES', 30),
   lamps: limit('CL_LAMPS_PER_10_MINUTES', 6),
+  // Cores (2026-12-30, docs/cores.md): what one text, one layer, one core and the whole library may hold (characters, bytes).
+  coreName: limit('CL_CORES_NAME', 40, 1, 200),
+  coreLine: limit('CL_CORES_LINE', 140, 1, 1000),
+  coreBy: limit('CL_CORES_BY', 24, 1, 100),
+  coreWords: limit('CL_CORES_WORDS', 4000, 1, 8000),
+  coreWhy: limit('CL_CORES_WHY', 400, 1, 2000),
+  coreFiles: limit('CL_CORES_FILES_PER_LAYER', 9, 1, 20),
+  coreFileBytes: limit('CL_CORES_FILE_BYTES', 1400000, 1000, 3000000),
+  coreTextBytes: limit('CL_CORES_TEXT_BYTES', 200000, 1000, 1000000),
+  coreBytes: limit('CL_CORES_CORE_BYTES', 25000000, 1000, 100000000),
+  coreMaxBytes: limit('CL_CORES_MAX_BYTES', 300000000, 1000, 10000000000),
+  // A whole core travels in one answer, as JSON and as a page; the host cuts answers off at 4.5 MB.
+  coreLayers: limit('CL_CORES_LAYERS_PER_CORE', 2000, 1, 9999),
+  coreObjectBytes: limit('CL_CORES_OBJECT_BYTES', 2500000, 1000, 4000000),
+  // Per address; offers also per core. Offers wait in a queue of their own.
+  coreNewDay: limit('CL_CORES_NEW_PER_DAY', 6, 1, 1000),
+  coreFilesDay: limit('CL_CORES_FILES_PER_DAY', 120, 1, 10000),
+  coreLayersBurst: limit('CL_CORES_LAYERS_PER_10_MINUTES', 20, 1, 1000),
+  coreOffersDay: limit('CL_CORES_OFFERS_PER_DAY', 5, 1, 1000),
+  coreOffersWaiting: limit('CL_CORES_OFFERS_WAITING', 30, 1, 1000),
+  coreLamps: limit('CL_CORES_LAMPS_PER_10_MINUTES', 30, 1, 1000),
+  coreReportsDay: limit('CL_CORES_REPORTS_PER_DAY', 10, 1, 1000),
+  coreReportsHide: limit('CL_CORES_REPORTS_TO_HIDE', 3, 1, 100),
+  coreZips: limit('CL_CORES_ZIPS_PER_10_MINUTES', 10, 1, 1000),
 });
 
 export function mailPaused() { return /^(1|true|yes)$/i.test(process.env.CL_MAIL_PAUSED || ''); }

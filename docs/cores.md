@@ -40,14 +40,18 @@ true or laid down, and take the whole core away.
 - `born`, `died`, `day`: `YYYY`, `YYYY-MM` or `YYYY-MM-DD`, or null. `day` is the day a layer is about; `at` is when it was frozen (server time).
 - `state`: `link` (only people with the link; noindex), `asked` (the owner asked for the wall, we have not read it yet), `open` (on the wall), and
   two that the public object never shows: `hidden` (we took it down, 404 to everyone but the key) and `gone` (the owner took it away, 410).
-- 404 `{ message }` when there is none, 410 when it is gone.
+- 404 `{ message }` when there is none, 410 when it is gone. With the key in `x-key` a hidden core is still given to its owner (`state: 'hidden'`);
+  until it has been read, only taking it away and `drop` work.
+- `about: { name, line, born, died }` stands on layer 1 and on every `readme: true` layer: the inscription as it was then.
+- `from` and `carried` name only what is on the wall, or the library's own: the address of any other core is its only lock.
 
 `GET /api/cores?wall=wish|stone&sort=&page=` → `{ cores: [ { id, kind, sort, name, line, born, died, done, doneAt, created, count, lamps, cover } ], next }`, only `open`,
-newest first, 24 a page. `cover` is `{ blob, type, w, h }` of the first picture or null.
+newest first, 24 a page. `cover` is `{ blob, type, w, h }` of the first picture or null. Words and picture are those a person here has read; what is changed later
+shows after the next reading (`tools/cores.mjs`).
 
 `GET /api/cores?lamps=<id>` → `{ total, days, carried: [ { id, name } ] }`, also for the library's own cores: their pages are plain files and read their lamps here.
 
-`GET /api/cores?key-check=<id>` with header `x-key` → `{ mine: true|false, waiting: [ offered layers ] }`.
+`GET /api/cores?key-check=<id>` with header `x-key` → `{ mine: true|false, waiting: [ offered layers, each with the `id` that `take` wants ] }`.
 
 `GET /api/blob?c=<id>&b=<blob>` → the bytes; `content-type` from our own sniffing, `x-content-type-options: nosniff`,
 `content-security-policy: default-src 'none'; sandbox`, `cache-control: public, max-age=86400, s-maxage=86400`. Text is `text/plain; charset=utf-8`.
@@ -57,8 +61,8 @@ Only blobs that belong to a layer (or an offered layer, with the key) of a core 
 
 Every write returns the whole object above (plus `key` on `new`), or `{ message }` with 400, 403, 404, 409, 413, 415, 422, 429, 503, 507.
 
-- `{ op: 'new', kind, sort, name, line, born, died, by, locale, from, first: { words, files, day } }` → `{ core, key }`. Layer 1 holds README.md (name, line, dates);
-  `first`, when given, goes into layer 1 too.
+- `{ op: 'new', kind, sort, name, line, born, died, by, locale, from, kin, first: { words, day } }` → `{ core, key }`. Layer 1 holds README.md (name, line, dates);
+  `first`, when given, goes into layer 1 too. A file has to be sent to an id, so files go into the next layer.
 - `{ op: 'layer', id, key, words, files: [ { blob, name, w, h, secs } ], day, by }`
 - `{ op: 'line', id, key, name, line, born, died }` writes a new README as a new layer (`readme: true`). The old one stays below.
 - `{ op: 'offer', id, words, files, day, by }` a visitor's layer; waits. → `{ ok: true }`
@@ -68,19 +72,21 @@ Every write returns the whole object above (plus `key` on `new`), or `{ message 
 - `{ op: 'drop', id, key }` → `{ ok: true }`. Content and unshared blobs are deleted; the id answers 410 from then on.
 - `{ op: 'report', id, why }` → `{ ok: true }`. Three different addresses hide a core until we have read it.
 
-`POST /api/blob?c=<id>` with `x-key` (or without it for an offer), body = raw bytes → `{ blob, type, size }`. `blob` is git's blob id (sha1).
+`POST /api/blob?c=<id>` with `x-key` (or without it for an offer), body = raw bytes → `{ blob, type, size, w, h }`. `blob` is git's blob id (sha1);
+the content-type counts for nothing, `application/octet-stream` is the one every host hands over whole.
 
 ## Limits (api/_lib/config.js, all bounded)
 
 name 40, line 140, by 24, words 4000 characters · 9 files a layer · 1.4 MB a file · text files 200 KB, valid UTF-8 without NUL ·
 jpeg, png, webp, gif, audio (mp3, m4a/mp4 audio, webm, ogg, wav), text. Nothing else, never SVG, HTML, PDF or archives ·
 25 MB a core · 6 new cores a day, 120 files a day and 20 layers in ten minutes per address · 5 offers per core per address per day, 30 waiting per core ·
-300 MB for the whole library (`CL_CORES_MAX_BYTES`): beyond it no new files, 507, words still welcome · offered and unattached files are swept after 14 days and 1 day.
+300 MB for the whole library (`CL_CORES_MAX_BYTES`): beyond it no new files, 507, words still welcome · offered and unattached files are swept after 14 days and 1 day ·
+2,000 layers and 2.5 MB of words and lists a core (the host cuts an answer off at 4.5 MB) · pictures 4,096 a side · 30 lamps and 10 zips in ten minutes, 10 reports a day per address.
 
 ## Git
 
 Layer n is a commit on `main`. Tree: flat, `README.md`, then for layer n `NNNN.md` (its words, with `day` and `by` on top when given) and `NNNN-1.jpg`, `NNNN-2.m4a` …
-Author and committer: `<by or 无名 / Anonymous> <core@coldlibrary.com>`, time = `at`, zone `+0000`. Message: the first line of the words (or `+3 files`), and a trailer
+Author and committer: `<by or 无名 / Anonymous> <core@coldlibrary.com>`, time = `at`, zone `+0000`. Message: the first line of the words (or `+3 files`, or the name when a layer has neither), and a trailer
 `Day: 1998-07-02` when there is one (git cannot carry a date before 1970). `sha` is the real commit id: change one letter below and every id above it changes.
 `/c/<id>.git/HEAD`, `/info/refs`, `/objects/xx/yyyy` (zlib, built on request) serve git's plain HTTP protocol. `git clone` and `git fsck --strict` must pass.
 
@@ -91,6 +97,8 @@ Author and committer: `<by or 无名 / Anonymous> <core@coldlibrary.com>`, time 
 - Pictures are made again in the browser (longest side 1600, no EXIF, no place) before they are sent.
 - Signs of self-harm are judged in the browser and again here (422 with `care: true`); the page shows helplines, nothing is stored.
 - No addresses, no phone numbers, no comments, no ranking, no fees, no trackers. Lamps are counted, never named.
+- Keys are kept as in `util.js`: a sha256 with `CL_PEPPER`, or, while that is not set, with a hash of `DATABASE_URL`. Set `CL_PEPPER` before the first core is made
+  and never change it: otherwise the day the database address changes, no key opens anything any more.
 - Tables: `cores`, `core_layers`, `core_blobs`, `core_offers`, `core_lamps`, `core_reports`.
 
 ## The library's own cores

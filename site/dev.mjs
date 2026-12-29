@@ -1,10 +1,13 @@
 // Local preview: node site/dev.mjs  →  http://localhost:4178
 // Serves site/dist with clean URLs. /api is mocked (no database, no email): the code is always 000000.
+// Cores (docs/cores.md) are not: they run on the real handlers and stay in memory until this stops. The keeper's desk is at
+// /api/keeper: /api/keeper/list, /api/keeper/open/<id>, … (tools/cores.mjs).
 import { createServer } from 'node:http';
 import { readFileSync, existsSync, statSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join, extname, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { register } from 'node:module';
 
 const dist = join(dirname(fileURLToPath(import.meta.url)), 'dist');
 const port = Number(process.env.PORT || 4178);
@@ -14,8 +17,28 @@ const hashes = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.ur
 
 function json(res, status, body) { res.writeHead(status, { 'content-type': 'application/json' }); res.end(JSON.stringify(body)); }
 
-createServer((req, res) => {
+process.env.CL_CORES_MEMORY = '1';
+// The handlers import the database driver but never use it here; where it is not installed, an empty one stands in.
+try { import.meta.resolve('@neondatabase/serverless'); } catch { register('data:text/javascript,' + encodeURIComponent("export const resolve = (s, c, next) => s === '@neondatabase/serverless' ? { url: 'data:text/javascript,export const neon = () => null', shortCircuit: true } : next(s, c);")); }
+async function cores(req, res, url) { // true when it was one of theirs; the rewrites are those of vercel.json, and plain files win
+  const p = url.pathname, plain = join(dist, p), git = /^\/c\/([^/]+)\.git(?:\/(.*))?$/.exec(p), page = /^\/(en\/)?c\/([^/]+)$/.exec(p);
+  if (/^\/c\/.+\.(?:git\/.+|zip)$/.test(p) && plain.startsWith(dist) && existsSync(plain)) { res.writeHead(200); res.end(readFileSync(plain)); return true; }
+  if (p.startsWith('/api/keeper')) {
+    const said = [], { desk } = await import('../tools/cores.mjs'), { coresStore } = await import('../api/_lib/cores-store.js');
+    try { await desk(coresStore(), p.split('/').slice(3).filter(Boolean), (s) => said.push(s)); } catch (e) { said.push(e.message); }
+    res.writeHead(200, { 'content-type': types['.txt'] + '; charset=utf-8' }); res.end(said.join('\n') + '\n'); return true;
+  }
+  const name = git ? 'core-git' : page && !existsSync(plain + '.html') ? 'c' : (/^\/api\/(cores|blob|core-git|core-zip|c)$/.exec(p) || [])[1], file = new URL(`../api/${name}.js`, import.meta.url);
+  if (!name) return false;
+  if (!existsSync(file)) { json(res, 404, { message: name + '.js is not here yet' }); return true; }
+  req.query = { ...Object.fromEntries(url.searchParams), ...(git ? { id: git[1], path: git[2] || '' } : page ? { id: page[2], ...(page[1] ? { lang: 'en' } : {}) } : {}) };
+  await (await import(file.href)).default(req, res);
+  return true;
+}
+
+createServer(async (req, res) => {
   const url = new URL(req.url, 'http://x');
+  try { if (await cores(req, res, url)) return; } catch (e) { console.error(e); if (!res.headersSent) json(res, 500, { message: String(e.message) }); return; }
   if (url.pathname.startsWith('/api/')) {
     let raw = ''; req.on('data', (c) => (raw += c)); req.on('end', () => {
       const body = raw ? JSON.parse(raw) : {};

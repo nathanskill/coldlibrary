@@ -40,6 +40,42 @@
       ]
     },
     {
+      "source": "/new",
+      "headers": [
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(self), geolocation=(), interest-cohort=()"
+        }
+      ]
+    },
+    {
+      "source": "/en/new",
+      "headers": [
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(self), geolocation=(), interest-cohort=()"
+        }
+      ]
+    },
+    {
+      "source": "/c/(.*)",
+      "headers": [
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(self), geolocation=(), interest-cohort=()"
+        }
+      ]
+    },
+    {
+      "source": "/en/c/(.*)",
+      "headers": [
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(self), geolocation=(), interest-cohort=()"
+        }
+      ]
+    },
+    {
       "source": "/assets/fonts/(.*)",
       "headers": [
         {
@@ -212,6 +248,20 @@
       "source": "/zh/:path*",
       "destination": "/:path*",
       "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/c/:id.git/:path*",
+      "destination": "/api/core-git?id=:id&path=:path*"
+    },
+    {
+      "source": "/c/:id",
+      "destination": "/api/c?id=:id"
+    },
+    {
+      "source": "/en/c/:id",
+      "destination": "/api/c?id=:id&lang=en"
     }
   ]
 }
