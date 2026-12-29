@@ -5,6 +5,7 @@ import { createServer, request as ask } from 'node:http';
 import { once } from 'node:events';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
+import { createHash } from 'node:crypto';
 import { mkdtempSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -126,6 +127,15 @@ test('the key: needed for every change, compared, and never shown again', async 
   assert.ok(h.state.queries.length === 0, 'no database');
 });
 
+test('a key still opens its core with another database address and another pepper', async (t) => {
+  const { make, store } = await library(t, { DATABASE_URL: 'postgres://one.invalid/x', CL_PEPPER: 'one' }), { core: { id }, key } = await make(), row = await store.core(id);
+  assert.equal(row.keyHash, createHash('sha256').update(`core-key:${id}:${key}`).digest('hex'));
+  for (const settings of [{ DATABASE_URL: 'postgres://two.invalid/x', CL_PEPPER: 'two' }, { DATABASE_URL: '', CL_PEPPER: '' }]) {
+    const { opens } = await (await harness({ CL_CORES_MEMORY: '1', ...settings })).load('api/_lib/cores-store.js');
+    assert.equal(opens(row, key), true); assert.equal(opens(row, engine.newKey()), false); assert.equal(opens({ ...row, id: '2222222' }, key), false);
+  }
+});
+
 test('limits of a text, a layer and an inscription', async (t) => {
   const { post, make } = await library(t), ok = async (o, from) => (await post({ op: 'new', kind: 'wish', name: '愿', ...o }, from)).status;
   let i = 0; const next = () => `192.0.2.${++i}`;
@@ -192,6 +202,8 @@ test('a picture that says where it was taken has to be made again', async (t) =>
     xmp: jpeg({ app: [segment(0xe1, Buffer.from('http://ns.adobe.com/xap/1.0/\0<x exif:GPSLatitude="37,48N"/>'))] }),
     png: png(3, 2, [chunk('eXIf', exif([0x8825], false))]), webp: riff('WEBP', Buffer.concat([webp.subarray(12), Buffer.from('EXIF\x1a\0\0\0', 'latin1'), exif([0x8825], true)])),
     'a recording': mp4(['soun'], box('udta', box('\xa9xyz', Buffer.from('+37.8+144.9/')))),
+    'a recording with a box for the place': mp4(['soun'], box('udta', box('loci', Buffer.alloc(20)))),
+    'a recording with bare numbers': mp4(['soun'], box('udta', box('data', Buffer.from('+37.8136+144.9631/')))),
   })) {
     const r = await put(id, b, { key, type: 'image/jpeg' });
     assert.equal(r.status, 415, name); assert.match(r.body.message, /made again/, name);
@@ -305,6 +317,26 @@ test('offers wait, only the owner sees them, and he says yes or no', async (t) =
   await post({ op: 'offer', id, words: 'late', files: [{ blob: late, name: 'l.jpg' }] }, guest);
   h.state.now += 2 * DAY; await store.sweep(); assert.deepEqual((await store.files(id, [late, loose, yes])).map((f) => f.id), [late, yes]);
   h.state.now += 13 * DAY; await store.sweep(); assert.equal((await store.waiting(id)).length, 0); await store.sweep(); assert.deepEqual((await store.files(id, [late, yes])).map((f) => f.id), [yes]);
+});
+
+test('an offer is answered once, however many hands are on it', async (t) => {
+  const { post, make, get, store } = await library(t), { core: { id }, key } = await make(), take = (offer, yes) => post({ op: 'take', id, key, offer, yes });
+  const hand = async (words, from) => { assert.equal((await post({ op: 'offer', id, words }, from)).status, 200); return (await store.waiting(id)).find((o) => o.words === words).id; };
+  const one = await hand('one', '192.0.2.61');
+  assert.deepEqual((await Promise.all([1, 2, 3].map(() => take(one, true)))).map((r) => r.status).sort(), [200, 409, 409]); assert.equal((await get(id)).count, 2);
+  // Turned down on one page while it is being frozen on another: then it is not frozen.
+  const two = await hand('two', '192.0.2.62'), { append } = store;
+  store.append = async (...a) => { store.append = append; await store.turnDown(id, two); return append.apply(store, a); };
+  assert.equal((await take(two, true)).status, 409); assert.equal((await get(id)).count, 2);
+});
+
+test('a file that is still on its way when its core is taken out or taken down is not kept', async (t) => {
+  const { put, post, make, store, desk } = await library(t), { save } = store;
+  for (const [turn, status] of [[(id, key) => post({ op: 'drop', id, key }), 410], [(id) => desk('hide', id), 409]]) {
+    const { core: { id }, key } = await make();
+    store.save = async (...a) => { store.save = save; await turn(id, key); return save.apply(store, a); };
+    assert.equal((await put(id, jpeg(), { key })).status, status); assert.deepEqual(await store.files(id, [engine.blobId(jpeg())]), []);
+  }
 });
 
 test('lamps: one per device per day, counted by day, also for the library’s own', async (t) => {

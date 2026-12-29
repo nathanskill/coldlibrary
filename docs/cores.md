@@ -97,8 +97,8 @@ Author and committer: `<by or 无名 / Anonymous> <core@coldlibrary.com>`, time 
 - Pictures are made again in the browser (longest side 1600, no EXIF, no place) before they are sent.
 - Signs of self-harm are judged in the browser and again here (422 with `care: true`); the page shows helplines, nothing is stored.
 - No addresses, no phone numbers, no comments, no ranking, no fees, no trackers. Lamps are counted, never named.
-- Keys are kept as in `util.js`: a sha256 with `CL_PEPPER`, or, while that is not set, with a hash of `DATABASE_URL`. Set `CL_PEPPER` before the first core is made
-  and never change it: otherwise the day the database address changes, no key opens anything any more.
+- Of a key only `sha256('core-key:' + id + ':' + key)` is kept, with no secret mixed in: it is 24 random bytes, and a core must still open for its
+  owner after the database has moved or an environment value is lost.
 - Tables: `cores`, `core_layers`, `core_blobs`, `core_offers`, `core_lamps`, `core_reports`.
 
 ## The library's own cores

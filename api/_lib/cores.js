@@ -58,7 +58,6 @@ export function harm(s) {
 
 /* ---------- what the bytes are, whatever they are called ---------- */
 const EXT = { 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp', 'image/gif': 'gif', 'audio/mpeg': 'mp3', 'audio/mp4': 'm4a', 'audio/webm': 'webm', 'audio/ogg': 'ogg', 'audio/wav': 'wav', 'text/plain': 'txt' };
-export const TYPES = Object.keys(EXT);
 const SIDE = 4096; // a small file can unfold into a picture that stops a phone
 const no = (why) => ({ refuse: why });
 const is = (b, s, i = 0) => b.length >= i + s.length && b.toString('latin1', i, i + s.length) === s;
@@ -337,7 +336,7 @@ ${a ? `<p class="s">${T('The words at the top were:', '当时上面写的是：'
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(both(core.name, ' / '))}</title>
 <style>
-body{max-width:40rem;margin:0 auto;padding:3rem 1.25rem 5rem;background:#f4f6f4;color:#13222b;font:1.05rem/1.9 Georgia,"Songti SC","Noto Serif CJK SC","Source Han Serif SC",SimSun,serif}
+body{max-width:40rem;margin:0 auto;padding:3rem 1.25rem 5rem;background:#f4f6f4;color:#13222b;font:1.05rem/1.9 ${core.locale === 'en' ? 'Georgia,' : ''}"Songti SC","Noto Serif CJK SC","Source Han Serif SC",SimSun,serif}
 h1{margin:0;font-size:2rem;line-height:1.35;overflow-wrap:anywhere}h2{margin:0 0 .75rem;font-size:1rem;font-weight:400;color:#55666e}
 section,footer{border-top:1px solid #c9d3d6;margin-top:1.75rem;padding-top:1.5rem}p{margin:0 0 1rem;overflow-wrap:anywhere}.w{white-space:pre-wrap}
 .s,footer,li{color:#55666e;font-size:.9rem}code{font-size:.8rem;overflow-wrap:anywhere}img{display:block;max-width:100%;height:auto}audio{width:100%}a{color:#1f6079}

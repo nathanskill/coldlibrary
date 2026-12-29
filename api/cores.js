@@ -4,7 +4,7 @@
 // GET  /api/cores?key-check=<id>, x-key        → { mine, waiting }
 // POST /api/cores { op, … }                    → new, layer, line, offer, take, lamp, set, drop, report
 // A core is a wish or a stone, frozen one layer at a time; every layer is a real git commit (api/_lib/cores.js). No accounts: whoever
-// has the key may change it. Kept: what was written, a hash of the key, and for a report a hash of the address. Nothing else.
+// has the key may change it. Kept: what was written, a hash of the key, for a lamp a hash of the device, for a report one of the address.
 import { setTimeout as pause } from 'node:timers/promises';
 import { send, readJson, queryString, lang, L, sha256, clientKey } from './_lib/util.js';
 import { entryLimit } from './_lib/entry.js';
@@ -95,7 +95,7 @@ function aboutOf(c) {
 }
 // A stone is for what is over. Fourteen hours ahead of Greenwich the day is already tomorrow's.
 function over({ T }, kind, about) {
-  if (kind === 'stone' && about.died && after(about.died, stamp(Date.now() + 14 * 3600000).slice(0, 10))) throw refuse(400, T('The second day has not come yet.', '后面那个日子还没到。'));
+  if (kind === 'stone' && about.died && after(about.died, stamp(Date.now() + 14 * 3600000).slice(0, 10))) throw refuse(400, T('The second day has not come yet. Leave it empty if you are not sure.', '第二个日子还没到，不确定就先空着。'));
 }
 function calm({ T }, ...said) {
   if (said.some((s) => s && harm(s))) throw refuse(422, T('Nothing was saved. If things are hard right now, please talk to someone.', '这些字没有存下来。如果你现在很难熬，找个人说说话。'), { care: true });
@@ -171,7 +171,7 @@ const OPS = {
     calm(c, about.name, about.line, by, words);
     let from = kind === 'wish' && body.from ? body.from : null;
     if (from && !house(from)) from = ID.test(from) && visible(await store.core(from)) ? from : null;
-    if (!(await store.allowDay('core-new:' + ip, max.coreNewDay))) throw refuse(429, T(`${max.coreNewDay} a day from one place is the most. Come back tomorrow.`, `一个地方一天最多立 ${max.coreNewDay} 个，明天再来。`));
+    if (!(await store.allowDay('core-new:' + ip, max.coreNewDay))) throw refuse(429, T(`${max.coreNewDay} a day from one place is the most. Come back tomorrow.`, `一个地方一天最多放 ${max.coreNewDay} 个，明天再来。`));
     const at = stamp(Date.now()), key = newKey();
     for (let i = 0; i < 5; i++) {
       const id = newId(), row = { id, kind, sort, ...about, by, locale: lang(body.locale), state: 'link', adds: true, done: null, doneAt: null, from, created: at, head: null, count: 0 };

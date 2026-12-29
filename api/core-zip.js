@@ -37,7 +37,7 @@ export default async function handler(req, res) {
     return res.end(z.end());
   } catch (e) {
     if (e && e.body) return send(res, e.status, e.body, FRESH);
-    console.error('core-zip: ' + ((e && (e.code || e.name)) || 'failed'));
+    if (!res.destroyed) console.error('core-zip: ' + ((e && (e.code || e.name)) || 'failed')); // not when somebody just left
     if (res.headersSent) return res.destroy(); // half a zip must not look like a whole one
     return send(res, 503, { message: 'The library is closed for a moment. Please try again later. 馆里暂时关着，过一会儿再来。' }, FRESH);
   }

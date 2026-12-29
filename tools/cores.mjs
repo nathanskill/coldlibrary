@@ -33,8 +33,10 @@ const files = (l) => l.files.map((f, i) => `    ${String(l.n || 0).padStart(4, '
 const layer = (l, title) => [`  ${title}  ${l.at}${l.day ? `  about ${l.day}` : ''}${l.by ? `  by ${l.by}` : ''}${l.guest ? '  (a visitor’s)' : ''}`,
   ...(l.readme ? [`    the inscription: ${[l.about.name, l.about.line, l.about.born, l.about.died].filter(Boolean).join(' | ')}`] : []), ...(l.words ? l.words.split('\n').map((s) => '    ' + s) : []), ...files(l)];
 
-/** `store` is coresStore() of api/_lib/cores-store.js. Prints through `say`, never a hash of a key or of an address. */
-export async function desk(store, [cmd = 'list', id, more] = [], say = console.log) {
+/** `store` is coresStore() of api/_lib/cores-store.js. Prints through `say`, never a hash of a key or of an address. Only `show` with a
+ * folder writes anything to this disk; api/keeper.js cuts the folder off.
+ * @param {any} store @param {string[]} [cmd] @param {(line: string) => unknown} [say] */
+export async function desk(store, [cmd = 'list', id = '', more = ''] = [], say = console.log) {
   if (cmd === 'list') {
     const rows = await store.desk(DAYS), why = (r) => [r.row.state === 'asked' && 'ASKED', r.reports && `REPORTED ×${r.reports}`, r.row.state === 'hidden' && 'hidden', r.row.state === 'open' && r.row.readN < r.row.count && `CHANGED +${r.row.count - r.row.readN}`].filter(Boolean).join(', ') || 'new';
     const rank = (r) => (r.row.state === 'asked' ? 0 : r.reports ? 1 : r.row.state === 'open' && r.row.readN < r.row.count ? 2 : 3);
@@ -51,7 +53,7 @@ export async function desk(store, [cmd = 'list', id, more] = [], say = console.l
     for (const x of s.states) say(`${x.kind.padEnd(6)} ${x.state.padEnd(7)} ${x.cores} cores, ${x.layers} layers`);
     return say(`${s.files} files, ${size(s.bytes)} (${size(s.loose)} not in a layer yet)\n${s.offers} offers waiting, ${s.lamps} lamps, ${s.reports} reports not read`);
   }
-  if (!['show', 'open', 'back', 'hide', 'unhide'].includes(cmd) || !ID.test(id || '')) throw new Error('usage: cores.mjs [list] | show <id> [folder] | open <id> [head] | back <id> | hide <id> | unhide <id> | offers | stats');
+  if (!['show', 'open', 'back', 'hide', 'unhide'].includes(cmd) || !ID.test(id)) throw new Error('usage: cores.mjs [list] | show <id> [folder] | open <id> [head] | back <id> | hide <id> | unhide <id> | offers | stats');
 
   const w = await store.whole(id);
   if (!w) throw new Error('there is no core with that id');

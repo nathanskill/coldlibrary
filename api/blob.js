@@ -29,7 +29,7 @@ const WHY = {
   markup: (T) => T('This opens like a web page. If it is only text, put a plain line at the top and send it again.', '这个文件开头像网页。如果只是文字，在最前面加一行字再传。'),
   encoding: (T) => T('This text is not in UTF-8. Save it again as UTF-8 and send it.', '这份文字不是 UTF-8 的，另存成 UTF-8 再传。'),
   video: (T) => T('Moving pictures do not fit in here. Take out the sound, or a still picture, and send that.', '放不了视频，可以只取声音，或者截一张图再传。'),
-  place: (T) => T('It still says where it was made. The picture has to be made again on the page before it is sent; please choose it there once more.', '里面还带着拍摄的地点。照片要在页面上重新做一张再传，请在那里重新选一次。'),
+  place: (T) => T('It still says where it was made. The picture has to be made again on the page before it is sent; please choose it there once more.', '里面还带着拍摄的地点。照片要在页面上重新做一张才能放，请重新选一次。'),
   broken: (T) => T('This picture or sound cannot be opened. Please try another copy.', '这张照片或这段录音打不开，换一份再传。'),
 };
 
@@ -69,14 +69,19 @@ async function put(req, res, T) {
     const said = data.toString('utf8');
     if (length(said) <= max.coreWords && harm(said)) throw refuse(422, T('Nothing was saved. If things are hard right now, please talk to someone.', '这些字没有存下来。如果你现在很难熬，找个人说说话。'), { care: true });
   }
-  const store = coresStore(), key = req.headers['x-key'], row = await store.core(id), guest = !key;
-  if (row && row.state === 'gone') throw refuse(410, T('Whoever put it here has taken it out.', '放它的人把它取走了。'));
-  if (!visible(row) && !opens(row, key)) throw nothing(T);
-  if (!guest && !opens(row, key)) throw refuse(403, T('This key does not fit. Check that the link was copied whole.', '钥匙对不上，看看链接是不是复制全了。'));
-  if (row.state === 'hidden') throw refuse(409, T('Someone here is reading it first; until then it cannot be changed. You can still take the whole of it away.', '馆里先收起来看一看，看完之前改不了，可以整份带走。'));
-  if (guest && !row.adds) throw refuse(403, T('Its owner is not taking layers from others.', '主人没有开放给别人添。'));
+  const store = coresStore(), key = req.headers['x-key'], guest = !key;
+  const allowed = async () => {
+    const row = await store.core(id);
+    if (row && row.state === 'gone') throw refuse(410, T('Whoever put it here has taken it out.', '放它的人把它取走了。'));
+    if (!visible(row) && !opens(row, key)) throw nothing(T);
+    if (!guest && !opens(row, key)) throw refuse(403, T('This key does not fit. Check that the link was copied whole.', '钥匙对不上，看看链接是不是复制全了。'));
+    if (row.state === 'hidden') throw refuse(409, T('Someone here is reading it first; until then it cannot be changed. You can still take the whole of it away.', '馆里先收起来看一看，看完之前改不了，可以整份带走。'));
+    if (guest && !row.adds) throw refuse(403, T('Its owner is not taking layers from others.', '主人没有开放给别人添。'));
+  };
+  await allowed();
   if (!(await store.allowDay('core-file:' + clientKey(req), max.coreFilesDay))) throw refuse(429, T('That is a lot of files for one day. Come back tomorrow.', '今天传的东西够多了，明天再传。'));
   const f = { id: blobId(data), type: kind.type, size: data.length, w: kind.w || null, h: kind.h || null, data }, done = await store.save(id, f, guest);
+  if (done === 'no') { await allowed(); throw nothing(T); } // hidden or taken out in this very moment
   if (done === 'core') throw refuse(413, T(`This one is full: ${mb(max.coreBytes)} MB at most. Words still fit.`, `这一个放满了，最多 ${mb(max.coreBytes)} MB，字还放得下。`));
   if (done === 'library') throw refuse(507, T('The library has no room for files right now. Words are still welcome.', '馆里现在放不下文件了，字还可以写。'));
   return send(res, 200, { blob: f.id, type: f.type, size: f.size, w: f.w, h: f.h }, FRESH);

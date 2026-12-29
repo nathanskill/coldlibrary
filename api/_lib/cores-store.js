@@ -7,7 +7,7 @@
 //   keyHash(id, key), opens(row, key)
 import { createRequire } from 'node:module';
 import { db, ensureSchema, rateLimit, dailyLimit } from './db.js';
-import { codeHash, sameHash } from './util.js';
+import { sha256, sameHash } from './util.js';
 import { limits } from './config.js';
 import { ID, KEY, publicCore } from './cores.js';
 
@@ -16,7 +16,9 @@ let own = {};
 try { own = require('./core-ids.json'); } catch { own = {}; } // written by the site build; until then there are none
 export const house = (id) => (typeof id === 'string' && Object.hasOwn(own, id) ? own[id] : null);
 
-export const keyHash = (id, key) => codeHash(key, 'core:' + id);
+// All that is kept of a key. A key is 24 random bytes, which nobody can guess, so no secret is mixed in: a core still opens for its owner
+// after the database has moved house or an environment value is lost. Never change this line; every key out there hangs on it.
+export const keyHash = (id, key) => sha256('core-key:' + id + ':' + key);
 export const opens = (row, key) => !!row && typeof key === 'string' && KEY.test(key) && sameHash(keyHash(row.id, key), row.keyHash);
 
 const SEEN = ['link', 'asked', 'open']; // the other two are hidden and gone
@@ -29,13 +31,16 @@ const parent = (row, open) => { const h = house(row.from), p = h ? { name: h.nam
 
 /* ---------- Postgres ---------- */
 let ready = null;
+const housework = (sql) => sql`select pg_advisory_xact_lock(20261230, 1)`; // creating and sweeping lock the same tables, so they take turns
 async function tables() {
   const sql = await ensureSchema();
   if (!sql) throw new Error('no database');
   if (!ready) {
     ready = (async () => {
-      await sql.transaction([
-        sql`select pg_advisory_xact_lock(20261230, 1)`, // two cold starts at once must not both create
+      // Only where they are missing: even `if not exists` would lock the tables against everyone who is writing at that moment.
+      const [{ made }] = await sql`select to_regclass('core_reports') is not null as made`;
+      if (!made) await sql.transaction([
+        housework(sql), // two cold starts at once must not both create
         sql`create table if not exists cores (
           id text primary key,
           key_hash text not null,
@@ -223,22 +228,23 @@ const postgres = {
     return rows.length === 1;
   },
 
-  // 'ok', or 'core' / 'library' when that is full. What the owner sends and what guests offer are counted apart, so that offers
-  // never take the owner's room.
+  // 'ok', or 'core' / 'library' when that is full, or 'no' when the core was hidden or taken out while the file was on its way. What the
+  // owner sends and what guests offer are counted apart, so that offers never take the owner's room.
   async save(core, f, guest) {
     const sql = await tables(), max = limits(), data = f.data.toString('base64');
     const put = async () => (await sql.transaction([
       lock(sql, core),
       sql`insert into core_blobs (core, id, type, size, w, h, data, guest)
-        select ${core}, ${f.id}::text, ${f.type}::text, ${f.size}::int, ${f.w}::int, ${f.h}::int, decode(${data}, 'base64'), ${guest}::boolean
-        where exists (select 1 from core_blobs where core = ${core} and id = ${f.id})
+        select c.id, ${f.id}::text, ${f.type}::text, ${f.size}::int, ${f.w}::int, ${f.h}::int, decode(${data}, 'base64'), ${guest}::boolean from cores c
+        where c.id = ${core} and c.state in ('link', 'asked', 'open') and (exists (select 1 from core_blobs where core = ${core} and id = ${f.id})
           or ((select coalesce(sum(size), 0) from core_blobs) + ${f.size}::int <= ${max.coreMaxBytes}::bigint
-            and (select coalesce(sum(size), 0) from core_blobs where core = ${core} and guest = ${guest}::boolean) + ${f.size}::int <= ${max.coreBytes}::bigint)
+            and (select coalesce(sum(size), 0) from core_blobs where core = ${core} and guest = ${guest}::boolean) + ${f.size}::int <= ${max.coreBytes}::bigint))
         on conflict (core, id) do update set guest = core_blobs.guest and excluded.guest, created_at = now()
         returning id`,
     ], COMMITTED))[1].length === 1;
     if (await put()) return 'ok';
-    const [r] = await sql`select coalesce(sum(size), 0)::float8 as bytes from core_blobs where core = ${core} and guest = ${guest}::boolean`;
+    const [r] = await sql`select (select state from cores where id = ${core}) as state, coalesce(sum(size), 0)::float8 as bytes from core_blobs where core = ${core} and guest = ${guest}::boolean`;
+    if (!visible(r)) return 'no';
     if (r.bytes + f.size > max.coreBytes) return 'core';
     await postgres.sweep(sql);
     return (await put()) ? 'ok' : 'library';
@@ -281,7 +287,7 @@ const postgres = {
   async light(id, device, day) {
     const sql = await tables(), ours = !!house(id);
     const [[c], , [n]] = await sql.transaction([
-      sql`select state from cores where id = ${id}`,
+      sql`select state from cores where id = ${id} for share`, // whoever takes the core out waits for this lamp, and takes it along
       sql`insert into core_lamps (core, device, day) select ${id}::text, ${device}::text, ${day}::date
         where ${ours}::boolean or exists (select 1 from cores where id = ${id} and state in ('link', 'asked', 'open')) on conflict do nothing`,
       sql`select count(*)::int as total, (count(*) filter (where day = ${day}::date))::int as today from core_lamps where core = ${id}`,
@@ -308,6 +314,7 @@ const postgres = {
   async sweep(given = null) {
     const sql = given || await tables();
     await sql.transaction([
+      housework(sql),
       sql`delete from core_offers where created_at < now() - ${OFFER_DAYS}::int * interval '1 day'`,
       sql`delete from core_blobs b where not b.kept and b.created_at < now() - ${LOOSE_DAYS}::int * interval '1 day'
         and not exists (select 1 from core_offers o where o.core = b.core and o.files @> jsonb_build_array(jsonb_build_object('blob', b.id)))`,
@@ -397,6 +404,7 @@ export function memoryStore() {
     },
     async save(core, f, guest) {
       const max = limits(), key = core + '/' + f.id, old = blobs.get(key);
+      if (!visible(cores.get(core))) return 'no';
       if (old) { Object.assign(old, { guest: old.guest && guest, at: Date.now() }); return 'ok'; }
       if (size((b) => b.core === core && b.guest === guest) + f.size > max.coreBytes) return 'core';
       if (size(() => true) + f.size > max.coreMaxBytes) { await this.sweep(); if (size(() => true) + f.size > max.coreMaxBytes) return 'library'; }
