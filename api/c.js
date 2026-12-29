@@ -5,7 +5,8 @@ import { createRequire } from 'node:module';
 import { getCore } from './_lib/cores-store.js';
 import { coreView, coreMeta, shareImage, esc } from '../site/src/core-view.mjs';
 
-const shell = createRequire(import.meta.url)('./_lib/core-shell.json');
+const require = createRequire(import.meta.url); // in two steps: the host only packs files it sees a plain require() of
+const shell = require('./_lib/core-shell.json');
 const ID = /^[a-z0-9]{6,40}$/;
 const fill = (page, o) => page.replace(/%%(\w+)%%/g, (m, k) => (o[k] === undefined ? m : o[k]));
 

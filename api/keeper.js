@@ -9,7 +9,8 @@ import { entryLimit } from './_lib/entry.js';
 import { coresStore } from './_lib/cores-store.js';
 import { desk } from '../tools/cores.mjs';
 
-const KEEPERS = createRequire(import.meta.url)('./_lib/keepers.json');
+const require = createRequire(import.meta.url); // in two steps: the host only packs files it sees a plain require() of
+const KEEPERS = require('./_lib/keepers.json');
 const NAMESPACE = 'coldlibrary-keeper', MINUTES = 5;
 export const message = (at, cmd) => `${at}\n${JSON.stringify(cmd)}`;
 
