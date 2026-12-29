@@ -229,20 +229,23 @@ const postgres = {
   },
 
   // 'ok', or 'core' / 'library' when that is full, or 'no' when the core was hidden or taken out while the file was on its way. What the
-  // owner sends and what guests offer are counted apart, so that offers never take the owner's room.
+  // owner sends and what guests offer are counted apart, so that offers never take the owner's room. A frozen file sent again keeps its
+  // date: nothing new is stored, so it takes nothing of today's room.
   async save(core, f, guest) {
     const sql = await tables(), max = limits(), data = f.data.toString('base64');
     const put = async () => (await sql.transaction([
       lock(sql, core),
+      sql`select pg_advisory_xact_lock(20261230, 2)`, // one file at a time in the whole library, or many at once would all fit into the last gap
       sql`insert into core_blobs (core, id, type, size, w, h, data, guest)
         select c.id, ${f.id}::text, ${f.type}::text, ${f.size}::int, ${f.w}::int, ${f.h}::int, decode(${data}, 'base64'), ${guest}::boolean from cores c
         where c.id = ${core} and c.state in ('link', 'asked', 'open') and (exists (select 1 from core_blobs where core = ${core} and id = ${f.id})
           or ((select coalesce(sum(size), 0) from core_blobs) + ${f.size}::int <= ${max.coreMaxBytes}::bigint
             and (select coalesce(sum(size), 0) from core_blobs where created_at > now() - interval '1 day') + ${f.size}::int <= ${max.coreDayBytes}::bigint
             and (select coalesce(sum(size), 0) from core_blobs where core = ${core} and guest = ${guest}::boolean) + ${f.size}::int <= ${max.coreBytes}::bigint))
-        on conflict (core, id) do update set guest = core_blobs.guest and excluded.guest, created_at = now()
+        on conflict (core, id) do update set guest = core_blobs.guest and excluded.guest,
+          created_at = case when core_blobs.kept then core_blobs.created_at else now() end
         returning id`,
-    ], COMMITTED))[1].length === 1;
+    ], COMMITTED))[2].length === 1;
     if (await put()) return 'ok';
     const [r] = await sql`select (select state from cores where id = ${core}) as state, coalesce(sum(size), 0)::float8 as bytes from core_blobs where core = ${core} and guest = ${guest}::boolean`;
     if (!visible(r)) return 'no';
@@ -406,7 +409,7 @@ export function memoryStore() {
     async save(core, f, guest) {
       const max = limits(), key = core + '/' + f.id, old = blobs.get(key);
       if (!visible(cores.get(core))) return 'no';
-      if (old) { Object.assign(old, { guest: old.guest && guest, at: Date.now() }); return 'ok'; }
+      if (old) { Object.assign(old, { guest: old.guest && guest, at: old.kept ? old.at : Date.now() }); return 'ok'; }
       if (size((b) => b.core === core && b.guest === guest) + f.size > max.coreBytes) return 'core';
       const full = () => size(() => true) + f.size > max.coreMaxBytes || size((b) => b.at > Date.now() - 86400000) + f.size > max.coreDayBytes;
       if (full()) { await this.sweep(); if (full()) return 'library'; }

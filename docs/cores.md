@@ -79,8 +79,8 @@ the content-type counts for nothing, `application/octet-stream` is the one every
 
 name 60, line 140, by 24, words 4000 characters · 9 files a layer · 1.4 MB a file · text files 200 KB, valid UTF-8 without NUL ·
 jpeg, png, webp, gif, audio (mp3, m4a/mp4 audio, webm, ogg, wav), text. Nothing else, never SVG, HTML, PDF or archives ·
-25 MB a core · 6 new cores a day, 120 files a day and 20 layers in ten minutes per address · 5 offers per core per address per day, 30 waiting per core ·
-300 MB for the whole library (`CL_CORES_MAX_BYTES`) and 80 MB of it in one day (`CL_CORES_DAY_BYTES`): beyond either no new files, 507, words still welcome · offered and unattached files are swept after 14 days and 1 day ·
+25 MB a core · 6 new cores a day, 80 files a day and 20 layers in ten minutes per address · 5 offers per core per address per day, 30 waiting per core ·
+300 MB for the whole library (`CL_CORES_MAX_BYTES`) and 120 MB of it in one day (`CL_CORES_DAY_BYTES`), more than one address can send: beyond either no new files, 507, words still welcome · offered and unattached files are swept after 14 days and 1 day ·
 2,000 layers and 2.5 MB of words and lists a core (the host cuts an answer off at 4.5 MB) · pictures 4,096 a side · 30 lamps and 10 zips in ten minutes, 10 reports a day per address.
 
 ## Git

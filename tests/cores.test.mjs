@@ -231,6 +231,17 @@ test('sizes are watched while the bytes arrive', async (t) => {
   assert.equal((await get(two.core.id)).count, 2);
 });
 
+test('a day holds only so much; what was there before is not counted again', async (t) => {
+  const { h, put, post, make } = await library(t, { CL_CORES_DAY_BYTES: '50000' }), one = await make(), two = await make(), five = ['a', 'b', 'c', 'd', 'e'];
+  const picture = (salt) => jpeg({ salt: salt.padEnd(10000 - jpeg().length, '.') }), send = async (x, salt) => (await put(x.core.id, picture(salt), x)).status;
+  for (const s of five) assert.equal(await send(one, s), 200);
+  assert.equal(await send(two, 'f'), 507); assert.equal(await send(one, 'a'), 200, 'it is here already');
+  assert.equal((await post({ op: 'layer', id: one.core.id, key: one.key, words: 'kept', files: five.map((s) => ({ blob: engine.blobId(picture(s)), name: s })) })).status, 200);
+  h.state.now += DAY - 60000; assert.equal(await send(two, 'f'), 507);
+  h.state.now += 120000; for (const s of five) assert.equal(await send(one, s), 200); // sent again, and yet nothing new
+  assert.equal(await send(two, 'f'), 200);
+});
+
 test('a core that is full says so before anything is frozen', async (t) => {
   const { post, make, get } = await library(t, { CL_CORES_LAYERS_PER_CORE: '3' }), { core: { id }, key } = await make();
   assert.deepEqual([(await post({ op: 'layer', id, key, words: '2' })).status, (await post({ op: 'layer', id, key, words: '3' })).status, (await post({ op: 'layer', id, key, words: '4' })).status], [200, 200, 413]);
@@ -260,7 +271,7 @@ test('how often: cores, files, layers and offers', async (t) => {
   const { limits } = await h.load('api/_lib/config.js'); h.env.CL_CORES_FILES_PER_DAY = h.env.CL_CORES_OFFERS_WAITING = '';
   const l = limits();
   assert.deepEqual([l.coreName, l.coreLine, l.coreBy, l.coreWords, l.coreFiles, l.coreFileBytes, l.coreTextBytes, l.coreBytes, l.coreNewDay, l.coreFilesDay, l.coreLayersBurst, l.coreOffersDay, l.coreOffersWaiting, l.coreMaxBytes, l.coreDayBytes, l.coreReportsHide],
-    [60, 140, 24, 4000, 9, 1400000, 200000, 25000000, 6, 120, 20, 5, 30, 300000000, 80000000, 3], 'as in docs/cores.md');
+    [60, 140, 24, 4000, 9, 1400000, 200000, 25000000, 6, 80, 20, 5, 30, 300000000, 120000000, 3], 'as in docs/cores.md');
   assert.ok(l.coreObjectBytes < 4500000);
 });
 

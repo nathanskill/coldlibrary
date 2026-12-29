@@ -39,13 +39,13 @@ export const limits = () => ({
   coreTextBytes: limit('CL_CORES_TEXT_BYTES', 200000, 1000, 1000000),
   coreBytes: limit('CL_CORES_CORE_BYTES', 25000000, 1000, 100000000),
   coreMaxBytes: limit('CL_CORES_MAX_BYTES', 300000000, 1000, 10000000000),
-  coreDayBytes: limit('CL_CORES_DAY_BYTES', 80000000, 1000, 10000000000), // so that nobody can fill the whole of it in one night
+  coreDayBytes: limit('CL_CORES_DAY_BYTES', 120000000, 1000, 10000000000), // so that nobody can fill the whole of it in one night
   // A whole core travels in one answer, as JSON and as a page; the host cuts answers off at 4.5 MB.
   coreLayers: limit('CL_CORES_LAYERS_PER_CORE', 2000, 1, 9999),
   coreObjectBytes: limit('CL_CORES_OBJECT_BYTES', 2500000, 1000, 4000000),
   // Per address; offers also per core. Offers wait in a queue of their own.
   coreNewDay: limit('CL_CORES_NEW_PER_DAY', 6, 1, 1000),
-  coreFilesDay: limit('CL_CORES_FILES_PER_DAY', 120, 1, 10000),
+  coreFilesDay: limit('CL_CORES_FILES_PER_DAY', 80, 1, 10000),
   coreLayersBurst: limit('CL_CORES_LAYERS_PER_10_MINUTES', 20, 1, 1000),
   coreOffersDay: limit('CL_CORES_OFFERS_PER_DAY', 5, 1, 1000),
   coreOffersWaiting: limit('CL_CORES_OFFERS_WAITING', 30, 1, 1000),
