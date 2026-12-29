@@ -1,6 +1,6 @@
 // GET /c/:id — a page of a wish or a stone made by a visitor (docs/cores.md). The library's own are plain files (site/src/cores.mjs);
 // this fills the same page (site/src/core-view.mjs) with what is in the store. A page that is only for people with its link carries
-// noindex and is never kept by a shared cache for long; what is on the wall may be.
+// noindex and is never kept by a shared cache, so that what is taken away is gone at once; what is on the wall may stay there for a minute.
 import { createRequire } from 'node:module';
 import { getCore } from './_lib/cores-store.js';
 import { coreView, coreMeta, shareImage, esc } from '../site/src/core-view.mjs';
@@ -36,5 +36,5 @@ export default async function handler(req, res) {
   html = html.replace(`href="${lang === 'zh' ? '/en' : ''}/c/%%ID%%"`, `href="${lang === 'zh' ? '/en' : ''}/c/${esc(id)}"`);
   if (!open) res.setHeader('x-robots-tag', 'noindex');
   // ?v=<head> gives every state its own address, so after a change its owner is never shown yesterday's copy.
-  return send(200, html, open ? 'public, max-age=0, s-maxage=60, stale-while-revalidate=600' : 'public, max-age=0, s-maxage=20');
+  return send(200, html, open ? 'public, max-age=0, s-maxage=60' : 'private, max-age=0, must-revalidate');
 }

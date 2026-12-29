@@ -258,9 +258,9 @@ const postgres = {
   },
   // `all` also gives what only waits, and what is hidden: for whoever holds the key.
   async blob(core, id, all = false) {
-    const [r] = await read((sql) => sql`select b.type, encode(b.data, 'base64') as data from core_blobs b join cores c on c.id = b.core
+    const [r] = await read((sql) => sql`select b.type, encode(b.data, 'base64') as data, c.state = 'open' as open from core_blobs b join cores c on c.id = b.core
       where b.core = ${core} and b.id = ${id} and (${all}::boolean or (b.kept and c.state in ('link', 'asked', 'open')))`);
-    return r ? { type: r.type, data: Buffer.from(r.data, 'base64') } : null;
+    return r ? { type: r.type, data: Buffer.from(r.data, 'base64'), open: r.open } : null;
   },
 
   waiting: async (id) => (await read((sql) => sql`select * from core_offers where core = ${id} order by created_at, id`)).map(offerRow),
@@ -417,7 +417,7 @@ export function memoryStore() {
       return 'ok';
     },
     files: async (core, ids) => ids.map((id) => blobs.get(core + '/' + id)).filter(Boolean).map(({ id, type, size: bytes, w, h }) => ({ id, type, size: bytes, w, h })),
-    async blob(core, id, every = false) { const b = blobs.get(core + '/' + id); return b && (every || (b.kept && visible(cores.get(core)))) ? { type: b.type, data: b.data } : null; },
+    async blob(core, id, every = false) { const b = blobs.get(core + '/' + id); return b && (every || (b.kept && visible(cores.get(core)))) ? { type: b.type, data: b.data, open: cores.get(core)?.state === 'open' } : null; },
     waiting: async (id) => copy(offers.filter((o) => o.core === id).map(({ core, ...o }) => o)),
     async offer(id, o) {
       const row = cores.get(id);

@@ -40,10 +40,11 @@ export default async function handler(req, res) {
     if (!o && path !== 'HEAD' && path !== 'info/refs') return answer(404, 'not found\n');
     const r = await repo(id, o ? o[1] + o[2] : '');
     if (!r) return answer(404, 'not found\n');
+    const open = r.core.state === 'open'; // what only has a link is never in a shared cache: taken away means gone
     // As long as the objects below a name are there, an older name is still a whole history.
-    if (!o) return answer(200, path === 'HEAD' ? gitHead : gitRefs(r.index.head), 'public, max-age=0, s-maxage=60');
+    if (!o) return answer(200, path === 'HEAD' ? gitHead : gitRefs(r.index.head), open ? 'public, max-age=0, s-maxage=60' : 'no-store');
     const sha = o[1] + o[2], x = r.index.ids.get(sha), f = x && x.file ? await coresStore().blob(id, sha) : null, body = gitObject(r.core, r.index, sha, f ? f.data : undefined);
-    return body ? answer(200, body, 'public, max-age=86400, s-maxage=86400', 'application/x-git-loose-object') : answer(404, 'not found\n');
+    return body ? answer(200, body, open ? 'public, max-age=600, s-maxage=600' : 'no-store', 'application/x-git-loose-object') : answer(404, 'not found\n');
   } catch (e) {
     console.error('core-git: ' + ((e && (e.code || e.name)) || 'failed'));
     return answer(503, 'closed for a moment, please try again later\n');

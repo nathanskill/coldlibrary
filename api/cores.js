@@ -50,14 +50,14 @@ async function look(req, res) {
     if (!KINDS.includes(q.wall) || (q.sort && (q.wall !== 'stone' || !SORTS.includes(q.sort))) || !/^[1-9]\d{0,2}$/.test(q.page || '1')) throw refuse(400, 'bad wall');
     const page = Number(q.page || 1), rows = await store.wall(q.wall, q.sort || null, page);
     return send(res, 200, { cores: rows.slice(0, 24).map((r) => wallEntry(r.row, r.lamps)), next: rows.length > 24 ? page + 1 : null },
-      { 'cache-control': 'public, max-age=0, s-maxage=600, stale-while-revalidate=3600' });
+      { 'cache-control': 'public, max-age=0, s-maxage=300' });
   }
   const w = ID.test(q.id) ? await store.whole(q.id) : null;
   if (w && w.row.state === 'gone') throw gone();
   if (!w || (!visible(w.row) && !opens(w.row, key))) throw none(); // a hidden one is there for its owner only
   res.setHeader('vary', 'x-key');
-  // Like its page (api/c.js): what is on the wall may stay in a shared cache for a while, what only has a link hardly at all.
-  return send(res, 200, publicCore(w.row, w.layers, w), { 'cache-control': key ? 'private, no-store' : w.row.state === 'open' ? 'public, max-age=0, s-maxage=60, stale-while-revalidate=600' : 'public, max-age=0, s-maxage=20' });
+  // Like its page (api/c.js): what is on the wall may stay in a shared cache for a minute, what only has a link never does.
+  return send(res, 200, publicCore(w.row, w.layers, w), { 'cache-control': !key && w.row.state === 'open' ? 'public, max-age=0, s-maxage=60' : 'private, no-store' });
 }
 
 async function change(req, res) {

@@ -54,7 +54,7 @@ shows after the next reading (`tools/cores.mjs`).
 `GET /api/cores?key-check=<id>` with header `x-key` → `{ mine: true|false, waiting: [ offered layers, each with the `id` that `take` wants ] }`.
 
 `GET /api/blob?c=<id>&b=<blob>` → the bytes; `content-type` from our own sniffing, `x-content-type-options: nosniff`,
-`content-security-policy: default-src 'none'; sandbox`, `cache-control: public, max-age=86400, s-maxage=86400`. Text is `text/plain; charset=utf-8`.
+`content-security-policy: default-src 'none'; sandbox`, `cache-control: private, max-age=86400`, or for what is on the wall `public, max-age=86400, s-maxage=600`. Text is `text/plain; charset=utf-8`.
 Only blobs that belong to a layer (or an offered layer, with the key) of a core that is not hidden or gone.
 
 ## Writing: `POST /api/cores`, JSON
@@ -97,6 +97,8 @@ Author and committer: `<by or 无名 / Anonymous> <core@coldlibrary.com>`, time 
 - Pictures are made again in the browser (longest side 1600, no EXIF, no place) before they are sent.
 - Signs of self-harm are judged in the browser and again here (422 with `care: true`); the page shows helplines, nothing is stored. On a stone people
   must be able to say how somebody went ("I lost him to suicide", "离开这个世界"), so there only the first person counts, or a sentence with nobody in it.
+- Taken away means gone. What only has a link is never in a shared cache; of what is on the wall a page may stay there for a minute, the wall for
+  five, a picture for ten.
 - No addresses, no phone numbers, no comments, no ranking, no fees, no trackers. Lamps are counted, never named.
 - Of a key only `sha256('core-key:' + id + ':' + key)` is kept, with no secret mixed in: it is 24 random bytes, and a core must still open for its
   owner after the database has moved or an environment value is lost.

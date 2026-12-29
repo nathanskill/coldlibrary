@@ -80,7 +80,7 @@ export async function desk(store, [cmd = 'list', id = '', more = ''] = [], say =
   const [from, to] = { open: [['asked', 'open'], 'open'], back: [['asked', 'open'], 'link'], hide: [['link', 'asked', 'open'], 'hidden'], unhide: [['hidden'], null] }[cmd];
   const now = await store.move(id, from, to, cmd === 'open' ? JSON.stringify(wallWords(core)) : null);
   if (!now) throw new Error(`it is ${core.state}; nothing was changed`);
-  return say(`${id} is now ${now}. Pages and pictures that were seen lately may stay in caches for a while, pictures for up to a day.`);
+  return say(`${id} is now ${now}. A page that was seen lately may stay in shared caches for a minute, the wall for five, a picture for ten.`);
 }
 
 if (process.argv?.[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

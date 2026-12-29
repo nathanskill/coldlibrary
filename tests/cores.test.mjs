@@ -103,7 +103,7 @@ test('a core and its layers, through the real handlers', async (t) => {
   assert.deepEqual(four.lamps, { total: 0, days: {} });
   assert.deepEqual(await get(core.id), four, 'what a write answers is what everyone reads');
   assert.ok([1, 2].every((i) => three.layers[i].sha === four.layers[i + 1].sha), 'old layers keep their ids');
-  assert.equal((await call('/api/cores?id=' + core.id)).headers.get('cache-control'), 'public, max-age=0, s-maxage=20');
+  assert.equal((await call('/api/cores?id=' + core.id)).headers.get('cache-control'), 'private, no-store');
 });
 
 test('the key: needed for every change, compared, and never shown again', async (t) => {
@@ -448,7 +448,7 @@ test('walls show only what a person has read', async (t) => {
   const first = await wall('wish'), second = await wall('wish&page=2');
   assert.deepEqual([first.cores.length, first.next, second.cores.length, second.next], [24, 2, 6, null]); assert.deepEqual([...first.cores, ...second.cores].map((c) => c.id), ids, 'newest first');
   for (const bad of ['stones', 'wish&sort=person', 'stone&sort=x', 'wish&page=0', 'wish&page=x', 'wish&page=1&page=2']) assert.equal((await call('/api/cores?wall=' + bad)).status, 400, bad);
-  assert.match((await call('/api/cores?wall=wish')).headers.get('cache-control'), /s-maxage=600/); assert.equal((await call('/api/cores?wall=wish')).headers.get('x-robots-tag'), 'noindex');
+  assert.match((await call('/api/cores?wall=wish')).headers.get('cache-control'), /s-maxage=300$/); assert.equal((await call('/api/cores?wall=wish')).headers.get('x-robots-tag'), 'noindex');
 });
 
 test('the keeper’s desk prints no hashes and counts only what is there', async (t) => {
@@ -485,7 +485,7 @@ test('the bytes come back as they were, inert, and in pieces for players', async
   await post({ op: 'layer', id, key, files });
   const [sound, text] = files.map((f) => `/api/blob?c=${id}&b=${f.blob}`), whole = await call(sound), said = await call(text);
   assert.deepEqual(whole.data, mp3()); assert.equal(said.data.toString(), page);
-  for (const [r, type] of [[whole, 'audio/mpeg'], [said, 'text/plain; charset=utf-8']]) assert.deepEqual(['content-type', 'x-content-type-options', 'content-security-policy', 'cache-control'].map((k) => r.headers.get(k)), [type, 'nosniff', "default-src 'none'; sandbox", 'public, max-age=86400, s-maxage=86400']);
+  for (const [r, type] of [[whole, 'audio/mpeg'], [said, 'text/plain; charset=utf-8']]) assert.deepEqual(['content-type', 'x-content-type-options', 'content-security-policy', 'cache-control'].map((k) => r.headers.get(k)), [type, 'nosniff', "default-src 'none'; sandbox", 'private, max-age=86400']);
   const piece = async (range) => { const r = await call(sound, { headers: { range } }); return [r.status, r.headers.get('content-range'), r.data.length]; }, size = mp3().length;
   assert.deepEqual(await piece('bytes=0-1'), [206, `bytes 0-1/${size}`, 2]); assert.deepEqual(await piece('bytes=100-'), [206, `bytes 100-${size - 1}/${size}`, size - 100]); assert.deepEqual(await piece('bytes=-10'), [206, `bytes ${size - 10}-${size - 1}/${size}`, 10]);
   assert.equal((await call(sound, { headers: { range: 'bytes=9999-' } })).status, 416); assert.equal((await piece('lines=1-2'))[0], 200); assert.equal(whole.headers.get('vary'), 'range', 'a shared cache must not answer a piece with the whole');
@@ -530,7 +530,7 @@ test('git clone gives the real history, with the ids the page shows', async (t) 
   h.state.now += 61000; await post({ op: 'layer', id, key, words: '又一层' }); await c.git('pull', '-q'); assert.equal((await c.log('%s'))[0], '又一层');
   assert.equal((await call(`/c/${id}.git/objects/info/packs`)).status, 404); assert.equal((await call(`/c/${id}.git/objects/aa/${'b'.repeat(38)}`)).status, 404); assert.equal((await call('/c/2222222.git/HEAD')).status, 404); assert.equal((await call('/c/%2e%2e.git/HEAD')).status, 404);
   assert.deepEqual([(await call(`/c/${id}.git`)).status, (await call(`/c/${id}.git`)).headers.get('location')], [302, '/c/' + id]);
-  assert.equal((await call(`/c/${id}.git/objects/${core.head.slice(0, 2)}/${core.head.slice(2)}`)).headers.get('cache-control'), 'public, max-age=86400, s-maxage=86400'); assert.equal((await call(`/c/${id}.git/info/refs`)).headers.get('cache-control'), 'public, max-age=0, s-maxage=60');
+  assert.equal((await call(`/c/${id}.git/objects/${core.head.slice(0, 2)}/${core.head.slice(2)}`)).headers.get('cache-control'), 'no-store'); assert.equal((await call(`/c/${id}.git/info/refs`)).headers.get('cache-control'), 'no-store');
 });
 
 function unzip(b) { // name → bytes, by the directory at the end, every checksum compared
@@ -602,4 +602,17 @@ test('the tables, the rewrites and the microphone', () => {
   assert.deepEqual(v.rewrites.map((r) => [r.source, r.destination]), [['/c/:id.git/:path*', '/api/core-git?id=:id&path=:path*'], ['/c/:id', '/api/c?id=:id'], ['/en/c/:id', '/api/c?id=:id&lang=en']]);
   const policy = (source) => v.headers.find((r) => r.source === source).headers.find((x) => x.key === 'Permissions-Policy').value;
   assert.equal(v.headers[0].source, '/(.*)'); assert.match(policy('/(.*)'), /microphone=\(\)/); for (const s of ['/new', '/en/new', '/c/(.*)', '/en/c/(.*)']) assert.equal(policy(s), policy('/(.*)').replace('microphone=()', 'microphone=(self)'), s);
+});
+
+test('taken away means gone: a shared cache keeps nothing that only has a link, and what is on the wall for minutes', async (t) => {
+  const { post, put, make, call, desk } = await library(t), { core: { id }, key } = await make(), pic = (await put(id, jpeg({ w: 40, h: 30 }), { key })).body.blob;
+  const { head } = (await post({ op: 'layer', id, key, files: [{ blob: pic }] })).body, doors = [`/api/cores?id=${id}`, `/api/blob?c=${id}&b=${pic}`, `/c/${id}.git/HEAD`, `/c/${id}.git/info/refs`, `/c/${id}.git/objects/${head.slice(0, 2)}/${head.slice(2)}`];
+  for (const d of doors) { const r = await call(d); assert.equal(r.status, 200, d); assert.match(r.headers.get('cache-control'), /no-store|^private/, d); }
+  await post({ op: 'set', id, key, state: 'asked' }); await desk('open', id);
+  for (const d of doors) { const c = (await call(d)).headers.get('cache-control'), s = /s-maxage=(\d+)$/.exec(c); assert.ok(/no-store/.test(c) || (s && +s[1] <= 600), `${d}: ${c}`); }
+});
+
+test('the host packs a data file only where it sees a plain require() of it', () => {
+  const api = new URL('../api/', import.meta.url);
+  for (const f of readdirSync(api, { recursive: true })) if (String(f).endsWith('.js')) assert.doesNotMatch(readFileSync(new URL(String(f), api), 'utf8'), /createRequire\(import\.meta\.url\)\(/, String(f));
 });

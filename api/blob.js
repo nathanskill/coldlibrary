@@ -105,7 +105,7 @@ async function get(req, res, T) {
   const mine = !!key && opens(await store.core(c), key), f = mine ? await store.blob(c, b, true) : await file(store, c, b);
   if (!f) throw nothing(T);
   const size = f.data.length, sound = /^audio/.test(f.type), r = /^bytes=(\d*)-(\d*)$/.exec(String(req.headers.range || ''));
-  const head = { 'content-type': f.type === 'text/plain' ? 'text/plain; charset=utf-8' : f.type, 'x-content-type-options': 'nosniff', 'content-security-policy': "default-src 'none'; sandbox", 'accept-ranges': 'bytes', 'cache-control': key ? 'private, no-store' : 'public, max-age=86400, s-maxage=86400' };
+  const head = { 'content-type': f.type === 'text/plain' ? 'text/plain; charset=utf-8' : f.type, 'x-content-type-options': 'nosniff', 'content-security-policy': "default-src 'none'; sandbox", 'accept-ranges': 'bytes', 'cache-control': key ? 'private, no-store' : f.open ? 'public, max-age=86400, s-maxage=600' : 'private, max-age=86400' };
   for (const [k, v] of Object.entries(head)) res.setHeader(k, v);
   let body = f.data;
   if (r && (r[1] || r[2])) { // an iPhone plays nothing it cannot have in pieces
