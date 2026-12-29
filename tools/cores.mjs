@@ -8,6 +8,7 @@
 //   node tools/cores.mjs back <id>             not on the wall; those who have the link still see it
 //   node tools/cores.mjs hide <id>             out of sight for everyone but its owner
 //   node tools/cores.mjs unhide <id>           back to what it was; the reports count as read
+//   node tools/cores.mjs drop <id>             deleted for good, as if its owner had taken it out. Only what is hidden already; there is no way back
 //   node tools/cores.mjs offers                layers that visitors offered and an owner has not answered
 //   node tools/cores.mjs stats                 counts and bytes only
 //
@@ -53,7 +54,7 @@ export async function desk(store, [cmd = 'list', id = '', more = ''] = [], say =
     for (const x of s.states) say(`${x.kind.padEnd(6)} ${x.state.padEnd(7)} ${x.cores} cores, ${x.layers} layers`);
     return say(`${s.files} files, ${size(s.bytes)} (${size(s.loose)} not in a layer yet)\n${s.offers} offers waiting, ${s.lamps} lamps, ${s.reports} reports not read`);
   }
-  if (!['show', 'open', 'back', 'hide', 'unhide'].includes(cmd) || !ID.test(id)) throw new Error('usage: cores.mjs [list] | show <id> [folder] | open <id> [head] | back <id> | hide <id> | unhide <id> | offers | stats');
+  if (!['show', 'open', 'back', 'hide', 'unhide', 'drop'].includes(cmd) || !ID.test(id)) throw new Error('usage: cores.mjs [list] | show <id> [folder] | open <id> [head] | back <id> | hide <id> | unhide <id> | drop <id> | offers | stats');
 
   const w = await store.whole(id);
   if (!w) throw new Error('there is no core with that id');
@@ -72,6 +73,11 @@ export async function desk(store, [cmd = 'list', id = '', more = ''] = [], say =
       say(`  files: ${join(more, `cold-library-${id}`, 'open-me.html')}`);
     }
     return say(core.state === 'hidden' ? `  hidden: only its owner sees it. Nothing wrong with it? unhide ${id}` : `  ${SITE}${id}${['asked', 'open'].includes(core.state) ? `   good for the wall? open ${id} ${core.head.slice(0, 7)}` : ''}`);
+  }
+  if (cmd === 'drop') {
+    if (core.state !== 'hidden') throw new Error(`it is ${core.state}: hide it first, read it once more, then drop it`);
+    await store.drop(id, w.row.keyHash);
+    return say(`${id} is deleted. Nothing is left of it.`);
   }
   if (cmd === 'open') {
     if (core.state === 'link') throw new Error('its owner has not asked for the wall; it is only for those who have the link');

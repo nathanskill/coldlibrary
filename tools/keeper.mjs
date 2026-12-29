@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // The keeper's desk over the wire: the same commands as tools/cores.mjs, without the database address.
-//   node tools/keeper.mjs [list] | show <id> | open <id> <head> | back <id> | hide <id> | unhide <id> | offers | stats
+//   node tools/keeper.mjs [list] | show <id> | open <id> <head> | back <id> | hide <id> | unhide <id> | drop <id> | offers | stats
 // Signs with ~/.ssh/id_ed25519 (or CL_KEEPER_KEY=<file>), whose fingerprint must be in api/_lib/keepers.json. Pictures: open the page itself.
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs';

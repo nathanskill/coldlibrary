@@ -616,3 +616,11 @@ test('the host packs a data file only where it sees a plain require() of it', ()
   const api = new URL('../api/', import.meta.url);
   for (const f of readdirSync(api, { recursive: true })) if (String(f).endsWith('.js')) assert.doesNotMatch(readFileSync(new URL(String(f), api), 'utf8'), /createRequire\(import\.meta\.url\)\(/, String(f));
 });
+
+test('the keeper can delete for good, but only what is hidden already', async (t) => {
+  const { post, make, call, desk } = await library(t), { core: { id }, key } = await make();
+  await post({ op: 'layer', id, key, words: 'x' });
+  await assert.rejects(desk('drop', id), /hide it first/); await desk('hide', id);
+  assert.match(await desk('drop', id), /is deleted/); assert.equal((await call('/api/cores?id=' + id)).status, 410);
+  await assert.rejects(desk('show', id), /nothing is left/);
+});

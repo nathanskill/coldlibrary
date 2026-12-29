@@ -139,7 +139,7 @@ Founder, 30 December 2026: "关于coldlibrary有什么可以升级的 我希望�
   star = 灯, contribution graph = 有人来过的日子, pull request = 添一层, fork = 接着做, clone = 整份带走, release = 成真.
   The words of git stay in small print at the foot of a page; everywhere else say it in plain words.
 - No accounts. Its owner has one key, in the browser and in a link after `#`; the library stores only the hash. A lost key cannot be replaced: say so.
-- **Nothing hangs on a wall until a person here has read it** (`node tools/cores.mjs list`, `show <id>`, then `open`, `back` or `hide`). Before that a page is only for
+- **Nothing hangs on a wall until a person here has read it** (`node tools/cores.mjs list`, `show <id>`, then `open`, `back` or `hide`; from outside `tools/keeper.mjs`, the same words). `drop` deletes for good: only on the founder's word, or for our own tests. Before that a page is only for
   people with its link, and `noindex`. Look at the queue every day; reports come first.
 - Pictures (made again in the browser, no EXIF), sound and plain text. Never PDF, archives, SVG or HTML. No comments, no ranking, no fees, no names of
   people who lit a lamp. Its owner can take the whole of it away, and then it is deleted. Never promise that a page will be there for ever.
