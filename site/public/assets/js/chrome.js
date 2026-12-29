@@ -86,14 +86,8 @@
       pos = (k === seq[pos]) ? pos + 1 : (k === seq[0] ? 1 : 0);
       if (pos === seq.length) { pos = 0; var on = root.getAttribute('data-warm') !== 'on'; root.setAttribute('data-warm', on ? 'on' : 'off'); note(on ? T('You found the thermostat. It was always there.', '你找到了暖气开关。它一直都在。') : T('Back to the usual temperature.', '恢复了平常的温度。')); }
     });
-    var d = new Date(), h = d.getHours();
+    var d = new Date();
     if (d.getMonth() === 11 && (d.getDate() === 21 || d.getDate() === 22)) root.setAttribute('data-warm', 'on');
-    if (h >= 0 && h < 4) {
-      var lamp = el('button', 'night-lamp'); lamp.type = 'button'; lamp.title = T('Dismiss', '关掉');
-      lamp.appendChild(el('span', 'bulb')); lamp.appendChild(doc.createTextNode(T('We are not the ones on the night shift. You are. Get some sleep.', '值夜的不是我们，是你。早点睡。')));
-      var off = function () { lamp.classList.add('out'); setTimeout(function () { lamp.remove(); }, 400); };
-      lamp.addEventListener('click', off); setTimeout(off, 12000); body.appendChild(lamp);
-    }
   })();
   try {
     console.log('%cCold Library', 'font: 500 14px sans-serif; letter-spacing: .1em;');

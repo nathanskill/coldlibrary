@@ -37,9 +37,10 @@ browser), and **Sealed** (the offline Ice Core tooling below, opened on a date o
 Tone: commemorate and carry on, never "you are about to die". Founder's wording (2026-10-05):
 "用来纪念属于你的一切东西 并把意志传递下去", "完成AI考验 解锁前辈留下的财富".
 
-Cold Library never holds keys, shares, plaintext of locked layers, warden answers, files or money,
+Cold Library never holds keys, shares, plaintext of locked layers, warden answers or money,
 and executes nothing. It stores: the librarian register; exhibit and plaque public layers; the
-recognised layer as ciphertext it cannot read; the warden questions; lamps and their notes.
+recognised layer as ciphertext it cannot read; the warden questions; lamps and their notes; and, since
+30 December 2026, what people themselves put into a wish or a stone (docs/cores.md).
 
 - Website: https://coldlibrary.com (bilingual, Chinese at `/`, English at `/en`)
 - Items: `catalog/items/*.json` (published), `catalog/items-src/` (fictional examples only, with answers)
@@ -72,7 +73,8 @@ recognised layer as ciphertext it cannot read; the warden questions; lamps and t
 | Warden | 守馆人 | The AI agent at an exhibit or plaque; runs the trial, quotes, hands over |
 | Trial | 考验 | The warden's questions; passing derives the key in the visitor's browser |
 | Public / Recognised / Sealed | 公开层 / 认可层 / 封存层 | The three layers of every item |
-| Lamp | 灯 | Lit only by recognised visitors, with an optional short note |
+| Lamp | 灯 | On exhibits and plaques: lit only by recognised visitors, with an optional short note. On a wish or a stone: anyone, one per device per day, counted, never named |
+| Wish / Stone / Layer | 愿 / 碑 / 层 | What visitors put in, one layer at a time (docs/cores.md). "Core" and 冰芯 are for the code and these notes, not for the pages |
 | Carried on | 传承 | Third stage of a wish (was "Archive") |
 | Ice Core | 冰芯 | The sealed layer: cover + sealed core + letters, made with the CLI |
 | Cover | 封面 | `COVER.md`, public and printable. No names, assets, accounts |
@@ -127,6 +129,25 @@ sealed/                       # output of `coldlibrary seal`
 ```
 
 Shares are never written inside the workspace or the sealed folder.
+
+## What visitors put in: wishes and stones (30 December 2026, docs/cores.md is the contract)
+
+Founder, 30 December 2026: "关于coldlibrary有什么可以升级的 我希望真的是有显化也有赛博墓地 类似于github这种上传".
+
+- One engine, two ends. A **wish** (愿) has not happened yet; a **stone** (碑) is over. Each is a **core** (冰芯): a real git history, frozen one
+  layer at a time. `/new` makes one, `/c/<id>` shows it, 显化 has the wall of wishes, 永恒墓地 the walls of stones. Repository = core, commit = 层,
+  star = 灯, contribution graph = 有人来过的日子, pull request = 添一层, fork = 接着做, clone = 整份带走, release = 成真.
+  The words of git stay in small print at the foot of a page; everywhere else say it in plain words.
+- No accounts. Its owner has one key, in the browser and in a link after `#`; the library stores only the hash. A lost key cannot be replaced: say so.
+- **Nothing hangs on a wall until a person here has read it** (`node tools/cores.mjs asked`, then `open` or `hide`). Before that a page is only for
+  people with its link, and `noindex`. Look at the queue every day; reports come first.
+- Pictures (made again in the browser, no EXIF), sound and plain text. Never PDF, archives, SVG or HTML. No comments, no ranking, no fees, no names of
+  people who lit a lamp. Its owner can take the whole of it away, and then it is deleted. Never promise that a page will be there for ever.
+- The library's own cores are in `catalog/cores/` (slug, both languages, a source for every date), built as plain files with their own `.git` and `.zip`.
+- One look for all of them: `site/src/core-view.mjs` (also run by `api/c.js` on the server), `css/76-core.css`, `assets/js/core.js`, `assets/js/wall.js`.
+  What a visitor wrote is set in class `cw` (Cold Song Wish has all of GB 2312); the library's own words go through `S()` and `D()`.
+  After changing any sentence in `UI` or the frame, build and commit `api/_lib/core-shell.json` too: the server fills that file.
+- The rule "what visitors write is never stored" still holds for every other page: 显化's lamp (unless 冻进馆里 is pressed), 永恒奖, 永恒屋, 抹茶.
 
 ## The front page and the rooms of 2026-12-28 (read this first)
 

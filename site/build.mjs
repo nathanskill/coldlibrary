@@ -23,6 +23,7 @@ import { loadReference, referencePages, referenceIndex } from './src/reference.m
 import { eternalRoomPage } from './src/eternal-room.mjs';
 import { foreverPages, foreverChrome } from './src/forever.mjs';
 import { songPage, songHead, writeSongManifest } from './src/song.mjs';
+import { loadCores, corePages, writeShell } from './src/cores.mjs';
 import { makeSeed } from './src/seed.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -61,7 +62,9 @@ const cat = loadCatalog(root, open);
 const ref = loadReference(root);
 // The whole library as one file (/cold-library.zip): every word, and the means to open it again.
 const seed = makeSeed(root);
-const ctx = { root, projects, items, log, tests, open, cat, ref, seed };
+// What visitors put in, and the library's own first ones (2026-12-30, docs/cores.md).
+const cores = await loadCores(root);
+const ctx = { root, projects, items, log, tests, open, cat, ref, seed, cores };
 // The API only accepts ids and people listed in api/_lib/rate-ids.json (tools/rate-ids.mjs writes it).
 try {
   const want = JSON.stringify(rateIds(cat, open));
@@ -70,7 +73,7 @@ try {
 } catch (e) { console.warn('rate-ids could not be checked: ' + e.message); }
 
 const housePages = new Set([...PAGES, ...items.map(itemPage)]);
-const all = [...housePages, ...stackPages(ctx), ...workPages(ctx), ...ratePages(ctx), ...referencePages(ctx), eternalRoomPage, ...foreverPages(ctx)];
+const all = [...housePages, ...stackPages(ctx), ...workPages(ctx), ...ratePages(ctx), ...referencePages(ctx), eternalRoomPage, ...foreverPages(ctx), ...corePages(ctx)];
 const seen = new Set();
 for (const p of all) { if (seen.has(p.slug)) throw new Error(`two pages claim the slug "${p.slug}"`); seen.add(p.slug); }
 
@@ -120,7 +123,7 @@ for (const p of all) {
       image: p.image && pick(p.image, lang),
       noindex: !!p.noindex,
       bodyClass: [p.frame ? 'fv' : '', pick(p.bodyClass, lang) || ''].filter(Boolean).join(' '),
-      head: p.frame ? songHead(root, p.songKey) : fontHead(fontKey, glyphs, lang),
+      head: p.frame ? songHead(root, p.songKey) + (p.head || '') : fontHead(fontKey, glyphs, lang),
       chrome,
       scripts: p.scripts || [],
       alternates: p.alternates !== false,
@@ -137,7 +140,9 @@ for (const p of all) {
     if (p.slug !== '404' && !p.noindex) urls.push(SITE + href(lang, p.slug));
   }
 }
-if (!process.env.CL_NO_MANIFEST) { writeManifest(manifest, root); writeSongManifest(root); }
+if (!process.env.CL_NO_MANIFEST) { writeManifest(manifest, root); writeSongManifest(root); writeShell(root, foreverChrome, cores); }
+// The library's own cores as real git repositories and as zips, plain files: git clone https://coldlibrary.com/c/<slug>.git
+for (const c of cores) if (c.git && c.git.files) for (const [name, data] of Object.entries(c.git.files)) { const f = join(dist, 'c', name); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, data); }
 writeFileSync(join(dist, 'cold-library.zip'), seed);
 
 // Every item as a file its owner can keep: public fields and ciphertext only, never answers.

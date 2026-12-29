@@ -45,6 +45,8 @@ true or laid down, and take the whole core away.
 `GET /api/cores?wall=wish|stone&sort=&page=` → `{ cores: [ { id, kind, sort, name, line, born, died, done, doneAt, created, count, lamps, cover } ], next }`, only `open`,
 newest first, 24 a page. `cover` is `{ blob, type, w, h }` of the first picture or null.
 
+`GET /api/cores?lamps=<id>` → `{ total, days, carried: [ { id, name } ] }`, also for the library's own cores: their pages are plain files and read their lamps here.
+
 `GET /api/cores?key-check=<id>` with header `x-key` → `{ mine: true|false, waiting: [ offered layers ] }`.
 
 `GET /api/blob?c=<id>&b=<blob>` → the bytes; `content-type` from our own sniffing, `x-content-type-options: nosniff`,
@@ -96,3 +98,4 @@ Author and committer: `<by or 无名 / Anonymous> <core@coldlibrary.com>`, time 
 `catalog/cores/<slug>.json`, so that neither wall is empty on the first day. Real history only, every date with a source.
 Same object, with `{ zh, en }` wherever a visitor's core has a plain string; no `key`, no owner, no offers. They are rendered at build time at `/c/<slug>`
 and their commit ids are computed by the same code. Slugs are `[a-z0-9-]{3,32}` and never look like a random id.
+The build writes `api/_lib/core-ids.json` (slug → kind and name; the API reads it for lamps and for `from`) and `api/_lib/core-shell.json` (the empty page `api/c.js` fills).

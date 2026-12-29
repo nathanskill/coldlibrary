@@ -5,6 +5,7 @@
 // Data: catalog/forever/. Type: song.mjs (Cold Song). Script: assets/js/forever.js. Styles: css/70-forever.css.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { stoneWalls } from './cores.mjs';
 import { esc, t, href, REPO, htmlLang, picture } from './lib.mjs';
 import { D, S } from './song.mjs';
 import { WORDMARK } from './wordmark.mjs';
@@ -153,9 +154,9 @@ export function foreverPages(ctx) {
       const first = open.byId.get(days.days[0]);
       const today = `<section class="fv-today"><div class="fv-wrap"><a href="${to('first-hundred')}" data-today><span class="d1">${y9()}<span data-date>${T(' 1 January', ' 年 1 月 1 日')}</span></span><span class="d2" data-today-go>${T('Page 1 opens on 1 January', '1 月 1 日翻开第 1 页')}${arrowR}</span></a></div></section>`;
       return `<div class="fv-front"><h1 class="fv-gh">${T('Cold Library', '冷冻图书馆')}</h1>${['sea', 'reader', 'near', 'homer'].map(door).join('')}<section class="fv-gifts"><div class="fv-wrap"><h2 class="fv-gh">${T('Three things to give', '往外给三样东西')}</h2><div class="gs">
-${gift('make-it-real', 'Make It Real', '显化', 'for the living', '给活着的人', 'Make a wish to the universe and let a lamp go.', '向宇宙许个愿，放一盏灯。', 'Let one go', '放一盏')}
-${gift('eternal-cemetery', 'Eternal Cemetery', '永恒墓地', 'for those who have gone', '给走了的人', 'A name, two dates, one line.', '一个名字，两个日子，一句话。', 'Go in', '进去看看')}
-${gift('eternal-prize', 'Eternal Prize', '永恒奖', 'for the works', '给作品', 'Most of the authors can no longer come. Accept it for them.', '作者多半领不到了，你替他领。', 'Accept it', '去领')}</div></div></section>${today}${wall}</div>`;
+${gift('make-it-real', 'Make It Real', '显化', 'what has not happened yet', '还没发生的', 'Make a wish to the universe and let a lamp go.', '向宇宙许个愿，放一盏灯。', 'Let one go', '放一盏')}
+${gift('eternal-cemetery', 'Eternal Cemetery', '永恒墓地', 'what is over', '已经过去的', 'A person, a cat, a website that closed: each can have a stone.', '一个人，一只猫，一个关掉的网站，都能有块碑。', 'Go in', '进去看看')}
+${gift('eternal-prize', 'Eternal Prize', '永恒奖', 'for the works', '给作品', 'Most of the authors can no longer come. Accept it for them.', '作者多半领不到了，你替他领。', 'Accept it', '去领')}</div></div></section><a class="co-front" href="${to('new')}"><span class="fv-wrap"><b>${H('Put yours in', '把你的放进来')}</b><span>${T('Pictures, a voice, words. Each time freezes one layer; old layers cannot be changed, new ones go on top.', '照片、录音、文字。放一次，冻一层；以前的改不了，只能往上加。')}</span><i>${T('Make a wish, or raise a stone', '许个愿，或者立块碑')}${arrowR}</i></span></a>${today}${wall}</div>`;
     },
   });
 
@@ -169,7 +170,7 @@ ${gift('eternal-prize', 'Eternal Prize', '永恒奖', 'for the works', '给作�
   ];
   const CARE = (lang) => { const { T, to } = P(lang); return `<div class="fv-care" data-care hidden role="alert"><p><b>${T('Let’s not write this one down.', '这一句先不写。')}</b> ${T('If things are hard right now, please talk to someone.', '如果你现在很难熬，找个人说说话。')}</p><p><a href="tel:12356">12356</a> ${T('Mainland China', '中国大陆')} · <a href="tel:988">988</a> ${T('United States', '美国')} · <a href="https://findahelpline.com" rel="noopener">findahelpline.com</a> · <a href="${to('warm-room')}">${T('The Warm Room', '暖房')}</a></p></div>`; };
   const OUTCARD = (lang, keep) => { const { T } = P(lang); return `<div class="fv-out" data-out hidden><img data-img alt="" width="1080" height="1632"><p class="fv-acts"><button class="fv-btn" type="button" data-save>${T('Save the picture', '存图')}</button>${keep}</p><p class="fv-tiny" data-said role="status"></p></div>`; };
-  page(lampPage(open, P, { thoughts: THOUGHTS, care: CARE, plateImg, brief }));
+  page(lampPage(open, P, { thoughts: THOUGHTS, care: CARE, plateImg, brief, cores: ctx.cores || [] }));
 
   /* ------------------------------------------------------------------ 永恒墓地 */
   const names = open.authors.map((a) => ({ a, l: life(a.author.dates) })).filter((x) => x.l && x.l.d <= 1965 && !/及其|及众|（传）|（编）|、|等$/.test(x.a.author.zh || ''))
@@ -177,8 +178,8 @@ ${gift('eternal-prize', 'Eternal Prize', '永恒奖', 'for the works', '给作�
   page({
     slug: 'eternal-cemetery',
     title: both('Eternal Cemetery', '永恒墓地'),
-    description: both(`A name, two dates, one line. It opened with ${names.length} people: the authors of the books kept here.`, `一个名字，两个日子，一句话。开门时先放了 ${names.length} 位，都是馆里这些书的作者。`),
-    bodyClass: 'fv-dark fv-over',
+    description: both(`Stones for a person, an animal, a thing, a website that closed, a stretch of time. Freeze pictures, voices and words one layer at a time; light a lamp for the ones already here. And ${names.length} authors of the books in this library.`, `给一个人、一只猫、一样东西、一个关掉的网站，或者一段日子立块碑。照片、录音、文字一层一层冻进去，来的人点一盏灯。还有馆里这些书的 ${names.length} 位作者。`),
+    bodyClass: 'fv-dark fv-over', scripts: ['forever', 'wall'],
     render: (lang) => {
       const { T, H, to } = P(lang);
       const wish = lines.find((x) => x.no === 37);
@@ -187,9 +188,12 @@ ${gift('eternal-prize', 'Eternal Prize', '永恒奖', 'for the works', '给作�
       const who = (x) => `<li><a href="${x.a.works.length > 1 ? to('open-stacks/authors/' + x.a.slug) : workHref(lang, x.a.works[0])}">${T((x.a.author.en || '').replace(/\s*\([^)]*\)/g, ''), (x.a.author.zh || x.a.author.en || '').replace(/（.*?）/g, ''))}</a> <span>${dates(x.l)}</span></li>`;
       return `${hero(lang, 'graves', { cls: 'low', en: 'Eternal Cemetery', zh: '永恒墓地' })}<div class="fv-wrap">
 ${wish ? `<blockquote class="fv-wish"><p>${T(wish.en, wish.zh)}</p><footer><a href="${to('flyleaf/1')}">${T(fly.role.en, fly.role.zh)}</a>${T(', the night the library began', '，起念那晚')}</footer></blockquote>` : ''}
+<a class="co-raise" href="${to('new')}?kind=stone"><b>${H('Raise a stone', '立块碑')}</b><span>${T('For a person, a cat, a website that closed, or a stretch of time.', '给一个人，一只猫，一个关掉的网站，或者一段日子。')}</span><i>${T('Begin', '立一块')}${arrowR}</i></a>
+${stoneWalls(ctx.cores || [], lang)}
+<section class="co-sec"><h2>${H('Authors of the books here', '馆里这些书的作者')}</h2></section>
 <a class="fv-stone" href="${workHref(lang, open.byId.get('S-008201'))}"><b>${H('Sima Qian', '司马迁')}</b><i>${lang === 'zh' ? `${S('约前')} 145 — ${S('约前')} 86` : 'c. 145 — c. 86 BCE'}</i><span>${T('Recount what has been. Think of those to come.', '述往事，思来者。')}</span></a>
 <ul class="fv-names">${names.filter((x) => x.a.author.en !== 'Sima Qian').map(who).join('')}</ul>
-<p class="fv-raise"><a href="${to('accession')}"><span>${T('For someone you want to keep', '给你想留的那个人')}</span><span>${T('Raise a stone', '立一块')}${arrowR}</span></a></p><p class="fv-tiny">${T('Family raise it. We check before it goes up, and it can come down whenever you ask. No fees, no comments.', '家里人来立，核过才上，随时能撤。不收钱，不留言。')}</p></div>`;
+<p class="fv-tiny co-foot">${T('A stone is only for those who have its link, until its owner asks for the wall and someone here has read it. It can be taken out again at any time. No fees.', '立好以后只有拿到链接的人看得见；想放到墙上，馆里看过才上。随时能取走，不收钱。')}</p></div>`;
     },
   });
 
@@ -351,7 +355,8 @@ ${ahead}
       const w = (k, en, zh) => `${num(k)} ${T(en, zh)}`;
       const block = (en, zh, items) => `<section><h2>${H(en, zh)}</h2><ul>${items.join('')}</ul></section>`;
       return `<div class="fv-wrap fv-toc"><h1 class="fv-h">${H('Contents', '目录')}</h1><div class="cols">
-${block('To give', '往外给的', [li('make-it-real', 'Make It Real', '显化', T('for the living', '给活着的人')), li('eternal-cemetery', 'Eternal Cemetery', '永恒墓地', T('for those who have gone', '给走了的人')), li('eternal-prize', 'Eternal Prize', '永恒奖', T('for the works', '给作品')), li('eternal-room', 'The Eternal Room', '永恒屋', T('seal a wish until a day', '封一句话，到日子再拆')), li('/cold-library.zip', 'The whole library', '整座馆', mb)])}
+${block('To put in', '放进来的', [li('new', 'Make a wish or raise a stone', '许个愿，立块碑', T('pictures, a voice, words', '照片、录音、文字'))])}
+${block('To give', '往外给的', [li('make-it-real', 'Make It Real', '显化', T('what has not happened yet', '还没发生的')), li('eternal-cemetery', 'Eternal Cemetery', '永恒墓地', T('what is over', '已经过去的')), li('eternal-prize', 'Eternal Prize', '永恒奖', T('for the works', '给作品')), li('eternal-room', 'The Eternal Room', '永恒屋', T('seal a wish until a day', '封一句话，到日子再拆')), li('/cold-library.zip', 'The whole library', '整座馆', mb)])}
 ${block('To go by', '往前走的', [li('hundred-million-years', 'A Hundred Million Years', '一亿年'), li('first-hundred', 'The First Hundred Years', '头一百年', T('a page a day', '一天一页')), li('flyleaf/1', 'Flyleaf of volume 1', '第一册扉页', T(fly.by.en, fly.by.zh))])}
 ${block('To read', '收着的', [li('open-stacks', 'Open Stacks', '开架书库', w(open.works.length, 'works in full', '部全文')), li('books', 'Catalogue', '书目', w(ctx.cat.books.length, 'books', '本')), li('music', 'Record Room', '唱片室', w(ctx.cat.albums.length, 'albums', '张')), li('museum', 'Museum', '博物馆', w(open.plates.length, 'works', '件')), li('matcha', 'Matcha', '抹茶', T('how to whisk a bowl', '怎么打一碗')), li('charts', 'Charts', '榜单'), li('reference', 'Reference Room', '资料室', w(ctx.ref.entries.length, 'open resources', '个')), li('open-stacks/claude', 'Claude’s shelf', 'Claude 的书架')])}
 ${block('To keep', '留人留事的', [li('exhibits', 'Exhibits', '展位'), li('plaques', 'Plaques', '铭牌'), li('memorial', 'Memorial', '纪念'), li('wardens', 'Wardens', '守馆人'), li('accession', 'Front Desk', '前台'), li('collect', 'Collection Desk', '领取处'), li('sealed', 'Sealed layer', '封存层'), li('vault', 'Cold Vault', '冷库')])}

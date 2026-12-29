@@ -210,6 +210,8 @@
   });
   $('[data-again]').addEventListener('click', () => { history.replaceState(null, '', location.pathname); form.reset(); th = null; home(); });
   $('[data-done]').addEventListener('click', () => { th.done = stamp(new Date()); history.replaceState(null, '', location.pathname + enc(th)); words(); });
+  // Kept in the ice: the words go to /new inside this tab only, never in an address.
+  $('[data-freeze]').addEventListener('click', () => { try { sessionStorage.setItem('cl-wish', th.text); } catch (e) { /* it can be written again */ } location.href = (ZH ? '' : '/en') + '/new?kind=wish'; });
   $('[data-copy]').addEventListener('click', () => { if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(() => { said(say('copied')); }, () => { said(location.href); }); else said(location.href); });
   addEventListener('hashchange', route);
   [].forEach.call(d.querySelectorAll('[data-switch-lang]'), (a) => { a.addEventListener('click', () => { a.href = a.href.split('#')[0] + location.hash; }); });
