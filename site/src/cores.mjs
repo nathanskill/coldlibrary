@@ -2,7 +2,7 @@
 // server fills for a visitor's core (api/_lib/core-shell.json, read by api/c.js). What a core looks like is in core-view.mjs.
 import { readFileSync, readdirSync, existsSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { layout, esc, href } from './lib.mjs';
+import { layout, esc, href, jpegSize } from './lib.mjs';
 import { D, S, songHead } from './song.mjs';
 import { UI, SORTS, ui, coreView, coreCard, coreMeta, shareImage } from './core-view.mjs';
 
@@ -14,6 +14,18 @@ const FACE = '<link rel="stylesheet" href="/assets/fonts/wish/wish.css">\n';
 export async function loadCores(root) {
   const dir = join(root, 'catalog/cores');
   if (!existsSync(dir)) return [];
+  // A picture in a layer: { plate: 'G-008001' }, one the library already hangs, or { src, name, alt, credit } with the file under site/public.
+  const plates = join(root, 'catalog/plates'), named = existsSync(plates) ? readdirSync(plates) : [];
+  const picture = (f) => {
+    let o = f;
+    if (f.plate) {
+      const card = named.find((n) => n.startsWith(f.plate + '-')); if (!card) throw new Error('cores: no plate ' + f.plate);
+      const { title, artist } = JSON.parse(readFileSync(join(plates, card), 'utf8'));
+      o = { src: `/assets/plates/${f.plate}-sm.jpg`, name: card.slice(f.plate.length + 1).replace(/json$/, 'jpg'), alt: { zh: title.zh, en: title.en }, credit: { zh: `${artist.zh}《${title.zh}》`, en: `${artist.en}, ${title.en}` } };
+    }
+    const file = join(root, 'site/public', o.src), wh = jpegSize(file) || {};
+    return { ...o, type: 'image/jpeg', bytes: readFileSync(file), w: wh.width, h: wh.height };
+  };
   let git = null; try { git = await import(join(root, 'api/_lib/cores.js')); } catch { git = null; }
   const order = existsSync(join(dir, '_order.json')) ? JSON.parse(readFileSync(join(dir, '_order.json'), 'utf8')) : [];
   const list = readdirSync(dir).filter((f) => f.endsWith('.json') && !f.startsWith('_')).map((f) => JSON.parse(readFileSync(join(dir, f), 'utf8')));
@@ -21,7 +33,7 @@ export async function loadCores(root) {
   return list.sort((a, b) => at(a) - at(b) || String(a.slug).localeCompare(b.slug)).map((c) => {
     const frozen = c.frozen || '2026-12-30T00:00:00Z';
     const core = { id: c.slug, kind: c.kind, sort: c.sort || null, name: c.name, line: c.line, born: c.born || null, died: c.died || null, circa: c.circa || null, done: c.done || null, doneAt: c.doneAt || null, state: 'open', adds: false, from: null, carried: [], created: frozen,
-      layers: c.layers.map((l, i) => ({ n: i + 1, at: frozen, day: l.day || null, words: l.words, by: null, guest: false, readme: i === 0, files: l.files || [], sources: l.sources || [] })), lamps: { total: 0, days: {} } };
+      layers: c.layers.map((l, i) => ({ n: i + 1, at: frozen, day: l.day || null, words: l.words, by: null, guest: false, readme: i === 0, files: (l.files || []).map(picture), sources: l.sources || [] })), lamps: { total: 0, days: {} } };
     const g = git && git.houseLayers ? git.houseLayers(core) : null;
     if (g) core.layers.forEach((l, i) => { l.sha = g.layers[i].sha; });
     core.count = core.layers.length; core.head = core.layers.length ? core.layers[core.layers.length - 1].sha || '' : ''; core.git = g;

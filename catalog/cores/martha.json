@@ -2,11 +2,19 @@
   "slug": "martha",
   "kind": "stone",
   "sort": "animal",
-  "name": { "zh": "玛莎", "en": "Martha" },
-  "line": { "zh": "最后一只旅鸽", "en": "The last passenger pigeon" },
+  "name": {
+    "zh": "玛莎",
+    "en": "Martha"
+  },
+  "line": {
+    "zh": "最后一只旅鸽",
+    "en": "The last passenger pigeon"
+  },
   "born": "1885",
   "died": "1914-09-01",
-  "circa": { "born": true },
+  "circa": {
+    "born": true
+  },
   "done": null,
   "doneAt": null,
   "layers": [
@@ -17,7 +25,25 @@
         "en": "That autumn John James Audubon, who painted birds, was on his way to Louisville when the pigeons came over. Noon went dark, as in an eclipse. Three days later they were still passing."
       },
       "sources": [
-        { "title": "Yale, Beinecke Library: Audubon’s Passenger Pigeon", "url": "https://beineckeaudubon.yale.edu/node/206", "retrieved": "2026-12-30" }
+        {
+          "title": "Yale, Beinecke Library: Audubon’s Passenger Pigeon",
+          "url": "https://beineckeaudubon.yale.edu/node/206",
+          "retrieved": "2026-12-30"
+        }
+      ],
+      "files": [
+        {
+          "src": "/assets/cores/passenger-pigeon-1829.jpg",
+          "name": "passenger-pigeon-1829.jpg",
+          "alt": {
+            "zh": "两只旅鸽停在树枝上，嘴对着嘴",
+            "en": "Two passenger pigeons on their branches, bill to bill"
+          },
+          "credit": {
+            "zh": "哈维尔据奥杜邦刻《旅鸽》，1829 年，美国国家美术馆",
+            "en": "Robert Havell after John James Audubon, Passenger Pigeon, 1829, National Gallery of Art"
+          }
+        }
       ]
     },
     {
@@ -27,8 +53,16 @@
         "en": "Near Laurel, Indiana, someone shot a passenger pigeon: the last one in the wild that can be verified. The same year Martha was sent to the zoo in Cincinnati."
       },
       "sources": [
-        { "title": "Indiana Historical Bureau: Passenger Pigeon Extinction", "url": "https://www.in.gov/history/state-historical-markers/find-a-marker/find-historical-markers-by-county/indiana-historical-markers-by-county/passenger-pigeon-extinction/", "retrieved": "2026-12-30" },
-        { "title": "Yale Environment 360", "url": "https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning", "retrieved": "2026-12-30" }
+        {
+          "title": "Indiana Historical Bureau: Passenger Pigeon Extinction",
+          "url": "https://www.in.gov/history/state-historical-markers/find-a-marker/find-historical-markers-by-county/indiana-historical-markers-by-county/passenger-pigeon-extinction/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Yale Environment 360",
+          "url": "https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -38,8 +72,16 @@
         "en": "George, who lived with her, died, and she was the only one left. The zoo offered a thousand dollars to anyone who could find her a mate. Nobody ever claimed it."
       },
       "sources": [
-        { "title": "Yale Environment 360", "url": "https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning", "retrieved": "2026-12-30" },
-        { "title": "National Audubon Society: 13 Memories of Martha", "url": "https://www.audubon.org/news/13-memories-martha-last-passenger-pigeon", "retrieved": "2026-12-30" }
+        {
+          "title": "Yale Environment 360",
+          "url": "https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "National Audubon Society: 13 Memories of Martha",
+          "url": "https://www.audubon.org/news/13-memories-martha-last-passenger-pigeon",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -49,9 +91,21 @@
         "en": "She had had a stroke, and her perch had been lowered to a few inches from the ground. She died at about one in the afternoon. Frozen into a 300-pound block of ice, she went to Washington by train."
       },
       "sources": [
-        { "title": "U.S. Fish and Wildlife Service: Passenger pigeon", "url": "https://www.fws.gov/media/passenger-pigeon", "retrieved": "2026-12-30" },
-        { "title": "National Audubon Society: 13 Memories of Martha", "url": "https://www.audubon.org/news/13-memories-martha-last-passenger-pigeon", "retrieved": "2026-12-30" },
-        { "title": "WCPO Cincinnati", "url": "https://wcpo.com/news/insider/martha-cincinnatis-passenger-pigeon-reshaped-conservation-in-america", "retrieved": "2026-12-30" }
+        {
+          "title": "U.S. Fish and Wildlife Service: Passenger pigeon",
+          "url": "https://www.fws.gov/media/passenger-pigeon",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "National Audubon Society: 13 Memories of Martha",
+          "url": "https://www.audubon.org/news/13-memories-martha-last-passenger-pigeon",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WCPO Cincinnati",
+          "url": "https://wcpo.com/news/insider/martha-cincinnatis-passenger-pigeon-reshaped-conservation-in-america",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -61,8 +115,16 @@
         "en": "She flew back to Cincinnati, where a memorial to her was being opened. She went first class, with a flight attendant to look after her."
       },
       "sources": [
-        { "title": "WCPO Cincinnati", "url": "https://wcpo.com/news/insider/martha-cincinnatis-passenger-pigeon-reshaped-conservation-in-america", "retrieved": "2026-12-30" },
-        { "title": "National Audubon Society: 13 Memories of Martha", "url": "https://www.audubon.org/news/13-memories-martha-last-passenger-pigeon", "retrieved": "2026-12-30" }
+        {
+          "title": "WCPO Cincinnati",
+          "url": "https://wcpo.com/news/insider/martha-cincinnatis-passenger-pigeon-reshaped-conservation-in-america",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "National Audubon Society: 13 Memories of Martha",
+          "url": "https://www.audubon.org/news/13-memories-martha-last-passenger-pigeon",
+          "retrieved": "2026-12-30"
+        }
       ]
     }
   ],

@@ -2,8 +2,14 @@
   "slug": "analytical-engine",
   "kind": "stone",
   "sort": "work",
-  "name": { "zh": "分析机", "en": "Analytical Engine" },
-  "line": { "zh": "画了三十多年，没有造成", "en": "Drawn for more than thirty years, never built" },
+  "name": {
+    "zh": "分析机",
+    "en": "Analytical Engine"
+  },
+  "line": {
+    "zh": "画了三十多年，没有造成",
+    "en": "Drawn for more than thirty years, never built"
+  },
   "born": "1834",
   "died": "1871-10-18",
   "circa": null,
@@ -17,8 +23,21 @@
         "en": "Charles Babbage began to draw it. Over the next fifteen years this first set alone came to 183 sheets: wheels, carries, punched cards, for a machine that would work through a sum by itself, step after step."
       },
       "sources": [
-        { "title": "Science Museum Group: Drawings of the Analytical Engine", "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000009", "retrieved": "2026-12-30" },
-        { "title": "Bodleian Libraries: Ada Lovelace and the Analytical Engine", "url": "https://blogs.bodleian.ox.ac.uk/adalovelace/2018/07/26/ada-lovelace-and-the-analytical-engine/", "retrieved": "2026-12-30" }
+        {
+          "title": "Science Museum Group: Drawings of the Analytical Engine",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000009",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Bodleian Libraries: Ada Lovelace and the Analytical Engine",
+          "url": "https://blogs.bodleian.ox.ac.uk/adalovelace/2018/07/26/ada-lovelace-and-the-analytical-engine/",
+          "retrieved": "2026-12-30"
+        }
+      ],
+      "files": [
+        {
+          "plate": "G-009101"
+        }
       ]
     },
     {
@@ -28,7 +47,11 @@
         "en": "Ada Lovelace translated an article about it from the French, and her notes ran longer than the article. In them she laid out, step by step, how a machine that did not exist would work out the Bernoulli numbers."
       },
       "sources": [
-        { "title": "Bodleian Libraries: Ada Lovelace and the Analytical Engine", "url": "https://blogs.bodleian.ox.ac.uk/adalovelace/2018/07/26/ada-lovelace-and-the-analytical-engine/", "retrieved": "2026-12-30" }
+        {
+          "title": "Bodleian Libraries: Ada Lovelace and the Analytical Engine",
+          "url": "https://blogs.bodleian.ox.ac.uk/adalovelace/2018/07/26/ada-lovelace-and-the-analytical-engine/",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -38,8 +61,16 @@
         "en": "When Babbage died the workmen were still making one small part of it, the part that does the sums and prints them. That piece is in the Science Museum in London."
       },
       "sources": [
-        { "title": "Science Museum Group: Babbage’s Analytical Engine, trial model", "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62245/babbages-analytical-engine-1834-1871-trial-model", "retrieved": "2026-12-30" },
-        { "title": "MacTutor: Charles Babbage", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Babbage/", "retrieved": "2026-12-30" }
+        {
+          "title": "Science Museum Group: Babbage’s Analytical Engine, trial model",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62245/babbages-analytical-engine-1834-1871-trial-model",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "MacTutor: Charles Babbage",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Babbage/",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -49,8 +80,16 @@
         "en": "His youngest son, Henry, built part of it from the drawings and had it print the multiples of pi, from one to forty-four, to twenty-nine places. In the thirty-second, one figure went wrong."
       },
       "sources": [
-        { "title": "H. P. Babbage, Monthly Notices of the RAS, 1910 (transcript)", "url": "https://fourmilab.ch/babbage/hpb1910.html", "retrieved": "2026-12-30" },
-        { "title": "Computer History Museum: 21 January", "url": "https://www.computerhistory.org/tdih/january/21/", "retrieved": "2026-12-30" }
+        {
+          "title": "H. P. Babbage, Monthly Notices of the RAS, 1910 (transcript)",
+          "url": "https://fourmilab.ch/babbage/hpb1910.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Computer History Museum: 21 January",
+          "url": "https://www.computerhistory.org/tdih/january/21/",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -60,7 +99,11 @@
         "en": "At Harvard a machine called the Mark I was dedicated. The first chapter of its manual dealt with Babbage. L. J. Comrie, who did such work in England, said that Babbage’s dream had come true."
       },
       "sources": [
-        { "title": "IEEE Computer Society: Howard Aiken", "url": "https://history.computer.org/pioneers/aiken.html", "retrieved": "2026-12-30" }
+        {
+          "title": "IEEE Computer Society: Howard Aiken",
+          "url": "https://history.computer.org/pioneers/aiken.html",
+          "retrieved": "2026-12-30"
+        }
       ]
     }
   ],

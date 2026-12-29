@@ -107,6 +107,7 @@ Author and committer: `<by or 无名 / Anonymous> <core@coldlibrary.com>`, time 
 ## The library's own cores
 
 `catalog/cores/<slug>.json`, so that neither wall is empty on the first day. Real history only, every date with a source.
-Same object, with `{ zh, en }` wherever a visitor's core has a plain string; no `key`, no owner, no offers. They are rendered at build time at `/c/<slug>`
+Same object, with `{ zh, en }` wherever a visitor's core has a plain string; no `key`, no owner, no offers. A picture in a layer is
+`{ "plate": "G-008001" }`, one the library already hangs, or `{ src, name, alt, credit }` with the file in `site/public/assets/cores/`; candidates are in `_pictures.md`. They are rendered at build time at `/c/<slug>`
 and their commit ids are computed by the same code. Slugs are `[a-z0-9-]{3,32}` and never look like a random id.
 The build writes `api/_lib/core-ids.json` (slug → kind and name; the API reads it for lamps and for `from`) and `api/_lib/core-shell.json` (the empty page `api/c.js` fills).

@@ -2,8 +2,14 @@
   "slug": "halleys-comet",
   "kind": "wish",
   "sort": null,
-  "name": { "zh": "哈雷彗星", "en": "Halley’s Comet" },
-  "line": { "zh": "看它照他说的日子回来", "en": "To see it come back when he said it would" },
+  "name": {
+    "zh": "哈雷彗星",
+    "en": "Halley’s Comet"
+  },
+  "line": {
+    "zh": "看它照他说的日子回来",
+    "en": "To see it come back when he said it would"
+  },
   "born": "1705",
   "died": null,
   "circa": null,
@@ -17,8 +23,16 @@
         "en": "Edmond Halley saw a comet. Going through old records later, he found that the ones of 1531 and 1607 had travelled almost the same path."
       },
       "sources": [
-        { "title": "ESA: Halley’s comet", "url": "https://sci.esa.int/j/54199", "retrieved": "2026-12-30" },
-        { "title": "EBSCO: Halley Predicts the Return of a Comet", "url": "https://www.ebsco.com/research-starters/history/halley-predicts-return-comet", "retrieved": "2026-12-30" }
+        {
+          "title": "ESA: Halley’s comet",
+          "url": "https://sci.esa.int/j/54199",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "EBSCO: Halley Predicts the Return of a Comet",
+          "url": "https://www.ebsco.com/research-starters/history/halley-predicts-return-comet",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -28,8 +42,16 @@
         "en": "He put it in print: they were one and the same, and it would be back about 1758. He did not expect to see it. He would be a hundred and two."
       },
       "sources": [
-        { "title": "EBSCO: Halley Predicts the Return of a Comet", "url": "https://www.ebsco.com/research-starters/history/halley-predicts-return-comet", "retrieved": "2026-12-30" },
-        { "title": "MacTutor: Edmond Halley", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Halley/", "retrieved": "2026-12-30" }
+        {
+          "title": "EBSCO: Halley Predicts the Return of a Comet",
+          "url": "https://www.ebsco.com/research-starters/history/halley-predicts-return-comet",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "MacTutor: Edmond Halley",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Halley/",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -39,8 +61,16 @@
         "en": "Halley died in Greenwich, aged eighty-five. There were sixteen years still to go."
       },
       "sources": [
-        { "title": "ESA: 14 January", "url": "https://www.esa.int/Science_Exploration/Space_Science/14_January", "retrieved": "2026-12-30" },
-        { "title": "MacTutor: Edmond Halley", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Halley/", "retrieved": "2026-12-30" }
+        {
+          "title": "ESA: 14 January",
+          "url": "https://www.esa.int/Science_Exploration/Space_Science/14_January",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "MacTutor: Edmond Halley",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Halley/",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -50,8 +80,16 @@
         "en": "In Paris three people worked out how long Jupiter and Saturn would hold it back. It took them six months, sometimes through meals as well. One of them, Nicole-Reine Lepaute, was left out of the book."
       },
       "sources": [
-        { "title": "MacTutor: Nicole-Reine Lepaute", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lepaute/", "retrieved": "2026-12-30" },
-        { "title": "ESA: Halley’s comet", "url": "https://sci.esa.int/j/54199", "retrieved": "2026-12-30" }
+        {
+          "title": "MacTutor: Nicole-Reine Lepaute",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lepaute/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "ESA: Halley’s comet",
+          "url": "https://sci.esa.int/j/54199",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -61,9 +99,49 @@
         "en": "On Christmas night a farmer outside Dresden, Johann Georg Palitzsch, found it in his telescope. It has kept coming back. The next time is the summer of 2061."
       },
       "sources": [
-        { "title": "INAF: Palitzsch e la cometa di Halley", "url": "https://www.media.inaf.it/2019/12/24/cometa-halley-palitzsch/", "retrieved": "2026-12-30" },
-        { "title": "ESA: Halley’s comet", "url": "https://sci.esa.int/j/54199", "retrieved": "2026-12-30" },
-        { "title": "Universe Today, December 2023", "url": "https://www.universetoday.com/164599/famed-halleys-comet-passes-aphelion-this-weekend/", "retrieved": "2026-12-30" }
+        {
+          "title": "INAF: Palitzsch e la cometa di Halley",
+          "url": "https://www.media.inaf.it/2019/12/24/cometa-halley-palitzsch/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "ESA: Halley’s comet",
+          "url": "https://sci.esa.int/j/54199",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Universe Today, December 2023",
+          "url": "https://www.universetoday.com/164599/famed-halleys-comet-passes-aphelion-this-weekend/",
+          "retrieved": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "day": "1910",
+      "words": {
+        "zh": "它又回来了。墨西哥印了这张单子：一城的人戴着草帽，站成一排抬头看。",
+        "en": "It came again. This sheet was printed in Mexico: a whole city in straw hats, standing in a row, looking up."
+      },
+      "files": [
+        {
+          "src": "/assets/cores/halleys-comet-1910.jpg",
+          "name": "halleys-comet-1910.jpg",
+          "alt": {
+            "zh": "黄纸上的木刻：彗星从夜空落下，底下一排戴草帽的人在看",
+            "en": "A woodcut on yellow paper: the comet comes down the night sky, and a row of people in straw hats look up"
+          },
+          "credit": {
+            "zh": "波萨达《哈雷大彗星》，1910 年印，芝加哥艺术博物馆",
+            "en": "José Guadalupe Posada, The Great Halley’s Comet, published 1910, Art Institute of Chicago"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Art Institute of Chicago: The Great Halley’s Comet",
+          "url": "https://www.artic.edu/artworks/49276",
+          "retrieved": "2026-12-30"
+        }
       ]
     }
   ],

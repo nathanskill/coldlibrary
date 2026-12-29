@@ -2,8 +2,14 @@
   "slug": "moon-landing",
   "kind": "wish",
   "sort": null,
-  "name": { "zh": "登月", "en": "Going to the Moon" },
-  "line": { "zh": "有人到月亮上走一走", "en": "That someone might walk on the Moon" },
+  "name": {
+    "zh": "登月",
+    "en": "Going to the Moon"
+  },
+  "line": {
+    "zh": "有人到月亮上走一走",
+    "en": "That someone might walk on the Moon"
+  },
   "born": "1076",
   "died": null,
   "circa": null,
@@ -17,8 +23,16 @@
         "en": "Mid-autumn night in Mizhou, China. The poet Su Shi drank until dawn. He wrote that he would like to ride the wind up there, but was afraid that so high up it would be cold."
       },
       "sources": [
-        { "title": "中国新闻网，2021 年 9 月 13 日", "url": "https://www.chinanews.com.cn/cul/2021/09-13/9563939.shtml", "retrieved": "2026-12-30" },
-        { "title": "维基文库：水調歌頭（明月幾時有）", "url": "https://zh.wikisource.org/wiki/%E6%B0%B4%E8%AA%BF%E6%AD%8C%E9%A0%AD_(%E6%98%8E%E6%9C%88%E5%B9%BE%E6%99%82%E6%9C%89)", "retrieved": "2026-12-30" }
+        {
+          "title": "中国新闻网，2021 年 9 月 13 日",
+          "url": "https://www.chinanews.com.cn/cul/2021/09-13/9563939.shtml",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "维基文库：水調歌頭（明月幾時有）",
+          "url": "https://zh.wikisource.org/wiki/%E6%B0%B4%E8%AA%BF%E6%AD%8C%E9%A0%AD_(%E6%98%8E%E6%9C%88%E5%B9%BE%E6%99%82%E6%9C%89)",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -28,7 +42,11 @@
         "en": "Kepler wrote to Galileo: once there are ships fit for the sky, there will be people willing to go. For their sake, let us get the astronomy ready. You take Jupiter, and I will take the Moon."
       },
       "sources": [
-        { "title": "Planetary Habitability Laboratory, UPR Arecibo", "url": "https://phl.upr.edu/library/labnotes/we-should-prepare-the-map-for-the-future-space-explorers", "retrieved": "2026-12-30" }
+        {
+          "title": "Planetary Habitability Laboratory, UPR Arecibo",
+          "url": "https://phl.upr.edu/library/labnotes/we-should-prepare-the-map-for-the-future-space-explorers",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -38,8 +56,16 @@
         "en": "The American president asked Congress for a man on the Moon, and safely home again, before the decade was out. Americans had been in space once, for fifteen minutes and twenty-two seconds."
       },
       "sources": [
-        { "title": "NASA: The Decision to Go to the Moon", "url": "https://www.nasa.gov/history/the-decision-to-go-to-the-moon", "retrieved": "2026-12-30" },
-        { "title": "NASA: Alan Shepard, 5 May 1961", "url": "https://www.nasa.gov/history/60-years-ago-alan-shepard-becomes-the-first-american-in-space/", "retrieved": "2026-12-30" }
+        {
+          "title": "NASA: The Decision to Go to the Moon",
+          "url": "https://www.nasa.gov/history/the-decision-to-go-to-the-moon",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "NASA: Alan Shepard, 5 May 1961",
+          "url": "https://www.nasa.gov/history/60-years-ago-alan-shepard-becomes-the-first-american-in-space/",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -49,7 +75,16 @@
         "en": "Three men went round behind the Moon and saw, with their own eyes, the side nobody had seen. On the ground they waited more than half an hour to hear from them again."
       },
       "sources": [
-        { "title": "NASA: Apollo 8 in Lunar Orbit", "url": "https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/", "retrieved": "2026-12-30" }
+        {
+          "title": "NASA: Apollo 8 in Lunar Orbit",
+          "url": "https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/",
+          "retrieved": "2026-12-30"
+        }
+      ],
+      "files": [
+        {
+          "plate": "G-008001"
+        }
       ]
     },
     {
@@ -59,8 +94,21 @@
         "en": "Neil Armstrong and Buzz Aldrin went down and walked. Michael Collins stayed above, going round alone. When he passed behind the Moon he could hear no one at all."
       },
       "sources": [
-        { "title": "NASA: Apollo 11 Mission Overview", "url": "https://www.nasa.gov/history/apollo-11-mission-overview/", "retrieved": "2026-12-30" },
-        { "title": "Royal Museums Greenwich: Michael Collins", "url": "https://www.rmg.co.uk/stories/topics/michael-collins", "retrieved": "2026-12-30" }
+        {
+          "title": "NASA: Apollo 11 Mission Overview",
+          "url": "https://www.nasa.gov/history/apollo-11-mission-overview/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Royal Museums Greenwich: Michael Collins",
+          "url": "https://www.rmg.co.uk/stories/topics/michael-collins",
+          "retrieved": "2026-12-30"
+        }
+      ],
+      "files": [
+        {
+          "plate": "G-008005"
+        }
       ]
     },
     {
@@ -70,8 +118,16 @@
         "en": "When they left, they left medals behind, with five names on them: three American astronauts and two Soviet cosmonauts. Those five had not lived to see the day."
       },
       "sources": [
-        { "title": "NASA: Apollo 11 Mission Overview", "url": "https://www.nasa.gov/history/apollo-11-mission-overview/", "retrieved": "2026-12-30" },
-        { "title": "The Planetary Society: Apollo 11", "url": "https://www.planetary.org/space-missions/apollo-11", "retrieved": "2026-12-30" }
+        {
+          "title": "NASA: Apollo 11 Mission Overview",
+          "url": "https://www.nasa.gov/history/apollo-11-mission-overview/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "The Planetary Society: Apollo 11",
+          "url": "https://www.planetary.org/space-missions/apollo-11",
+          "retrieved": "2026-12-30"
+        }
       ]
     }
   ],
