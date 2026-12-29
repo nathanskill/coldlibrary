@@ -1,0 +1,80 @@
+{
+  "slug": "hachiko",
+  "kind": "stone",
+  "sort": "animal",
+  "name": { "zh": "八公", "en": "Hachikō" },
+  "line": { "zh": "他去车站接人，接了快十年", "en": "For almost ten years he went to meet one man" },
+  "born": "1923-11",
+  "died": "1935-03-08",
+  "circa": null,
+  "done": null,
+  "doneAt": null,
+  "layers": [
+    {
+      "day": "1923-11",
+      "words": {
+        "zh": "生在秋田大馆一户农家，一窝里的一只。五十天大时裹在米袋里，坐二十个小时的火车去了东京。",
+        "en": "Born on a farm in Ōdate, in the north of Japan, one of a litter. At about fifty days old he was wrapped in a rice sack and sent to Tokyo, twenty hours by train."
+      },
+      "sources": [
+        { "title": "nippon.com: Hachikō the Faithful Dog", "url": "https://www.nippon.com/en/japan-glances/jg00137/hachiko-the-faithful-dog.html", "retrieved": "2026-12-30" },
+        { "title": "HACHI100 (Akita): The Story", "url": "https://visitakita.com/hachi100/en/story/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1925-05-21",
+      "words": {
+        "zh": "上野教授在大学开完会倒下，再没有回来。那天傍晚，八公照常去车站接他。据说之后三天，他没吃东西。",
+        "en": "Professor Ueno collapsed after a faculty meeting and died. That evening the dog went to the station for him as usual. They say he ate nothing for three days."
+      },
+      "sources": [
+        { "title": "nippon.com：ハチ公物語", "url": "https://www.nippon.com/ja/articles/-/10644", "retrieved": "2026-12-30" },
+        { "title": "nippon.com: Hachikō the Faithful Dog", "url": "https://www.nippon.com/en/japan-glances/jg00137/hachiko-the-faithful-dog.html", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1932-10-04",
+      "words": {
+        "zh": "报上登了他的事：主人走了七年，他还在车站等。全国都知道了他，他照旧每天去。",
+        "en": "A newspaper told his story: seven years after his master’s death he was still waiting at the station. The whole country came to know him. He went on going."
+      },
+      "sources": [
+        { "title": "The University of Tokyo: Hachiko, 100 years", "url": "https://www.u-tokyo.ac.jp/focus/en/features/z1304_00280.html", "retrieved": "2026-12-30" },
+        { "title": "nippon.com：ハチ公物語", "url": "https://www.nippon.com/ja/articles/-/10644", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1934-04-21",
+      "words": {
+        "zh": "车站前立了他的铜像，揭幕时他自己也在场。十年后打仗缺金属，铜像熔掉，做成了火车头的零件。",
+        "en": "A bronze of him was put up in front of the station, and he was there himself for the unveiling. Ten years later, in the war, it was melted down and made into parts for locomotives."
+      },
+      "sources": [
+        { "title": "nippon.com：ハチ公物語", "url": "https://www.nippon.com/ja/articles/-/10644", "retrieved": "2026-12-30" },
+        { "title": "nippon.com: Hachikō the Faithful Dog", "url": "https://www.nippon.com/en/japan-glances/jg00137/hachiko-the-faithful-dog.html", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1935-03-08",
+      "words": {
+        "zh": "天还没亮，有人在车站南边发现了他。大学的解剖记录上，他那一栏只写着：日本犬。",
+        "en": "Found before dawn on the south side of the station. The university’s autopsy record lists him simply as a Japanese dog."
+      },
+      "sources": [
+        { "title": "The University of Tokyo: Hachiko, 100 years", "url": "https://www.u-tokyo.ac.jp/focus/en/features/z1304_00280.html", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2015-03-08",
+      "words": {
+        "zh": "东京大学立了一座新的像：教授回来了，八公扑上去，还是年轻时的样子。这天离他走，整整八十年。",
+        "en": "The University of Tokyo put up another statue. In this one the professor has come back and the dog, young again, is jumping up at him. It was eighty years to the day."
+      },
+      "sources": [
+        { "title": "東京大学：ハチ公と上野英三郎博士像", "url": "https://www.u-tokyo.ac.jp/focus/ja/features/z1304_00253.html", "retrieved": "2026-12-30" },
+        { "title": "東京大学 記者発表，2015 年 2 月 9 日", "url": "https://www.u-tokyo.ac.jp/focus/ja/press/p01_270209.html", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "Birth: the sources opened give November 1923; Ōdate keeps his birthday on 10 November, but no page with that day could be opened, so the month stands. The unveiling of the first statue is 21 April 1934 in nippon.com; some guides give 8 April, which is the day of the yearly memorial. Three days without food is reported as hearsay in the source and is written that way. Waiting: May 1925 to March 1935, nine years and nearly ten months."
+}

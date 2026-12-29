@@ -1,0 +1,81 @@
+{
+  "slug": "compendium-of-materia-medica",
+  "kind": "wish",
+  "sort": null,
+  "name": { "zh": "本草纲目", "en": "Compendium of Materia Medica" },
+  "line": { "zh": "把天下的药，重新写一遍", "en": "To write down every medicine again, and get it right" },
+  "born": "1552",
+  "died": null,
+  "circa": null,
+  "done": "true",
+  "doneAt": "1596",
+  "layers": [
+    {
+      "day": "1552",
+      "words": {
+        "zh": "李时珍动手了。从前的药书，有把一种药写成两三种的，也有把两种混成一种的。他想全部重写一遍。",
+        "en": "Li Shizhen began. In the old books one drug would turn up as two or three, and two different ones as the same. He meant to do them all again."
+      },
+      "sources": [
+        { "title": "维基文库：本草綱目，序例上", "url": "https://zh.wikisource.org/wiki/%E6%9C%AC%E8%8D%89%E7%B6%B1%E7%9B%AE/%E5%BA%8F%E4%BE%8B%E4%B8%8A", "retrieved": "2026-12-30" },
+        { "title": "维基文库：明史，卷二百九十九", "url": "https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2/%E5%8D%B7299", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1578",
+      "words": {
+        "zh": "写成了，一百九十多万字，稿子改过三遍。他的家乡在湖北，那里没有一家书坊印得起这么大的书。",
+        "en": "It was written: nearly two million characters, in a third draft. In Hubei, where he lived, there was nobody who could afford to print so large a book."
+      },
+      "sources": [
+        { "title": "故宮文物月刊第 478 期，2023 年 1 月（PDF）", "url": "https://www.npm.edu.tw/NewChineseArtDownload.ashx?bid=4522", "retrieved": "2026-12-30" },
+        { "title": "维基文库：本草綱目，序例上", "url": "https://zh.wikisource.org/wiki/%E6%9C%AC%E8%8D%89%E7%B6%B1%E7%9B%AE/%E5%BA%8F%E4%BE%8B%E4%B8%8A", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1580",
+      "words": {
+        "zh": "他去太仓，请名气最大的文人王世贞写序。行李打开，别的没有，只有几十卷稿子。序没写成，得了一首开玩笑的诗。",
+        "en": "He went to Taicang to ask Wang Shizhen, the most admired writer of the day, for a preface. When he opened his luggage there was nothing in it but the manuscript. He came away without the preface, with a teasing poem."
+      },
+      "sources": [
+        { "title": "故宮文物月刊第 478 期，2023 年 1 月（PDF）", "url": "https://www.npm.edu.tw/NewChineseArtDownload.ashx?bid=4522", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1590",
+      "words": {
+        "zh": "隔了十年，元宵节这天，他在南京拿到了王世贞的序。当地的藏书家胡承龙，答应来刻这部书。",
+        "en": "Ten years later, on the day of the Lantern Festival, Wang gave him the preface in Nanjing. A collector there, Hu Chenglong, agreed to have the blocks cut."
+      },
+      "sources": [
+        { "title": "故宮文物月刊第 478 期，2023 年 1 月（PDF）", "url": "https://www.npm.edu.tw/NewChineseArtDownload.ashx?bid=4522", "retrieved": "2026-12-30" },
+        { "title": "人民文摘，2014 年 2 月", "url": "https://paper.people.com.cn/rmwz/html/2014-02/01/content_1404411.htm", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1596",
+      "words": {
+        "zh": "书印出来了。写序的人六年前去世，写书的人三年前去世，两个人都没有看到。校对的是李时珍的儿子们。",
+        "en": "The book was printed. The man who wrote the preface had died six years before, and the man who wrote the book three. Neither of them saw it. Li’s sons had checked the text."
+      },
+      "sources": [
+        { "title": "故宮文物月刊第 478 期，2023 年 1 月（PDF）", "url": "https://www.npm.edu.tw/NewChineseArtDownload.ashx?bid=4522", "retrieved": "2026-12-30" },
+        { "title": "光明网，2023 年 9 月 27 日", "url": "https://m.gmw.cn/gmsogh/202309/27/36860113.html", "retrieved": "2026-12-30" },
+        { "title": "人民文摘，2014 年 2 月", "url": "https://paper.people.com.cn/rmwz/html/2014-02/01/content_1404411.htm", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2011-05",
+      "words": {
+        "zh": "列入联合国教科文组织的世界记忆名录。第一次印的那一版，见于记载的还有八部，三部在中国，三部在日本，美国和德国各一部。",
+        "en": "UNESCO entered it in the Memory of the World Register. Eight copies of that first printing are on record: three in China, three in Japan, one in America and one in Germany."
+      },
+      "sources": [
+        { "title": "中国非物质文化遗产网", "url": "https://www.ihchina.cn/news_1_details/10701.html", "retrieved": "2026-12-30" },
+        { "title": "MOWCAP Archives", "url": "https://mowcaparchives.org/mwc/inct/detl/11", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "The first edition (Nanjing) is dated 1596 by the National Palace Museum and most others, 1593 by the Intangible Heritage site and MOWCAP, which may be when the blocks were begun; the page of the lamp counts 1552 to 1596. Li’s son Li Jianyuan presented the book to the court in 1596. Wang Shizhen’s preface carries the day of the Lantern Festival of 1590; he died later that year."
+}

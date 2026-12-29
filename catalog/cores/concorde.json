@@ -1,0 +1,79 @@
+{
+  "slug": "concorde",
+  "kind": "stone",
+  "sort": "thing",
+  "name": { "zh": "协和飞机", "en": "Concorde" },
+  "line": { "zh": "三个半小时，纽约到伦敦", "en": "New York to London in three and a half hours" },
+  "born": "1969-03-02",
+  "died": "2003-11-26",
+  "circa": null,
+  "done": null,
+  "doneAt": null,
+  "layers": [
+    {
+      "day": "1969-03-02",
+      "words": {
+        "zh": "第一架在图卢兹飞了起来。那时有十六家航空公司想要，一共七十四架；后来真正载客的，是十四架。",
+        "en": "The first one flew, at Toulouse. Sixteen airlines had put their names down for seventy-four of them. In the end fourteen carried passengers."
+      },
+      "sources": [
+        { "title": "FlightGlobal: Concorde timeline, 21 October 2003", "url": "https://www.flightglobal.com/concorde-special-concorde-timeline/51042.article", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1973-06-30",
+      "words": {
+        "zh": "日全食那天，它在非洲上空追着月亮的影子飞，机顶开了四个圆窗。地上最多黑七分钟，飞机里的人看了七十四分钟。",
+        "en": "On the day of a total eclipse it flew over Africa inside the shadow of the Moon, with four portholes cut in its roof. On the ground the dark lasted seven minutes at most. On board it lasted seventy-four."
+      },
+      "sources": [
+        { "title": "Instituto de Astrofísica de Canarias: Eclipse flight of Concorde 001", "url": "https://iac.es/en/science-and-technology/publications/eclipse-flight-concorde-001", "retrieved": "2026-12-30" },
+        { "title": "The Aviationist, 14 December 2025", "url": "https://theaviationist.com/2025/12/14/chasing-solar-eclipse-concorde/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1976-01-21",
+      "words": {
+        "zh": "两架同时起飞，一架从伦敦去巴林，一架从巴黎去里约热内卢。从这天起，买张票就能飞得比声音快。",
+        "en": "Two of them took off at the same moment, one from London for Bahrain, one from Paris for Rio de Janeiro. From that day a ticket was enough to travel faster than sound."
+      },
+      "sources": [
+        { "title": "FlightGlobal: Concorde timeline, 21 October 2003", "url": "https://www.flightglobal.com/concorde-special-concorde-timeline/51042.article", "retrieved": "2026-12-30" },
+        { "title": "HISTORY: Concorde takes off", "url": "https://www.history.com/this-day-in-history/january-21/concorde-takes-off", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2000-07-25",
+      "words": {
+        "zh": "一架从巴黎起飞，一分钟后坠毁。机上一百零九人，地上四人，都没能回来。其余的停飞了一年多。",
+        "en": "One came down a minute after leaving Paris. A hundred and nine people on board and four on the ground were killed. The others did not fly for more than a year."
+      },
+      "sources": [
+        { "title": "HISTORY: Concorde takes off", "url": "https://www.history.com/this-day-in-history/january-21/concorde-takes-off", "retrieved": "2026-12-30" },
+        { "title": "FlightGlobal: Concorde timeline, 21 October 2003", "url": "https://www.flightglobal.com/concorde-special-concorde-timeline/51042.article", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2003-10-24",
+      "words": {
+        "zh": "最后一次载客，从纽约回伦敦，坐了一百个人。希思罗机场外面站了许多人，看它落地。",
+        "en": "The last flight with passengers, New York to London, a hundred people on board. A crowd had gathered at Heathrow to watch it land."
+      },
+      "sources": [
+        { "title": "HISTORY: The Concorde makes its final flight", "url": "https://www.history.com/this-day-in-history/October-24/the-concorde-makes-its-final-flight", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2003-11-26",
+      "words": {
+        "zh": "最后造好的那一架，也是最后一个飞的。它越过克利夫顿悬索桥，落回布里斯托尔边上造它的机场，现在还停在那里。",
+        "en": "The last one built was also the last to fly. It passed over the Clifton Suspension Bridge and landed at Filton, by Bristol, where it had been made. It is there today."
+      },
+      "sources": [
+        { "title": "Aerospace Bristol: The last Concorde", "url": "https://aerospacebristol.org/last-concorde", "retrieved": "2026-12-30" },
+        { "title": "Aerospace Bristol, 25 November 2024", "url": "https://aerospacebristol.org/news/2024/11/25/aerospace-bristol-commemorates-the-21st-anniversary-of-concordes-final-flight", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "The end on the stone is the last flight of any Concorde, 26 November 2003, not the last one with passengers (Air France 31 May 2003, British Airways 24 October 2003). The seventy-four were options, counted in December 1967. The ground figure for the 1973 eclipse is the longest anywhere, just over seven minutes. The cause of the crash is left out on purpose."
+}

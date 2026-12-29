@@ -1,0 +1,80 @@
+{
+  "slug": "lonesome-george",
+  "kind": "stone",
+  "sort": "animal",
+  "name": { "zh": "孤独的乔治", "en": "Lonesome George" },
+  "line": { "zh": "平塔岛的最后一只象龟", "en": "The last tortoise from Pinta Island" },
+  "born": "1912",
+  "died": "2012-06-24",
+  "circa": { "born": true },
+  "done": null,
+  "doneAt": null,
+  "layers": [
+    {
+      "day": "1906",
+      "words": {
+        "zh": "加州来的考察队从平塔岛带走三只象龟，做成标本。此后六十多年，大家都以为那是最后三只。",
+        "en": "An expedition from California took three tortoises off Pinta Island for its museum. For sixty-five years everyone thought those had been the last."
+      },
+      "sources": [
+        { "title": "Linda J. Cayot, Lonesome George, Galápagos Conservancy, 2014 (PDF)", "url": "https://www.galapagos.org/wp-content/uploads/2022/10/Cayot-2014_Lonesome-George.pdf", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1971",
+      "words": {
+        "zh": "一个研究蜗牛的人在岛上看见一只象龟，没当回事。回去吃晚饭时随口提起，桌上的生物学家才知道，这种龟还在。",
+        "en": "A man studying snails saw a tortoise there and thought nothing of it. He mentioned it over dinner back on Santa Cruz, and the biologists at the table learned that the species was still alive."
+      },
+      "sources": [
+        { "title": "Linda J. Cayot, Lonesome George, Galápagos Conservancy, 2014 (PDF)", "url": "https://www.galapagos.org/wp-content/uploads/2022/10/Cayot-2014_Lonesome-George.pdf", "retrieved": "2026-12-30" },
+        { "title": "Charles Darwin Foundation: Remembering Lonesome George", "url": "https://www.darwinfoundation.org/en/news/blog/remembering-lonesome-george-lessons-from-a-vanishing-species/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1972-03",
+      "words": {
+        "zh": "来岛上清除山羊的人找到了他。四个人抬着他走过熔岩地，用船送去圣克鲁斯岛。",
+        "en": "People clearing goats from the island found him. It took four of them to carry him over the lava, and a boat took him to Santa Cruz."
+      },
+      "sources": [
+        { "title": "Charles Darwin Foundation: Remembering Lonesome George", "url": "https://www.darwinfoundation.org/en/news/blog/remembering-lonesome-george-lessons-from-a-vanishing-species/", "retrieved": "2026-12-30" },
+        { "title": "Linda J. Cayot, Lonesome George, Galápagos Conservancy, 2014 (PDF)", "url": "https://www.galapagos.org/wp-content/uploads/2022/10/Cayot-2014_Lonesome-George.pdf", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2008",
+      "words": {
+        "zh": "和他同住了十六年的雌龟终于下了蛋，一共十三枚。一枚也没有孵出来。",
+        "en": "The females who had lived with him for sixteen years laid at last: thirteen eggs. None of them hatched."
+      },
+      "sources": [
+        { "title": "Charles Darwin Foundation: Remembering Lonesome George", "url": "https://www.darwinfoundation.org/en/news/blog/remembering-lonesome-george-lessons-from-a-vanishing-species/", "retrieved": "2026-12-30" },
+        { "title": "Linda J. Cayot, Lonesome George, Galápagos Conservancy, 2014 (PDF)", "url": "https://www.galapagos.org/wp-content/uploads/2022/10/Cayot-2014_Lonesome-George.pdf", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2012-06-24",
+      "words": {
+        "zh": "星期天早上，福斯托·列雷纳来开门。二十多年里，乔治每天早上都等在门口，对别人从不这样。这天没有。",
+        "en": "A Sunday morning. Fausto Llerena came to open the gate. For more than twenty-five years George had been waiting there each morning, as he did for nobody else. That day he was not."
+      },
+      "sources": [
+        { "title": "Linda J. Cayot, Lonesome George, Galápagos Conservancy, 2014 (PDF)", "url": "https://www.galapagos.org/wp-content/uploads/2022/10/Cayot-2014_Lonesome-George.pdf", "retrieved": "2026-12-30" },
+        { "title": "Galápagos Conservancy: Lonesome George", "url": "https://www.galapagos.org/about_galapagos/lonesome-george/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2017-02-17",
+      "words": {
+        "zh": "他的身体在纽约做成标本，坐军用飞机回了加拉帕戈斯，放在圣克鲁斯岛上。平塔岛，他离开以后再没回去过。",
+        "en": "His body, preserved in New York, flew home to the Galápagos on a military plane. It is kept on Santa Cruz. He never went back to Pinta."
+      },
+      "sources": [
+        { "title": "AFP, 18 February 2017", "url": "https://sg.news.yahoo.com/body-tortoise-lonesome-george-returned-galapagos-islands-043110216.html", "retrieved": "2026-12-30" },
+        { "title": "IFLScience, 17 February 2017", "url": "https://www.iflscience.com/preserved-body-of-giant-tortoise-lonesome-george-returns-to-galapagos-40401", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "His age was never known. AFP says he was thought to be about 100 when he died, the Galápagos Conservancy says more than 100; 1912 is simply a hundred years back and is marked as uncertain. The day of the first sighting in 1971 is given differently (1 November in Wikipedia, December in Scientific American), so only the year stands. The 1906 animals were all males; tissue from them later helped to find living relatives. Eggs came in 2008 and again in 2009; the thirteen are those of 2008."
+}

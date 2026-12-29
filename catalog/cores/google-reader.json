@@ -1,0 +1,67 @@
+{
+  "slug": "google-reader",
+  "kind": "stone",
+  "sort": "net",
+  "name": { "zh": "谷歌阅读器", "en": "Google Reader" },
+  "line": { "zh": "喜欢的网站，都在这一页", "en": "Every site you liked, on one page" },
+  "born": "2005-10-07",
+  "died": "2013-07-01",
+  "circa": null,
+  "done": null,
+  "doneAt": null,
+  "layers": [
+    {
+      "day": "2004",
+      "words": {
+        "zh": "同事问，能不能在网页里直接看订阅。工程师克里斯·韦瑟雷尔写了一个出来，取名 Feedless。",
+        "en": "A colleague asked whether feeds could be read inside a web page. The engineer, Chris Wetherell, wrote something that did it and called it Feedless."
+      },
+      "sources": [
+        { "title": "Jason Shellen, TechCrunch, 23 March 2013", "url": "https://techcrunch.com/2013/03/23/the-long-and-storied-history-of-google-reader", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2005-10-07",
+      "words": {
+        "zh": "从谷歌实验室放了出来，来了大约十万人。喜欢的网站有了新东西，它替你收着。",
+        "en": "It was let out of Google’s labs, to about a hundred thousand people. When a site you liked had something new, it kept it for you."
+      },
+      "sources": [
+        { "title": "Google Blog: Feed the world, 7 October 2005", "url": "https://googleblog.blogspot.com/2005/10/feed-world.html", "retrieved": "2026-12-30" },
+        { "title": "Jason Shellen, TechCrunch, 23 March 2013", "url": "https://techcrunch.com/2013/03/23/the-long-and-storied-history-of-google-reader", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2007-12",
+      "words": {
+        "zh": "能看见朋友分享的文章了。一夜之间，大家分享出来的东西多了四分之一。",
+        "en": "You could now see what your friends had shared. Overnight, people shared a quarter more."
+      },
+      "sources": [
+        { "title": "Mihai Parparita, Google Reader Social Retrospective, 2011", "url": "https://blog.persistent.info/2011/10/google-reader-social-retrospective.html", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2013-03-13",
+      "words": {
+        "zh": "公告说，留下来的人很忠实，只是用的人一年比一年少。七月一日停，订阅可以先搬走。",
+        "en": "The notice said that its followers were loyal, but fewer as the years went by. It would stop on the first of July; you could take your subscriptions away before then."
+      },
+      "sources": [
+        { "title": "Google: A second spring of cleaning, 13 March 2013", "url": "https://blog.google/inside-google/company-announcements/a-second-spring-of-cleaning/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2013-07-01",
+      "words": {
+        "zh": "说好的这一天，它一直亮到最后，过了零点才关。志愿者已经替它抄下 8800 GB。",
+        "en": "On its last day it stayed on to the end, and went dark soon after midnight. Volunteers had copied 8,800 gigabytes of it."
+      },
+      "sources": [
+        { "title": "Archive Team: Google Reader", "url": "https://wiki.archiveteam.org/index.php?title=Google_Reader", "retrieved": "2026-12-30" },
+        { "title": "Google: A second spring of cleaning, 13 March 2013", "url": "https://blog.google/inside-google/company-announcements/a-second-spring-of-cleaning/", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "Google's announced day was 1 July 2013; Archive Team recorded that the service and its API went off soon after midnight Pacific time on 2 July. Subscriptions could still be downloaded until 15 July 2013. The 2005 post opened here shows only its title and date; the launch month and the number of people come from the founding product manager. No separate closing date for mainland China was found."
+}

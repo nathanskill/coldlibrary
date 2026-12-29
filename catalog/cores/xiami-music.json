@@ -1,0 +1,70 @@
+{
+  "slug": "xiami-music",
+  "kind": "stone",
+  "sort": "net",
+  "name": { "zh": "虾米音乐", "en": "Xiami Music" },
+  "line": { "zh": "歌单导成表格，带回了家", "en": "The playlists went home as spreadsheets" },
+  "born": "2008",
+  "died": "2021-02-05",
+  "circa": null,
+  "done": null,
+  "doneAt": null,
+  "layers": [
+    {
+      "day": "2006",
+      "words": {
+        "zh": "杭州下了那年第一场雪，几个爱音乐的人在一间小咖啡馆里开始做这件事。起先叫 EMUMO，意思是做音乐的人也该挣到钱。",
+        "en": "The first snow of the year in Hangzhou. In a small café a few people who loved music began to work on it. They called it EMUMO, for earning music and money: musicians ought to be paid."
+      },
+      "sources": [
+        { "title": "澎湃新闻，2021 年 1 月", "url": "https://www.thepaper.cn/newsDetail_forward_10691474", "retrieved": "2026-12-30" },
+        { "title": "投资界，2021 年 1 月", "url": "https://news.pedaily.cn/202101/464932.shtml", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2008",
+      "words": {
+        "zh": "改名虾米，正式上线。刚有十万人用的时候，已经有六个语言编辑，世界各地三百多个乐迷帮着把曲库理好。",
+        "en": "Renamed Xiami, little shrimp, it opened. When it had only a hundred thousand users it already had six language editors, and three hundred music lovers around the world helping to put the catalogue in order."
+      },
+      "sources": [
+        { "title": "投资界，2021 年 1 月", "url": "https://news.pedaily.cn/202101/464932.shtml", "retrieved": "2026-12-30" },
+        { "title": "界面新闻，2021 年 1 月", "url": "https://www.jiemian.com/article/5500515.html", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2013-01-10",
+      "words": {
+        "zh": "五个创始人里，有四个是从阿里巴巴出来的。这一天，虾米也归了阿里巴巴。",
+        "en": "Four of its five founders had once worked at Alibaba. On this day Alibaba bought it."
+      },
+      "sources": [
+        { "title": "投资界，2021 年 1 月", "url": "https://news.pedaily.cn/202101/464932.shtml", "retrieved": "2026-12-30" },
+        { "title": "界面新闻，2021 年 1 月", "url": "https://www.jiemian.com/article/5500515.html", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2021-01-05",
+      "words": {
+        "zh": "上午贴出告别信，还有一个月。歌单可以复制成链接，也可以导成 Excel 表格带走。",
+        "en": "The farewell letter went up in the morning. There was one month left. A playlist could be taken away as a link, or as an Excel file."
+      },
+      "sources": [
+        { "title": "界面新闻，2021 年 1 月 5 日", "url": "https://www.jiemian.com/article/5497913.html", "retrieved": "2026-12-30" },
+        { "title": "澎湃新闻，2021 年 1 月", "url": "https://www.thepaper.cn/newsDetail_forward_10691474", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2021-02-05",
+      "words": {
+        "zh": "零点，歌停了。又过了一个月，服务器关掉，那些账号再也登不上去了。",
+        "en": "At midnight the songs stopped. A month later the servers were switched off, and nobody could log in any more."
+      },
+      "sources": [
+        { "title": "投资界，2021 年 1 月", "url": "https://news.pedaily.cn/202101/464932.shtml", "retrieved": "2026-12-30" },
+        { "title": "界面新闻，2021 年 1 月 5 日", "url": "https://www.jiemian.com/article/5497913.html", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "The beginning is told in different ways: 2006 (its own old website, The Paper, PEdaily), 2007 (Jiemian, TMTPost). PEdaily and Jiemian both have it opening under this name in 2008, and the farewell letter speaks of twelve years, so the stone says 2008. The service was only in mainland China. Servers off: 5 March 2021, 00:00. No source opened explains why it was called Xiami; little shrimp is the dictionary meaning."
+}

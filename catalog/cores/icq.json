@@ -1,0 +1,68 @@
+{
+  "slug": "icq",
+  "kind": "stone",
+  "sort": "net",
+  "name": { "zh": "ICQ", "en": "ICQ" },
+  "line": { "zh": "I seek you，我找你", "en": "Say it aloud: I seek you" },
+  "born": "1996-11",
+  "died": "2024-06-26",
+  "circa": null,
+  "done": null,
+  "doneAt": null,
+  "layers": [
+    {
+      "day": "1996-11",
+      "words": {
+        "zh": "几个以色列年轻人做的。每人领一个号码，朋友一上线，它马上告诉你。",
+        "en": "Made by a few young Israelis. Everyone was given a number, and the moment a friend came online it told you."
+      },
+      "sources": [
+        { "title": "Jewish Telegraphic Agency, 10 June 1998", "url": "https://www.jta.org/archive/aol-pays-a-record-price-for-israeli-software-company-2", "retrieved": "2026-12-30" },
+        { "title": "TechCrunch, 15 November 2016", "url": "https://techcrunch.com/2016/11/15/happy-20th-birthday-icq/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1998-06",
+      "words": {
+        "zh": "没登过一条广告，将近 1300 万人下载了它。公司 70 个人，还没有收入，卖了 2.87 亿美元。",
+        "en": "Nearly thirteen million people had downloaded it, without a single advertisement. The company had seventy staff and no income. It was sold for 287 million dollars."
+      },
+      "sources": [
+        { "title": "Jewish Telegraphic Agency, 10 June 1998", "url": "https://www.jta.org/archive/aol-pays-a-record-price-for-israeli-software-company-2", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1999-02-10",
+      "words": {
+        "zh": "深圳一家刚成立三个月的公司发布了一个中文软件，叫 OICQ。第二年改名 QQ，今天还在用。",
+        "en": "In Shenzhen a company three months old released a program in Chinese, called OICQ. The next year it was renamed QQ. People still use it."
+      },
+      "sources": [
+        { "title": "凤凰网科技：腾讯 QQ 诞生 27 周年", "url": "https://tech.ifeng.com/c/8qcsA83lSOq", "retrieved": "2026-12-30" },
+        { "title": "新浪财经，2023 年 2 月 15 日", "url": "https://finance.sina.cn/2023-02-15/detail-imyfuraq9087349.d.html", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2001",
+      "words": {
+        "zh": "注册的人超过了一亿。来消息时，它会“啊哦”一声。这个声音最早出自哪里，至今没人说得准。",
+        "en": "More than a hundred million people had signed up. When a message came it said uh-oh. Where that sound first came from, nobody can say for certain."
+      },
+      "sources": [
+        { "title": "heise online, May 2024", "url": "https://heise.de/-9732162", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2024-06-26",
+      "words": {
+        "zh": "官网提前一个月贴了通知，这天它停了。有人写告别的文章，把自己当年的号码也写了进去。",
+        "en": "A notice on its website had given a month’s warning, and on this day it stopped. Someone writing a farewell put his old number in it."
+      },
+      "sources": [
+        { "title": "MS News, 27 June 2024", "url": "https://mustsharenews.com/icq-shuts-down/", "retrieved": "2026-12-30" },
+        { "title": "Hackaday, 26 May 2024", "url": "https://hackaday.com/2024/05/26/icq-will-shut-down-on-june-26-this-year", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "The first release is usually dated 15 November 1996; the sources opened here give only the month. Hackaday says June 1996, which is about when the company was set up. The buyer paid 287 million dollars in cash and promised up to 120 million more. No separate closing date for mainland China was found."
+}

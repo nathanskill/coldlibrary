@@ -1,0 +1,69 @@
+{
+  "slug": "cassini",
+  "kind": "stone",
+  "sort": "thing",
+  "name": { "zh": "卡西尼号", "en": "Cassini" },
+  "line": { "zh": "看了土星十三年，飞了进去", "en": "Thirteen years at Saturn, and then into it" },
+  "born": "1997-10-15",
+  "died": "2017-09-15",
+  "circa": null,
+  "done": null,
+  "doneAt": null,
+  "layers": [
+    {
+      "day": "1997-08-21",
+      "words": {
+        "zh": "出发前装上了一张光盘，里面有 616,400 个人的签名，还有猫和狗的爪印。有位家长寄来的，是女儿的签名，她十五岁时去世了。",
+        "en": "Before it left, a disc was put on board with 616,400 signatures, and the paw prints of some cats and dogs. One parent had sent the signature of a daughter who had died at fifteen."
+      },
+      "sources": [
+        { "title": "NASA JPL: Signatures from Earth, 21 August 1997", "url": "https://www.jpl.nasa.gov/news/signatures-from-earth-board-spacecraft-to-saturn/", "retrieved": "2026-12-30" },
+        { "title": "The Planetary Society, 30 June 2004", "url": "https://www.planetary.org/press-releases/0630_over_600000_signatures_-and_paw", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1997-10-15",
+      "words": {
+        "zh": "天还没亮，它从佛罗里达出发，去土星。这一路走了将近七年。",
+        "en": "It left Florida before dawn, bound for Saturn. The journey took nearly seven years."
+      },
+      "sources": [
+        { "title": "ESA: Cassini-Huygens launch information", "url": "https://sci.esa.int/web/cassini-huygens/2083-launch-information", "retrieved": "2026-12-30" },
+        { "title": "The Planetary Society, 30 June 2004", "url": "https://www.planetary.org/press-releases/0630_over_600000_signatures_-and_paw", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2005-01-14",
+      "words": {
+        "zh": "它带去的惠更斯号落在土卫六上，乘着降落伞落了两个半小时。那里零下一百七十九度，山是冰做的，还有一条河床。",
+        "en": "Huygens, the probe it had carried, came down on the moon Titan after two and a half hours under a parachute. It was minus 179 degrees there. The hills were made of ice, and there was a river bed."
+      },
+      "sources": [
+        { "title": "ESA: Fifth anniversary of the Titan touchdown", "url": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Celebrating_the_fifth_anniversary_of_Huygens_Titan_touchdown", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2013-07-19",
+      "words": {
+        "zh": "它飞到土星背后，回头给地球拍照。这一次提前告诉了大家，四十多个国家都有人走到外面，朝天上挥手。",
+        "en": "From behind Saturn it turned back to take a picture of the Earth. This time people had been told beforehand. In more than forty countries some of them went outside and waved."
+      },
+      "sources": [
+        { "title": "NASA JPL: Earth waving at Saturn", "url": "https://www.jpl.nasa.gov/news/cassini-releases-image-of-earth-waving-at-saturn/", "retrieved": "2026-12-30" },
+        { "title": "NASA: The Day the Earth Smiled", "url": "https://science.nasa.gov/svs/the-day-the-earth-smiled-101", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2017-09-15",
+      "words": {
+        "zh": "燃料快用完了。怕它将来撞上土卫二，那颗冰下有海的卫星，大家让它飞进土星。它一直发着数据，八十三分钟后才传到。",
+        "en": "Its fuel was nearly gone. So that it could never fall on Enceladus, a moon with an ocean under its ice, it was steered into Saturn. It went on sending to the end. The signal took eighty-three minutes to arrive."
+      },
+      "sources": [
+        { "title": "NASA JPL, 15 September 2017", "url": "https://www.jpl.nasa.gov/news/nasas-cassini-spacecraft-ends-its-historic-exploration-of-saturn/", "retrieved": "2026-12-30" },
+        { "title": "NASA: Cassini end of mission timeline", "url": "https://science.nasa.gov/mission/cassini/grand-finale/cassini-end-of-mission-timeline", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "Launch 08:43 UTC on 15 October 1997 (04:43 in Florida). It went into orbit round Saturn on 30 June 2004, which makes thirteen years. The day of the first layer is the day of the announcement about the disc; the disc was fitted that week. More than forty countries is counted from the photographs people sent in. Loss of signal was received on Earth at 11:55 UTC on 15 September 2017."
+}

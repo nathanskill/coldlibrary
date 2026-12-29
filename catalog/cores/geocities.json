@@ -1,0 +1,68 @@
+{
+  "slug": "geocities",
+  "kind": "stone",
+  "sort": "net",
+  "name": { "zh": "GeoCities", "en": "GeoCities" },
+  "line": { "zh": "每个人都有一个门牌号", "en": "Everyone had a street address" },
+  "born": "1994",
+  "died": "2009-10-26",
+  "circa": null,
+  "done": null,
+  "doneAt": null,
+  "layers": [
+    {
+      "day": "1994",
+      "words": {
+        "zh": "网上的一座城。想要主页，先挑街区，再挑一间房子搬进去。养宠物的住一处，讲哲学的住在雅典。",
+        "en": "A city on the web. To have a page you chose a neighbourhood, then a house in it, and moved in. Pets had Petsburgh; philosophy had Athens."
+      },
+      "sources": [
+        { "title": "99% Invisible: The Lost Cities of Geo", "url": "https://99percentinvisible.org/episode/the-lost-cities-of-geo/transcript/", "retrieved": "2026-12-30" },
+        { "title": "Computer History Museum: A Tale of Deleted Cities", "url": "https://computerhistory.org/blog/a-tale-of-deleted-cities/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1999-01-28",
+      "words": {
+        "zh": "雅虎宣布买下它。这时城里已经住了 350 万户，写了 3200 万页。",
+        "en": "Yahoo announced that it would buy the place. By then three and a half million people had moved in and written 32 million pages."
+      },
+      "sources": [
+        { "title": "Yahoo, Form 8-K, 28 January 1999 (SEC)", "url": "https://www.sec.gov/Archives/edgar/data/0001011006/000104746999002569/0001047469-99-002569.txt", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2009-10-26",
+      "words": {
+        "zh": "关门。这以前的半年，一群志愿者抢着往外抄。没有住户名单，只能见一间抄一间。",
+        "en": "It closed. For six months volunteers had been copying out whatever they could. Nobody had given them a list of who lived there, so they went from door to door."
+      },
+      "sources": [
+        { "title": "Computerworld: GeoCities lives, sort of", "url": "https://www.computerworld.com/article/2513918/geocities-lives-sort-of.html", "retrieved": "2026-12-30" },
+        { "title": "Internet Archive: GeoCities Special Collection 2009", "url": "https://archive.org/web/geocities.php", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2010",
+      "words": {
+        "zh": "抄出来的放到网上，谁都能拿。一个 642 GB 的文件，光压缩就用了两个星期。",
+        "en": "What they had saved was put online for anyone to take: one file of 642 GB, which had needed two weeks just to compress."
+      },
+      "sources": [
+        { "title": "Computerworld: GeoCities lives, sort of", "url": "https://www.computerworld.com/article/2513918/geocities-lives-sort-of.html", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2019-03-31",
+      "words": {
+        "zh": "日本那一座多开了九年多，是最后一座。这天关了，再过一年，剩下的页面全部删除。",
+        "en": "The one in Japan had stayed open nine years longer, the last of them. It closed on this day, and a year later what remained was deleted."
+      },
+      "sources": [
+        { "title": "GIGAZINE, 1 October 2018", "url": "https://gigazine.net/gsc_news/en/20181001-yahoo-geocities", "retrieved": "2026-12-30" },
+        { "title": "Engadget, 2 October 2018", "url": "https://www.engadget.com/2018/10/02/yahoo-japan-geocities-shutting-down/", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "The date on the stone is the closing of the main English-language site. Yahoo's announced day was 26 October 2009; Archive Team noted that the pages in fact went dark around midday Pacific time on 27 October. GeoCities Japan was run by a separate company, Yahoo Japan, and lasted until 31 March 2019. No separate closing date for mainland China was found. It began in late 1994 as Beverly Hills Internet; the name GeoCities came a little later. The neighbourhoods named in the first layer opened over the following years, not all in 1994."
+}

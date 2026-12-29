@@ -1,0 +1,78 @@
+{
+  "slug": "fermats-last-theorem",
+  "kind": "wish",
+  "sort": null,
+  "name": { "zh": "费马大定理", "en": "Fermat’s Last Theorem" },
+  "line": { "zh": "把他写在书边上的话证出来", "en": "To prove what he wrote in the margin" },
+  "born": "1637",
+  "died": null,
+  "circa": { "born": true },
+  "done": "true",
+  "doneAt": "1995-05",
+  "layers": [
+    {
+      "day": "1637",
+      "words": {
+        "zh": "大约这一年，费马在书边上写：一个立方拆不成两个立方，再高的次方也一样。他说他有个绝妙的证明，可惜这里太窄，写不下。",
+        "en": "About this year Pierre de Fermat wrote in the margin of a book: no cube is the sum of two cubes, and the same goes for every higher power. He had a wonderful proof, he said, but there was no room for it."
+      },
+      "sources": [
+        { "title": "Faculty of Mathematics, University of Cambridge", "url": "https://www.maths.cam.ac.uk/features/node/153", "retrieved": "2026-12-30" },
+        { "title": "Linda Hall Library: Pierre de Fermat", "url": "https://www.lindahall.org/about/news/scientist-of-the-day/pierre-de-fermat/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1670",
+      "words": {
+        "zh": "儿子萨米埃尔重印这本书，把父亲写在页边的字也印了进去。父亲用的那本后来不在了，这句话全靠儿子留下来。",
+        "en": "His son Samuel printed the book again and put his father’s marginal notes in it. The copy Fermat wrote in is lost. We have the sentence only because of the son."
+      },
+      "sources": [
+        { "title": "Linda Hall Library: Pierre de Fermat", "url": "https://www.lindahall.org/about/news/scientist-of-the-day/pierre-de-fermat/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1955",
+      "words": {
+        "zh": "东京和日光的一次会上，年轻的谷山丰提了两个问题，看上去跟费马没有关系。三年后他去世了，没有看到它们派上用场。",
+        "en": "At a symposium held in Tokyo and Nikkō, a young man named Yutaka Taniyama set two problems that seemed to have nothing to do with Fermat. He died three years later and did not see where they led."
+      },
+      "sources": [
+        { "title": "MacTutor: Yutaka Taniyama", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Taniyama/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1963",
+      "words": {
+        "zh": "剑桥，十岁的安德鲁·怀尔斯在家附近的图书馆找到一本讲这道题的书。题目他看得懂，三百年来没有人做出来。",
+        "en": "In Cambridge a boy of ten, Andrew Wiles, found a book about it in his local library. He could understand the question. In three hundred years nobody had answered it."
+      },
+      "sources": [
+        { "title": "The Abel Prize 2016: Andrew Wiles (PDF)", "url": "https://www.mathunion.org/fileadmin/IMU/Prizes/Abel/2016/Abelprize_2016_Wiles_bio.pdf", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1993-06-23",
+      "words": {
+        "zh": "怀尔斯在剑桥讲课，最后把费马那句话写在黑板上，说，我想就讲到这里吧。后来有人核对细节，发现证明里有个洞。",
+        "en": "At the end of a lecture in Cambridge, Wiles wrote Fermat’s statement on the board and said, “I think I’ll stop here.” When the details were checked, there was a hole in the proof."
+      },
+      "sources": [
+        { "title": "Plus Magazine: A very old problem turns 30", "url": "https://plus.maths.org/content/very-old-problem-turns-30", "retrieved": "2026-12-30" },
+        { "title": "Faculty of Mathematics, University of Cambridge", "url": "https://www.maths.cam.ac.uk/features/node/153", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1995-05",
+      "words": {
+        "zh": "他和从前的学生理查德·泰勒补了将近一年，把洞补上了。印出来占了整整一期数学年刊，一百三十页。",
+        "en": "With his former student Richard Taylor he spent nearly a year mending it. In print the proof took up a whole issue of the Annals of Mathematics: 130 pages."
+      },
+      "sources": [
+        { "title": "Annals of Mathematics, vol. 141, no. 3, May 1995", "url": "https://annals.math.princeton.edu/1995/141-3", "retrieved": "2026-12-30" },
+        { "title": "The Abel Prize 2016: Andrew Wiles (PDF)", "url": "https://www.mathunion.org/fileadmin/IMU/Prizes/Abel/2016/Abelprize_2016_Wiles_bio.pdf", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "The year of the marginal note is not known. Cambridge gives 1637, Linda Hall the 1630s, MacTutor about 1630; 1637 is kept because the lamp page counts from it (358 years to 1995). The repair was found on 19 September 1994 (MacTutor, Wiles) and printed in May 1995. 130 pages: the issue runs from page 443 to page 572 and holds only the two papers, Wiles and Taylor with Wiles. The one quotation is reported by Cambridge and Plus Magazine; MacTutor has it as “I will stop here”. Whether Fermat really had a proof is doubted by most mathematicians."
+}

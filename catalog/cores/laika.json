@@ -1,0 +1,80 @@
+{
+  "slug": "laika",
+  "kind": "stone",
+  "sort": "animal",
+  "name": { "zh": "莱卡", "en": "Laika" },
+  "line": { "zh": "第一个绕地球飞的，是条流浪狗", "en": "The first to circle the Earth was a stray" },
+  "born": "1954",
+  "died": "1957-11-03",
+  "circa": { "born": true },
+  "done": null,
+  "doneAt": null,
+  "layers": [
+    {
+      "day": "1957-10",
+      "words": {
+        "zh": "她是从莫斯科街上带回来的，原来叫小卷毛。出发前，一位医生领她回家，让她跟自己的孩子玩了一阵。",
+        "en": "She had been taken in from the streets of Moscow, and her name was Kudryavka, Little Curly. Before the flight one of the doctors took her home for a while to play with his children."
+      },
+      "sources": [
+        { "title": "NASA: A Brief History of Animals in Space", "url": "https://www.nasa.gov/history/a-brief-history-of-animals-in-space/", "retrieved": "2026-12-30" },
+        { "title": "Associated Press, 11 April 2008", "url": "https://www.nbcnews.com/id/wbna24069819", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1957-10-31",
+      "words": {
+        "zh": "她提前三天进了座舱，等着临时出的毛病修好。外面冷，有人接了一根软管，往舱里送暖气。",
+        "en": "She was in the cabin three days early, while last-minute faults were put right. It was cold. They ran a hose in, to keep her warm."
+      },
+      "sources": [
+        { "title": "Associated Press, 11 April 2008", "url": "https://www.nbcnews.com/id/wbna24069819", "retrieved": "2026-12-30" },
+        { "title": "Wikipedia: Laika", "url": "https://en.wikipedia.org/wiki/Laika", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1957-11-03",
+      "words": {
+        "zh": "斯普特尼克二号带着她上了天，她是第一个绕着地球飞的生命。几个小时后舱里太热，她走了。这趟飞行，本来就没有安排回程。",
+        "en": "Sputnik 2 carried her up, the first living thing to go round the Earth. Within hours the cabin grew too hot, and she died. The flight had never been planned with a way back."
+      },
+      "sources": [
+        { "title": "NASA: 60 Years Ago, the First Animal in Orbit", "url": "https://www.nasa.gov/history/60-years-ago-the-first-animal-in-orbit/", "retrieved": "2026-12-30" },
+        { "title": "RFE/RL, 3 November 2007", "url": "https://www.rferl.org/a/1079071.html", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1958-04-14",
+      "words": {
+        "zh": "绕了两千多圈以后，卫星落回大气层，烧尽了。当时对外的说法是，她在天上活了一个星期。",
+        "en": "After more than two thousand circuits the satellite fell back into the air and burned away. The world had been told that she lived up there for a week."
+      },
+      "sources": [
+        { "title": "RussianSpaceWeb: Sputnik 2", "url": "https://www.russianspaceweb.com/sputnik2_mission.html", "retrieved": "2026-12-30" },
+        { "title": "NASA: 60 Years Ago, the First Animal in Orbit", "url": "https://www.nasa.gov/history/60-years-ago-the-first-animal-in-orbit/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2002-10",
+      "words": {
+        "zh": "当年参加这件事的科学家马拉申科夫，在休斯敦的一个会上说了实情：她只活了几个小时。这时离发射已经四十五年。",
+        "en": "At a congress in Houston Dmitry Malashenkov, one of the scientists who had worked on the flight, said what had happened: she had lived a few hours. It had taken forty-five years."
+      },
+      "sources": [
+        { "title": "RFE/RL, 3 November 2007", "url": "https://www.rferl.org/a/1079071.html", "retrieved": "2026-12-30" },
+        { "title": "Wikipedia: Laika", "url": "https://en.wikipedia.org/wiki/Laika", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2008-04-11",
+      "words": {
+        "zh": "莫斯科给她立了一座碑，离当年准备飞行的研究所不远。碑是一枚火箭，上面站着一只狗。",
+        "en": "Moscow put up a monument to her near the institute that had prepared the flight: a rocket, with a dog standing on top of it."
+      },
+      "sources": [
+        { "title": "Associated Press, 11 April 2008", "url": "https://www.nbcnews.com/id/wbna24069819", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "Her age was guessed at two or three years. The hour of her death is not certain: about five to seven hours after launch is now accepted; earlier Russian accounts said four days. RussianSpaceWeb gives 2,570 or 2,370 circuits. The day she was placed in the cabin (31 October) and the place and month of the 2002 paper rest on Wikipedia, which cites a NASA document and the congress paper; the rest has a second source. The doctor was Vladimir Yazdovsky."
+}

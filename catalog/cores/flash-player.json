@@ -1,0 +1,69 @@
+{
+  "slug": "flash-player",
+  "kind": "stone",
+  "sort": "net",
+  "name": { "zh": "Flash", "en": "Flash Player" },
+  "line": { "zh": "它让网页动了起来", "en": "It made web pages move" },
+  "born": "1996-05",
+  "died": "2020-12-31",
+  "circa": null,
+  "done": null,
+  "doneAt": null,
+  "layers": [
+    {
+      "day": "1996-05",
+      "words": {
+        "zh": "原来是拿笔在屏幕上画图的软件，看过的人说，做成动画吧。发布时叫 FutureSplash，年底换了东家，改名 Flash。",
+        "en": "It had been a program for drawing on a screen with a pen. People who saw it said: make it do animation. It came out as FutureSplash, and by the end of the year, under a new owner, it was Flash."
+      },
+      "sources": [
+        { "title": "Jonathan Gay’s own account, Prix Ars Electronica archive, 2002", "url": "https://webarchive.ars.electronica.art/en/archives/prix_archive/prix_projekt.asp%3FiProjectID=11710.html", "retrieved": "2026-12-30" },
+        { "title": "Simple Talk: Jon Gay, Geek of the Week", "url": "https://www.red-gate.com/simple-talk/opinion/geek-of-the-week/jon-gay-geek-of-the-week", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2017-07-25",
+      "words": {
+        "zh": "Adobe 宣布，做到 2020 年底为止。留出三年多，让大家把东西搬走。",
+        "en": "Adobe announced that it would stop at the end of 2020, and gave everyone more than three years to move their things."
+      },
+      "sources": [
+        { "title": "Adobe, 25 July 2017", "url": "https://blog.adobe.com/en/publish/2017/07/25/adobe-flash-update", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2020-11-19",
+      "words": {
+        "zh": "互联网档案馆说，一千多个老动画和小游戏，以后不靠播放器也能在网页里打开。",
+        "en": "The Internet Archive said that more than a thousand old animations and games could now be opened in a browser without the player."
+      },
+      "sources": [
+        { "title": "Internet Archive, 19 November 2020", "url": "https://blog.archive.org/2020/11/19/flash-animations-live-forever-at-the-internet-archive/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2020-12-31",
+      "words": {
+        "zh": "最后一天，不再更新。中国大陆例外，有一家重庆的公司接着发行和维护。",
+        "en": "The last day; no more updates. Mainland China is the exception: a company in Chongqing goes on distributing and maintaining it there."
+      },
+      "sources": [
+        { "title": "Adobe: Flash Player End of Life", "url": "https://adobe.com/flashplayer/", "retrieved": "2026-12-30" },
+        { "title": "Adobe Community: Update on Flash Player EOL", "url": "https://community.adobe.com/announcements-637/update-on-flash-player-eol-719213", "retrieved": "2026-12-30" },
+        { "title": "flash.cn", "url": "https://www.flash.cn/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2021-01-12",
+      "words": {
+        "zh": "从这天起，它什么也不肯放了。大连有个铁路车务段，修了一天一夜的电脑：一个数车厢的网页离不开它。火车照常开。",
+        "en": "From this day it refused to play anything. A railway office in Dalian, China, worked on its computers for a day and a night: a page for counting wagons could not do without it. The trains ran as usual."
+      },
+      "sources": [
+        { "title": "Adobe: Flash Player End of Life", "url": "https://adobe.com/flashplayer/", "retrieved": "2026-12-30" },
+        { "title": "凤凰网：大连车务段与 Flash 停用，2021 年 1 月", "url": "https://news.ifeng.com/c/834uxNsW8nF", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "Two dates for mainland China as well: Adobe's end date is 31 December 2020 everywhere else, and content was blocked from 12 January 2021. In mainland China a Chongqing company named in Adobe's notice carries on; flash.cn still offered downloads and said it continued to support Flash when opened on 30 December 2026, but gave no version or date. Dalian: first call 08:16 on 12 January, all solved 08:34 on 13 January; the office later corrected its first account, saying only some computers and one statistics page were affected and train operations were not."
+}

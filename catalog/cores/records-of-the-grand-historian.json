@@ -1,0 +1,70 @@
+{
+  "slug": "records-of-the-grand-historian",
+  "kind": "wish",
+  "sort": null,
+  "name": { "zh": "史记", "en": "Records of the Grand Historian" },
+  "line": { "zh": "父亲没写完的，儿子写完", "en": "To finish the history his father could not" },
+  "born": "-0110",
+  "died": null,
+  "circa": null,
+  "done": "true",
+  "doneAt": "-0091",
+  "layers": [
+    {
+      "day": "-0110",
+      "words": {
+        "zh": "汉武帝去泰山祭天，太史令司马谈病在洛阳，没能跟去。他拉着儿子司马迁的手流泪，要他把自己想写的史书写出来。",
+        "en": "The emperor had gone to Mount Tai to sacrifice to Heaven. His historian, Sima Tan, lay ill at Luoyang and could not go. He took his son’s hand and wept, and asked him to write the history he had meant to write himself."
+      },
+      "sources": [
+        { "title": "维基文库：史記，太史公自序", "url": "https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98/%E5%8D%B7130", "retrieved": "2026-12-30" },
+        { "title": "中国作家网，2021 年 6 月 22 日", "url": "https://www.chinawriter.com.cn/n1/2021/0622/c404064-32136657.html", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "-0104",
+      "words": {
+        "zh": "司马迁主持修订的新历法颁布了。忙完这件事，他开始写父亲交代的那部书。",
+        "en": "The new calendar, which Sima Qian had helped to bring about, was put into use. With that done, he began to write the book his father had asked for."
+      },
+      "sources": [
+        { "title": "澎湃新闻", "url": "https://m.thepaper.cn/newsDetail_forward_8173686", "retrieved": "2026-12-30" },
+        { "title": "中国作家网，2021 年 6 月 22 日", "url": "https://www.chinawriter.com.cn/n1/2021/0622/c404064-32136657.html", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "-0099",
+      "words": {
+        "zh": "将军李陵败给匈奴，投降了。司马迁替他说了几句话，被判死刑。书还没有写完，他选了受宫刑，活了下来。",
+        "en": "A general, Li Ling, had been beaten by the Xiongnu and had surrendered. Sima Qian spoke up for him and was sentenced to die. The book was not finished. He chose castration instead, and lived."
+      },
+      "sources": [
+        { "title": "澎湃新闻", "url": "https://m.thepaper.cn/newsDetail_forward_8173686", "retrieved": "2026-12-30" },
+        { "title": "中国作家网，2021 年 6 月 22 日", "url": "https://www.chinawriter.com.cn/n1/2021/0622/c404064-32136657.html", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "-0091",
+      "words": {
+        "zh": "大约这一年写成，一百三十篇，五十二万六千五百字，他数过。一部藏进山里，一部留在京城，等后来的人。",
+        "en": "About this year it was done: 130 chapters, 526,500 characters. He had counted. One copy was to be put away in the mountains and one kept in the capital, for people still to come."
+      },
+      "sources": [
+        { "title": "维基文库：史記，太史公自序", "url": "https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98/%E5%8D%B7130", "retrieved": "2026-12-30" },
+        { "title": "中国作家网，2021 年 6 月 22 日", "url": "https://www.chinawriter.com.cn/n1/2021/0622/c404064-32136657.html", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "-0049",
+      "words": {
+        "zh": "最晚到这一年，外孙杨恽已经把书拿了出来，别人才读得到。后来班固说，里面有十篇，只剩下题目。",
+        "en": "By this year at the latest his grandson, Yang Yun, had brought the book out for others to read. Later the historian Ban Gu noted that ten of the chapters were gone, and only their titles were left."
+      },
+      "sources": [
+        { "title": "维基文库：漢書，司馬遷傳", "url": "https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7062", "retrieved": "2026-12-30" },
+        { "title": "环球人物，2015 年 6 月 26 日", "url": "https://paper.people.com.cn/hqrw/html/2015-06/26/content_1662817.htm", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "Years before our era are written with a minus sign and four digits and counted as historians do: -0110 is 110 BCE (there is no year 0). The completion is put at about 91 BCE; the lamp page counts nineteen years and says about. The Han shu says only that Yang Yun published it in the reign of Emperor Xuan (74 to 49 BCE), so the last layer gives the end of that reign as the latest possible year. Some date Sima Qian’s sentence to 98 BCE; Li Ling’s defeat was in 99. The original copies are lost; the oldest copies known are a Han bamboo slip, five manuscripts from Dunhuang and some ten in Japan (Guangming Daily, 14 September 2020)."
+}

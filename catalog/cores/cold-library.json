@@ -1,0 +1,66 @@
+{
+  "slug": "cold-library",
+  "kind": "wish",
+  "sort": null,
+  "name": { "zh": "冷冻图书馆", "en": "Cold Library" },
+  "line": { "zh": "开一亿年", "en": "To stay open for a hundred million years" },
+  "born": "2026-12-28",
+  "died": null,
+  "circa": null,
+  "done": null,
+  "doneAt": null,
+  "layers": [
+    {
+      "day": "2026-10-04",
+      "words": {
+        "zh": "晚上九点三十四分，第一批文件存了进来。七分钟后定下中文名字：种子冻在零下十八度，几十年后拿出来，照样能种。",
+        "en": "At 9:34 in the evening the first files were saved. Seven minutes later it had its Chinese name, the frozen library: seeds kept at minus eighteen degrees can still be sown decades later."
+      },
+      "sources": [
+        { "title": "Cold Library: About, with the library log", "url": "https://coldlibrary.com/about", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2026-10-11",
+      "words": {
+        "zh": "开架书库摆好了，六个书架，三百一十四部作品，每一部都能从头读到尾，也能抄走。",
+        "en": "The Open Stacks were ready: six shelves, 314 works. Every one of them can be read to the end, and copied out."
+      },
+      "sources": [
+        { "title": "Cold Library: Open Stacks", "url": "https://coldlibrary.com/open-stacks", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2026-12-18",
+      "words": {
+        "zh": "添了一间永恒屋。写下一件还没成真的事，封多久自己定。字只在你手里的链接上，馆里不留底。",
+        "en": "The Eternal Room was added. You write down something that is not real yet and choose how long to seal it. The words are in a link that only you hold; the library keeps no copy."
+      },
+      "sources": [
+        { "title": "Cold Library: The Eternal Room", "url": "https://coldlibrary.com/eternal-room", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2026-12-28",
+      "words": {
+        "zh": "这天定下来，要开一亿年。整座馆压成一个 5.9 MB 的文件，跟一张照片差不多大，谁都能带走，照着说明重新开馆。",
+        "en": "It was settled that the library should stay open for a hundred million years. The whole of it was packed into one file of 5.9 MB, about the size of a photograph, for anyone to take away and open again."
+      },
+      "sources": [
+        { "title": "Cold Library: About, with the library log", "url": "https://coldlibrary.com/about", "retrieved": "2026-12-30" },
+        { "title": "Cold Library: A Hundred Million Years", "url": "https://coldlibrary.com/hundred-million-years", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2026-12-30",
+      "words": {
+        "zh": "砌了两面墙，一面放愿，一面放碑。先放上去的，都是真有过的事。这一件，是馆里自己的愿。",
+        "en": "Two walls were built, one for wishes and one for stones. The first things put on them all really happened. This one is the library’s own wish."
+      },
+      "sources": [
+        { "title": "Cold Library: The Eternal Cemetery", "url": "https://coldlibrary.com/eternal-cemetery", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "Days are from this repository, Sydney time: cdc31d6 and 0513f47 (4 October, 21:34 and 21:41), 80d6312 (11 October), 02e1158 (18 December), 5c4932b (28 December), 3f3570e and 2b68830 (30 December). The library opened on 4 October; the hundred million years were decided on 28 December, so that is the day of the wish. 5.9 MB is what the file weighed on 30 December 2026. If the walls open on another day, change the last layer. The number of works on the shelves is the one shown on 30 December."
+}

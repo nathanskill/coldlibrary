@@ -1,0 +1,68 @@
+{
+  "slug": "dream-of-the-red-chamber",
+  "kind": "stone",
+  "sort": "work",
+  "name": { "zh": "红楼梦", "en": "The Red Chamber" },
+  "line": { "zh": "书没写完，人先走了", "en": "Its author died before it was finished" },
+  "born": "1754",
+  "died": "1763",
+  "circa": { "born": true, "died": true },
+  "done": null,
+  "doneAt": null,
+  "layers": [
+    {
+      "day": "1754",
+      "words": {
+        "zh": "这一年，署名脂砚斋的人已经在抄它，评它，这是第二遍。书里说，曹雪芹在悼红轩里看了十年，改了五次。",
+        "en": "By this year someone who signed as Red Inkstone was copying out Dream of the Red Chamber and writing notes on it for the second time. The book says that Cao Xueqin had spent ten years on it and rewritten it five times."
+      },
+      "sources": [
+        { "title": "中国作家网，2023 年 10 月 20 日", "url": "https://www.chinawriter.com.cn/n1/2023/1020/c442005-40099984.html", "retrieved": "2026-12-30" },
+        { "title": "维基文库：脂硯齋重評石頭記，第一回", "url": "https://zh.wikisource.org/zh-hant/%E8%84%82%E7%A1%AF%E9%BD%8B%E9%87%8D%E8%A9%95%E7%9F%B3%E9%A0%AD%E8%A8%98/%E7%AC%AC%E4%B8%80%E5%9B%9E", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1763",
+      "words": {
+        "zh": "第一回的页边有一条批语：“壬午除夕，书未成，芹为泪尽而逝。”那天是 1763 年 2 月 12 日；也有人说，是第二年。",
+        "en": "A note in the margin of the first chapter says that he died on the last night of the year, with the book unfinished and his tears all spent. That would be 12 February 1763. Some say it was a year later."
+      },
+      "sources": [
+        { "title": "维基文库：脂硯齋重評石頭記，第一回", "url": "https://zh.wikisource.org/zh-hant/%E8%84%82%E7%A1%AF%E9%BD%8B%E9%87%8D%E8%A9%95%E7%9F%B3%E9%A0%AD%E8%A8%98/%E7%AC%AC%E4%B8%80%E5%9B%9E", "retrieved": "2026-12-30" },
+        { "title": "爱思想：曹雪芹卒年诸说", "url": "https://www.aisixiang.com/data/136559.html", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1791",
+      "words": {
+        "zh": "程伟元到处找后四十回，先收到二十多卷，又从收旧货的担子上买到十几卷。他和高鹗理成一百二十回，第一次把书印了出来。",
+        "en": "Cheng Weiyuan had spent years looking for the last forty chapters. He had found some twenty, then bought a dozen or so out of a pedlar’s load. With Gao E he put together a hundred and twenty and printed them. It had never been in print before."
+      },
+      "sources": [
+        { "title": "第一财经：程伟元、高鹗与后四十回", "url": "https://www.yicai.com/news/5401524.html", "retrieved": "2026-12-30" },
+        { "title": "University of Minnesota: The last 40 chapters", "url": "https://open.lib.umn.edu/redchamber/chapter/controversy-over-the-last-40-chapters/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1927-05-22",
+      "words": {
+        "zh": "一个不认识的人写信给胡适，问他要不要一部旧抄本。胡适买了下来，据说花了三十块银元。他相信，这是存世最早的一部。",
+        "en": "A stranger wrote to the scholar Hu Shi to ask if he would care for an old manuscript copy. He bought it, for thirty silver dollars it was said, and believed that it was the oldest there is."
+      },
+      "sources": [
+        { "title": "中国作家网，2021 年 4 月 12 日", "url": "https://www.chinawriter.com.cn/n1/2021/0412/c419387-32075243.html", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2008",
+      "words": {
+        "zh": "人民文学出版社的新版改了署名：前八十回曹雪芹著，后四十回无名氏续，程伟元、高鹗整理。",
+        "en": "A new edition in Beijing changed the names it is published under: the first eighty chapters by Cao Xueqin, the last forty by a hand unknown, put in order by Cheng Weiyuan and Gao E."
+      },
+      "sources": [
+        { "title": "中国新闻网，2022 年 8 月 31 日", "url": "https://www.chinanews.com.cn/cul/2022/08-31/9840701.shtml", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "The day Cao Xueqin died is argued over: the last night of the lunar year renwu (12 February 1763), of guiwei (1 February 1764), or the spring of 1764. The library elsewhere gives about 1763. 1754 is the year named inside the oldest known copy, which survives in a later transcript; the book was begun some ten years before. No copy older than 1791 runs past eighty chapters. What Cheng and Gao wrote and what they found is still disputed; the story of the pedlar is Cheng’s own. The English name on the stone is shortened to fit; the full one is in the first layer."
+}

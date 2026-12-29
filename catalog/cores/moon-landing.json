@@ -1,0 +1,79 @@
+{
+  "slug": "moon-landing",
+  "kind": "wish",
+  "sort": null,
+  "name": { "zh": "登月", "en": "Going to the Moon" },
+  "line": { "zh": "有人到月亮上走一走", "en": "That someone might walk on the Moon" },
+  "born": "1076",
+  "died": null,
+  "circa": null,
+  "done": "true",
+  "doneAt": "1969-07-20",
+  "layers": [
+    {
+      "day": "1076",
+      "words": {
+        "zh": "中秋夜，苏轼在密州喝酒喝到天亮。他写道，想乘着风到那上面去，又怕高处太冷。",
+        "en": "Mid-autumn night in Mizhou, China. The poet Su Shi drank until dawn. He wrote that he would like to ride the wind up there, but was afraid that so high up it would be cold."
+      },
+      "sources": [
+        { "title": "中国新闻网，2021 年 9 月 13 日", "url": "https://www.chinanews.com.cn/cul/2021/09-13/9563939.shtml", "retrieved": "2026-12-30" },
+        { "title": "维基文库：水調歌頭（明月幾時有）", "url": "https://zh.wikisource.org/wiki/%E6%B0%B4%E8%AA%BF%E6%AD%8C%E9%A0%AD_(%E6%98%8E%E6%9C%88%E5%B9%BE%E6%99%82%E6%9C%89)", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1610-04-19",
+      "words": {
+        "zh": "开普勒写信给伽利略：等有了能在天上走的船，总会有人肯去。为了他们，先把那边弄清楚，你管木星，我管月亮。",
+        "en": "Kepler wrote to Galileo: once there are ships fit for the sky, there will be people willing to go. For their sake, let us get the astronomy ready. You take Jupiter, and I will take the Moon."
+      },
+      "sources": [
+        { "title": "Planetary Habitability Laboratory, UPR Arecibo", "url": "https://phl.upr.edu/library/labnotes/we-should-prepare-the-map-for-the-future-space-explorers", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1961-05-25",
+      "words": {
+        "zh": "美国总统对国会说，六十年代过完以前，要让一个人登上月球，再平安回来。这时美国人总共只上过一次太空，十五分二十二秒。",
+        "en": "The American president asked Congress for a man on the Moon, and safely home again, before the decade was out. Americans had been in space once, for fifteen minutes and twenty-two seconds."
+      },
+      "sources": [
+        { "title": "NASA: The Decision to Go to the Moon", "url": "https://www.nasa.gov/history/the-decision-to-go-to-the-moon", "retrieved": "2026-12-30" },
+        { "title": "NASA: Alan Shepard, 5 May 1961", "url": "https://www.nasa.gov/history/60-years-ago-alan-shepard-becomes-the-first-american-in-space/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1968-12-24",
+      "words": {
+        "zh": "三个人绕到月亮背面，那一面头一次有人亲眼看见。地面上等了半个多小时，才又听到他们的声音。",
+        "en": "Three men went round behind the Moon and saw, with their own eyes, the side nobody had seen. On the ground they waited more than half an hour to hear from them again."
+      },
+      "sources": [
+        { "title": "NASA: Apollo 8 in Lunar Orbit", "url": "https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1969-07-20",
+      "words": {
+        "zh": "阿姆斯特朗和奥尔德林下去走了走。柯林斯留在上面，一个人绕着月亮飞，转到背面的时候，谁的声音也听不见。",
+        "en": "Neil Armstrong and Buzz Aldrin went down and walked. Michael Collins stayed above, going round alone. When he passed behind the Moon he could hear no one at all."
+      },
+      "sources": [
+        { "title": "NASA: Apollo 11 Mission Overview", "url": "https://www.nasa.gov/history/apollo-11-mission-overview/", "retrieved": "2026-12-30" },
+        { "title": "Royal Museums Greenwich: Michael Collins", "url": "https://www.rmg.co.uk/stories/topics/michael-collins", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1969-07-21",
+      "words": {
+        "zh": "离开时，他们在月面留下几枚纪念章，刻着五个人的名字：三个美国宇航员，两个苏联宇航员。这五个人没有等到这一天。",
+        "en": "When they left, they left medals behind, with five names on them: three American astronauts and two Soviet cosmonauts. Those five had not lived to see the day."
+      },
+      "sources": [
+        { "title": "NASA: Apollo 11 Mission Overview", "url": "https://www.nasa.gov/history/apollo-11-mission-overview/", "retrieved": "2026-12-30" },
+        { "title": "The Planetary Society: Apollo 11", "url": "https://www.planetary.org/space-missions/apollo-11", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "1076 is an early thought with a date on it, not the first one: Su Shi's own preface says it was the Mid-Autumn of the year bingchen (1076). The landing was at 20:17:39 UTC on 20 July 1969; the first step was at 02:56 UTC on 21 July, still 20 July in America, already the 21st in China. Lift-off from the Moon 17:54 UTC on 21 July. Kepler's letter is dated Prague, 19 April 1610, and was printed soon after; the wording here follows the 1965 English translation by Edward Rosen, which has astronomy, not maps (another translation has maps)."
+}

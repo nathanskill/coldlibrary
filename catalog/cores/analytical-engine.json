@@ -1,0 +1,68 @@
+{
+  "slug": "analytical-engine",
+  "kind": "stone",
+  "sort": "work",
+  "name": { "zh": "分析机", "en": "Analytical Engine" },
+  "line": { "zh": "画了三十多年，没有造成", "en": "Drawn for more than thirty years, never built" },
+  "born": "1834",
+  "died": "1871-10-18",
+  "circa": null,
+  "done": null,
+  "doneAt": null,
+  "layers": [
+    {
+      "day": "1834-09",
+      "words": {
+        "zh": "查尔斯·巴贝奇开始画图。往后十五年，光这一批就画了一百八十三张：齿轮、进位、打孔卡，一台能自己一步步算下去的机器。",
+        "en": "Charles Babbage began to draw it. Over the next fifteen years this first set alone came to 183 sheets: wheels, carries, punched cards, for a machine that would work through a sum by itself, step after step."
+      },
+      "sources": [
+        { "title": "Science Museum Group: Drawings of the Analytical Engine", "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000009", "retrieved": "2026-12-30" },
+        { "title": "Bodleian Libraries: Ada Lovelace and the Analytical Engine", "url": "https://blogs.bodleian.ox.ac.uk/adalovelace/2018/07/26/ada-lovelace-and-the-analytical-engine/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1843-08",
+      "words": {
+        "zh": "阿达·洛芙莱斯译了一篇讲它的法文文章，自己写的注比原文还长。她替这台还不存在的机器排好了步骤，怎样算出一串伯努利数。",
+        "en": "Ada Lovelace translated an article about it from the French, and her notes ran longer than the article. In them she laid out, step by step, how a machine that did not exist would work out the Bernoulli numbers."
+      },
+      "sources": [
+        { "title": "Bodleian Libraries: Ada Lovelace and the Analytical Engine", "url": "https://blogs.bodleian.ox.ac.uk/adalovelace/2018/07/26/ada-lovelace-and-the-analytical-engine/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1871-10-18",
+      "words": {
+        "zh": "巴贝奇去世的时候，工匠还在做它的一小块，管计算和印数字的那部分。这一块现在放在伦敦的科学博物馆。",
+        "en": "When Babbage died the workmen were still making one small part of it, the part that does the sums and prints them. That piece is in the Science Museum in London."
+      },
+      "sources": [
+        { "title": "Science Museum Group: Babbage’s Analytical Engine, trial model", "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62245/babbages-analytical-engine-1834-1871-trial-model", "retrieved": "2026-12-30" },
+        { "title": "MacTutor: Charles Babbage", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Babbage/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1888-01-21",
+      "words": {
+        "zh": "小儿子亨利照着父亲的图做出一部分，让它印圆周率的倍数，从一倍到四十四倍，每个二十九位。印到第三十二个，错了一位。",
+        "en": "His youngest son, Henry, built part of it from the drawings and had it print the multiples of pi, from one to forty-four, to twenty-nine places. In the thirty-second, one figure went wrong."
+      },
+      "sources": [
+        { "title": "H. P. Babbage, Monthly Notices of the RAS, 1910 (transcript)", "url": "https://fourmilab.ch/babbage/hpb1910.html", "retrieved": "2026-12-30" },
+        { "title": "Computer History Museum: 21 January", "url": "https://www.computerhistory.org/tdih/january/21/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1944-08-07",
+      "words": {
+        "zh": "哈佛大学的马克一号正式启用，操作手册第一章就讲巴贝奇。英国的同行科姆里说，巴贝奇的梦成真了。",
+        "en": "At Harvard a machine called the Mark I was dedicated. The first chapter of its manual dealt with Babbage. L. J. Comrie, who did such work in England, said that Babbage’s dream had come true."
+      },
+      "sources": [
+        { "title": "IEEE Computer Society: Howard Aiken", "url": "https://history.computer.org/pioneers/aiken.html", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "The first drawings date from 1834 (Science Museum: 183 drawings, September 1834 to March 1849). He went back to it later and was still at it when he died in 1871. The museum’s trial piece is dated 1871. In 1888 the machine did not run smoothly; two later runs, printed in 1910, had been given a wrong value of pi, as the errata say. Comrie’s remark was the title of a later review. A present-day British group, Plan 28, hopes to build the whole engine; its page could not be opened, so nothing is said about it."
+}

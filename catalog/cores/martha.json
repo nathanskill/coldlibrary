@@ -1,0 +1,70 @@
+{
+  "slug": "martha",
+  "kind": "stone",
+  "sort": "animal",
+  "name": { "zh": "玛莎", "en": "Martha" },
+  "line": { "zh": "最后一只旅鸽", "en": "The last passenger pigeon" },
+  "born": "1885",
+  "died": "1914-09-01",
+  "circa": { "born": true },
+  "done": null,
+  "doneAt": null,
+  "layers": [
+    {
+      "day": "1813",
+      "words": {
+        "zh": "秋天，画鸟的奥杜邦赶路去路易斯维尔。旅鸽从头顶飞过，正午暗得像日食，一连三天没有飞完。",
+        "en": "That autumn John James Audubon, who painted birds, was on his way to Louisville when the pigeons came over. Noon went dark, as in an eclipse. Three days later they were still passing."
+      },
+      "sources": [
+        { "title": "Yale, Beinecke Library: Audubon’s Passenger Pigeon", "url": "https://beineckeaudubon.yale.edu/node/206", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1902-04-03",
+      "words": {
+        "zh": "印第安纳州劳雷尔附近，有人打下一只旅鸽，这是野外最后一只查得实的。同一年，玛莎被送进辛辛那提动物园。",
+        "en": "Near Laurel, Indiana, someone shot a passenger pigeon: the last one in the wild that can be verified. The same year Martha was sent to the zoo in Cincinnati."
+      },
+      "sources": [
+        { "title": "Indiana Historical Bureau: Passenger Pigeon Extinction", "url": "https://www.in.gov/history/state-historical-markers/find-a-marker/find-historical-markers-by-county/indiana-historical-markers-by-county/passenger-pigeon-extinction/", "retrieved": "2026-12-30" },
+        { "title": "Yale Environment 360", "url": "https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1910-07-10",
+      "words": {
+        "zh": "和她同住的乔治死了，只剩下她一只。动物园悬赏一千美元，想替她找个伴，始终没有人来领。",
+        "en": "George, who lived with her, died, and she was the only one left. The zoo offered a thousand dollars to anyone who could find her a mate. Nobody ever claimed it."
+      },
+      "sources": [
+        { "title": "Yale Environment 360", "url": "https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning", "retrieved": "2026-12-30" },
+        { "title": "National Audubon Society: 13 Memories of Martha", "url": "https://www.audubon.org/news/13-memories-martha-last-passenger-pigeon", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1914-09-01",
+      "words": {
+        "zh": "她中过风，栖木早降到离地几英寸。下午一点左右，她走了。身体冻进三百磅的冰块，坐火车去了华盛顿。",
+        "en": "She had had a stroke, and her perch had been lowered to a few inches from the ground. She died at about one in the afternoon. Frozen into a 300-pound block of ice, she went to Washington by train."
+      },
+      "sources": [
+        { "title": "U.S. Fish and Wildlife Service: Passenger pigeon", "url": "https://www.fws.gov/media/passenger-pigeon", "retrieved": "2026-12-30" },
+        { "title": "National Audubon Society: 13 Memories of Martha", "url": "https://www.audubon.org/news/13-memories-martha-last-passenger-pigeon", "retrieved": "2026-12-30" },
+        { "title": "WCPO Cincinnati", "url": "https://wcpo.com/news/insider/martha-cincinnatis-passenger-pigeon-reshaped-conservation-in-america", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1974",
+      "words": {
+        "zh": "她坐飞机回了一趟辛辛那提，那里给她盖的纪念馆开门了。坐的是头等舱，有一位空姐陪着。",
+        "en": "She flew back to Cincinnati, where a memorial to her was being opened. She went first class, with a flight attendant to look after her."
+      },
+      "sources": [
+        { "title": "WCPO Cincinnati", "url": "https://wcpo.com/news/insider/martha-cincinnatis-passenger-pigeon-reshaped-conservation-in-america", "retrieved": "2026-12-30" },
+        { "title": "National Audubon Society: 13 Memories of Martha", "url": "https://www.audubon.org/news/13-memories-martha-last-passenger-pigeon", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "Where and when she hatched is not known. About 1885 (29 years old at death) is the usual figure and the one on her museum label; a Cincinnati Zoo curator thought 12 to 15 years. Yale E360 has her coming from a Milwaukee or Chicago flock in 1902; Linda Hall Library says she hatched in Cincinnati and never left. The last wild bird was long given as 24 March 1900 in Ohio; the Laurel bird of 1902 was verified later. Audubon wrote down his 1813 journey in the 1830s."
+}

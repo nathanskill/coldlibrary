@@ -1,0 +1,71 @@
+{
+  "slug": "halleys-comet",
+  "kind": "wish",
+  "sort": null,
+  "name": { "zh": "哈雷彗星", "en": "Halley’s Comet" },
+  "line": { "zh": "看它照他说的日子回来", "en": "To see it come back when he said it would" },
+  "born": "1705",
+  "died": null,
+  "circa": null,
+  "done": "true",
+  "doneAt": "1758-12-25",
+  "layers": [
+    {
+      "day": "1682",
+      "words": {
+        "zh": "哈雷看见一颗彗星。后来他翻旧记录，发现 1531 年和 1607 年来过的那两颗，走的几乎是同一条路。",
+        "en": "Edmond Halley saw a comet. Going through old records later, he found that the ones of 1531 and 1607 had travelled almost the same path."
+      },
+      "sources": [
+        { "title": "ESA: Halley’s comet", "url": "https://sci.esa.int/j/54199", "retrieved": "2026-12-30" },
+        { "title": "EBSCO: Halley Predicts the Return of a Comet", "url": "https://www.ebsco.com/research-starters/history/halley-predicts-return-comet", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1705",
+      "words": {
+        "zh": "他印了出来：那是同一颗，1758 年前后会再来。他没指望自己能看见，到那时他该一百零二岁了。",
+        "en": "He put it in print: they were one and the same, and it would be back about 1758. He did not expect to see it. He would be a hundred and two."
+      },
+      "sources": [
+        { "title": "EBSCO: Halley Predicts the Return of a Comet", "url": "https://www.ebsco.com/research-starters/history/halley-predicts-return-comet", "retrieved": "2026-12-30" },
+        { "title": "MacTutor: Edmond Halley", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Halley/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1742-01-14",
+      "words": {
+        "zh": "哈雷在格林尼治去世，八十五岁。离他说的那一年，还差十六年。",
+        "en": "Halley died in Greenwich, aged eighty-five. There were sixteen years still to go."
+      },
+      "sources": [
+        { "title": "ESA: 14 January", "url": "https://www.esa.int/Science_Exploration/Space_Science/14_January", "retrieved": "2026-12-30" },
+        { "title": "MacTutor: Edmond Halley", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Halley/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1758-11-14",
+      "words": {
+        "zh": "巴黎有三个人接着算，木星和土星会让它晚多久。算了半年，有时吃饭也在算。后来的书里漏了其中一位，妮可-雷讷·勒波特。",
+        "en": "In Paris three people worked out how long Jupiter and Saturn would hold it back. It took them six months, sometimes through meals as well. One of them, Nicole-Reine Lepaute, was left out of the book."
+      },
+      "sources": [
+        { "title": "MacTutor: Nicole-Reine Lepaute", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lepaute/", "retrieved": "2026-12-30" },
+        { "title": "ESA: Halley’s comet", "url": "https://sci.esa.int/j/54199", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1758-12-25",
+      "words": {
+        "zh": "圣诞夜，德累斯顿郊外的农夫帕利奇在望远镜里找到了它。它一直按时回来，下一次是 2061 年夏天。",
+        "en": "On Christmas night a farmer outside Dresden, Johann Georg Palitzsch, found it in his telescope. It has kept coming back. The next time is the summer of 2061."
+      },
+      "sources": [
+        { "title": "INAF: Palitzsch e la cometa di Halley", "url": "https://www.media.inaf.it/2019/12/24/cometa-halley-palitzsch/", "retrieved": "2026-12-30" },
+        { "title": "ESA: Halley’s comet", "url": "https://sci.esa.int/j/54199", "retrieved": "2026-12-30" },
+        { "title": "Universe Today, December 2023", "url": "https://www.universetoday.com/164599/famed-halleys-comet-passes-aphelion-this-weekend/", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "Counted from 1705 to 1758, 53 years, as on the page of the lamp. Halley's death is 14 January 1742 in the English calendar of the time (25 January in the new one). The comet passed closest to the Sun on 13 March 1759 (INAF); the MacTutor page on Lepaute says 13 April, which is close to the date the three had predicted. Palitzsch was a well-to-do farmer and amateur astronomer. Halley had also said the end of 1758 or the beginning of 1759 in a later version. Next closest approach to the Sun: 28 July 2061."
+}

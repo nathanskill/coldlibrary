@@ -1,0 +1,79 @@
+{
+  "slug": "opportunity",
+  "kind": "stone",
+  "sort": "thing",
+  "name": { "zh": "机遇号", "en": "Opportunity" },
+  "line": { "zh": "说好走九十天，走了十五年", "en": "Built for ninety days, it went on for fifteen years" },
+  "born": "2004-01-24",
+  "died": "2019-02-13",
+  "circa": null,
+  "done": null,
+  "doneAt": null,
+  "layers": [
+    {
+      "day": "2003-06-08",
+      "words": {
+        "zh": "名字是九岁的索菲·科利斯起的。她生在西伯利亚，住过孤儿院，文章里写，夜里抬头看看星空，心里就好受些。",
+        "en": "Sofi Collis, who was nine, gave it its name. She was born in Siberia and had lived in an orphanage. At night, she wrote, she would look up at the sky and feel better."
+      },
+      "sources": [
+        { "title": "NASA JPL, 8 June 2003", "url": "https://www.jpl.nasa.gov/news/girl-with-dreams-names-mars-rovers-spirit-and-opportunity", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2004-01-24",
+      "words": {
+        "zh": "落在火星的子午线平原上。原来的打算，是走九十天，一千米。",
+        "en": "It came down on Mars, on the plain called Meridiani. The plan was for ninety days and a thousand metres."
+      },
+      "sources": [
+        { "title": "NASA JPL: Opportunity Rover Mission on Mars Comes to End", "url": "https://www.jpl.nasa.gov/news/nasas-opportunity-rover-mission-on-mars-comes-to-end/", "retrieved": "2026-12-30" },
+        { "title": "NASA Science: Mars Exploration Rover Opportunity", "url": "https://science.nasa.gov/mission/mer-opportunity", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2015-03-24",
+      "words": {
+        "zh": "走满了一个马拉松，42.195 公里，用了十一年零两个月。地球上的同事打算也接力跑一个，替它庆祝。",
+        "en": "It completed a marathon, 26.2 miles, in eleven years and two months. The people who worked with it made plans to run one of their own, in relays, to celebrate."
+      },
+      "sources": [
+        { "title": "NASA JPL, 24 March 2015", "url": "https://www.jpl.nasa.gov/news/nasas-opportunity-mars-rover-passes-marathon-distance/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2018-06-10",
+      "words": {
+        "zh": "大沙尘暴遮住了太阳。它发回最后一批数据：几乎没有电了，天黑得一点光也透不进来。",
+        "en": "A great dust storm had shut out the Sun. It sent back its last readings: hardly any power left, and a sky so dark that no light came through."
+      },
+      "sources": [
+        { "title": "The Planetary Society: Opportunity Complete", "url": "https://planetary.org/articles/02-mer-update-opportunity-complete", "retrieved": "2026-12-30" },
+        { "title": "LAist, 16 February 2019", "url": "https://laist.com/news/jpl-mars-rover-opportunity-battery-is-low-and-its-getting-dark", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2019-02-12",
+      "words": {
+        "zh": "喊过它一千多次以后，晚上八点前后，最后一组指令发了出去。控制室里放着一首比莉·哈乐黛的老歌。没有回音。",
+        "en": "They had called it more than a thousand times. At about eight in the evening the last commands went out, while an old Billie Holiday song played in the control room. Nothing came back."
+      },
+      "sources": [
+        { "title": "The Planetary Society: Opportunity Complete", "url": "https://planetary.org/articles/02-mer-update-opportunity-complete", "retrieved": "2026-12-30" },
+        { "title": "NASA JPL: Opportunity Rover Mission on Mars Comes to End", "url": "https://www.jpl.nasa.gov/news/nasas-opportunity-rover-mission-on-mars-comes-to-end/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2019-02-13",
+      "words": {
+        "zh": "任务宣布结束。很多人记得它最后说，电快没了，天也黑了。它发回来的只有数字，这句话是记者雅各布·马戈利斯替它写的。",
+        "en": "The mission was declared over. Many remember its last words, that its battery was low and it was getting dark. It had sent only numbers. A reporter, Jacob Margolis, put them into words."
+      },
+      "sources": [
+        { "title": "NASA Science: Mars Exploration Rover Opportunity", "url": "https://science.nasa.gov/mission/mer-opportunity", "retrieved": "2026-12-30" },
+        { "title": "LAist, 16 February 2019", "url": "https://laist.com/news/jpl-mars-rover-opportunity-battery-is-low-and-its-getting-dark", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "The two dates on the stone are its time on Mars as NASA counts it: landing 24 January 2004 (California time; 25 January in UTC) and end of mission 13 February 2019. It was launched on 7 July 2003 and was last heard from on 10 June 2018, so it worked for a little over fourteen years; NASA speaks of fifteen years of exploration. The famous sentence was tweeted by Jacob Margolis of LAist on 12 February 2019 as his own rendering of what two of the mission’s scientists had told him."
+}

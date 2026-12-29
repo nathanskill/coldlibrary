@@ -1,0 +1,57 @@
+{
+  "slug": "internet-explorer",
+  "kind": "stone",
+  "sort": "net",
+  "name": { "zh": "IE 浏览器", "en": "Internet Explorer" },
+  "line": { "zh": "上网的门，是个蓝色的 e", "en": "For years the way in was a small blue e" },
+  "born": "1995-08-24",
+  "died": "2022-06-15",
+  "circa": null,
+  "done": null,
+  "doneAt": null,
+  "layers": [
+    {
+      "day": "1995-08-24",
+      "words": {
+        "zh": "和 Windows 95 同一天上市，装在另卖的一盒加装包里。同一盒里还有几套桌面主题，和一个弹珠台游戏。",
+        "en": "It came out on the same day as Windows 95, in a separate box of extras. In the same box were some desktop themes and a pinball game."
+      },
+      "sources": [
+        { "title": "Microsoft press release, 17 August 1995 (copy)", "url": "https://krsaborio.net/internet/research/1995/0817.htm", "retrieved": "2026-12-30" },
+        { "title": "Microsoft Learn: Windows 95 companion pack", "url": "https://learn.microsoft.com/en-us/previous-versions/cc768075(v=technet.10)", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2004-07-13",
+      "words": {
+        "zh": "两年来，一百个上网的人里有九十五个以上用的是它。这年夏天少了一个百分点，成了一条新闻。",
+        "en": "For two years more than ninety-five of every hundred people on the web had been using it. That summer the figure slipped by a single point, and it was in the news."
+      },
+      "sources": [
+        { "title": "Computerworld, 13 July 2004", "url": "https://www.computerworld.com/article/1712852/internet-explorer-browser-loses-market-share-as-trend-reverses.html", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2022-06-15",
+      "words": {
+        "zh": "这天它退休了。以后再点那个 e，会慢慢转去另一个浏览器。有几种 Windows 例外，其中一种是中国政府版。",
+        "en": "It was retired. Before long, clicking on the e would open another browser instead. A few editions of Windows were let off, among them the one made for the Chinese government."
+      },
+      "sources": [
+        { "title": "Windows Experience Blog, 15 June 2022", "url": "https://blogs.windows.com/windowsexperience/2022/06/15/internet-explorer-11-has-retired-and-is-officially-out-of-support-what-you-need-to-know/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2022-06-17",
+      "words": {
+        "zh": "韩国庆州，一位工程师请人给它刻了一块真的石碑，立在自家兄弟的咖啡馆屋顶上。石匠问他，上面怎么没有人名。",
+        "en": "In Gyeongju, South Korea, an engineer had a real gravestone cut for it and stood it on the roof of his brother’s café. The stonemason asked him why there was no person’s name on it."
+      },
+      "sources": [
+        { "title": "Yahoo News, 17 June 2022", "url": "https://www.yahoo.com/news/internet-explorer-gravestone-goes-viral-154521423.html", "retrieved": "2026-12-30" },
+        { "title": "China Daily, 18 June 2022", "url": "https://www.chinadaily.com.cn/a/202206/18/WS62ad3d4ea310fd2b29e6370c.html", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "First day: Microsoft's press release of 17 August 1995 ties it to the launch of Windows 95 on 24 August; some later Microsoft pages say 16 August. The box of extras is Microsoft Plus (its real name ends in an exclamation mark, so the words avoid it). The end date is that of the desktop program for most editions of Windows 10; the exceptions named by Microsoft include the Windows 10 China Government Edition, server and long-term editions. The day of the fourth layer is the day of the news report; the stone stood there a little earlier."
+}

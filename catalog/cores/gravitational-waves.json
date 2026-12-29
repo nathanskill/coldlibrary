@@ -1,0 +1,79 @@
+{
+  "slug": "gravitational-waves",
+  "kind": "wish",
+  "sort": null,
+  "name": { "zh": "引力波", "en": "Gravitational waves" },
+  "line": { "zh": "量到时空动了一下", "en": "To catch space itself moving" },
+  "born": "1916-06-22",
+  "died": null,
+  "circa": null,
+  "done": "true",
+  "doneAt": "2015-09-14",
+  "layers": [
+    {
+      "day": "1916-06-22",
+      "words": {
+        "zh": "爱因斯坦把算出来的结果交给柏林的科学院：东西动起来，会在时空里推出波，跑得跟光一样快。这年二月，他还在信里说没有。",
+        "en": "Einstein handed in his result to the academy in Berlin: things that move send out ripples in space and time, as fast as light. That February, in a letter, he had said there were none."
+      },
+      "sources": [
+        { "title": "Max Planck Society: The background", "url": "https://www.mpg.de/9966773/background", "retrieved": "2026-12-30" },
+        { "title": "A Brief History of Gravitational Waves, arXiv 1609.09400", "url": "https://arxiv.org/pdf/1609.09400", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1936",
+      "words": {
+        "zh": "他重新算过，写了一篇论文，说引力波不存在。审稿的人看出有错，他生气地撤了稿。第二年印出来时，已经改过来了。",
+        "en": "He worked it out again and wrote a paper to say that they did not exist. A referee saw a mistake, and Einstein took the paper back in annoyance. When it was printed the next year it had been put right."
+      },
+      "sources": [
+        { "title": "Physics Today: Einstein versus the Physical Review", "url": "https://physicstoday.aip.org/features/einstein-versus-the-physical-review", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1969",
+      "words": {
+        "zh": "约瑟夫·韦伯用两米长的铝柱去听，说听到了。别人照着做，谁也没有听到。他的一根铝柱，如今摆在汉福德的探测站里。",
+        "en": "Joseph Weber listened with aluminium bars two metres long and said that he had heard them. Others built the same and heard nothing. One of his bars stands today at the observatory in Hanford."
+      },
+      "sources": [
+        { "title": "APS News: Joseph Weber", "url": "https://www.aps.org/apsnews/2020/02/joseph-weber-first-gravitational-wave", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1974",
+      "words": {
+        "zh": "找到了两颗互相绕着转的星。后来量出来，它们每转一圈就靠近三毫米，少掉的，正好是引力波该带走的那么多。",
+        "en": "Two stars were found going round each other. Later it was measured that with every turn they came three millimetres closer. What they were losing was just what the waves should be carrying away."
+      },
+      "sources": [
+        { "title": "NASA Goddard: Cosmic Times 1993", "url": "https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/online_edition/1993/nobel.html", "retrieved": "2026-12-30" },
+        { "title": "Max Planck Society: The background", "url": "https://www.mpg.de/9966773/background", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2015-09-14",
+      "words": {
+        "zh": "美国的两台仪器，能量出质子万分之一大小的变化。这天清早它们先后动了一下，差千分之七秒。正式开机，本来定在四天以后。",
+        "en": "Two instruments in America can feel a change of a ten-thousandth of the width of a proton. Early that morning one of them stirred, and then the other, seven thousandths of a second later. They were not due to start for four more days."
+      },
+      "sources": [
+        { "title": "LIGO Scientific Collaboration: GW150914", "url": "https://ligo.org/science-summaries/gw150914/", "retrieved": "2026-12-30" },
+        { "title": "LIGO and Virgo, arXiv 1602.08492", "url": "https://arxiv.org/pdf/1602.08492", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2016-02-11",
+      "words": {
+        "zh": "宣布的那天，韦伯的妻子弗吉尼亚·特林布尔坐在台下，他已经去世十五年。那一动，是十三亿年前两个黑洞撞在了一起。",
+        "en": "On the day it was announced Virginia Trimble was in the audience. Weber, her husband, had been dead for fifteen years. The stir came from two black holes that ran into each other 1.3 billion years ago."
+      },
+      "sources": [
+        { "title": "LIGO Caltech, 11 February 2016", "url": "https://ligo.caltech.edu/news/ligo20160211", "retrieved": "2026-12-30" },
+        { "title": "APS News: Joseph Weber", "url": "https://www.aps.org/apsnews/2020/02/joseph-weber-first-gravitational-wave", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "Counted from the paper of 1916 to the signal of 2015: 99 years, as on the page of the lamp. The paper of 22 June 1916 had an error, put right in 1918. The two stars were found in 1974; the shrinking of their orbit was reported about four years later. First regular run (O1): planned for 18 September 2015; the detectors were on, in a test run, on the 14th at 09:50:45 GMT. Weber died on 30 September 2000."
+}

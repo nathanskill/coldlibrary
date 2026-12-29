@@ -1,0 +1,59 @@
+{
+  "slug": "msn-messenger",
+  "kind": "stone",
+  "sort": "net",
+  "name": { "zh": "MSN", "en": "MSN Messenger" },
+  "line": { "zh": "小绿人亮着，就是有人在", "en": "A green light meant a friend was there" },
+  "born": "1999-07-22",
+  "died": "2014-10-31",
+  "circa": null,
+  "done": null,
+  "doneAt": null,
+  "layers": [
+    {
+      "day": "1999-07-22",
+      "words": {
+        "zh": "整个程序 320 KB，用电话线上网，三分钟就能下完。它告诉你，这会儿谁在线。",
+        "en": "The whole program was 320 KB, about three minutes down a telephone line. It told you which of your friends were there."
+      },
+      "sources": [
+        { "title": "Microsoft Launches MSN Messenger Service (Microsoft, 21 July 1999)", "url": "https://news.microsoft.com/source/1999/07/21/microsoft-launches-msn-messenger-service/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2005-04-07",
+      "words": {
+        "zh": "7.0 版多了一个按钮，按下去，对方的窗口会响着抖起来。名字后面还能挂上你正在听的歌。",
+        "en": "Version 7 had a button that shook the other person’s window, with a noise. Beside your name it could show the song you were playing."
+      },
+      "sources": [
+        { "title": "窓の杜，2005 年 4 月 7 日", "url": "https://forest.watch.impress.co.jp/article/2005/04/07/msnmessenger70jp.html", "retrieved": "2026-12-30" },
+        { "title": "Global Availability of MSN Messenger and MSN Spaces (Microsoft, 7 April 2005)", "url": "https://news.microsoft.com/source/2005/04/07/global-availability-of-msn-messenger-and-msn-spaces-connects-people-around-the-world/", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2013-04-08",
+      "words": {
+        "zh": "中国大陆以外，开始把人搬去 Skype。先搬英文版，巴西葡萄牙语的排在最后。",
+        "en": "Everywhere outside mainland China, people began to be moved to Skype: English first, Brazilian Portuguese last."
+      },
+      "sources": [
+        { "title": "IT Pro, 18 February 2013", "url": "https://www.itpro.com/apps/19215/microsoft-delays-skype-migration-until-8-april", "retrieved": "2026-12-30" },
+        { "title": "窓の杜，2013 年 2 月 18 日", "url": "https://forest.watch.impress.co.jp/docs/news/20130218_588224.html", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2014-10-31",
+      "words": {
+        "zh": "中国大陆多留了一年半，到这天也停了。告别信里附了两美元，可以拿去打 Skype 电话。",
+        "en": "Mainland China had kept it a year and a half longer. This was the last day. The farewell email came with two dollars of Skype credit."
+      },
+      "sources": [
+        { "title": "TechNode, 29 August 2014", "url": "https://technode.com/2014/08/29/microsoft-messenger-shut-down-in-mainland-China/", "retrieved": "2026-12-30" },
+        { "title": "The Next Web, 29 August 2014", "url": "https://thenextweb.com/news/microsofts-iconic-msn-messenger-closing-china-last-market-remains", "retrieved": "2026-12-30" },
+        { "title": "人人都是产品经理：“小绿人”就这样灭了，2014 年 8 月 31 日", "url": "https://www.woshipm.com/it/103471.html", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "Two closing dates. Outside mainland China the move to Skype began on 8 April 2013 and was to end with Brazilian Portuguese on 30 April 2013 or later; some reports (TechNode, The Next Web, Gigazine) say March 2013, which was Microsoft's earlier plan. Mainland China closed on 31 October 2014. That last day is the one on the stone. The program was announced on 21 July 1999 and could be downloaded from midnight on 22 July."
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "sagrada-familia",
+  "kind": "stone",
+  "sort": "work",
+  "name": { "zh": "圣家堂", "en": "Sagrada Família" },
+  "line": { "zh": "盖了一百四十四年，还在盖", "en": "A hundred and forty-four years, and still building" },
+  "born": "1882-03-19",
+  "died": null,
+  "circa": null,
+  "done": null,
+  "doneAt": null,
+  "layers": [
+    {
+      "day": "1882-03-19",
+      "words": {
+        "zh": "巴塞罗那，放下第一块石头。画图的是另一位建筑师；第二年高迪接了过来，一做四十三年。",
+        "en": "In Barcelona the first stone was laid. The plans were another architect’s. Gaudí took over the following year, and it kept him for forty-three."
+      },
+      "sources": [
+        { "title": "Sagrada Família: History of the Temple", "url": "https://sagradafamilia.org/en/history-of-the-temple", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1926-06-10",
+      "words": {
+        "zh": "三天前，高迪在路上被电车撞倒。他穿得旧，没人认出来，送进了穷人的医院。前一年他刚看着一座钟楼完工。",
+        "en": "Three days earlier Gaudí had been knocked down by a tram. His clothes were old, nobody knew him, and he was taken to the hospital for the poor. The year before, he had seen one bell tower finished."
+      },
+      "sources": [
+        { "title": "Catalan News: Plaque on Gran Via", "url": "https://www.catalannews.com/culture/item/plaque-laid-on-gran-via-to-honor-antoni-gaudis-death", "retrieved": "2026-12-30" },
+        { "title": "Ara: How was Gaudí’s funeral?", "url": "https://en.ara.cat/culture/how-was-gaudi-s-funeral_1_5661658.html", "retrieved": "2026-12-30" },
+        { "title": "Sagrada Família: History of the Temple", "url": "https://sagradafamilia.org/en/history-of-the-temple", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "1936",
+      "words": {
+        "zh": "内战中，图纸和照片烧了，石膏模型砸了。三年后重新开工，靠的是捡回来的碎片，和从前印出来过的图。",
+        "en": "In the civil war the plans and photographs were burned and the plaster models smashed. Three years later the work went on, from the pieces that had been saved and the plans that had once been published."
+      },
+      "sources": [
+        { "title": "Sagrada Família: History of the Temple", "url": "https://sagradafamilia.org/en/history-of-the-temple", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2026-06-10",
+      "words": {
+        "zh": "高迪走了整整一百年。最高的那座塔有 172.5 米，这天晚上第一次亮了起来，来了大约十二万人。",
+        "en": "It was a hundred years to the day since Gaudí died. That evening the tallest tower, 172.5 metres high, was lit for the first time. About a hundred and twenty thousand people came."
+      },
+      "sources": [
+        { "title": "Euronews, 11 June 2026", "url": "https://www.euronews.com/2026/06/11/spectacular-opening-of-sagrada-familia-tower-draws-120000-people", "retrieved": "2026-12-30" },
+        { "title": "Sagrada Família: History of the Temple", "url": "https://sagradafamilia.org/en/history-of-the-temple", "retrieved": "2026-12-30" }
+      ]
+    },
+    {
+      "day": "2026-12-17",
+      "words": {
+        "zh": "市里、教区和建堂的人签了一份协议，一起商量正门那一面和门前的大台阶。那块地上现在住着人。哪年盖完，没有说。",
+        "en": "The city, the diocese and the builders signed an agreement about the main front and the great stairs before it. People live where the stairs would go. Nobody named a year for the end."
+      },
+      "sources": [
+        { "title": "Sagrada Família, 23 December 2026", "url": "https://sagradafamilia.org/-/generalitat-ajuntament-arquebisbat-i-sagrada-familia-segellen-l-alianca-per-a-la-culminacio-del-temple", "retrieved": "2026-12-30" },
+        { "title": "Ara, 23 December 2026", "url": "https://en.ara.cat/society/agreement-to-culminate-the-sagrada-familia-and-the-staircase_1_5952340.html", "retrieved": "2026-12-30" }
+      ]
+    }
+  ],
+  "note": "State in December 2026: not finished. The last piece of the cross on the central tower went up on 20 February 2026; the main (Glory) façade, its stairs, the baptistery, a chapel and the roofs are still to come. In June 2026 Ara reported about 80 per cent built and a forecast of around 2035; the December agreement gives no year and the mayor said there is no schedule. The line counts 1882 to 2026 and will need changing each year, or when it is finished."
+}
