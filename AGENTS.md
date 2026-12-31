@@ -174,6 +174,10 @@ Founder, 28 December 2026: "怎么让cold library真的在ai时代变成永恒 �
   a picture says it was made by AI** ("ai画的上面不要写ai画的"); the House Rules page says once which pictures are real and which are generated.
 - The three marks in stone on `/hundred-million-years` (`trace-*.jpg`) are drawings, rendered once from a height map with one low light; they are
   not photographs of Broome, Laetoli or Muna, and must not be captioned as such.
+- **One exhibition a month** (since 1 January 2027): `catalog/forever/months.json`, page `/exhibition/<YYYY-MM>`, a band on the front page after the three
+  gifts (the newest month that has begun). Works come only from the museum; they hang in the order of a day and the page goes from snow light to
+  night as it is read. Nothing on it explains that. Ends with one door to put something in. A month keeps its address after it ends. January 2027:
+  Snow, twelve works and River Snow. Styles `css/71-month.css`, test `tests/months.test.mjs`.
 - `/museum` hangs every plate in `catalog/plates` in one of seven rooms (`MUSEUM`). To add a work: add the plate the usual way (rights checked, see
   below), then its number to a room and, if it suits a page, to `PICS`.
 - **Twenty-one famous works came in on 28 December 2026** (founder: "都添加吧"), G-009201 to G-009221. Nineteen files are from the museums' own open-access

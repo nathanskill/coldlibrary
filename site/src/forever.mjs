@@ -100,7 +100,7 @@ const arrowR = '<span aria-hidden="true"> →</span>';
 
 export function foreverPages(ctx) {
   const root = ctx.root, open = ctx.open;
-  const days = json(root, 'days.json'), layers = json(root, 'layers.json').layers, prizes = json(root, 'prizes.json').prizes, fly = json(root, 'flyleaf-1.json');
+  const months = json(root, 'months.json').months, days = json(root, 'days.json'), layers = json(root, 'layers.json').layers, prizes = json(root, 'prizes.json').prizes, fly = json(root, 'flyleaf-1.json');
   const lines = fly.lines.filter((x) => !fly.off.includes(x.no));
   const mb = (ctx.seed.length / 1e6).toFixed(1) + ' MB';
   const recOf = (id) => open.byId.get(id) || open.plateById.get(id);
@@ -135,6 +135,47 @@ export function foreverPages(ctx) {
   // Streams and Mountains without End, whole: it starts at its right end and unrolls to the left, the way a handscroll is read.
   const longScroll = (lang) => { const { T } = P(lang), r = open.plateById.get('G-009216'); return `<div class="fv-long" tabindex="0" role="region" aria-label="${T('Streams and Mountains without End: scroll to the left', '溪山无尽图，往左看')}"><img src="/assets/img/streams-scroll.jpg" width="3086" height="496" alt="${esc(r.alt[lang])}" loading="lazy" decoding="async"></div>`; };
 
+  /* ------------------------------------------------------------------ 当月展 */
+  // One exhibition a month from the library's own museum (catalog/forever/months.json). The works hang in the order of a day, and the page
+  // itself goes from snow light to night as it is read; nothing says so. The front page shows the newest month that has begun.
+  const MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const ZHM = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二'];
+  const ym = new Date().toISOString().slice(0, 7), monthNow = [...months].reverse().find((m) => m.id <= ym) || months[0];
+  const monthName = (m, lang) => { const [y, k] = m.id.split('-').map(Number); return lang === 'zh' ? `${y} 年 ${k} 月` : `${MON[k - 1]} ${y}`; };
+  const monthKick = (m, lang) => { const k = +m.id.split('-')[1]; return lang === 'zh' ? D(`${ZHM[k - 1]}月展`) : esc(MON[k - 1]); };
+  const monthBand = (lang) => {
+    if (!monthNow) return '';
+    const { T, H, to } = P(lang), m = monthNow, r = open.plateById.get(m.cover);
+    return `<a class="mo-band" href="${to('exhibition/' + m.id)}"><span class="fv-wrap"><span class="mo-pic">${plateImg(lang, r, '(min-width: 900px) 640px, 100vw', ' loading="lazy" decoding="async"')}</span><span class="mo-tx"><small>${monthKick(m, lang)}</small><b>${H(m.title.en, m.title.zh)}</b><span>${T(m.line.en, m.line.zh)}</span><i>${T('Go in', '进去看')}${arrowR}</i></span></span></a>`;
+  };
+  // A short poem is hung whole, from its own files in the Open Stacks.
+  const poemText = (w) => { const d = join(root, 'catalog/stacks', w.shelf, `${w.id}-${w.slug}`), rd = (f) => readFileSync(join(d, f), 'utf8').trim(); return { zh: rd('text.zh-Hans.md'), en: rd('translation.en.md') }; };
+  months.forEach((m) => {
+    m.works.forEach((id) => { if (!open.plateById.get(id)) throw new Error(`months.json ${m.id}: ${id} is not in the museum`); });
+    if (!open.plateById.get(m.cover)) throw new Error(`months.json ${m.id}: cover ${m.cover} is not in the museum`);
+    const poem = m.poem && open.byId.get(m.poem.work);
+    if (m.poem && !poem) throw new Error(`months.json ${m.id}: ${m.poem.work} is not on the shelves`);
+    page({
+      slug: 'exhibition/' + m.id, bodyClass: 'fv-month',
+      title: (lang) => (lang === 'zh' ? `${ZHM[+m.id.split('-')[1] - 1]}月展：${m.title.zh}` : `${MON[+m.id.split('-')[1] - 1]}: ${m.title.en}`),
+      description: both(`${m.line.en} ${m.works.length} works from the library's museum, ${monthName(m, 'en')}.`, `${m.line.zh}冷冻图书馆${monthName(m, 'zh')}的展，${m.works.length} 件都来自馆里的博物馆。`),
+      image: both(`/assets/plates/${m.cover}.jpg`, `/assets/plates/${m.cover}.jpg`),
+      render: (lang) => {
+        const { T, H, to } = P(lang), n = m.works.length;
+        // Where the page turns to night, the words turn light.
+        const one = (id, i) => { const r = open.plateById.get(id), tall = r.image.height > r.image.width * 1.1;
+          return `<figure class="mo-w${tall ? ' t' : ''}${i >= n * 0.55 ? ' nt' : ''}"><a href="${plateHref(lang, r)}">${plateImg(lang, r, tall ? '(min-width: 600px) 46vh, 72vw' : '(min-width: 1100px) 1040px, 92vw', i ? ' loading="lazy" decoding="async"' : ' fetchpriority="high" decoding="async"')}</a><figcaption><a href="${plateHref(lang, r)}">${nameOf(r, lang)}</a><small>${byOf(r, lang)}${lang === 'zh' ? S('，' + yearOf(r, lang)) : ', ' + yearOf(r, lang)}</small></figcaption></figure>`; };
+        const verse = poem ? (() => { const ex = poemText(poem), zh = String(ex.zh || '').split(/(?<=[。！？])\s*|\n/).map((x) => x.trim()).filter(Boolean), en = String(ex.en || '').split(/\n| \/ /).map((x) => x.trim()).filter(Boolean);
+          return `<blockquote class="mo-poem"><a href="${workHref(lang, poem)}">${lang === 'zh' ? `<span class="z">${zh.map((x) => `<span>${x.split(/(?<=，)/).map((h) => `<span>${D(h)}</span>`).join('')}</span>`).join('')}</span><span class="e" lang="en">${en.map((x) => `<span>${esc(x)}</span>`).join('')}</span>` : `<span class="e">${en.map((x) => `<span>${esc(x)}</span>`).join('')}</span><span class="z" lang="zh-CN">${zh.map((x) => `<span>${S(x)}</span>`).join('')}</span>`}</a><footer>${lang === 'zh' ? S(`${poem.author.zh}《${poem.title.zh}》`) : `${esc(poem.author.en)}, <em>${esc(poem.title.en)}</em>`}</footer></blockquote>`; })() : '';
+        const hung2 = m.works.map((id, i) => one(id, i) + (poem && i + 1 === m.poem.after ? verse : '')).join('');
+        const other = months.filter((x) => x !== m);
+        return `<div class="mo-page"><header class="mo-head fv-wrap"><p class="mo-k">${monthKick(m, lang)}<span>${lang === 'zh' ? S(monthName(m, 'zh')) : esc(m.id.slice(0, 4))}</span></p><h1>${H(m.title.en, m.title.zh)}</h1><p class="mo-line">${T(m.line.en, m.line.zh)}</p></header>
+<div class="mo-hang">${hung2}</div>
+<section class="mo-close fv-wrap">${m.close.en.map((x, i) => `<p${i ? '' : ' class="a"'}>${(i ? T : H)(x, m.close.zh[i])}</p>`).join('')}<p class="mo-go"><a href="${to(m.go.to)}">${T(m.go.en, m.go.zh)}${arrowR}</a></p>${other.length ? `<p class="mo-more">${other.map((x) => `<a href="${to('exhibition/' + x.id)}">${monthKick(x, lang)} ${H(x.title.en, x.title.zh)}</a>`).join('')}</p>` : ''}<p class="mo-more"><a href="${to('museum')}">${T(`All ${open.plates.length} works in the museum`, `博物馆里的 ${open.plates.length} 件`)}${arrowR}</a></p></section></div>`;
+      },
+    });
+  });
+
   /* ------------------------------------------------------------------ front page */
   page({
     slug: '', bodyClass: 'fv-home fv-over',
@@ -156,7 +197,7 @@ export function foreverPages(ctx) {
       return `<div class="fv-front"><h1 class="fv-gh">${T('Cold Library', '冷冻图书馆')}</h1>${['sea', 'reader', 'near', 'homer'].map(door).join('')}<section class="fv-gifts"><div class="fv-wrap"><h2 class="fv-gh">${T('Three things to give', '往外给三样东西')}</h2><div class="gs">
 ${gift('make-it-real', 'Make It Real', '显化', 'what has not happened yet', '还没发生的', 'Make a wish to the universe and let a lamp go.', '向宇宙许个愿，放一盏灯。', 'Let one go', '放一盏')}
 ${gift('eternal-cemetery', 'Eternal Cemetery', '永恒墓地', 'what is over', '已经过去的', 'A person, a cat, a website that closed: each can have a stone.', '一个人，一只猫，一个关掉的网站，都能有块碑。', 'Go in', '进去看看')}
-${gift('eternal-prize', 'Eternal Prize', '永恒奖', 'for the works', '给作品', 'Most of the authors can no longer come. Accept it for them.', '作者多半领不到了，你替他领。', 'Accept it', '去领')}</div></div></section><a class="co-front" href="${to('new')}"><span class="fv-wrap"><b>${H('Put yours in', '把你的放进来')}</b><span>${T('Pictures, a voice, words. Each time freezes one layer; old layers cannot be changed, new ones go on top.', '照片、录音、文字。放一次，冻一层；以前的改不了，只能往上加。')}</span><i>${T('Make a wish, or raise a stone', '许个愿，或者立块碑')}${arrowR}</i></span></a>${today}${wall}</div>`;
+${gift('eternal-prize', 'Eternal Prize', '永恒奖', 'for the works', '给作品', 'Most of the authors can no longer come. Accept it for them.', '作者多半领不到了，你替他领。', 'Accept it', '去领')}</div></div></section>${monthBand(lang)}<a class="co-front" href="${to('new')}"><span class="fv-wrap"><b>${H('Put yours in', '把你的放进来')}</b><span>${T('Pictures, a voice, words. Each time freezes one layer; old layers cannot be changed, new ones go on top.', '照片、录音、文字。放一次，冻一层；以前的改不了，只能往上加。')}</span><i>${T('Make a wish, or raise a stone', '许个愿，或者立块碑')}${arrowR}</i></span></a>${today}${wall}</div>`;
     },
   });
 
@@ -358,7 +399,7 @@ ${ahead}
 ${block('To put in', '放进来的', [li('new', 'Make a wish or raise a stone', '许个愿，立块碑', T('pictures, a voice, words', '照片、录音、文字'))])}
 ${block('To give', '往外给的', [li('make-it-real', 'Make It Real', '显化', T('what has not happened yet', '还没发生的')), li('eternal-cemetery', 'Eternal Cemetery', '永恒墓地', T('what is over', '已经过去的')), li('eternal-prize', 'Eternal Prize', '永恒奖', T('for the works', '给作品')), li('eternal-room', 'The Eternal Room', '永恒屋', T('seal a wish until a day', '封一句话，到日子再拆')), li('/cold-library.zip', 'The whole library', '整座馆', mb)])}
 ${block('To go by', '往前走的', [li('hundred-million-years', 'A Hundred Million Years', '一亿年'), li('first-hundred', 'The First Hundred Years', '头一百年', T('a page a day', '一天一页')), li('flyleaf/1', 'Flyleaf of volume 1', '第一册扉页', T(fly.by.en, fly.by.zh))])}
-${block('To read', '收着的', [li('open-stacks', 'Open Stacks', '开架书库', w(open.works.length, 'works in full', '部全文')), li('books', 'Catalogue', '书目', w(ctx.cat.books.length, 'books', '本')), li('music', 'Record Room', '唱片室', w(ctx.cat.albums.length, 'albums', '张')), li('museum', 'Museum', '博物馆', w(open.plates.length, 'works', '件')), li('matcha', 'Matcha', '抹茶', T('how to whisk a bowl', '怎么打一碗')), li('charts', 'Charts', '榜单'), li('reference', 'Reference Room', '资料室', w(ctx.ref.entries.length, 'open resources', '个')), li('open-stacks/claude', 'Claude’s shelf', 'Claude 的书架')])}
+${block('To read', '收着的', [li('open-stacks', 'Open Stacks', '开架书库', w(open.works.length, 'works in full', '部全文')), li('books', 'Catalogue', '书目', w(ctx.cat.books.length, 'books', '本')), li('music', 'Record Room', '唱片室', w(ctx.cat.albums.length, 'albums', '张')), li('museum', 'Museum', '博物馆', w(open.plates.length, 'works', '件')), ...months.slice().reverse().map((m) => li('exhibition/' + m.id, `${MON[+m.id.split('-')[1] - 1]}: ${m.title.en}`, `${ZHM[+m.id.split('-')[1] - 1]}月展：${m.title.zh}`, T(monthName(m, 'en'), monthName(m, 'zh')))), li('matcha', 'Matcha', '抹茶', T('how to whisk a bowl', '怎么打一碗')), li('charts', 'Charts', '榜单'), li('reference', 'Reference Room', '资料室', w(ctx.ref.entries.length, 'open resources', '个')), li('open-stacks/claude', 'Claude’s shelf', 'Claude 的书架')])}
 ${block('To keep', '留人留事的', [li('exhibits', 'Exhibits', '展位'), li('plaques', 'Plaques', '铭牌'), li('memorial', 'Memorial', '纪念'), li('wardens', 'Wardens', '守馆人'), li('accession', 'Front Desk', '前台'), li('collect', 'Collection Desk', '领取处'), li('sealed', 'Sealed layer', '封存层'), li('vault', 'Cold Vault', '冷库')])}
 ${block('The house', '这座馆', [li('2026', 'The library of 2026', '2026 年的旧馆', T('as it was', '原样留着')), li('about', 'About', '关于'), li('rules', 'House rules', '馆规'), li('librarians', 'Librarians', '馆员'), li('warm-room', 'The Warm Room', '暖房')])}</div></div>`;
     },

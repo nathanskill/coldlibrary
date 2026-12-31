@@ -1,0 +1,18 @@
+{
+  "about": "One exhibition a month, hung from the library's own museum (site/src/forever.mjs, 'month'). The front page shows the newest month that has begun. A month keeps its address after it ends. `works` hang in this order; `poem` is a work from the Open Stacks set after the work numbered `after`. Nothing on these pages says how to read them: the order does it.",
+  "months": [
+    {
+      "id": "2027-01",
+      "title": { "en": "Snow", "zh": "雪" },
+      "line": { "en": "Twelve snows, from first light to night.", "zh": "从天亮到夜里，十二幅雪。" },
+      "cover": "G-009001",
+      "works": ["G-009006", "G-009048", "G-009215", "G-009036", "G-009013", "G-009016", "G-009014", "G-009002", "G-009047", "G-009050", "G-009001", "G-009019"],
+      "poem": { "work": "S-001001", "after": 6 },
+      "close": {
+        "en": ["Snow comes down a layer at a time.", "So does this library: each time you put something in, one layer freezes."],
+        "zh": ["雪是一层一层下的。", "这里也是：放一次，冻一层。"]
+      },
+      "go": { "to": "new", "en": "Put a layer in", "zh": "放一层进来" }
+    }
+  ]
+}

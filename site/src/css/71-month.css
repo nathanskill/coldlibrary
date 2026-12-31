@@ -1,0 +1,80 @@
+/* ---------- 当月展, the exhibition of the month (site/src/forever.mjs 'month', catalog/forever/months.json) ----------
+   On the front page: one picture, the month, its title, one line, a door. Its own page hangs the works in the order of a day and the paper
+   itself goes from snow light to night as it is read; where it is dark the words turn light (.nt). Nothing explains this. */
+
+/* the band on the front page */
+.fv a.mo-band { display: block; margin: 40px 0 0; padding: 0 0 34px; background: var(--pp); color: var(--i); }
+.mo-band .fv-wrap { display: flex; flex-direction: column; }
+.mo-pic { display: block; margin: 0 calc(-1 * var(--gut)); }
+.mo-pic img { display: block; width: 100%; height: auto; }
+.mo-tx { display: flex; flex-direction: column; padding-top: 22px; }
+.mo-tx small { font-size: 15px; letter-spacing: .14em; color: var(--m); }
+.fv:lang(en) .mo-tx small { letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
+.fv .mo-tx b { font-family: var(--d); font-size: 76px; line-height: 1.12; letter-spacing: .04em; margin-top: 2px; }
+.fv:lang(en) .mo-tx b { font-size: 60px; letter-spacing: -.01em; }
+.mo-tx > span { font-size: 18px; color: var(--m); margin-top: 6px; }
+.fv .mo-tx i { font-style: normal; color: var(--lk); margin-top: 16px; font-size: 17px; }
+.fv a.mo-band:hover .mo-tx i { color: var(--i); }
+@media (min-width: 760px) {
+  .fv a.mo-band { margin-top: 64px; padding: 64px 0; }
+  .mo-band .fv-wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 56px; align-items: end; }
+  .mo-pic { margin: 0; } .mo-pic img { box-shadow: 0 1px 2px rgba(10, 20, 30, .08), 0 22px 44px -28px rgba(10, 20, 30, .45); }
+  .mo-tx { padding: 0 0 6px; }
+  .fv .mo-tx b { font-size: 132px; line-height: 1.02; margin-top: 14px; }
+  .fv:lang(en) .mo-tx b { font-size: 96px; }
+  .mo-tx > span { font-size: 20px; margin-top: 14px; }
+}
+
+/* the month's own page */
+.fv-month { --mo-0: #F4F3EF; --mo-1: #EEF0EE; --mo-2: #DCE2E3; --mo-3: #A9B5BB; --mo-4: #56676F; --mo-5: #24353F; --mo-6: #101B23; --mo-7: #0C151C; --p: var(--mo-0); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .fv-month { --mo-0: #22313A; --mo-1: #22313A; --mo-2: #1F2E37; --mo-3: #1B2A33; --mo-4: #16242D; --mo-5: #122029; --mo-6: #0E1A22; --mo-7: #0C151C; } }
+:root[data-theme="dark"] .fv-month { --mo-0: #22313A; --mo-1: #22313A; --mo-2: #1F2E37; --mo-3: #1B2A33; --mo-4: #16242D; --mo-5: #122029; --mo-6: #0E1A22; --mo-7: #0C151C; }
+.fv-month main { padding-bottom: 0; }
+.mo-page { background: linear-gradient(var(--mo-0) 0%, var(--mo-1) 18%, var(--mo-2) 38%, var(--mo-3) 52%, var(--mo-4) 60%, var(--mo-5) 68%, var(--mo-6) 82%, var(--mo-7) 100%); }
+.mo-head { text-align: center; padding-top: clamp(56px, 12vh, 132px); }
+.mo-k { font-size: 15px; letter-spacing: .14em; color: var(--m); display: flex; justify-content: center; gap: 14px; }
+.mo-k span { letter-spacing: .04em; }
+.fv:lang(en) .mo-k { letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
+.fv .mo-head h1 { font-family: var(--d); font-size: clamp(120px, 34vw, 240px); line-height: 1.04; letter-spacing: .02em; margin: 6px 0 0; }
+.fv:lang(en) .mo-head h1 { font-size: clamp(84px, 24vw, 168px); letter-spacing: -.02em; line-height: 1; margin-top: 14px; }
+.mo-line { font-size: clamp(17px, 4.6vw, 22px); color: var(--m); margin-top: 10px !important; }
+
+.mo-hang { display: flex; flex-direction: column; align-items: center; gap: clamp(88px, 15vh, 190px); padding: clamp(72px, 13vh, 150px) 0 clamp(96px, 16vh, 200px); }
+.mo-w { margin: 0; display: flex; flex-direction: column; align-items: center; max-width: 100%; }
+.mo-w > a { display: block; line-height: 0; }
+.mo-w img { display: block; width: min(92vw, 1040px); height: auto; box-shadow: 0 1px 2px rgba(10, 20, 30, .1), 0 24px 48px -30px rgba(10, 20, 30, .5); }
+.mo-w.t img { width: auto; height: min(78vh, 860px); max-width: 84vw; }
+.mo-w figcaption { text-align: center; margin-top: 18px; padding: 0 var(--gut); line-height: 1.5; }
+.fv .mo-w figcaption a { color: var(--i); font-size: 17px; }
+.mo-w figcaption small { display: block; font-size: 14px; color: var(--m); margin-top: 2px; }
+.mo-w.nt, .mo-close, .mo-poem { --i: #E6EEEE; --m: #93AAB3; --lk: #FFE3B3; }
+.mo-w.nt img { box-shadow: 0 0 0 1px rgba(255, 255, 255, .04), 0 24px 60px -30px rgba(0, 0, 0, .8); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .mo-w { --i: #E6EEEE; --m: #93AAB3; } }
+:root[data-theme="dark"] .mo-w { --i: #E6EEEE; --m: #93AAB3; }
+
+/* the poem, where the light goes */
+.mo-poem { margin: 0; padding: 0 var(--gut); text-align: center; --i: #13222B; --m: #4A5B63; }
+.mo-poem > a { display: flex; flex-direction: column; align-items: center; gap: 18px; color: var(--i); }
+.mo-poem .z { display: flex; flex-direction: column; gap: 4px; font-family: var(--d); font-size: clamp(30px, 8.4vw, 50px); letter-spacing: .22em; line-height: 1.5; color: var(--i); padding-left: .22em; }
+.mo-poem .z > span > span { display: inline-block; }
+.mo-poem .e span { display: block; text-wrap: balance; }
+.mo-poem .e { text-wrap: balance; font-size: clamp(16px, 4.2vw, 19px); font-style: italic; color: var(--m); line-height: 1.7; }
+.fv:lang(en) .mo-poem .e { font-style: normal; font-size: clamp(19px, 5vw, 30px); color: var(--i); line-height: 1.5; }
+.fv:lang(en) .mo-poem .z { font-family: var(--t); font-size: 17px; letter-spacing: .16em; color: var(--m); flex-direction: row; gap: 1em; flex-wrap: wrap; justify-content: center; }
+.mo-poem footer { margin-top: 18px; font-size: 14px; color: var(--m); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .mo-poem { --i: #E6EEEE; --m: #93AAB3; } }
+:root[data-theme="dark"] .mo-poem { --i: #E6EEEE; --m: #93AAB3; }
+
+/* where the night ends: one door */
+.mo-close { text-align: center; padding-bottom: clamp(96px, 16vh, 180px); }
+.fv .mo-close .a { font-family: var(--d); font-size: clamp(30px, 8vw, 48px); line-height: 1.35; letter-spacing: .06em; color: var(--i); }
+.fv:lang(en) .mo-close .a { letter-spacing: 0; font-size: clamp(28px, 7vw, 42px); }
+.mo-close p + p { margin-top: 10px !important; font-size: clamp(17px, 4.6vw, 20px); color: var(--m); }
+.fv .mo-close .mo-go { margin-top: 30px !important; font-size: 19px; }
+.fv .mo-close .mo-go a { color: var(--lk); border-bottom: 1px solid rgba(255, 227, 179, .45); padding-bottom: 3px; }
+.fv .mo-close .mo-go a:hover { color: #fff; }
+.mo-close .mo-more { margin-top: 44px !important; font-size: 14.5px !important; display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 22px; }
+.mo-close .mo-more + .mo-more { margin-top: 10px !important; }
+.fv .mo-close .mo-more a { color: var(--m); } .fv .mo-close .mo-more a:hover { color: var(--i); }
+.fv-month .fv-foot { background: var(--mo-7); --i: #E6EEEE; --m: #93AAB3; --h: #253844; }
+@media print { .mo-page { background: none; } .mo-w.nt, .mo-close, .mo-poem { --i: #13222B; --m: #55666E; } }
