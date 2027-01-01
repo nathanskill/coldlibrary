@@ -7,7 +7,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { esc } from './lib.mjs';
 import { plateHref } from './stacks.mjs';
-import { says, marked, share } from './calls.mjs';
+import { says, marked, share, BANNED } from './calls.mjs';
 
 const both = (en, zh) => ({ en, zh });
 const https = (s) => { try { return new URL(s).protocol === 'https:'; } catch { return false; } };
@@ -25,7 +25,7 @@ export function checkAccounts(d) {
     if (!Array.isArray(p.links) || !p.links.length || !p.links.every((l) => l.zh && (!two || l.en) && (typeof l.url === 'string' ? https(l.url) : l.url && https(l.url.zh) && https(l.url.en)))) bad.push(`${p.id}: links to their own pages, https`);
   }
   if (!(d.china || []).length || !(d.abroad || []).length) bad.push('china and abroad: at least one each');
-  const hit = /[!！]|永生|数字分身|AI ?复活|永远陪伴|来得及/.exec(JSON.stringify(d)); if (hit) bad.push(`words: "${hit[0]}" is not said here`);
+  const hit = BANNED.exec(JSON.stringify(d)); if (hit) bad.push(`words: "${hit[0]}" is not said here`);
   return bad;
 }
 export function loadAccounts(root) {

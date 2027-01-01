@@ -32,7 +32,7 @@
     "go": {"zh": "去官网投", "en": "Go to the form"},
     "how": {"zh": "怎么投", "en": "How to enter"},
     "steps": [
-      {"zh": ["写一句", "写星星，或者和星星有关的。五七五行，自由写也行，不用季语。要自己写的，没发表过的。"], "en": ["Write one", "About the stars, or anything to do with them. Your own, and unpublished. Only one is taken from each person."]},
+      {"zh": ["写一句", "写星星，或者和星星有关的。五七五可以，自由写也可以，不用季语。要自己写的，没发表过的。"], "en": ["Write one", "About the stars, or anything to do with them. Your own, and unpublished. Only one is taken from each person."]},
       {"zh": ["打开投稿表", "表是日文的，官网让用浏览器翻译。不是日文的，选 `海外の部`。"], "en": ["Open the form", "It is in Japanese; the site suggests your browser’s translation. For anything not in Japanese, choose `海外の部`."]},
       {"zh": ["地址写准", "奖状按这个地址寄。写错退回去，不再寄第二次。"], "en": ["Write your address with care", "A certificate would go there. If it comes back, it is not sent again."]},
       {"zh": ["也可以寄信", "报名纸寄到 `〒576-0016 大阪府交野市星田2-5-14 星田神社` 写明 `星の俳句コンテスト係`。看邮戳，邮费自己出。"], "en": ["Or send it by post", "To `〒576-0016 大阪府交野市星田2-5-14 星田神社` Mark it `星の俳句コンテスト係`. The postmark counts; you pay the postage."]}

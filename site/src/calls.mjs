@@ -38,7 +38,7 @@ const realDay = (s) => /^\d{4}-\d\d-\d\d$/.test(s || '') && !Number.isNaN(Date.p
 const https = (s) => { try { return new URL(s).protocol === 'https:'; } catch { return false; } };
 // Words on somebody else's screen stand in backticks. One that is wider than a line of a phone, an address to write on a parcel, gets a line of its own.
 const long = (s) => [...s].reduce((n, x) => n + (/[\u3000-\u9fff\uff00-\uffef]/.test(x) ? 2 : 1), 0) > 38;
-const BANNED = /[!！]|永生|数字分身|AI ?复活|永远陪伴|来得及|immortal|digital twin|resurrect|forever with you/i;
+export const BANNED = /[!！]|永生|数字分身|AI ?复活|永远陪伴|来得及|immortal|digital twin|resurrect|forever with you/i;
 
 /** What is wrong with a call, in plain words; an empty list when nothing is. `name` is the file's name without .json. */
 export function checkCall(c, name = c && c.id) {
@@ -169,20 +169,20 @@ export function callPages(calls, open, P, { plateImg, brief, accounts = false },
     slug: 'send-out', bodyClass: 'fv-dark fv-over fv-send', scripts: ['forever', 'calls'],
     title: both('Send something out: where a name, a letter or a voice can go', '送出去：名字、信和声音能去的地方'),
     description: both('A name, a letter or a voice can go where we cannot. Who is collecting and until when; and where to save a web page, write to the future, or make a will.',
-      '名字、信和声音，能去我们去不了的地方。谁在收，几号截止，怎么投。想存一个网页、给未来写信、立遗嘱，去哪里办，一行一条，直接跳官网。'),
+      '名字、信和声音，能去我们去不了的地方。谁在收，几号截止，怎么投。想存一个网页、给未来写信、立遗嘱，也写着去哪里办。'),
     image: share('send-out', 'G-009022'),
     render: (lang) => {
-      const { T, Z, H, to } = says(P, lang), r = plate('G-009022');
+      const { T, Z, H, to } = says(P, lang), r = plate('G-009022'), first = live.filter((c) => c.front);
       const next = (c, i) => `<a class="so-btn so-light" href="${to('send-out/' + c.id)}" ${when(c)}${i ? ' hidden' : ''}>${T(c.title.en, c.title.zh)}${on}</a>`;
       const rows = (g) => always.filter((c) => c.group === g), list = (g) => `<ul>${rows(g).map((c) => row(lang, c)).join('')}</ul>`;
       // a part of the wall: one work beside the rows
       const part = (id, pic, h, inner) => { const w = plate(pic); return `<section class="so-part" id="${id}"><p class="so-side"><a href="${plateHref(lang, w)}">${plateImg(lang, w, '(min-width: 900px) 400px, 100vw', ' loading="lazy" decoding="async"')}<span>${brief(w, lang)}</span></a></p><div><h2>${h}</h2>${inner}</div></section>`; };
       const errands = Object.keys(GROUPS).filter((g) => g !== 'collect' && (rows(g).length || (g === 'accounts' && accounts)));
       return `<section class="fv-hero so-hero" data-pic="two"><picture>${plateImg(lang, r, '(max-width: 599px) 230vw, 100vw', ' fetchpriority="high" decoding="async"')}</picture>
-<div class="fv-hero-tx"><h1 class="fv-h">${H('Send Something Out', '送出去')}</h1><p class="fv-sub">${lang === 'zh' ? '<span lang="en">Send Something Out</span>' : `<span lang="zh-CN">${S('送出去')}</span>`}</p><p class="so-lead">${Z('A name, a letter or a voice can go where we cannot.', '名字、信和声音，能去我们去不了的地方。')}</p><p class="so-go" data-so-strip>${live.filter((c) => c.front).map(next).join('')}${always.length ? `<a class="so-btn so-light" href="#always" data-plain${live.length ? ' hidden' : ''}>${T('Always collecting', '一直在收的')}</a>` : ''}</p></div>
+<div class="fv-hero-tx"><h1 class="fv-h">${H('Send Something Out', '送出去')}</h1><p class="fv-sub">${lang === 'zh' ? '<span lang="en">Send Something Out</span>' : `<span lang="zh-CN">${S('送出去')}</span>`}</p><p class="so-lead">${Z('A name, a letter or a voice can go where we cannot.', '名字、信和声音，能去我们去不了的地方。')}</p><p class="so-go" data-so-strip>${first.map(next).join('')}${always.length ? `<a class="so-btn so-light" href="#always" data-plain${first.length ? ' hidden' : ''}>${T('Always collecting', '一直在收的')}</a>` : ''}</p></div>
 ${bar(lang, r)}</section>
-<div class="so-wall fv-wrap">${always.length ? `<p class="so-jump"><a href="#always">${T('Always collecting', '一直在收的')}</a><a href="#errands">${T('Get it done there', '这些事，去那里办')}</a></p>` : ''}<section data-so-live${live.length ? '' : ' hidden'}><h2 class="fv-gh">${T('Collecting now', '现在在收的')}</h2>${live.map((c) => item(lang, c)).join('\n')}</section>
-${always.length ? part('always', 'G-009034', H(GROUPS.collect.en, GROUPS.collect.zh), list('collect')) + '\n' + part('errands', 'G-008009', H('Get it done there', '这些事，去那里办'), errands.map((g) => `<h3>${H(GROUPS[g].en, GROUPS[g].zh)}</h3>${g === 'accounts' ? own(lang) : list(g)}${g === 'will' ? `<p class="so-aside">${T('What is kept in this library is not a legal will.', '馆里的文件不是法律遗嘱。')}</p>` : ''}`).join('')) : ''}
+<div class="so-wall fv-wrap">${always.length ? `<p class="so-jump"><a href="#always">${T('Always collecting', '一直在收的')}</a><a href="#errands">${T('Better done elsewhere', '这些事，去那里办')}</a></p>` : ''}<section data-so-live${live.length ? '' : ' hidden'}><h2 class="fv-gh">${T('Collecting now', '现在在收的')}</h2>${live.map((c) => item(lang, c)).join('\n')}</section>
+${always.length ? part('always', 'G-009034', H(GROUPS.collect.en, GROUPS.collect.zh), list('collect')) + '\n' + part('errands', 'G-008009', H('Better done elsewhere', '这些事，去那里办'), errands.map((g) => `<h3>${H(GROUPS[g].en, GROUPS[g].zh)}</h3>${g === 'accounts' ? own(lang) : list(g)}${g === 'will' ? `<p class="so-aside">${T('What is kept in this library is not a legal will.', '馆里的文件不是法律遗嘱。')}</p>` : ''}`).join('')) : ''}
 <section class="so-past" data-so-past${past.length ? '' : ' hidden'}><h2>${H('Closed', '已经截止')}</h2>${past.map((c) => item(lang, c)).join('\n')}</section>
 <p class="so-foot">${T('All of these are run by others. We only point the way.', '都是别人办的，我们只指路。')}</p></div>
 <a class="co-front so-in" href="${to('new')}"><span class="fv-wrap"><b>${H('Put something in', '放进来')}</b><span>${Z('What should stay goes into the ice here: pictures, a voice, words.', '想留下的，冻在馆里：照片、录音、文字。')}</span><i>${T('Make a wish, or raise a stone', '许个愿，或者立块碑')}${on}</i></span></a>${words(lang)}`;
@@ -196,7 +196,7 @@ ${always.length ? part('always', 'G-009034', H(GROUPS.collect.en, GROUPS.collect
       title: p.title, description: p.description,
       image: share('call-' + c.id, c.plate),
       render: (lang) => {
-        const { T, Z, H, to } = says(P, lang), zh = lang === 'zh', long = Math.max(...p.h1[lang].map((s) => [...s].length)), L = (v) => v[lang];
+        const { T, Z, H, to } = says(P, lang), zh = lang === 'zh', widest = Math.max(...p.h1[lang].map((s) => [...s].length)), L = (v) => v[lang];
         const host = clock(c.closes, offset(c.closes)), theirs = zh ? `${c.zone.zh} ${dayIn(host, 'zh')} ${host.t}` : `${host.t} ${c.zone.en}, ${dayIn(host, 'en', true)}`;
         const who = c.host.zh.split('，')[0], by = who + (/[a-z\d]$/i.test(who) ? ' ' : ''); // 利迪策纪念馆，捷克 → 利迪策纪念馆办的
         const qa = (q, a) => `<div><dt>${zh ? D(q) : esc(q)}</dt><dd>${a}</dd></div>`;
@@ -204,7 +204,7 @@ ${always.length ? part('always', 'G-009034', H(GROUPS.collect.en, GROUPS.collect
         const closing = c.day_only ? qa(zh ? '几号截止' : 'When does it close?', Z(`${byDay(c, 'en', true)}. The host gives no hour.`, `${byDay(c, 'zh', true)}。官网没写几点。`))
           : qa(zh ? '几点截止' : 'When does it close?', `<span data-when data-year>${T(closesText(c, 'en', true), closesText(c, 'zh', true))}</span><span data-theirs="${offset(c.closes)}"${!zh || offset(c.closes) === 480 ? ' hidden' : ''}><br>${T(theirs, theirs)}</span>`);
         return `<article ${when(c)} data-call="${c.id}" class="so-page${shut ? ' shut' : ''}"><section class="fv-hero so-hero so-sky" data-pic="${c.plate}"><picture>${plateImg(lang, r, '(max-width: 599px) 230vw, 100vw', ' fetchpriority="high" decoding="async"')}</picture>${p.here ? `<span class="so-here"><i></i>${T(p.here.en, p.here.zh)}</span>` : ''}
-<div class="fv-hero-tx"><h1 class="fv-h l${zh ? long : 'x'}">${L(p.h1).map((s) => `<span>${zh ? D(s) : esc(s)}</span>`).join(' ')}</h1><p class="so-lead so-on">${Z(p.say.en, p.say.zh)}</p><p class="so-lead so-off">${Z(p.said.en, p.said.zh)}</p></div>
+<div class="fv-hero-tx"><h1 class="fv-h l${zh ? widest : 'x'}">${L(p.h1).map((s) => `<span>${zh ? D(s) : esc(s)}</span>`).join(' ')}</h1><p class="so-lead so-on">${Z(p.say.en, p.say.zh)}</p><p class="so-lead so-off">${Z(p.said.en, p.said.zh)}</p></div>
 <div class="so-do"><p class="so-go"><a class="so-btn so-on" href="${esc(c.url)}"${ext}>${T(p.go ? p.go.en : 'Go to the official page', p.go ? p.go.zh : '去官网')}${up}</a>${c.after ? `<a class="so-btn so-off" href="${esc(c.after.url)}"${ext}>${T(c.after.en, c.after.zh)}${up}</a>` : ''}</p>
 <p class="so-until"><b data-left>${due(lang, c, shut)}</b><span class="so-on">${hour(lang, c)}</span></p></div>
 ${bar(lang, r)}</section>
