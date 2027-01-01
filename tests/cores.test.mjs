@@ -624,3 +624,9 @@ test('the keeper can delete for good, but only what is hidden already', async (t
   assert.match(await desk('drop', id), /is deleted/); assert.equal((await call('/api/cores?id=' + id)).status, 410);
   await assert.rejects(desk('show', id), /nothing is left/);
 });
+
+test('the box that opens inside a wish colours itself, not the shelves, whose rows carry data-form as well', () => {
+  const css = readFileSync(new URL('../site/src/css/76-core.css', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+  const named = [...css.matchAll(/[^{}]*\[data-form\][^{}]*(?=\{)/g)].flatMap((m) => m[0].split(',')).filter((x) => x.includes('[data-form]'));
+  assert.ok(named.length); for (const x of named) assert.match(x.trim(), /^\.co-ice\b/);
+});
