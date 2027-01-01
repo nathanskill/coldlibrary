@@ -179,6 +179,9 @@ Founder's direction, 1 January 2027: no need to invent occasions of our own. Gat
 - Wills: a plain sentence on which counter to go to, and always "馆里的文件不是法律遗嘱".
 - The lead speaks of names, letters and voices, and each of the three has a place on the page. Change one and change all: title, description and lead in
   `calls.mjs`, the plain line of the front page (same file), the row in the contents (`forever.mjs`), `llms.txt` (`build.mjs`), and the share pictures.
+- **Once a week: `node tools/calls-check.mjs`.** It asks every outside address on these pages whether it still opens, counts the days of the dated calls
+  ("soon" from two weeks before, "closed" after), and names what was last compared with the official pages more than 30 days ago. It only reads;
+  it leaves with 1 when there is something to do. After reading a page again, put the day into `checked`, also when nothing had changed.
 - Share pictures are the page's own hero cut at 1200 × 630 (`assets/img/call-<id>-zh.jpg`, `-en.jpg`, `send-out-accounts-…`); without one the plate is used.
 - In these pages Chinese breaks between phrases (`.so-p`) and a number stays with its word. Words on somebody else's screen stand in `backticks` in the
   data. Class names start with `so-`: short ones collide with the old sheets.
