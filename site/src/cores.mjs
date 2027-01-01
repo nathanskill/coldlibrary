@@ -24,7 +24,8 @@ export async function loadCores(root) {
       o = { src: `/assets/plates/${f.plate}-sm.jpg`, name: card.slice(f.plate.length + 1).replace(/json$/, 'jpg'), alt: { zh: title.zh, en: title.en }, credit: { zh: `${artist.zh}《${title.zh}》`, en: `${artist.en}, ${title.en}` } };
     }
     const file = join(root, 'site/public', o.src), wh = jpegSize(file) || {};
-    return { ...o, type: 'image/jpeg', bytes: readFileSync(file), w: wh.width, h: wh.height };
+    // The library's own zip comes without pictures and still has to open (seed.mjs). Here in the library houseLayers() stops at one that is missing.
+    return { ...o, type: 'image/jpeg', bytes: existsSync(file) ? readFileSync(file) : null, w: wh.width, h: wh.height };
   };
   let git = null; try { git = await import(join(root, 'api/_lib/cores.js')); } catch { git = null; }
   const order = existsSync(join(dir, '_order.json')) ? JSON.parse(readFileSync(join(dir, '_order.json'), 'utf8')) : [];

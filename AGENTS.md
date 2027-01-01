@@ -185,8 +185,8 @@ Founder, 28 December 2026: "怎么让cold library真的在ai时代变成永恒 �
 - Designed for a hundred million years (`/hundred-million-years`): the longer, the less, because fewer can read it. A hundred volumes, one
   volume, one page, one hand, one mark (仌). `catalog/forever/layers.json` holds the state of each: `null` shows "还没送 / not sent yet".
   **Write a date only when the thing has really been printed, sent or cut.** Carving is one way, copying is the other: `/cold-library.zip`
-  (site/src/seed.mjs) holds every word plus the code that opens the library again; the build makes it fresh. Test it by unpacking and running
-  `node site/build.mjs` inside.
+  (site/src/seed.mjs) holds every word plus the code that opens the library again; the build makes it fresh. `tests/seed.test.mjs`
+  unpacks it and runs `node site/build.mjs` inside: no picture or font is in there, so the build has to get by without the one it looks for.
 - Front page: two faces take turns by the day, each a full picture from the library's own set: 无限趋近于永恒 is the ice corridor whose end is out of
   sight (it moves in, slower and slower, and never arrives), 念头比人活得久 is the desk in the snow with the lamp still on. The other one closes the
   page. Phone crops are cut from the originals in `.art/`. Nothing about the founder on it (2026-10-15).
