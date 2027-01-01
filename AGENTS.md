@@ -149,6 +149,28 @@ Founder, 30 December 2026: "关于coldlibrary有什么可以升级的 我希望�
   After changing any sentence in `UI` or the frame, build and commit `api/_lib/core-shell.json` too: the server fills that file.
 - The rule "what visitors write is never stored" still holds for every other page: 显化's lamp (unless 冻进馆里 is pressed), 永恒奖, 永恒屋, 抹茶.
 
+## Send Something Out 送出去 (1 January 2027)
+
+Founder's direction, 1 January 2027: no need to invent occasions of our own. Gather the ones others hold, link straight to them, and keep a simple record here.
+
+- `/send-out` is the other half of `/new` (放进来). Others collect names, pictures, letters; the library says where, until when and how, sends people straight
+  to the official page, and keeps one line for them here: a wish, already written (`/new?kind=wish`; `calls.js` puts the words in sessionStorage as
+  `cl-wish` and `cl-wish-line`, `core.js` reads them once). No account, no address, no copy of what they filled in elsewhere.
+- One call, one file: `catalog/calls/<id>.json`. Fields and rules stand at the top of `site/src/calls.mjs`; `checkCall()` there refuses a missing field, a
+  deadline without its offset and an address that is not https. A file that fails is left out of the build with a warning, and `tests/calls.test.mjs` fails.
+- **Every fact comes from the host's own page, read on the day in `checked`.** What could not be read there is not written. Say how to fill in their form;
+  never fill it in for anyone. No logo, no copy of their boarding pass or certificate, no word that we belong together: "NASA 办的，我们只指路".
+- "dated" calls hang with a work from the museum and a paper label, soonest first, and each has its own page (`/send-out/<id>`) written for somebody who
+  searched for it. "always" ones are one row each. Days and hours are the reader's own; without a script, Beijing time in Chinese and the host's in English.
+- Nothing has to be done when a call closes: the script moves it to 已经截止, the front page goes on to the next one or to the plain way in, and the page keeps
+  its address with `said` and `after` in place of `say` and `url`. Never remove one.
+- The slim line under the door of the front page shows the call that closes first among those with `front`. Its height is fixed (`--strip`), because the
+  lamp beside the monk is placed from the block below it.
+- The words speak of names only, because a name is all that can be sent today: lead, title and description and the plain line of the front page
+  (`calls.mjs`), the row in the contents (`forever.mjs`), `llms.txt` (`build.mjs`). Widen them with the first call for a picture or a letter.
+- Share pictures are the page's own hero cut at 1200 × 630 (`assets/img/call-<id>-zh.jpg`, `-en.jpg`); without one the plate is used.
+- In these pages Chinese breaks between phrases (`.so-p`) and a number stays with its word. Class names start with `so-`: short ones collide with the old sheets.
+
 ## The front page and the rooms of 2026-12-28 (read this first)
 
 Founder, 28 December 2026: "怎么让cold library真的在ai时代变成永恒 我的延续", "我并不是要做一个维基百科和github 或者zlibrary而是可以给予他们",

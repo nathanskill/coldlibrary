@@ -1,0 +1,65 @@
+{
+  "id": "titan",
+  "sort": "dated",
+  "title": { "zh": "把名字送去土卫六", "en": "Send your name to Titan" },
+  "line": {
+    "zh": "名字写进一枚芯片，装上蜻蜓号，2028 年出发，2034 年到。",
+    "en": "Names go onto a microchip aboard Dragonfly. It leaves in 2028 and arrives in 2034."
+  },
+  "host": { "zh": "NASA", "en": "NASA" },
+  "url": "https://go.nasa.gov/dragonfly-names",
+  "sources": [
+    { "url": "https://www.nasa.gov/news-release/send-your-name-to-titan-aboard-nasas-dragonfly-mission/", "zh": "新闻稿", "en": "press release" },
+    { "url": "https://science.nasa.gov/mission/dragonfly/", "zh": "任务介绍", "en": "the mission" }
+  ],
+  "after": { "url": "https://science.nasa.gov/mission/dragonfly/", "zh": "看蜻蜓号走到哪了", "en": "See how far Dragonfly has got" },
+  "closes": "2027-01-15T23:59:00-05:00",
+  "zone": { "zh": "美东时间", "en": "US Eastern" },
+  "arrives": "2034",
+  "checked": "2027-01-01",
+  "plate": "G-008002",
+  "wish": { "zh": "我的名字 2034 年到土卫六", "en": "My name reaches Titan in 2034" },
+  "wish_line": { "zh": "NASA Dragonfly，2028 年出发，2034 年到", "en": "NASA’s Dragonfly: leaves 2028, arrives 2034" },
+  "front": { "zh": "NASA 在收名字，2034 年带到土卫六", "en": "NASA is collecting names for Titan" },
+  "page": {
+    "title": { "zh": "把名字送去土卫六：NASA 登机证怎么领", "en": "Send your name to Titan: how to get NASA’s boarding pass" },
+    "description": {
+      "zh": "NASA 在收名字，写进蜻蜓号上的芯片，2034 年到土卫六。北京时间 2027 年 1 月 16 日 12:59 截止，不要钱，填三格就行，登机证当场出来。",
+      "en": "NASA is putting names on a microchip aboard Dragonfly, due at Titan in 2034. Free, until 11:59 p.m. US Eastern on 15 January 2027. Four steps to the boarding pass."
+    },
+    "h1": { "zh": ["把名字", "送去土卫六"], "en": ["Send your name", "to Titan"] },
+    "say": { "zh": "NASA 在收名字，2034 年带到。", "en": "NASA is collecting names. They arrive in 2034." },
+    "said": { "zh": "名字收完了，2034 年带到。", "en": "The names are in. They arrive in 2034." },
+    "here": { "zh": "地球", "en": "Earth" },
+    "how": { "zh": "登机证怎么领", "en": "How to get the boarding pass" },
+    "steps": [
+      {
+        "zh": ["打开官网", "在 `my.nasa.gov`，没有中文。"],
+        "en": ["Open the official page", "It is on `my.nasa.gov`, in English and Spanish."]
+      },
+      {
+        "zh": ["填三格", "`First Name` 填名，`Last Name` 填姓，`Email Address` 填邮箱。名字用拼音最稳。下面那个勾是订邮件，可以空着。"],
+        "en": ["Fill in three boxes", "`First Name`, `Last Name` and `Email Address`. All three are needed. The tick box below is for emails and can stay empty."]
+      },
+      {
+        "zh": ["点 `Submit`", "填完点一下别处，它才从灰变红。点了没反应，刷新一下，或者换个浏览器、换个网络。"],
+        "en": ["Press `Submit`", "It turns from grey to red once you click outside the last box. If nothing happens, refresh, or try another browser or network."]
+      },
+      {
+        "zh": ["存下登机证", "当场就出来。点 `DOWNLOAD`，或者长按图片。"],
+        "en": ["Keep the boarding pass", "It appears on the same page. Press `DOWNLOAD`, or press and hold the picture."]
+      }
+    ],
+    "more": {
+      "zh": ["替家里人、替猫也送一个", "登机证下面写着 `Have another name to add?`，点 `HERE` 回到表上，接着填。"],
+      "en": ["One for your family, one for the cat", "Under the pass it says `Have another name to add?` Press `HERE` to go back to the form."]
+    },
+    "qa": [
+      { "zh": ["要钱吗", "不要。表上没有付款这一步。"], "en": ["Does it cost anything?", "No. The form has no payment step."] },
+      { "zh": ["名字放在哪", "写进一枚芯片，芯片装在蜻蜓号上。"], "en": ["Where does the name go?", "Onto a microchip, and the chip goes aboard Dragonfly."] },
+      { "zh": ["哪年到", "2028 年出发，2034 年到。登机证上写的是 2028 年 7 月走，2034 年 12 月到。"], "en": ["When does it arrive?", "It leaves in 2028 and arrives in 2034. The boarding pass says July 2028 and December 2034."] }
+    ],
+    "lamp": { "zh": ["我的名字", "2034 年", "到土卫六"], "en": ["My name", "reaches Titan", "in 2034"] },
+    "back": { "zh": "2034 年才到。先写在灯上，到了那天，回来点亮。", "en": "It takes until 2034. Write it on a lamp now, and come back to light it on the day." }
+  }
+}

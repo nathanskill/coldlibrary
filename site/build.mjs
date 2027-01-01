@@ -24,6 +24,7 @@ import { eternalRoomPage } from './src/eternal-room.mjs';
 import { foreverPages, foreverChrome } from './src/forever.mjs';
 import { songPage, songHead, writeSongManifest } from './src/song.mjs';
 import { loadCores, corePages, writeShell } from './src/cores.mjs';
+import { loadCalls, closesText } from './src/calls.mjs';
 import { makeSeed } from './src/seed.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -64,7 +65,9 @@ const ref = loadReference(root);
 const seed = makeSeed(root);
 // What visitors put in, and the library's own first ones (2026-12-30, docs/cores.md).
 const cores = await loadCores(root);
-const ctx = { root, projects, items, log, tests, open, cat, ref, seed, cores };
+// What others are collecting, and what is always open (2027-01-01, catalog/calls).
+const calls = loadCalls(root);
+const ctx = { root, projects, items, log, tests, open, cat, ref, seed, cores, calls };
 // The API only accepts ids and people listed in api/_lib/rate-ids.json (tools/rate-ids.mjs writes it).
 try {
   const want = JSON.stringify(rateIds(cat, open));
@@ -173,6 +176,7 @@ writeFileSync(join(dist, 'llms.txt'), `# 冷冻图书馆 Cold Library
 ## What it gives 往外给的
 
 - [Put something in 放进来](${SITE}/new): make a wish or raise a stone; the page it makes is at /c/<id>, and \`git clone ${SITE}/c/<id>.git\` gives all of it.
+- [Send something out 送出去](${SITE}/send-out): what others are collecting to carry a long way, until when and how, with a link to the official page; the library only points the way. 名字能去的远方：谁在收，几号截止，怎么填，直接跳官网。${calls.filter((c) => c.sort === 'dated').map((c) => `\n  - [${c.title.en} ${c.title.zh}](${SITE}/send-out/${c.id}): run by ${c.host.en}; closes ${closesText(c, 'en', true)}. ${c.page.title.zh}。${closesText(c, 'zh', true)} 截止。`).join('')}
 - [Make It Real 显化](${SITE}/make-it-real): write a wish on a lantern and let it go over a frozen lake; the page counts how far its light has travelled since. A wish can be kept in the library and added to until it comes true.
 - [Eternal Cemetery 永恒墓地](${SITE}/eternal-cemetery): stones for a person, an animal, a thing, a website that closed, work left unfinished, a stretch of time; and the authors of the books kept here.
 ${cores.length ? '- The library’s own first ones 馆里先放的：' + cores.map((c) => `[${[...new Set([c.name.en, c.name.zh])].join(' ')}](${SITE}/c/${c.id})`).join(' · ') + '\n' : ''}- [Eternal Prize 永恒奖](${SITE}/eternal-prize): twelve a year, no money, judged by history, beauty and seeking; readers accept it for authors who no longer can.

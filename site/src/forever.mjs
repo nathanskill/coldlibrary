@@ -12,6 +12,7 @@ import { WORDMARK } from './wordmark.mjs';
 import { workHref, plateHref, isChineseText } from './stacks.mjs';
 import { matchaPage } from './matcha.mjs';
 import { lampPage } from './lamp.mjs';
+import { callPages, callStrip, closesText } from './calls.mjs';
 
 const json = (root, f) => JSON.parse(readFileSync(join(root, 'catalog/forever', f), 'utf8'));
 const FIRST = 2027;                                  // volume 1
@@ -99,7 +100,7 @@ const y9 = (y = FIRST, nine = false) => { const s = String(y).padStart(9, '0'), 
 const arrowR = '<span aria-hidden="true"> →</span>';
 
 export function foreverPages(ctx) {
-  const root = ctx.root, open = ctx.open;
+  const root = ctx.root, open = ctx.open, calls = ctx.calls || [];
   const months = json(root, 'months.json').months, days = json(root, 'days.json'), layers = json(root, 'layers.json').layers, prizes = json(root, 'prizes.json').prizes, fly = json(root, 'flyleaf-1.json');
   const lines = fly.lines.filter((x) => !fly.off.includes(x.no));
   const mb = (ctx.seed.length / 1e6).toFixed(1) + ' MB';
@@ -115,7 +116,7 @@ export function foreverPages(ctx) {
   const yearOf = (r, lang) => { const y = (r.year_display && r.year_display[lang]) || String(r.year); return lang === 'zh' ? y : esc(y); };
   const nameOf = (r, lang) => { const zh = r.title.zh.replace(/[《》]/g, '').replace(/[（(].*$/, '').replace(/ .*$/, (m) => (/^ [\u4e00-\u9fff]/.test(m) ? m : '')); return lang === 'zh' ? S(`《${zh}》`) : `<em>${esc(r.title.en)}</em>`; };
   const byOf = (r, lang) => (lang === 'zh' ? S(String(r.artist.zh || r.artist.en).replace(/（.*?）/g, '')) : esc(String(r.artist.en).replace(/\s*\([^)]*\)/g, '')));
-  const surname = (n) => { if (/^Rembrandt/.test(n)) return 'Rembrandt'; const w = n.split(' '); let i = w.length - 1; while (i > 1 && /^(van|der|den|de|von|la)$/i.test(w[i - 1])) i--; const s = w.slice(i).join(' '); return s[0].toUpperCase() + s.slice(1); };
+  const surname = (n) => { if (/^Rembrandt/.test(n)) return 'Rembrandt'; if (/\d/.test(n)) return n; /* Voyager 1 is nobody's surname */ const w = n.split(' '); let i = w.length - 1; while (i > 1 && /^(van|der|den|de|von|la)$/i.test(w[i - 1])) i--; const s = w.slice(i).join(' '); return s[0].toUpperCase() + s.slice(1); };
   // On a picture: surname, title, year. The full label is one tap away, on the work's own page.
   const brief = (r, lang) => {
     const c = /约|c\./.test(`${(r.year_display && (r.year_display.zh || '') + (r.year_display.en || '')) || ''}`);
@@ -178,7 +179,7 @@ export function foreverPages(ctx) {
 
   /* ------------------------------------------------------------------ front page */
   page({
-    slug: '', bodyClass: 'fv-home fv-over',
+    slug: '', bodyClass: 'fv-home fv-over', scripts: ['forever', 'calls'],
     title: both('Cold Library', '冷冻图书馆'),
     description: both('A library that means to stay open for a hundred million years. Make a wish to the universe, leave a name for someone who has gone, accept a prize for a poet who cannot come. ' + open.works.length + ' works to read in full.',
       '一座打算开一亿年的图书馆。向宇宙许个愿，给走了的人留一个名字，替古人领一个奖。还有 ' + open.works.length + ' 部书可以读全文。'),
@@ -194,7 +195,7 @@ export function foreverPages(ctx) {
       const wall = `<section class="fv-mus"><div class="fv-wrap"><a class="fv-mus-h" href="${to('museum')}"><b>${H('Museum', '博物馆')}</b><span>${T(`${open.plates.length} works`, `${open.plates.length} 件，进去看`)}${arrowR}</span></a></div><div class="fv-strip">${STRIP.map((id, i) => (i === 1 ? tea : '') + hung(lang, id, 230)).join('')}</div></section>`;
       const first = open.byId.get(days.days[0]);
       const today = `<section class="fv-today"><div class="fv-wrap"><a href="${to('first-hundred')}" data-today><span class="d1">${y9()}<span data-date>${T(' 1 January', ' 年 1 月 1 日')}</span></span><span class="d2" data-today-go>${T('Page 1 opens on 1 January', '1 月 1 日翻开第 1 页')}${arrowR}</span></a></div></section>`;
-      return `<div class="fv-front"><h1 class="fv-gh">${T('Cold Library', '冷冻图书馆')}</h1>${['sea', 'reader', 'near', 'homer'].map(door).join('')}<section class="fv-gifts"><div class="fv-wrap"><h2 class="fv-gh">${T('Three things to give', '往外给三样东西')}</h2><div class="gs">
+      return `<div class="fv-front"><h1 class="fv-gh">${T('Cold Library', '冷冻图书馆')}</h1>${['sea', 'reader', 'near', 'homer'].map(door).join('')}${callStrip(calls, lang, P)}<section class="fv-gifts"><div class="fv-wrap"><h2 class="fv-gh">${T('Three things to give', '往外给三样东西')}</h2><div class="gs">
 ${gift('make-it-real', 'Make It Real', '显化', 'what has not happened yet', '还没发生的', 'Make a wish to the universe and let a lamp go.', '向宇宙许个愿，放一盏灯。', 'Let one go', '放一盏')}
 ${gift('eternal-cemetery', 'Eternal Cemetery', '永恒墓地', 'what is over', '已经过去的', 'A person, a cat, a website that closed: each can have a stone.', '一个人，一只猫，一个关掉的网站，都能有块碑。', 'Go in', '进去看看')}
 ${gift('eternal-prize', 'Eternal Prize', '永恒奖', 'for the works', '给作品', 'Most of the authors can no longer come. Accept it for them.', '作者多半领不到了，你替他领。', 'Accept it', '去领')}</div></div></section>${monthBand(lang)}<a class="co-front" href="${to('new')}"><span class="fv-wrap"><b>${H('Put yours in', '把你的放进来')}</b><span>${T('Pictures, a voice, words. Each time freezes one layer; old layers cannot be changed, new ones go on top.', '照片、录音、文字。放一次，冻一层；以前的改不了，只能往上加。')}</span><i>${T('Make a wish, or raise a stone', '许个愿，或者立块碑')}${arrowR}</i></span></a>${today}${wall}</div>`;
@@ -385,6 +386,9 @@ ${ahead}
   /* ------------------------------------------------------------------ 抹茶 */
   page(matchaPage(open, P));
 
+  /* ------------------------------------------------------------------ 送出去 */
+  callPages(calls, open, P, { plateImg, brief }).forEach(page);
+
   /* ------------------------------------------------------------------ 目录 */
   page({
     slug: 'contents',
@@ -397,6 +401,7 @@ ${ahead}
       const block = (en, zh, items) => `<section><h2>${H(en, zh)}</h2><ul>${items.join('')}</ul></section>`;
       return `<div class="fv-wrap fv-toc"><h1 class="fv-h">${H('Contents', '目录')}</h1><div class="cols">
 ${block('To put in', '放进来的', [li('new', 'Make a wish or raise a stone', '许个愿，立块碑', T('pictures, a voice, words', '照片、录音、文字'))])}
+${block('To send out', '送出去的', [li('send-out', 'Send Something Out', '送出去', T('where a name can go', '名字能去的地方')), ...calls.filter((c) => c.sort === 'dated').map((c) => li('send-out/' + c.id, c.title.en, c.title.zh, T(closesText(c, 'en').replace(/^.*, /, 'until '), closesText(c, 'zh').replace(/^北京时间 (.*) [\d:]+$/, '$1截止'))))])}
 ${block('To give', '往外给的', [li('make-it-real', 'Make It Real', '显化', T('what has not happened yet', '还没发生的')), li('eternal-cemetery', 'Eternal Cemetery', '永恒墓地', T('what is over', '已经过去的')), li('eternal-prize', 'Eternal Prize', '永恒奖', T('for the works', '给作品')), li('eternal-room', 'The Eternal Room', '永恒屋', T('seal a wish until a day', '封一句话，到日子再拆')), li('/cold-library.zip', 'The whole library', '整座馆', mb)])}
 ${block('To go by', '往前走的', [li('hundred-million-years', 'A Hundred Million Years', '一亿年'), li('first-hundred', 'The First Hundred Years', '头一百年', T('a page a day', '一天一页')), li('flyleaf/1', 'Flyleaf of volume 1', '第一册扉页', T(fly.by.en, fly.by.zh))])}
 ${block('To read', '收着的', [li('open-stacks', 'Open Stacks', '开架书库', w(open.works.length, 'works in full', '部全文')), li('books', 'Catalogue', '书目', w(ctx.cat.books.length, 'books', '本')), li('music', 'Record Room', '唱片室', w(ctx.cat.albums.length, 'albums', '张')), li('museum', 'Museum', '博物馆', w(open.plates.length, 'works', '件')), ...months.slice().reverse().map((m) => li('exhibition/' + m.id, `${MON[+m.id.split('-')[1] - 1]}: ${m.title.en}`, `${ZHM[+m.id.split('-')[1] - 1]}月展：${m.title.zh}`, T(monthName(m, 'en'), monthName(m, 'zh')))), li('matcha', 'Matcha', '抹茶', T('how to whisk a bowl', '怎么打一碗')), li('charts', 'Charts', '榜单'), li('reference', 'Reference Room', '资料室', w(ctx.ref.entries.length, 'open resources', '个')), li('open-stacks/claude', 'Claude’s shelf', 'Claude 的书架')])}
