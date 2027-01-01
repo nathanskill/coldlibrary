@@ -1,0 +1,16 @@
+{
+  "id": "every-name",
+  "sort": "always",
+  "group": "collect",
+  "place": 3,
+  "title": {"zh": "替一个人把名字录回来", "en": "Type one name back in"},
+  "line": {"zh": "看一张旧档案，录下一位纳粹受害者的名字，几分钟一份。", "en": "Read an old card and type in the name of a victim of Nazi persecution. A few minutes each."},
+  "note": {"zh": "没有中文界面。", "en": "In English and German."},
+  "host": {"zh": "阿罗尔森档案馆，德国", "en": "Arolsen Archives, Germany"},
+  "url": "https://everynamecounts.arolsen-archives.org/",
+  "sources": [
+    {"url": "https://arolsen-archives.org/en/participate/everynamecounts/", "zh": "项目介绍", "en": "about the project"}
+  ],
+  "arrives": null,
+  "checked": "2027-01-01"
+}

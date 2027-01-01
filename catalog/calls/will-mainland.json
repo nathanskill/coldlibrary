@@ -1,0 +1,17 @@
+{
+  "id": "will-mainland",
+  "sort": "always",
+  "group": "will",
+  "place": 1,
+  "title": {"zh": "在大陆", "en": "In mainland China"},
+  "line": {"zh": "按省份找一家公证处，本人带身份证明和财产证明去。", "en": "Find a notary office in your province and go in person, with proof of identity and property."},
+  "note": {"zh": "要受益人的身份证复印件；收费各省不同。", "en": "Bring a copy of each heir’s identity card. Fees differ by province."},
+  "host": {"zh": "中国法律服务网", "en": "China Legal Service, in Chinese"},
+  "url": "https://www.12348.gov.cn/#/publicies/notarization/notarization",
+  "sources": [
+    {"url": "https://www.12348.gov.cn/#/publicies/notarization/notarization", "zh": "找公证处", "en": "find a notary"},
+    {"url": "https://www.moj.gov.cn/pub/sfbgw/zwfw/zwfwbszn/bszngzfw/202604/t20260417_533996.html", "zh": "要带什么", "en": "what to bring"}
+  ],
+  "arrives": null,
+  "checked": "2027-01-01"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "drifting-post",
+  "sort": "always",
+  "group": "collect",
+  "place": 1,
+  "title": {"zh": "给收不到的人寄明信片", "en": "A postcard to someone who cannot get it"},
+  "line": {"zh": "写给某天、某处的某个人，留在濑户内海的小岛上，等他来取。", "en": "To someone, somewhere, some day. It waits on an island in the Seto Inland Sea."},
+  "note": {"zh": "信不退，著作权也归他们。", "en": "It is not sent back, and the copyright becomes theirs."},
+  "host": {"zh": "漂流邮局，日本粟岛", "en": "Missing Post Office, Awashima, Japan"},
+  "url": "https://missing-post-office.net/information",
+  "sources": [
+    {"url": "https://missing-post-office.net/information", "zh": "怎么寄，日文", "en": "how to send one, in Japanese"},
+    {"url": "https://missing-post-office.net/qa", "zh": "问答，日文", "en": "questions, in Japanese"}
+  ],
+  "arrives": null,
+  "checked": "2027-01-01",
+  "wish": {"zh": "那张明信片等到了收信的人", "en": "The postcard was found by the one it was for"},
+  "wish_line": {"zh": "漂流邮局，日本粟岛", "en": "Missing Post Office, Awashima"}
+}

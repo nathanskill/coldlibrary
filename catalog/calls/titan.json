@@ -6,6 +6,7 @@
     "zh": "名字写进一枚芯片，装上蜻蜓号，2028 年出发，2034 年到。",
     "en": "Names go onto a microchip aboard Dragonfly. It leaves in 2028 and arrives in 2034."
   },
+  "note": { "zh": "表是英文的，名字用拼音最稳。", "en": "The form is in English and Spanish." },
   "host": { "zh": "NASA", "en": "NASA" },
   "url": "https://go.nasa.gov/dragonfly-names",
   "sources": [
@@ -30,6 +31,7 @@
     "h1": { "zh": ["把名字", "送去土卫六"], "en": ["Send your name", "to Titan"] },
     "say": { "zh": "NASA 在收名字，2034 年带到。", "en": "NASA is collecting names. They arrive in 2034." },
     "said": { "zh": "名字收完了，2034 年带到。", "en": "The names are in. They arrive in 2034." },
+    "go": { "zh": "去官网填", "en": "Go to the official page" },
     "here": { "zh": "地球", "en": "Earth" },
     "how": { "zh": "登机证怎么领", "en": "How to get the boarding pass" },
     "steps": [

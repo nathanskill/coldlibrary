@@ -24,7 +24,8 @@ import { eternalRoomPage } from './src/eternal-room.mjs';
 import { foreverPages, foreverChrome } from './src/forever.mjs';
 import { songPage, songHead, writeSongManifest } from './src/song.mjs';
 import { loadCores, corePages, writeShell } from './src/cores.mjs';
-import { loadCalls, closesText } from './src/calls.mjs';
+import { loadCalls, closesText, byDay } from './src/calls.mjs';
+import { loadAccounts } from './src/accounts.mjs';
 import { makeSeed } from './src/seed.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -66,8 +67,8 @@ const seed = makeSeed(root);
 // What visitors put in, and the library's own first ones (2026-12-30, docs/cores.md).
 const cores = await loadCores(root);
 // What others are collecting, and what is always open (2027-01-01, catalog/calls).
-const calls = loadCalls(root);
-const ctx = { root, projects, items, log, tests, open, cat, ref, seed, cores, calls };
+const calls = loadCalls(root), accounts = loadAccounts(root);
+const ctx = { root, projects, items, log, tests, open, cat, ref, seed, cores, calls, accounts };
 // The API only accepts ids and people listed in api/_lib/rate-ids.json (tools/rate-ids.mjs writes it).
 try {
   const want = JSON.stringify(rateIds(cat, open));
@@ -176,7 +177,7 @@ writeFileSync(join(dist, 'llms.txt'), `# 冷冻图书馆 Cold Library
 ## What it gives 往外给的
 
 - [Put something in 放进来](${SITE}/new): make a wish or raise a stone; the page it makes is at /c/<id>, and \`git clone ${SITE}/c/<id>.git\` gives all of it.
-- [Send something out 送出去](${SITE}/send-out): what others are collecting to carry a long way, until when and how, with a link to the official page; the library only points the way. 名字能去的远方：谁在收，几号截止，怎么填，直接跳官网。${calls.filter((c) => c.sort === 'dated').map((c) => `\n  - [${c.title.en} ${c.title.zh}](${SITE}/send-out/${c.id}): run by ${c.host.en}; closes ${closesText(c, 'en', true)}. ${c.page.title.zh}。${closesText(c, 'zh', true)} 截止。`).join('')}
+- [Send something out 送出去](${SITE}/send-out): what others are collecting to carry a long way, until when and how; what is always collected; and where to get things done that this library does not do itself (save a web page, write to the future, make a will). Every row leads to the official page; the library only points the way. 名字、信和声音能去的地方：谁在收，几号截止，怎么投；存网页、给未来写信、立遗嘱去哪里办，直接跳官网。${calls.filter((c) => c.sort === 'dated').map((c) => `\n  - [${c.title.en} ${c.title.zh}](${SITE}/send-out/${c.id}): run by ${c.host.en}; ${c.day_only ? byDay(c, 'en', true).replace(/^Closes /, 'closes ') : 'closes ' + closesText(c, 'en', true)}. ${c.page.title.zh}。${c.day_only ? byDay(c, 'zh', true) : closesText(c, 'zh', true) + ' 截止'}。`).join('')}${calls.some((c) => c.sort === 'always') ? '\n  - Always open 一直开着: ' + calls.filter((c) => c.sort === 'always').map((c) => `${c.title.zh}（${c.host.zh}）`).join('、') : ''}${accounts ? `\n  - [What becomes of an account 微信、QQ、支付宝、微博、B 站的账号，以后怎么办](${SITE}/send-out/accounts): what each company’s own pages say about inheritance, the money in it, what can be set up now and where to go; also Apple, Google, Facebook.` : ''}
 - [Make It Real 显化](${SITE}/make-it-real): write a wish on a lantern and let it go over a frozen lake; the page counts how far its light has travelled since. A wish can be kept in the library and added to until it comes true.
 - [Eternal Cemetery 永恒墓地](${SITE}/eternal-cemetery): stones for a person, an animal, a thing, a website that closed, work left unfinished, a stretch of time; and the authors of the books kept here.
 ${cores.length ? '- The library’s own first ones 馆里先放的：' + cores.map((c) => `[${[...new Set([c.name.en, c.name.zh])].join(' ')}](${SITE}/c/${c.id})`).join(' · ') + '\n' : ''}- [Eternal Prize 永恒奖](${SITE}/eternal-prize): twelve a year, no money, judged by history, beauty and seeking; readers accept it for authors who no longer can.

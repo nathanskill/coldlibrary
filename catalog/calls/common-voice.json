@@ -1,0 +1,17 @@
+{
+  "id": "common-voice",
+  "sort": "always",
+  "group": "collect",
+  "place": 5,
+  "title": {"zh": "把你的口音留下来", "en": "Leave your accent"},
+  "line": {"zh": "对着网页念几句，进公开的语音库，粤语、台语也收。", "en": "Read a few lines aloud for a public collection of voices, in any of its languages."},
+  "note": {"zh": "谁都能拿去用，包括训练 AI，收不回来。", "en": "Anyone may use it, to train machines too, and it cannot be taken back."},
+  "host": {"zh": "Common Voice，Mozilla", "en": "Mozilla Common Voice"},
+  "url": {"zh": "https://commonvoice.mozilla.org/zh-TW", "en": "https://commonvoice.mozilla.org/en"},
+  "sources": [
+    {"url": "https://commonvoice.mozilla.org/zh-TW/about", "zh": "项目介绍", "en": "about the project"},
+    {"url": "https://commonvoice.mozilla.org/zh-TW/terms", "zh": "条款", "en": "the terms"}
+  ],
+  "arrives": null,
+  "checked": "2027-01-01"
+}

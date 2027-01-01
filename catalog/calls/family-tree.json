@@ -1,0 +1,16 @@
+{
+  "id": "family-tree",
+  "sort": "always",
+  "group": "tell",
+  "place": 3,
+  "title": {"zh": "查家谱", "en": "Find a family tree"},
+  "line": {"zh": "按姓氏找自家的老谱，收着近四万种。", "en": "Old Chinese genealogies by surname, nearly forty thousand of them."},
+  "note": {"zh": "纸本要预约；想捐谱，先问馆方。", "en": "Paper copies are by appointment. To donate one, ask first."},
+  "host": {"zh": "上海图书馆家谱馆", "en": "Shanghai Library"},
+  "url": "https://www.library.sh.cn/special/GenealogyLibrary/",
+  "sources": [
+    {"url": "https://www.library.sh.cn/special/GenealogyLibrary/", "zh": "家谱馆", "en": "the Genealogy Library"}
+  ],
+  "arrives": null,
+  "checked": "2027-01-01"
+}

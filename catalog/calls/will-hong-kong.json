@@ -1,0 +1,16 @@
+{
+  "id": "will-hong-kong",
+  "sort": "always",
+  "group": "will",
+  "place": 3,
+  "title": {"zh": "在香港", "en": "In Hong Kong"},
+  "line": {"zh": "打 8200 8002，律师免费讲 45 分钟。", "en": "Call 8200 8002 for up to 45 minutes with a solicitor, free."},
+  "note": {"zh": "遗产总值要在 1,000 万港元以内，只讲不代写。", "en": "For estates of up to HK$10 million. Advice only."},
+  "host": {"zh": "香港律师会", "en": "Law Society of Hong Kong"},
+  "url": {"zh": "https://www.hklawsoc.org.hk/zh-HK/Serve-the-Public/List-of-pro-bono-legal-services/Free-Legal-Helpline", "en": "https://www.hklawsoc.org.hk/en/Serve-the-Public/List-of-pro-bono-legal-services/Free-Legal-Helpline"},
+  "sources": [
+    {"url": "https://www.hklawsoc.org.hk/zh-HK/Serve-the-Public/List-of-pro-bono-legal-services/Free-Legal-Helpline", "zh": "免费专线", "en": "the helpline"}
+  ],
+  "arrives": null,
+  "checked": "2027-01-01"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "mission-patches",
+  "sort": "dated",
+  "title": {"zh": "给嫦娥七号画标识", "en": "A patch for Chang’e-7"},
+  "line": {"zh": "神舟、天舟、揽月一号也在内，一共七次任务，谁都能投。", "en": "Shenzhou, Tianzhou and Lanyue-1 too: seven missions, open to anyone."},
+  "note": {"zh": "要交设计稿，稿件和邮件都要写姓名和手机号。", "en": "A finished design is needed, with your name and mobile number on it."},
+  "host": {"zh": "中国载人航天工程办公室", "en": "China Manned Space Agency"},
+  "url": "https://www.cmse.gov.cn/xwzx/202612/t20261224_58017.html",
+  "sources": [
+    {"url": "https://www.cmse.gov.cn/xwzx/202612/t20261224_58017.html", "zh": "征集公告", "en": "the call, in Chinese"}
+  ],
+  "after": {"url": "https://www.cmse.gov.cn/", "zh": "看选中了哪一枚", "en": "See which one was chosen"},
+  "closes": "2027-01-24T12:00:00+08:00",
+  "zone": {"zh": "北京时间", "en": "Beijing time"},
+  "arrives": "2027",
+  "checked": "2027-01-01",
+  "plate": "G-009015",
+  "wish": {"zh": "嫦娥七号用上我画的标识", "en": "Chang’e-7 flies with the patch I drew"},
+  "wish_line": {"zh": "2027 年载人航天任务标识征集，1 月 24 日截稿", "en": "China’s 2027 mission patches: entries closed on 24 January"},
+  "front": {"zh": "嫦娥七号在收标识，谁都能画", "en": "Design a patch for Chang’e-7"},
+  "page": {
+    "title": {"zh": "给嫦娥七号、揽月一号画标识：2027 载人航天任务标识怎么投稿", "en": "Design a patch for Chang’e-7: how to enter China’s 2027 mission patch call"},
+    "description": {
+      "zh": "2027 年七次载人航天任务在收标识，嫦娥七号、揽月一号都在内，谁都能投。北京时间 1 月 24 日 12:00 截止，要交设计稿，稿件和邮件都要写姓名和手机号。",
+      "en": "Seven Chinese space missions of 2027 are looking for a patch, Chang’e-7 and Lanyue-1 among them. Anyone may enter, by e-mail, until noon Beijing time on 24 January."
+    },
+    "h1": {"zh": ["给嫦娥七号", "画一枚标识"], "en": ["Draw a patch", "for Chang’e-7"]},
+    "say": {"zh": "七次任务在收标识，谁都能投。", "en": "Seven missions need one. Anyone may enter."},
+    "said": {"zh": "标识收完了，等官网公布。", "en": "The designs are in. The result will be on the official site."},
+    "go": {"zh": "去看公告和附件", "en": "Read the call"},
+    "how": {"zh": "怎么投", "en": "How to enter"},
+    "steps": [
+      {"zh": ["挑一次任务", "嫦娥七号、揽月一号、神舟二十五号、神舟二十六号、天舟十一号、轻舟一号、长征十号验证飞行。"], "en": ["Pick a mission", "Chang’e-7, Lanyue-1, Shenzhou-25, Shenzhou-26, Tianzhou-11, Qingzhou-1, or the Long March 10 test flight."]},
+      {"zh": ["画出来", "`120mm*120mm`，不低于 `300dpi`，`RGB`，存成 `jpg` 或 `png`，注明各处颜色。源文件自己留好。"], "en": ["Draw it", "`120mm*120mm`, at least `300dpi`, `RGB`, as `jpg` or `png`, with the colours named. Keep the source file."]},
+      {"zh": ["填表", "公告最下面的附件 2 是填报表。填好，和图压成一个包，包名写 `某某任务标识投稿+姓名+手机号`。"], "en": ["Fill in the form", "It is attachment 2 at the foot of the call, in Chinese. Zip it with the picture; the call says how to name the file, with your name and mobile number."]},
+      {"zh": ["发邮件", "发到 `contact-cmsa@cmse.gov.cn`，标题照公告第六条写。一次任务一个包，别重复发。"], "en": ["Send it", "By e-mail to `contact-cmsa@cmse.gov.cn`. One file for each mission, sent once."]}
+    ],
+    "more": {
+      "zh": ["选中以后", "要签合同，把著作权无偿转给主办方，交出源文件。最后选定的人，可以去发射场看一次发射。"],
+      "en": ["If yours is chosen", "You sign the copyright over without payment and hand in the source file. The final designers are invited to watch a launch."]
+    },
+    "qa": [
+      {"zh": ["要钱吗", "公告没提任何费用。"], "en": ["Does it cost anything?", "The call mentions no fee."]},
+      {"zh": ["人在国外能投吗", "个人、公司、组织都能投。公告没写国籍，也没写国外的手机号行不行。"], "en": ["Can I enter from abroad?", "People, companies and organisations may. The call does not speak of nationality, or of mobile numbers from abroad."]},
+      {"zh": ["稿子退吗", "不退，底稿自己留好。"], "en": ["Is it returned?", "No. Keep your own copy."]}
+    ],
+    "lamp": {"zh": ["嫦娥七号", "用上我画的", "标识"], "en": ["Chang’e-7", "flies with", "my patch"]},
+    "back": {"zh": "先写在灯上。选上那天，回来点亮。", "en": "Write it on a lamp now, and come back to light it if yours is chosen."}
+  }
+}

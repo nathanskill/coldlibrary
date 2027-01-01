@@ -1,0 +1,18 @@
+{
+  "id": "locked-story",
+  "sort": "always",
+  "group": "collect",
+  "place": 4,
+  "title": {"zh": "把分手的故事锁起来", "en": "Lock away a break-up story"},
+  "line": {"zh": "写下来，定一个日子再公开，用中文写就行。", "en": "Write it in your own language and choose the day it opens."},
+  "note": {"zh": "要注册，不能写全名。", "en": "You need an account, and no full names."},
+  "host": {"zh": "失恋博物馆，萨格勒布", "en": "Museum of Broken Relationships, Zagreb"},
+  "url": "https://brokenships.com/share",
+  "sources": [
+    {"url": "https://brokenships.com/share?open=faq", "zh": "问答", "en": "questions"}
+  ],
+  "arrives": null,
+  "checked": "2027-01-01",
+  "wish": {"zh": "故事打开那天，我已经好了", "en": "By the day it opens, I am all right"},
+  "wish_line": {"zh": "失恋博物馆，锁到我选的那天", "en": "Museum of Broken Relationships, locked until my day"}
+}

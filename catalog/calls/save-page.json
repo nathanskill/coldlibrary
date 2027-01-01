@@ -1,0 +1,16 @@
+{
+  "id": "save-page",
+  "sort": "always",
+  "group": "keep",
+  "place": 1,
+  "title": {"zh": "存一个网页", "en": "Save a web page"},
+  "line": {"zh": "贴上网址点一下，存下它今天的样子。", "en": "Paste the address and it is kept as it looks today."},
+  "note": {"zh": "大陆打不开。", "en": "Some sites do not allow it."},
+  "host": {"zh": "互联网档案馆", "en": "Internet Archive"},
+  "url": "https://web.archive.org/save",
+  "sources": [
+    {"url": "https://help.archive.org/help/save-pages-in-the-wayback-machine/", "zh": "帮助页", "en": "help page"}
+  ],
+  "arrives": null,
+  "checked": "2027-01-01"
+}

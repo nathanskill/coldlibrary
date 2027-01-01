@@ -12,7 +12,8 @@ import { WORDMARK } from './wordmark.mjs';
 import { workHref, plateHref, isChineseText } from './stacks.mjs';
 import { matchaPage } from './matcha.mjs';
 import { lampPage } from './lamp.mjs';
-import { callPages, callStrip, closesText } from './calls.mjs';
+import { callPages, callStrip, closesText, byDay } from './calls.mjs';
+import { accountsPage } from './accounts.mjs';
 
 const json = (root, f) => JSON.parse(readFileSync(join(root, 'catalog/forever', f), 'utf8'));
 const FIRST = 2027;                                  // volume 1
@@ -387,7 +388,8 @@ ${ahead}
   page(matchaPage(open, P));
 
   /* ------------------------------------------------------------------ 送出去 */
-  callPages(calls, open, P, { plateImg, brief }).forEach(page);
+  callPages(calls, open, P, { plateImg, brief, accounts: !!ctx.accounts }).forEach(page);
+  if (ctx.accounts) page(accountsPage(ctx.accounts, open, P, { plateImg, brief }));
 
   /* ------------------------------------------------------------------ 目录 */
   page({
@@ -401,7 +403,7 @@ ${ahead}
       const block = (en, zh, items) => `<section><h2>${H(en, zh)}</h2><ul>${items.join('')}</ul></section>`;
       return `<div class="fv-wrap fv-toc"><h1 class="fv-h">${H('Contents', '目录')}</h1><div class="cols">
 ${block('To put in', '放进来的', [li('new', 'Make a wish or raise a stone', '许个愿，立块碑', T('pictures, a voice, words', '照片、录音、文字'))])}
-${block('To send out', '送出去的', [li('send-out', 'Send Something Out', '送出去', T('where a name can go', '名字能去的地方')), ...calls.filter((c) => c.sort === 'dated').map((c) => li('send-out/' + c.id, c.title.en, c.title.zh, T(closesText(c, 'en').replace(/^.*, /, 'until '), closesText(c, 'zh').replace(/^北京时间 (.*) [\d:]+$/, '$1截止'))))])}
+${block('To send out', '送出去的', [li('send-out', 'Send Something Out', '送出去', T('a name, a letter, a voice', '名字、信、声音')), ...calls.filter((c) => c.sort === 'dated').map((c) => li('send-out/' + c.id, c.title.en, c.title.zh, c.day_only ? T(byDay(c, 'en').replace(/^Closes /, 'until '), byDay(c, 'zh')) : T(closesText(c, 'en').replace(/^.*, /, 'until '), closesText(c, 'zh').replace(/^北京时间 (.*) [\d:]+$/, '$1截止')))), ...(ctx.accounts ? [li('send-out/accounts', 'Your accounts, afterwards', '账号以后怎么办', T('Apple, Google, Facebook', '微信、QQ、支付宝'))] : [])])}
 ${block('To give', '往外给的', [li('make-it-real', 'Make It Real', '显化', T('what has not happened yet', '还没发生的')), li('eternal-cemetery', 'Eternal Cemetery', '永恒墓地', T('what is over', '已经过去的')), li('eternal-prize', 'Eternal Prize', '永恒奖', T('for the works', '给作品')), li('eternal-room', 'The Eternal Room', '永恒屋', T('seal a wish until a day', '封一句话，到日子再拆')), li('/cold-library.zip', 'The whole library', '整座馆', mb)])}
 ${block('To go by', '往前走的', [li('hundred-million-years', 'A Hundred Million Years', '一亿年'), li('first-hundred', 'The First Hundred Years', '头一百年', T('a page a day', '一天一页')), li('flyleaf/1', 'Flyleaf of volume 1', '第一册扉页', T(fly.by.en, fly.by.zh))])}
 ${block('To read', '收着的', [li('open-stacks', 'Open Stacks', '开架书库', w(open.works.length, 'works in full', '部全文')), li('books', 'Catalogue', '书目', w(ctx.cat.books.length, 'books', '本')), li('music', 'Record Room', '唱片室', w(ctx.cat.albums.length, 'albums', '张')), li('museum', 'Museum', '博物馆', w(open.plates.length, 'works', '件')), ...months.slice().reverse().map((m) => li('exhibition/' + m.id, `${MON[+m.id.split('-')[1] - 1]}: ${m.title.en}`, `${ZHM[+m.id.split('-')[1] - 1]}月展：${m.title.zh}`, T(monthName(m, 'en'), monthName(m, 'zh')))), li('matcha', 'Matcha', '抹茶', T('how to whisk a bowl', '怎么打一碗')), li('charts', 'Charts', '榜单'), li('reference', 'Reference Room', '资料室', w(ctx.ref.entries.length, 'open resources', '个')), li('open-stacks/claude', 'Claude’s shelf', 'Claude 的书架')])}

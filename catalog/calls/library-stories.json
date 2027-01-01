@@ -1,0 +1,48 @@
+{
+  "id": "library-stories",
+  "sort": "dated",
+  "title": {"zh": "写写你的图书馆", "en": "Write about your library"},
+  "line": {"zh": "街坊的、路边书箱、想象出来的都算，存进永久馆藏。", "en": "A local one, a street library, one you imagined: it joins the permanent collection."},
+  "note": {"zh": "投了就公开，别人注明出处就能转用。", "en": "It will be public, and anyone may reuse it with credit."},
+  "host": {"zh": "新南威尔士州立图书馆，悉尼", "en": "State Library of New South Wales"},
+  "url": "https://shareyourstory.sl.nsw.gov.au/submission/start",
+  "sources": [
+    {"url": "https://shareyourstory.sl.nsw.gov.au/", "zh": "征集网站", "en": "the site"},
+    {"url": "https://pls.sl.nsw.gov.au/news/december-2026-january-2027-news", "zh": "截止日期", "en": "the closing date"}
+  ],
+  "after": {"url": "https://shareyourstory.sl.nsw.gov.au/", "zh": "看大家写的", "en": "Read the stories"},
+  "closes": "2027-02-14T23:59:59+11:00",
+  "day_only": true,
+  "zone": {"zh": "悉尼时间", "en": "Sydney time"},
+  "arrives": null,
+  "checked": "2027-01-01",
+  "plate": "G-009033",
+  "wish": {"zh": "我的故事留在悉尼的图书馆里", "en": "My story stays in a library in Sydney"},
+  "wish_line": {"zh": "新南威尔士州立图书馆 200 周年，2027 年 2 月", "en": "State Library of New South Wales at 200, February 2027"},
+  "front": {"zh": "一座图书馆在收图书馆的故事", "en": "A library is collecting library stories"},
+  "page": {
+    "title": {"zh": "写写你的图书馆：新南威尔士州立图书馆在收故事", "en": "Write about your library: The Library That Made Me, until 14 February 2027"},
+    "description": {
+      "zh": "新南威尔士州立图书馆 200 周年，在收人和图书馆的故事，存进永久馆藏。街坊的、路边书箱、想象出来的都算。2027 年 2 月 14 日截止，网上就能投。",
+      "en": "For its 200th year the State Library of New South Wales is collecting stories about libraries, real or imagined. They join its permanent collection. Online, until 14 February 2027."
+    },
+    "h1": {"zh": ["写写你的", "图书馆"], "en": ["Write about", "your library"]},
+    "say": {"zh": "一座图书馆在收图书馆的故事。", "en": "A library is collecting stories about libraries."},
+    "said": {"zh": "故事收完了，都在他们的网站上。", "en": "The stories are in, and can be read on their site."},
+    "go": {"zh": "去官网写", "en": "Go and write"},
+    "how": {"zh": "怎么投", "en": "How to share one"},
+    "steps": [
+      {"zh": ["打开官网", "点 `Share your story`。页面是英文的，收不收中文，官网没写。"], "en": ["Open the official page", "Press `Share your story`. Whether other languages are taken is not said."]},
+      {"zh": ["勾同意公开", "`MANDATORY` 那一格必勾：故事和图会登在网站上。`OPTIONAL` 那格是发到社交媒体，可以空着。"], "en": ["Agree that it is public", "The box under `MANDATORY` has to be ticked: the story and pictures go on the site. `OPTIONAL` is for social media and can stay empty."]},
+      {"zh": ["写一座图书馆", "它怎么改变了你。邻居的书架也算，可以配图。"], "en": ["Write about one library", "How it changed you. A neighbour’s bookshelf counts. Pictures can go with it."]},
+      {"zh": ["等馆里看过", "看过才登。登出来以后，在故事地图上找得到。"], "en": ["Wait for them to read it", "Then it appears on the site and on the map of stories."]}
+    ],
+    "qa": [
+      {"zh": ["要钱吗", "官网没提任何费用。"], "en": ["Does it cost anything?", "No fee is mentioned."]},
+      {"zh": ["放在哪", "先登在专题网站上，整个网站存进州立图书馆的永久馆藏。"], "en": ["Where is it kept?", "On the project’s site, and the whole site goes into the Library’s permanent collection."]},
+      {"zh": ["别人能用吗", "能。没有另外写明的，都按 CC BY 4.0，注明出处就能转用。"], "en": ["May others use it?", "Yes. Unless stated otherwise it is under CC BY 4.0: free to reuse with credit."]}
+    ],
+    "lamp": {"zh": ["我的故事", "留在悉尼的", "图书馆里"], "en": ["My story", "stays in", "a library"]},
+    "back": {"zh": "先写在灯上。登出来那天，回来点亮。", "en": "Write it on a lamp now, and come back to light it when the story is up."}
+  }
+}

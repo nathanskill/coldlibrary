@@ -1,0 +1,144 @@
+{
+  "checked": "2027-01-01",
+  "plate": "G-009025",
+  "china": [
+    {
+      "id": "wechat",
+      "name": "微信",
+      "facts": [
+        ["账号", "不能继承，只归最初注册的人用。长期不登录，腾讯可以收回。"],
+        ["钱", "家人可以取出来。要亲属关系证明、死亡证明和继承材料，齐了，一般一到三个工作日。"],
+        ["现在", "官方没写可以提前选谁。"],
+        ["去哪办", "用家人自己实名的微信，搜 `腾讯客服` 服务号，发 `微信支付资金继承`。"]
+      ],
+      "links": [
+        {"url": "https://pay.weixin.qq.com/doc/user/4021837995", "zh": "微信支付，第 4.5 节"},
+        {"url": "https://weixin.qq.com/agreement?lang=zh_CN", "zh": "微信协议，第 7.1 条"},
+        {"url": "https://www.news.cn/tech/20260403/fc68d3d2419c430fbbaeb101eab723a2/c.html", "zh": "新华网转腾讯客服：带什么，几天"}
+      ]
+    },
+    {
+      "id": "qq",
+      "name": "QQ",
+      "facts": [
+        ["账号", "不能继承。号码归腾讯，长期不登录可以收回，多久没写。"],
+        ["钱", "QQ 零钱可以取，和微信零钱在同一处办。"],
+        ["现在", "官方没写可以提前选谁。空间里的照片以后怎么办，规则里也没写。"],
+        ["去哪办", "和微信一样，搜 `腾讯客服`。"]
+      ],
+      "links": [
+        {"url": "https://rule.tencent.com/rule/77970129-5be5-48c1-b135-6c28bf283200", "zh": "QQ 号码规则，第 8.2 条"},
+        {"url": "https://www.news.cn/tech/20260403/fc68d3d2419c430fbbaeb101eab723a2/c.html", "zh": "新华网转腾讯客服：零钱怎么取"}
+      ]
+    },
+    {
+      "id": "alipay",
+      "name": "支付宝",
+      "facts": [
+        ["账号", "不能继承。"],
+        ["钱", "账户里的财产可以依法继承，协议里写明了。"],
+        ["现在", "官方没写可以提前选谁。"],
+        ["去哪办", "要带什么、走哪几步，官方没写。打 `95188` 问。"]
+      ],
+      "links": [
+        {"url": "https://render.alipay.com/p/yuyan/180020010001196791/preview.html?agreementId=AG00000006", "zh": "支付宝支付服务协议，第四部分"}
+      ]
+    },
+    {
+      "id": "weibo",
+      "name": "微博",
+      "facts": [
+        ["账号", "能不能交给家人，官方没写。可以申请保护，材料审过以后，账号设成保护状态。"],
+        ["钱", "官方没写。"],
+        ["现在", "官方没写可以自己提前设。"],
+        ["去哪办", "在微博客服那一页点 `这里`，或者打 `4000960960`。要交哪些材料，官方没列。"]
+      ],
+      "links": [
+        {"url": "https://kefu.weibo.com/faqdetail?id=21242", "zh": "微博客服：账号保护"}
+      ]
+    },
+    {
+      "id": "bilibili",
+      "name": "B 站",
+      "facts": [
+        ["账号", "可以留成纪念账号，以后谁都不能再登录。"],
+        ["钱", "法定继承人带上文件找客服，可以领剩下的收益。"],
+        ["现在", "可以自己先选：全留着；留下稿件，清空弹幕和评论；或者注销。选了还能改。"],
+        ["去哪办", "手机上依次点 `我的`、`联系客服`、`帮助中心`、`纪念账号`。这条路是官方 2022 年写的，菜单可能挪过。"]
+      ],
+      "links": [
+        {"url": "https://www.bilibili.com/opus/661480622110277637", "zh": "B 站：纪念账号怎么设"},
+        {"url": "https://www.bilibili.com/blackboard/help.html#/?qid=311", "zh": "B 站帮助中心：收益怎么领"}
+      ]
+    }
+  ],
+  "abroad": [
+    {
+      "id": "apple",
+      "name": {"zh": "苹果", "en": "Apple"},
+      "facts": {
+        "zh": [
+          ["能留", "照片、备忘录、邮件、文件和备份。"],
+          ["不能留", "密码，还有买来的电影、音乐和书。"],
+          ["现在", "打开设置，依次点你的名字、`登录与安全性`、`遗产联系人`，选一个人，把访问密钥交给他。"],
+          ["以后", "他拿密钥和死亡证明去申请，批准以后有三年可以取。密钥丢了，苹果也补不出来。"]
+        ],
+        "en": [
+          ["Kept", "Photos, notes, mail, files and backups."],
+          ["Not kept", "Passwords, and films, music and books that were bought."],
+          ["Now", "In Settings, tap your name, `Sign-In & Security`, `Legacy Contact`. Choose somebody and give them the access key."],
+          ["Later", "They apply with the key and a death certificate, and have three years from the first approval. Apple cannot replace a lost key."]
+        ]
+      },
+      "links": [
+        {"url": {"zh": "https://support.apple.com/zh-cn/102631", "en": "https://support.apple.com/en-us/102631"}, "zh": "怎么选人", "en": "how to add one"},
+        {"url": {"zh": "https://support.apple.com/zh-cn/102678", "en": "https://support.apple.com/en-us/102678"}, "zh": "以后怎么申请", "en": "how they apply"}
+      ]
+    },
+    {
+      "id": "google",
+      "name": {"zh": "谷歌", "en": "Google"},
+      "facts": {
+        "zh": [
+          ["能留", "你选什么就给什么：邮件、相册、云端硬盘，最多交给十个人。"],
+          ["不能留", "密码。"],
+          ["现在", "打开 `闲置账号管理工具`，定好多久没用算闲置，再填交给谁。大陆打不开。"],
+          ["以后", "没设过的，家人可以申请，谷歌一件件审。连续两年没用过，谷歌有权删掉整个账号。"]
+        ],
+        "en": [
+          ["Kept", "What you choose: mail, photos, Drive, for up to ten people."],
+          ["Not kept", "The password."],
+          ["Now", "Open `Inactive Account Manager`, say how long is too long, and name the people."],
+          ["Later", "Without it, family can apply and Google looks at each request. After two years without use it may delete the account."]
+        ]
+      },
+      "links": [
+        {"url": "https://myaccount.google.com/inactive", "zh": "去设置", "en": "set it up"},
+        {"url": {"zh": "https://support.google.com/accounts/answer/3036546?hl=zh-Hans", "en": "https://support.google.com/accounts/answer/3036546?hl=en"}, "zh": "说明", "en": "how it works"},
+        {"url": {"zh": "https://support.google.com/accounts/troubleshooter/6357590?hl=zh-Hans", "en": "https://support.google.com/accounts/troubleshooter/6357590?hl=en"}, "zh": "家人怎么申请", "en": "how family can apply"}
+      ]
+    },
+    {
+      "id": "facebook",
+      "name": {"zh": "脸书", "en": "Facebook"},
+      "facts": {
+        "zh": [
+          ["能留", "主页留着，由你选的一位好友打理：写一条置顶的话，换头像，也能申请删掉。"],
+          ["不能留", "他不能登录，也看不到私信。"],
+          ["现在", "在账户中心点 `账户所有权和控制`、`转入悼念模式`，选一位好友，或者选 `去世后删除`。要满 18 岁。大陆打不开。"],
+          ["以后", "没设过的，脸书收到消息以后，只把主页转成悼念模式，不会删。"]
+        ],
+        "en": [
+          ["Kept", "The profile, looked after by a friend you choose: a pinned post, a new picture, or a request to remove it."],
+          ["Not kept", "They cannot log in or read your messages."],
+          ["Now", "In Accounts Centre open `Account ownership and control`, then `Memorialisation`, and choose a friend, or choose deletion. You have to be 18."],
+          ["Later", "Without a choice, Facebook memorialises the profile once it is told, and does not delete it."]
+        ]
+      },
+      "links": [
+        {"url": "https://www.facebook.com/help/1568013990080948", "zh": "委托联系人是什么", "en": "what a legacy contact is"},
+        {"url": "https://www.facebook.com/help/1070665206293088", "zh": "怎么设", "en": "how to set it up"}
+      ]
+    }
+  ]
+}

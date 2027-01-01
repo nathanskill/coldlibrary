@@ -1,0 +1,16 @@
+{
+  "id": "save-works",
+  "sort": "always",
+  "group": "keep",
+  "place": 2,
+  "title": {"zh": "公开存自己的作品", "en": "Keep your own work in public"},
+  "line": {"zh": "文章、照片、录音、录像都收。", "en": "Writing, pictures, recordings, film."},
+  "note": {"zh": "要注册，放上去谁都看得见；大陆打不开。", "en": "You need an account, and everyone can see it."},
+  "host": {"zh": "互联网档案馆", "en": "Internet Archive"},
+  "url": "https://archive.org/upload",
+  "sources": [
+    {"url": "https://help.archive.org/help/first-time-using-the-internet-archive-start-here/", "zh": "帮助页", "en": "help page"}
+  ],
+  "arrives": null,
+  "checked": "2027-01-01"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "family-story",
+  "sort": "always",
+  "group": "tell",
+  "place": 1,
+  "title": {"zh": "录家里老人的故事", "en": "Record an elder’s story"},
+  "line": {"zh": "手机上边问边录，中文、方言都行，存进美国国会图书馆。", "en": "Ask and record on a phone, in any language. It goes to the Library of Congress."},
+  "note": {"zh": "界面只有英文；人在欧盟不能用。", "en": "Not available in the European Union."},
+  "host": {"zh": "StoryCorps", "en": "StoryCorps"},
+  "url": "https://storycorps.org/participate/storycorps-app/",
+  "sources": [
+    {"url": "https://support.storycorps.org/help-center/can-i-record-in-a-language-other-than-english", "zh": "能用什么语言", "en": "languages"},
+    {"url": "https://support.storycorps.org/help-center/can-i-use-the-storycorps-archive-if-i-live-outside-the-united-states", "zh": "哪里能用", "en": "where it works"}
+  ],
+  "arrives": null,
+  "checked": "2027-01-01"
+}

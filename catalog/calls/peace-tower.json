@@ -1,0 +1,18 @@
+{
+  "id": "peace-tower",
+  "sort": "always",
+  "group": "collect",
+  "place": 2,
+  "title": {"zh": "寄一个愿望去冰岛", "en": "Send a wish to Iceland"},
+  "line": {"zh": "发一封邮件，或者寄一张明信片，汇进小野洋子的想象和平塔。", "en": "By e-mail or postcard, to Yoko Ono’s Imagine Peace Tower."},
+  "note": {"zh": "官网没说会不会回信。", "en": "Whether they answer is not said."},
+  "host": {"zh": "想象和平塔，雷克雅未克", "en": "Imagine Peace Tower, Reykjavik"},
+  "url": "https://www.imaginepeacetower.com/wish/",
+  "sources": [
+    {"url": "https://www.imaginepeacetower.com/wish/", "zh": "邮箱和地址", "en": "the addresses"}
+  ],
+  "arrives": null,
+  "checked": "2027-01-01",
+  "wish": {"zh": "我寄去冰岛的愿望成真", "en": "The wish I sent to Iceland comes true"},
+  "wish_line": {"zh": "想象和平塔，雷克雅未克", "en": "Imagine Peace Tower, Reykjavik"}
+}

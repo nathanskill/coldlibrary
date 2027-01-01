@@ -1,0 +1,18 @@
+{
+  "id": "future-mail",
+  "sort": "always",
+  "group": "tell",
+  "place": 2,
+  "title": {"zh": "给未来写信", "en": "Write to the future"},
+  "line": {"zh": "纸信，定一个日子寄到，最长等 30 年。", "en": "A paper letter that arrives on the day you set, up to 30 years on."},
+  "note": {"zh": "要去台湾的邮局柜台寄，另付保管费。", "en": "Posted over the counter in Taiwan, with a fee for keeping it."},
+  "host": {"zh": "中华邮政，台湾", "en": "Chunghwa Post, Taiwan"},
+  "url": "https://www.post.gov.tw/post/internet/Postal/index.jsp?ID=1376225578211",
+  "sources": [
+    {"url": "https://www.post.gov.tw/post/internet/Postal/index.jsp?ID=1376225578211", "zh": "未来邮件业务", "en": "Future Mail"}
+  ],
+  "arrives": null,
+  "checked": "2027-01-01",
+  "wish": {"zh": "写给以后的那封信寄到了", "en": "The letter to the future arrives"},
+  "wish_line": {"zh": "台湾中华邮政，未来邮件", "en": "Chunghwa Post, Future Mail"}
+}

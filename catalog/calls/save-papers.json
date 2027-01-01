@@ -1,0 +1,17 @@
+{
+  "id": "save-papers",
+  "sort": "always",
+  "group": "keep",
+  "place": 4,
+  "title": {"zh": "存论文和讲稿", "en": "Keep a paper or a talk"},
+  "line": {"zh": "给一个永久编号，中文也收。", "en": "It gets a permanent number. Any language."},
+  "note": {"zh": "发布以后，文件不能改，也不能删。", "en": "Once published, files cannot be changed or removed."},
+  "host": {"zh": "Zenodo，欧洲核子研究中心", "en": "Zenodo, CERN"},
+  "url": "https://zenodo.org/uploads/new",
+  "sources": [
+    {"url": "https://about.zenodo.org/policies/", "zh": "规则", "en": "policies"},
+    {"url": "https://help.zenodo.org/docs/get-started/quickstart/", "zh": "怎么传", "en": "quick start"}
+  ],
+  "arrives": null,
+  "checked": "2027-01-01"
+}

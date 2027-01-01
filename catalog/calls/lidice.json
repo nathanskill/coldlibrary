@@ -1,0 +1,52 @@
+{
+  "id": "lidice",
+  "sort": "dated",
+  "title": {"zh": "孩子的画寄到捷克", "en": "A child’s picture, posted to Czechia"},
+  "line": {"zh": "4 到 16 岁，今年画假期。得奖的挂进利迪策美术馆。", "en": "Ages 4 to 16. This year’s theme is holidays. The winners hang in the Lidice Gallery."},
+  "note": {"zh": "要寄原作，一月下旬就要寄出。", "en": "It has to be the original, so post it in the second half of January."},
+  "host": {"zh": "利迪策纪念馆，捷克", "en": "Lidice Memorial, Czechia"},
+  "url": "https://www.mdvv-lidice.cz/en/invitation/",
+  "sources": [
+    {"url": "https://www.mdvv-lidice.cz/en/invitation/", "zh": "邀请和表格", "en": "the invitation and its forms"},
+    {"url": "https://www.mdvv-lidice.cz/en/", "zh": "展览的来历", "en": "about the exhibition"}
+  ],
+  "after": {"url": "https://www.mdvv-lidice.cz/en/", "zh": "看今年的画", "en": "See this year’s pictures"},
+  "closes": "2027-02-12T23:59:59+01:00",
+  "day_only": true,
+  "until": {"zh": "{day}前寄到捷克", "en": "In Czechia by {day}"},
+  "zone": {"zh": "捷克时间", "en": "Czech time"},
+  "arrives": "2027",
+  "checked": "2027-01-01",
+  "plate": "G-009206",
+  "wish": {"zh": "孩子的画挂在捷克的墙上", "en": "Our child’s picture hangs on a wall in Czechia"},
+  "wish_line": {"zh": "第 55 届利迪策国际儿童美术展，5 月初公布", "en": "55th children’s exhibition in Lidice: results in early May"},
+  "page": {
+    "title": {"zh": "孩子的画寄到捷克：利迪策国际儿童美术展 2027 怎么投", "en": "A child’s picture to Lidice: how to enter the 2027 International Children’s Exhibition"},
+    "description": {
+      "zh": "第 55 届利迪策国际儿童美术展收 4 到 16 岁孩子的画，今年画假期。2027 年 2 月 12 日前要寄到捷克，一月下旬就要寄出。尺寸、标签、表格和地址都在这里。",
+      "en": "The 55th exhibition takes pictures by children aged 4 to 16; this year’s theme is holidays. They must arrive in Czechia by 12 February 2027. Size, label, form and address."
+    },
+    "h1": {"zh": ["孩子的画", "寄到捷克"], "en": ["A picture", "to Lidice"]},
+    "say": {"zh": "4 到 16 岁，今年画假期。", "en": "Ages 4 to 16. This year’s theme is holidays."},
+    "said": {"zh": "画收完了，5 月初公布。", "en": "The pictures are in. Results come in early May."},
+    "go": {"zh": "去官网下载表格", "en": "Get the forms"},
+    "how": {"zh": "怎么寄", "en": "How to send one"},
+    "steps": [
+      {"zh": ["画一张假期", "画、版画、综合材料、照片都行，平面的最大 `70×50 cm`，每类最多两件。要原作，别裱，背后别衬纸。"], "en": ["Make a picture of holidays", "Drawing, print, mixed media or photograph, at most `70×50 cm` if flat, up to two in each category. The original, without a mount or backing."]},
+      {"zh": ["背面贴标签", "官网下载 `Work identification label`，用拉丁字母写孩子的名字、年龄、画名、画法、家里地址和家长邮箱。"], "en": ["Label the back", "Download the `Work identification label` and print in Latin letters: name, age, title, technique, home address and a parent’s e-mail."]},
+      {"zh": ["填报名表", "自己报名的，找 `INDIVIDUAL PARTICIPANTS`，下载底下那份。填好，和画放在一起。"], "en": ["Fill in the application", "Entering on your own, use the one under `INDIVIDUAL PARTICIPANTS`, and put it in with the picture."]},
+      {"zh": ["一月下旬寄出", "寄到 `Lidice Gallery, Tokajická 152, 273 54 Lidice, Czech Republic` 2 月 12 日是寄到的日子，不是寄出的日子。"], "en": ["Post it in January", "To `Lidice Gallery, Tokajická 152, 273 54 Lidice, Czech Republic` 12 February is the day it must be there, not the day it leaves."]}
+    ],
+    "more": {
+      "zh": ["这个展为谁办", "利迪策是 1942 年被毁掉的村子。这个展从 1967 年办起，记着村里的孩子，也记着所有在战争里没长大的孩子。"],
+      "en": ["Who it is for", "Lidice is a village destroyed in 1942. Since 1967 the exhibition has remembered its children, and all children who died in wars."]
+    },
+    "qa": [
+      {"zh": ["要钱吗", "官网没提报名费，国际邮费自己出。"], "en": ["Does it cost anything?", "No fee is mentioned. You pay the postage."]},
+      {"zh": ["画还回来吗", "得奖的平面作品展完留在馆里。没得奖的退不退，官网没写。"], "en": ["Does it come back?", "Flat works that win are kept after the show. About the others the site does not say."]},
+      {"zh": ["什么时候知道", "5 月初在官网公布。5 月 28 日开展，挂到第二年 1 月 31 日。"], "en": ["When will we know?", "Results are on the site in early May. The show runs from 28 May to 31 January."]}
+    ],
+    "lamp": {"zh": ["孩子的画", "挂在", "捷克的墙上"], "en": ["Our picture", "hangs in", "Czechia"]},
+    "back": {"zh": "五月初才知道。先写在灯上，那天回来看。", "en": "It takes until May. Write it on a lamp now, and come back then."}
+  }
+}

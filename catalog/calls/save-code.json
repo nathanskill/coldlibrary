@@ -1,0 +1,17 @@
+{
+  "id": "save-code",
+  "sort": "always",
+  "group": "keep",
+  "place": 3,
+  "title": {"zh": "存代码", "en": "Keep code"},
+  "line": {"zh": "公开的仓库，连修改记录一起存。", "en": "A public repository, with its whole history."},
+  "note": {"zh": "很难撤回来，里面的姓名和邮箱也会公开。", "en": "Hard to take back, and the names and e-mails in it are public."},
+  "host": {"zh": "Software Heritage", "en": "Software Heritage"},
+  "url": "https://archive.softwareheritage.org/save/",
+  "sources": [
+    {"url": "https://www.softwareheritage.org/how-to-archive-reference-code/", "zh": "怎么存", "en": "how to"},
+    {"url": "https://www.softwareheritage.org/legal/content-policy/", "zh": "能不能撤", "en": "on removal"}
+  ],
+  "arrives": null,
+  "checked": "2027-01-01"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "will-australia",
+  "sort": "always",
+  "group": "will",
+  "place": 4,
+  "title": {"zh": "在澳洲", "en": "In Australia"},
+  "line": {"zh": "找到你那个州的公共受托人，他们能帮你立。", "en": "Find the public trustee of your state. They can help you make one."},
+  "note": {"zh": "价钱各州不同。", "en": "Prices differ by state."},
+  "host": {"zh": "myGov", "en": "myGov"},
+  "url": "https://my.gov.au/en/services/ageing/planning-for-the-end-of-your-life-checklist",
+  "sources": [
+    {"url": "https://my.gov.au/en/services/ageing/planning-for-the-end-of-your-life-checklist", "zh": "各州的链接", "en": "links for each state"}
+  ],
+  "arrives": null,
+  "checked": "2027-01-01"
+}

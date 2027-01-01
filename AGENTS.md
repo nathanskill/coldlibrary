@@ -153,23 +153,35 @@ Founder, 30 December 2026: "关于coldlibrary有什么可以升级的 我希望�
 
 Founder's direction, 1 January 2027: no need to invent occasions of our own. Gather the ones others hold, link straight to them, and keep a simple record here.
 
-- `/send-out` is the other half of `/new` (放进来). Others collect names, pictures, letters; the library says where, until when and how, sends people straight
-  to the official page, and keeps one line for them here: a wish, already written (`/new?kind=wish`; `calls.js` puts the words in sessionStorage as
-  `cl-wish` and `cl-wish-line`, `core.js` reads them once). No account, no address, no copy of what they filled in elsewhere.
-- One call, one file: `catalog/calls/<id>.json`. Fields and rules stand at the top of `site/src/calls.mjs`; `checkCall()` there refuses a missing field, a
+- `/send-out` is the other half of `/new` (放进来), in three parts: what others collect until a day, what they always collect (一直在收的), and errands that
+  are better done elsewhere (这些事，去那里办: keep something, say it to those who come later, accounts, a will). Every row says what gets done, then who does
+  it, and leads straight to the official page in a new tab. Where there is a last day or a long wait it also leads back to a wish, already written
+  (`/new?kind=wish`; `calls.js` puts the words in sessionStorage as `cl-wish` and `cl-wish-line`, `core.js` reads them once). An errand at a counter has no
+  wish. No account, no address, no copy of what they filled in elsewhere.
+- One thing, one file: `catalog/calls/<id>.json`. Fields and rules stand at the top of `site/src/calls.mjs`; `checkCall()` there refuses a missing field, a
   deadline without its offset and an address that is not https. A file that fails is left out of the build with a warning, and `tests/calls.test.mjs` fails.
-- **Every fact comes from the host's own page, read on the day in `checked`.** What could not be read there is not written. Say how to fill in their form;
-  never fill it in for anyone. No logo, no copy of their boarding pass or certificate, no word that we belong together: "NASA 办的，我们只指路".
+- **Every fact comes from the host's own page, read on the day in `checked`.** What could not be read there is not written, or the line says that the
+  page does not say. Tell people how to fill in their form; never fill it in for anyone. No logo, no copy of their boarding pass or certificate, no word that
+  we belong together: "NASA 办的，我们只指路".
+- `note` is one sentence on what would cost somebody a wasted trip: it is not sent back, cannot be taken back, needs an original, does not open in
+  mainland China (only where public measurements show it, as for archive.org, Google and Facebook).
 - "dated" calls hang with a work from the museum and a paper label, soonest first, and each has its own page (`/send-out/<id>`) written for somebody who
-  searched for it. "always" ones are one row each. Days and hours are the reader's own; without a script, Beijing time in Chinese and the host's in English.
+  searched for it. Days and hours are the reader's own; without a script, Beijing time in Chinese and the host's in English. Where the host gives a day and
+  no hour (`day_only`) no hour is shown and the day is the host's for everybody; `until` says what has to happen by then ("前寄到捷克").
 - Nothing has to be done when a call closes: the script moves it to 已经截止, the front page goes on to the next one or to the plain way in, and the page keeps
   its address with `said` and `after` in place of `say` and `url`. Never remove one.
-- The slim line under the door of the front page shows the call that closes first among those with `front`. Its height is fixed (`--strip`), because the
-  lamp beside the monk is placed from the block below it.
-- The words speak of names only, because a name is all that can be sent today: lead, title and description and the plain line of the front page
-  (`calls.mjs`), the row in the contents (`forever.mjs`), `llms.txt` (`build.mjs`). Widen them with the first call for a picture or a letter.
-- Share pictures are the page's own hero cut at 1200 × 630 (`assets/img/call-<id>-zh.jpg`, `-en.jpg`); without one the plate is used.
-- In these pages Chinese breaks between phrases (`.so-p`) and a number stays with its word. Class names start with `so-`: short ones collide with the old sheets.
+- The slim line under the door of the front page shows the call that closes first among those with `front`. Lidice has none on purpose: it is posted from
+  far away, and the last weeks of its countdown would send people on a wasted trip. The line's height is fixed (`--strip`), because the lamp beside the
+  monk is placed from the block below it.
+- `/send-out/accounts` (`site/src/accounts.mjs`, `catalog/accounts.json`) is what becomes of an account: WeChat, QQ, Alipay, Weibo, Bilibili, then Apple, Google,
+  Facebook. The same questions for each, only what their own pages say, "官方没写" where they say nothing, never advice on the law. The English page has
+  the last three and a few sentences on the five. Their rules change: read all of them again before touching the day in `checked`.
+- Wills: a plain sentence on which counter to go to, and always "馆里的文件不是法律遗嘱".
+- The lead speaks of names, letters and voices, and each of the three has a place on the page. Change one and change all: title, description and lead in
+  `calls.mjs`, the plain line of the front page (same file), the row in the contents (`forever.mjs`), `llms.txt` (`build.mjs`), and the share pictures.
+- Share pictures are the page's own hero cut at 1200 × 630 (`assets/img/call-<id>-zh.jpg`, `-en.jpg`, `send-out-accounts-…`); without one the plate is used.
+- In these pages Chinese breaks between phrases (`.so-p`) and a number stays with its word. Words on somebody else's screen stand in `backticks` in the
+  data. Class names start with `so-`: short ones collide with the old sheets.
 
 ## The front page and the rooms of 2026-12-28 (read this first)
 

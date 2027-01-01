@@ -11,15 +11,18 @@
   function utc(x) { return Date.UTC(x.getFullYear(), x.getMonth(), x.getDate()); }
   function day(x, year) { return U(year || x.getFullYear() !== now.getFullYear() ? 'year' : 'day', { d: x.getDate(), m: ZH ? x.getMonth() + 1 : MONTHS[x.getMonth()], y: x.getFullYear() }); }
 
-  /* ---------- one call: days by the reader's own calendar, the hour by the reader's own clock ---------- */
+  /* ---------- one call: days by the reader's own calendar, the hour by the reader's own clock. Where the host gives a day and no hour
+     (data-day), that day stands as the host wrote it, for everybody ---------- */
   function tell(box) {
-    var at = new Date(box.getAttribute('data-closes')), shut = at <= now, n = Math.round((utc(at) - utc(now)) / 864e5), inBeijing = at.getTimezoneOffset() === -480;
+    var at = new Date(box.getAttribute('data-closes')), only = box.getAttribute('data-day'), on = only ? new Date(+only.slice(0, 4), only.slice(5, 7) - 1, +only.slice(8)) : at;
+    var shut = at <= now, n = Math.round((utc(on) - utc(now)) / 864e5), inBeijing = at.getTimezoneOffset() === -480;
     box.classList.toggle('shut', shut);
-    $$('[data-left]', box).forEach((e) => { e.textContent = shut ? U('shut', { w: day(at) }) : n > 1 ? U('left', { n: n }) : U(n === 1 ? 'tomorrow' : 'today'); });
+    $$('[data-left]', box).forEach((e) => { e.textContent = shut ? U('shut', { w: day(on) }) : n > 1 ? U('left', { n: n }) : U(n === 1 ? 'tomorrow' : 'today'); });
     $$('[data-when]', box).forEach((e) => {
       var t = two(at.getHours()) + ':' + two(at.getMinutes()), w = day(at, e.hasAttribute('data-year'));
       e.textContent = ZH ? U(inBeijing ? 'beijing' : 'here') + ' ' + w + ' ' + t : t + ' ' + U('here') + ', ' + w;
     });
+    $$('[data-theirs]', box).forEach((e) => { e.hidden = at.getTimezoneOffset() === -e.getAttribute('data-theirs'); }); // the host's own hour, when it is another one
     return shut;
   }
 

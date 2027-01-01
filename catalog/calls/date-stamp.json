@@ -1,0 +1,16 @@
+{
+  "id": "date-stamp",
+  "sort": "always",
+  "group": "keep",
+  "place": 5,
+  "title": {"zh": "证明那天已经有了", "en": "Prove it existed that day"},
+  "line": {"zh": "给文件盖个日期章，文件不离开你的电脑。", "en": "A date stamp for a file that never leaves your computer."},
+  "note": {"zh": "章记在比特币的公开账本上，不用买币；凭据自己收好。", "en": "The stamp goes on Bitcoin’s public ledger, with nothing to buy. Keep the proof yourself."},
+  "host": {"zh": "OpenTimestamps", "en": "OpenTimestamps"},
+  "url": "https://opentimestamps.org/",
+  "sources": [
+    {"url": "https://opentimestamps.org/", "zh": "官网", "en": "the site"}
+  ],
+  "arrives": null,
+  "checked": "2027-01-01"
+}

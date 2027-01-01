@@ -1,0 +1,48 @@
+{
+  "id": "star-haiku",
+  "sort": "dated",
+  "title": {"zh": "写一句星星的俳句", "en": "One haiku about the stars"},
+  "line": {"zh": "每一句都挂进大阪的星田妙见宫，七月展出三天。", "en": "Every one is shown at Hoshida Myoken-gu, a shrine in Osaka, for three days in July."},
+  "note": {"zh": "投稿表是日文的，一人只收一句。", "en": "The form is in Japanese. One haiku each."},
+  "host": {"zh": "天之川交野原计划，大阪", "en": "Amanogawa Katanogahara Project, Osaka"},
+  "url": "https://www.katanogahara.jp/hosinohaikuen/",
+  "sources": [
+    {"url": "https://www.katanogahara.jp/hoshinohaiku/boshu/", "zh": "征稿说明，日文", "en": "the rules, in Japanese"},
+    {"url": "https://www.katanogahara.jp/en-the-star-haiku-contest/submission-guidelines-1/", "zh": "征稿说明，英文", "en": "the rules, in English"}
+  ],
+  "after": {"url": "https://www.katanogahara.jp/hosinohaikuen/", "zh": "看哪些句子得了奖", "en": "See which ones won"},
+  "closes": "2027-05-31T23:59:59+09:00",
+  "day_only": true,
+  "zone": {"zh": "日本时间", "en": "Japan time"},
+  "arrives": "2027",
+  "checked": "2027-01-01",
+  "plate": "G-009008",
+  "wish": {"zh": "一句星星挂在大阪的神社里", "en": "My line about the stars hangs at a shrine in Osaka"},
+  "wish_line": {"zh": "第 8 届星之俳句大赛，7 月 5 日到 7 日展出", "en": "8th Star Haiku Contest, on show from 5 to 7 July"},
+  "front": {"zh": "写一句星星，挂在大阪的神社", "en": "One haiku, shown at a shrine in Osaka"},
+  "page": {
+    "title": {"zh": "写一句星星的俳句：大阪第 8 届星之俳句大赛怎么投", "en": "One haiku about the stars: how to enter the 8th Star Haiku Contest in Osaka"},
+    "description": {
+      "zh": "一人一句，写星星，每一句都在大阪的神社展出三天。2027 年 5 月 31 日截止，网上就能投，不是日文的归海外组。",
+      "en": "One haiku each, about the stars. Every entry is displayed at a shrine in Osaka from 5 to 7 July. Online or by post, until 31 May 2027."
+    },
+    "h1": {"zh": ["写一句星星", "送去大阪"], "en": ["One haiku", "about the stars"]},
+    "say": {"zh": "每一句都会在神社里展出。", "en": "Every one is shown at a shrine."},
+    "said": {"zh": "俳句收完了，7 月 5 日起展出三天。", "en": "The haiku are in. They are on show from 5 to 7 July."},
+    "go": {"zh": "去官网投", "en": "Go to the form"},
+    "how": {"zh": "怎么投", "en": "How to enter"},
+    "steps": [
+      {"zh": ["写一句", "写星星，或者和星星有关的。五七五行，自由写也行，不用季语。要自己写的，没发表过的。"], "en": ["Write one", "About the stars, or anything to do with them. Your own, and unpublished. Only one is taken from each person."]},
+      {"zh": ["打开投稿表", "表是日文的，官网让用浏览器翻译。不是日文的，选 `海外の部`。"], "en": ["Open the form", "It is in Japanese; the site suggests your browser’s translation. For anything not in Japanese, choose `海外の部`."]},
+      {"zh": ["地址写准", "奖状按这个地址寄。写错退回去，不再寄第二次。"], "en": ["Write your address with care", "A certificate would go there. If it comes back, it is not sent again."]},
+      {"zh": ["也可以寄信", "报名纸寄到 `〒576-0016 大阪府交野市星田2-5-14 星田神社` 写明 `星の俳句コンテスト係`。看邮戳，邮费自己出。"], "en": ["Or send it by post", "To `〒576-0016 大阪府交野市星田2-5-14 星田神社` Mark it `星の俳句コンテスト係`. The postmark counts; you pay the postage."]}
+    ],
+    "qa": [
+      {"zh": ["要钱吗", "官网没提任何费用。"], "en": ["Does it cost anything?", "No fee is mentioned."]},
+      {"zh": ["能写中文吗", "能，归海外组。怎么评中文的，官网没写。"], "en": ["May I write in English?", "Yes, in the overseas division."]},
+      {"zh": ["得奖怎么知道", "6 月中旬联系得奖的人，7 月 4 日颁奖。得奖和入选的，发表权归主办方。"], "en": ["How will I know?", "Winners hear around mid-June, and the awards are on 4 July. The organiser may publish winning and selected haiku."]}
+    ],
+    "lamp": {"zh": ["一句星星", "挂在大阪的", "神社里"], "en": ["My haiku", "hangs at", "a shrine"]},
+    "back": {"zh": "七月五日开展。先写在灯上，那天回来看。", "en": "It goes up on 5 July. Write it on a lamp now, and come back then."}
+  }
+}

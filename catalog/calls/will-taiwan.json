@@ -1,0 +1,16 @@
+{
+  "id": "will-taiwan",
+  "sort": "always",
+  "group": "will",
+  "place": 2,
+  "title": {"zh": "在台湾", "en": "In Taiwan"},
+  "line": {"zh": "先视讯问律师 20 分钟，不用钱，再找公证人办。", "en": "Ask a lawyer by video for 20 minutes, free. Then see a notary."},
+  "note": {"zh": "要上网预约，每天十个名额。", "en": "Book online. Ten places a day."},
+  "host": {"zh": "法律扶助基金会", "en": "Legal Aid Foundation"},
+  "url": "https://www.laf.org.tw/service-legal-advice/2",
+  "sources": [
+    {"url": "https://www.laf.org.tw/service-legal-advice/2", "zh": "视讯咨询", "en": "advice by video"}
+  ],
+  "arrives": null,
+  "checked": "2027-01-01"
+}
